@@ -14,4 +14,6 @@ jobs:
         with:
           python-version: "3.13"
       - run: python3 -m unittest -v tests.test_harness
+      - run: sudo apt-get update && sudo apt-get install -y libopenblas0
       - run: python3 -m runmat_oss selftest --runmat latest
+      - run: python3 -m runmat_oss behaviors --runmat latest --jobs 4

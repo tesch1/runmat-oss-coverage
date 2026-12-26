@@ -8,7 +8,7 @@ RunMat and their coding agents.
 result of each RunMat version, and the number of packages and files that use the form. The tests of the packages and the
 test blocks of GNU Octave then show how far real programs run.
 
-It uses only the Python standard library (Python 3.12 or later), `git` and `ps`, on macOS and Linux.
+It uses only the Python standard library (Python 3.12 or later), `git` and `ps`, on macOS and Linux. The Linux releases of RunMat also need `libopenblas.so.0`.
 
 ## Results
 

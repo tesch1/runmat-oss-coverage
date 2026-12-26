@@ -160,6 +160,27 @@
   },
   "files left out (MathWorks notice)": 0
  },
+ "parse-ltfat": {
+  "counts": {
+   "PASS": 122,
+   "FAIL": 946,
+   "CRASH": 4
+  },
+  "program": "runmat 0.6.2",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "ltfat": "d0ee87778a1cbda9fdd401ade1c022b0c9607023"
+  },
+  "files left out (MathWorks notice)": 1
+ },
  "parse-matpower": {
   "counts": {
    "PASS": 180,
