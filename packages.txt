@@ -1,0 +1,21 @@
+# Open source packages that the tests use. They are fetched at these commits and never copied into a repository.
+# name  url  commit  license
+spinach       https://github.com/IlyaKuprov/Spinach                   d56ab3b3c4aa893e13aec603ca0ddf5450b3c048  MIT
+chebfun       https://github.com/chebfun/chebfun                      7574c77680d7e82b79626300bf255498271a72df  BSD-3-Clause
+matpower      https://github.com/MATPOWER/matpower                    a3a6d8241ef594244c93c14ea49e825c171c2e1b  BSD-3-Clause
+cosmomvpa     https://github.com/CoSMoMVPA/CoSMoMVPA                  fe5acaf3034dbaac6f1a05cc00e969cae8db760b  MIT
+moxunit       https://github.com/MOxUnit/MOxUnit                      51536d60d0b3aea7b8819650b101668e8fff9973  MIT
+ltfat         https://github.com/ltfat/ltfat                          d0ee87778a1cbda9fdd401ade1c022b0c9607023  GPL-3.0
+unlocbox      https://github.com/epfl-lts2/unlocbox                   df22b021536c0f4e0411cd07c23fa916bd9dbb6d  GPL-3.0
+easyspin      https://github.com/StollLab/EasySpin                    7a4c97889d17ba7e7be18094f8f963be53371b8c  MIT
+jsonlab       https://github.com/NeuroJSON/jsonlab                    57c0c31e028e4e57b08dc62e40ef46c7f07a3236  BSD-3-Clause/GPL-3.0
+pulseq        https://github.com/pulseq/pulseq                        a7dca975d9a0183f0e11d933b915948c7bf38835  MIT
+yalmip        https://github.com/yalmip/YALMIP                        4a9a99747cf850bc3234e1d7e4a98670d91ad5a8  see-package
+cvx           https://github.com/cvxr/CVX                             a0a775908bc1eec1625d56498d0224132b0d8b7f  see-package
+export_fig    https://github.com/altmany/export_fig                   c6c48b0a7bc7135b63e5095259b0ec1001399fb6  see-package
+robotics      https://github.com/petercorke/robotics-toolbox-matlab   06fddf5228cbfa1132fa63b8e336b43c5ed04899  see-package
+fieldtrip     https://github.com/fieldtrip/fieldtrip                  1dc3bf1d56f7641564e4dc2e9427fd2fd3140c80  see-package
+eeglab        https://github.com/sccn/eeglab                          e557dfeff4a3b4731e756fd82e73394307673d82  see-package
+spm12         https://github.com/spm/spm12                            03ac9473cad402407b6472228377c0167fdc54b8  see-package
+mtex          https://github.com/mtex-toolbox/mtex                    b29aff9359cfc0f4527c7f838a8456d0a1752e54  see-package
+octave        https://github.com/gnu-octave/octave                    c1e6f60df44fb9ada8ffd77491c019db412b0d7f  GPL-3.0

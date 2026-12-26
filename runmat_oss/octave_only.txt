@@ -1,0 +1,30 @@
+# Names that exist in Octave but not in MATLAB. A test that uses one of them is excluded,
+# and a source file named after one of them is excluded entirely. Names that start with __ are always excluded.
+e I J NA isna printf puts fputs fdisp fflush stdout stderr columns rows numfields nthargout isargout print_usage
+postpad prepad resize vec vech index rindex lookup merge ifelse sizemax cstrcat ostrsplit substr toascii
+do_string_escapes undo_string_escapes OCTAVE_VERSION OCTAVE_HOME octave_config_info compare_versions isguirunning
+is_function_handle is_valid_file_id print_empty_dimensions lsode dassl daspk dasrt glpk sqp qp pkg quadcc
+test demo example rundemos fail sizeof byte_size strread autoload kbhit dup2 fork exec waitpid popen pclose popen2
+mkfifo unlink getpid cellslices issquare common_size cbrt signbit sumsq meansq center
+runlength polyout polyreduce polygcd lgamma krylov housh givens commutation_matrix duplication_matrix pqpnonneg
+# Names below are functions that Octave documents without a counterpart in the common language, and settings,
+# system calls and process functions of the Octave program.
+typeinfo rande matrix_type P_tmpdir roundb rotdim file_in_loadpath file_in_path dir_in_loadpath isnull string_fill_char
+movslice hash iscomplex bitpack bitunpack run_count ranks statistics spearman kendall stemleaf strtrunc strchr
+completion_matches bincoeff colloc discrete_rnd discrete_pdf discrete_cdf discrete_inv empirical_rnd empirical_pdf
+empirical_cdf empirical_inv sinewave sinetone autoreg_matrix spectral_adf spectral_xdf fftconv qzhess mgorth cholinv pcr
+list_primes is_leap_year is_dq_string is_sq_string isindex unpack gls ols ocean rainbow viridis cubehelix nth_element
+optimize_diagonal_matrix optimize_permutation_matrix optimize_range size_equal arg blkmm isdefinite accumdim powerset
+polyaffine ppjumps splinefit sombrero untabify list_in_columns base64_encode base64_decode toupper tolower isalnum
+isalpha isascii iscntrl isdigit isgraph islower isprint ispunct isupper isxdigit time gmtime localtime mktime strftime
+strptime asctime ctime stat lstat readdir glob umask is_same_file canonicalize_file_name make_absolute_filename
+is_absolute_filename is_rooted_relative_filename tilde_expand dir_encoding errno errno_list uname getrusage nproc getppid
+getpgrp getuid geteuid getgid getegid getpwent getpwnam getpwuid setpwent endpwent getgrent getgrnam getgrgid setgrent
+endgrent S_ISREG S_ISDIR S_ISCHR S_ISBLK S_ISFIFO S_ISLNK S_ISSOCK SEEK_SET SEEK_CUR SEEK_END SIG EDITOR EXEC_PATH
+IMAGE_PATH OCTAVE_EXEC_HOME argv cmdline_options program_name program_invocation_name user_config_dir user_data_dir
+get_help_text get_help_text_from_file get_first_help_sentence ls_command jupyter_notebook citation svd_driver
+native_float_format ignore_function_time_stamp silent_functions max_stack_depth max_recursion_depth debug_on_interrupt
+confirm_recursive_rmdir history_timestamp_format_string sighup_dumps_octave_core sigquit_dumps_octave_core
+sigterm_dumps_octave_core dassl_options daspk_options dasrt_options lsode_options quad_options unicode_idx
+spstats cholinsert choldelete cholshift trexc
+parseparams news python isieee isaxes isfigure

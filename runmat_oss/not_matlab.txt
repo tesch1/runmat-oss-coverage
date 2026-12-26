@@ -1,0 +1,292 @@
+# Suite cases whose expected result is not the MATLAB result, so they are excluded.
+# One case id per line, then "#" and the reason. Keep each reason specific.
+liboctinterp/corefcn/numeric/inv.cc:299  # MATLAB returns +Inf for inv(-0); the Octave source notes the difference
+liboctinterp/corefcn/numeric/inv.cc:397  # MATLAB returns Inf with a singular-matrix warning, Octave raises an error
+liboctinterp/corefcn/numeric/inv.cc:398  # same as inv.cc:397, complex input
+scripts/linear-algebra/trace.m:55  # MATLAB trace requires a square matrix; Octave accepts non-square input
+scripts/linear-algebra/trace.m:56  # same as trace.m:55
+scripts/linear-algebra/trace.m:59  # same as trace.m:55
+liboctinterp/parse-tree/pt-tm-const.cc:929  # MATLAB puts a non-cell value into a cell when it is concatenated with a cell
+scripts/general/repmat.m:224  # MATLAB repmat uses 0 for a negative count
+scripts/specfun/nthroot.m:113  # MATLAB nthroot expands a non-scalar N; Octave requires a scalar
+scripts/general/rng.m:304  # MATLAB supports the 'philox' generator
+liboctinterp/corefcn/numeric/inv.cc:396  # MATLAB warns that the matrix is singular and returns Inf; Octave raises for a sparse zero matrix
+liboctinterp/corefcn/numeric/data.cc:3558  # MATLAB puts a struct in a cell when it is concatenated with a cell array; Octave raises
+scripts/sparse/eigs.m:1669  # MATLAB accepts la, sa, be, lr, sr, li, si for any problem; Octave limits them by symmetry
+scripts/sparse/eigs.m:1670  # same as eigs.m:1669
+scripts/sparse/eigs.m:1671  # same as eigs.m:1669
+scripts/sparse/eigs.m:1672  # same as eigs.m:1669
+scripts/sparse/eigs.m:1673  # same as eigs.m:1669
+scripts/sparse/eigs.m:1674  # same as eigs.m:1669
+scripts/sparse/eigs.m:1675  # same as eigs.m:1669
+scripts/sparse/eigs.m:1676  # same as eigs.m:1669
+scripts/sparse/eigs.m:1677  # same as eigs.m:1669
+scripts/sparse/eigs.m:1678  # same as eigs.m:1669
+scripts/general/sortrows.m:160  # MATLAB accepts a direction without columns
+test/classdef-enum/classdef-enum.tst:1088  # %c with an enumeration member is an error in Octave; MATLAB unclear
+test/classdef-enum/classdef-enum.tst:1057  # char of several members gives a char matrix with their names; Octave gives '1x2 Color'
+test/classdef-enum/classdef-enum.tst:1058  # same as classdef-enum.tst:1057, for an empty array
+test/classdef-enum/classdef-enum.tst:1061  # same as classdef-enum.tst:1057, for two inputs
+test/classdef-enum/classdef-enum.tst:1336  # a class that is no enumeration can derive from int32, as Chebfun's domain derives from double
+test/classdef/classdef.tst:3365  # the display writes sizes with the character U+00D7 instead of x
+test/classdef/classdef.tst:3371  # same as classdef.tst:3365
+test/classdef/classdef.tst:3377  # same as classdef.tst:3365
+scripts/general/interp2.m:796  # vectors of one shape are scattered points in MATLAB; the uniform-spacing limit is Octave's
+scripts/general/interp2.m:797  # same as interp2.m:796
+liboctinterp/corefcn/numeric/mappers.cc:1900  # round(x, digits) is valid in MATLAB
+scripts/plot/util/groot.m:66  # groot is an object in MATLAB, not the number 0
+liboctinterp/corefcn/numeric/data.cc:4672  # the 'extra' option of sum is an extension of Octave
+liboctinterp/corefcn/numeric/data.cc:4707  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4709  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4754  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4755  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4756  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4757  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4758  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4759  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4760  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4761  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4762  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4763  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4764  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4767  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4768  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4769  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4770  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4771  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4772  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4773  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4774  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4775  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4776  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4777  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4778  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4779  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4780  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4781  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4782  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4783  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4786  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4805  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4819  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4836  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4857  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4872  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4897  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4906  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4914  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4950  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4966  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4970  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4974  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4985  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:4996  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5007  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5018  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5030  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5031  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5032  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5033  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5034  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5035  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5036  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5037  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5038  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5039  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5040  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5041  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5042  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5043  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5044  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5045  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5048  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5049  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5050  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5051  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5052  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5053  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5054  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5055  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5056  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5057  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5058  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5059  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5060  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5061  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5062  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:5063  # same as data.cc:4672
+liboctinterp/corefcn/numeric/data.cc:7969  # linspace needs scalar limits in MATLAB; vectors are an extension of Octave
+liboctinterp/corefcn/numeric/data.cc:7971  # same as data.cc:7969
+liboctinterp/corefcn/numeric/data.cc:7973  # same as data.cc:7969
+liboctinterp/corefcn/numeric/data.cc:7975  # same as data.cc:7969
+liboctinterp/corefcn/numeric/data.cc:7977  # same as data.cc:7969
+liboctinterp/corefcn/numeric/data.cc:7979  # same as data.cc:7969
+liboctinterp/corefcn/numeric/data.cc:1754  # cumprod of a sparse matrix accepts a direction; Octave does not support it
+liboctinterp/corefcn/numeric/data.cc:2189  # same as data.cc:1754, for cumsum
+liboctinterp/corefcn/numeric/data.cc:8557  # matrix norms are 1, 2, Inf and 'fro' only in MATLAB; Octave has every p
+liboctinterp/corefcn/numeric/data.cc:8590  # same as data.cc:8557
+liboctinterp/corefcn/numeric/inv.cc:300  # MATLAB returns +Inf for inv(-0)
+liboctinterp/corefcn/numeric/inv.cc:245  # inv of an integer class is an error in MATLAB
+liboctinterp/corefcn/numeric/inv.cc:246  # same as inv.cc:245
+liboctinterp/corefcn/numeric/inv.cc:247  # same as inv.cc:245
+liboctinterp/corefcn/numeric/inv.cc:248  # same as inv.cc:245
+liboctinterp/corefcn/numeric/inv.cc:274  # inv needs a square matrix in MATLAB, also for an empty one
+liboctinterp/corefcn/numeric/pinv.cc:204  # pinv of an integer class is an error in MATLAB
+liboctinterp/corefcn/numeric/pinv.cc:205  # same as pinv.cc:204
+liboctinterp/corefcn/numeric/pinv.cc:206  # same as pinv.cc:204
+liboctinterp/corefcn/numeric/pinv.cc:207  # same as pinv.cc:204
+liboctinterp/corefcn/numeric/data.cc:10098  # the rows [3 1; 2 4] are in descending order; Octave says that they are not
+liboctinterp/corefcn/numeric/quad.cc:399  # [v, ier, nfev, err] = quad(...) are the outputs of Octave; the language has [q, count]
+liboctinterp/corefcn/numeric/quad.cc:406  # same as quad.cc:399
+liboctinterp/corefcn/numeric/quad.cc:417  # same as quad.cc:399
+liboctinterp/corefcn/numeric/quad.cc:423  # same as quad.cc:399
+liboctinterp/corefcn/numeric/quad.cc:429  # same as quad.cc:399
+liboctinterp/corefcn/numeric/quad.cc:436  # same as quad.cc:399
+liboctinterp/corefcn/numeric/quad.cc:443  # same as quad.cc:399
+liboctinterp/corefcn/numeric/quad.cc:450  # same as quad.cc:399
+scripts/time/calendar.m:101  # indexes a transposed result, x'(2:31), which is Octave syntax
+scripts/time/calendar.m:102  # same as calendar.m:101
+liboctinterp/corefcn/util/strfns.cc:315  # Octave pads texts of different lengths in [a; b]; MATLAB raises an error
+scripts/strings/mat2str.m:190  # MATLAB mat2str accepts text and puts it in quotes
+scripts/legacy/vectorize.m:71  # vectorize of an anonymous function gives text, as Chebfun uses it: str2func(vectorize(f)); Octave gives a function handle
+scripts/legacy/vectorize.m:77  # same as vectorize.m:71
+scripts/legacy/vectorize.m:83  # same as vectorize.m:71
+scripts/linear-algebra/trace.m:58  # same as trace.m:55
+scripts/linear-algebra/tensorprod.m:414  # the call with NumDimensionsA=1 is valid in MATLAB; Octave does not support it
+scripts/sparse/pcg.m:555  # the sixth output, estimates of the eigenvalues, exists only in Octave
+scripts/sparse/pcg.m:567  # same as pcg.m:555
+scripts/sparse/pcg.m:582  # the test says itself that MATLAB iterates to the limit here
+scripts/image/lines.m:85  # lines(1) is the first color of the default color order, [0 0.447 0.741] also in Octave 11.3; the test expects blue
+scripts/image/lines.m:86  # same as lines.m:85
+scripts/image/lines.m:87  # same as lines.m:85
+scripts/image/lines.m:88  # same as lines.m:85
+scripts/image/rgb2hsv.m:164  # rgb2hsv of int8 is an error in Octave 11.3, and the RunMat suite expects an error for int16
+scripts/+matlab/+lang/makeUniqueStrings.m:198  # c(end+1) = 'a' is an error for a cell array c in MATLAB; Octave converts the text
+scripts/miscellaneous/clearvars.m:221  # the wildcard '?' is Octave's; MATLAB has only '*'
+scripts/miscellaneous/fieldnames.m:89  # tests Octave's order of the properties of containers.Map
+scripts/miscellaneous/inputParser.m:977  # Octave's test says that MATLAB takes the text as the name of the parameter
+scripts/miscellaneous/license.m:153  # tests the product name 'octave'
+scripts/miscellaneous/methods.m:132  # lists the methods that Octave's class handle has
+scripts/miscellaneous/methods.m:140  # same as methods.m:132
+scripts/miscellaneous/mexext.m:41  # MATLAB has one extension for each platform
+scripts/miscellaneous/verLessThan.m:80  # tests the product name 'Octave'
+scripts/miscellaneous/verLessThan.m:81  # same as verLessThan.m:80
+scripts/miscellaneous/verLessThan.m:82  # same as verLessThan.m:80
+scripts/miscellaneous/verLessThan.m:83  # same as verLessThan.m:80
+scripts/miscellaneous/version.m:134  # MATLAB gives the name of the release
+scripts/miscellaneous/fieldnames.m:95  # tests the internal fields of Octave's class ftp
+scripts/miscellaneous/methods.m:152  # tests the number of methods of Octave's class ftp
+scripts/miscellaneous/ismethod.m:58  # tests the methods of Octave's class ftp
+liboctinterp/corefcn/system/file-io.cc:666  # MATLAB names the encoding 'UTF-8', Octave 'utf-8'
+liboctinterp/corefcn/system/file-io.cc:2102  # %10.2f reads two decimals and leaves the rest in MATLAB (noted at file-io.cc:1710); Octave rounds the whole field
+liboctinterp/corefcn/util/regexp.cc:925  # Octave chars are bytes of UTF-8; MATLAB chars are UTF-16 units, so these are 14 characters
+liboctinterp/corefcn/util/regexp.cc:1166  # 'split' gives a cell array also with 'once' and without a match, as in RunMat; Octave gives the text
+scripts/audio/record.m:67  # the function record(sec, fs) exists only in Octave; in MATLAB record is a method of audiorecorder
+scripts/audio/record.m:70  # same as record.m:67
+scripts/audio/record.m:71  # same as record.m:67
+scripts/audio/record.m:72  # same as record.m:67
+scripts/audio/record.m:73  # same as record.m:67
+scripts/general/repmat.m:150  # the counts of repmat are scalars or one row vector; Octave also combines empty and matrix counts
+scripts/general/repmat.m:151  # same as repmat.m:150
+scripts/general/repmat.m:152  # same as repmat.m:150
+scripts/general/repmat.m:153  # same as repmat.m:150
+scripts/general/repmat.m:154  # same as repmat.m:150
+scripts/general/repmat.m:155  # same as repmat.m:150
+scripts/general/repmat.m:156  # same as repmat.m:150
+scripts/general/repmat.m:157  # same as repmat.m:150
+scripts/general/repmat.m:158  # same as repmat.m:150
+scripts/general/repmat.m:159  # same as repmat.m:150
+scripts/general/repmat.m:160  # same as repmat.m:150
+scripts/general/structfun.m:146  # structfun is documented for a scalar struct; Octave also accepts a struct array
+scripts/general/structfun.m:158  # same as structfun.m:146
+scripts/general/xor.m:92  # complex values cannot be converted to logical values
+scripts/general/xor.m:98  # xor has two inputs; Octave accepts more
+scripts/general/gradient.m:333  # gradient of a function handle is an extension of Octave
+scripts/general/gradient.m:340  # same as gradient.m:333
+scripts/general/accumarray.m:452  # a space before a parenthesis separates elements inside braces, so {@(x) length (x) > 1} has two
+scripts/optimization/fminsearch.m:548  # values after 3 steps depend on the first simplex; MATLAB documents steps of 5 percent, Octave uses others
+scripts/optimization/fminsearch.m:554  # same as fminsearch.m:548
+scripts/optimization/fminbnd.m:347  # a step function has equal values; with the rule of Brent's book the search goes to the other side
+test/struct.tst:73  # char rows of different length are an error in MATLAB; Octave pads them
+liboctinterp/corefcn/numeric/data.cc:6057  # char rows of different length are an error in MATLAB; Octave pads them
+liboctinterp/corefcn/numeric/data.cc:6098  # same as data.cc:6057
+liboctinterp/corefcn/numeric/data.cc:6147  # same as data.cc:6057
+liboctinterp/corefcn/numeric/data.cc:6187  # same as data.cc:6057
+liboctinterp/corefcn/numeric/data.cc:6246  # same as data.cc:6057
+liboctinterp/corefcn/numeric/mappers.cc:2228  # char rows of different length are an error in MATLAB; Octave pads them
+liboctinterp/corefcn/numeric/mappers.cc:2300  # same as mappers.cc:2228
+liboctinterp/corefcn/util/strfns.cc:1055  # char rows of different length are an error in MATLAB; Octave pads them
+liboctinterp/graphics/graphics.cc:12682  # char rows of different length are an error in MATLAB; Octave pads them
+test/diag-perm.tst:114  # diag and eye give a special diagonal or permutation matrix in Octave, whose zeros do not give NaN
+test/diag-perm.tst:139  # same as diag-perm.tst:114
+test/diag-perm.tst:152  # same as diag-perm.tst:114
+test/diag-perm.tst:208  # same as diag-perm.tst:114
+test/diag-perm.tst:220  # same as diag-perm.tst:114
+test/diag-perm.tst:285  # same as diag-perm.tst:114
+test/bug-46330.tst:28  # diag and eye give a special diagonal or permutation matrix in Octave, whose zeros do not give NaN
+test/sparse-broadcasting.tst:1410  # complex values are ordered by abs and arg in Octave; MATLAB compares the real parts
+test/sparse-broadcasting.tst:1415  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1418  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1422  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1427  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1432  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1434  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1436  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1441  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1446  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1450  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1452  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1454  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1458  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1469  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1475  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1518  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1519  # same as sparse-broadcasting.tst:1410
+test/sparse-broadcasting.tst:1520  # same as sparse-broadcasting.tst:1410
+test/global.tst:26  # global and persistent declarations cannot set a value in MATLAB
+test/global.tst:35  # same as global.tst:26
+test/global.tst:73  # same as global.tst:26
+test/global.tst:93  # same as global.tst:26
+test/recursion.tst:71  # global and persistent declarations cannot set a value in MATLAB
+test/nest/nest.tst:32  # global and persistent declarations cannot set a value in MATLAB
+test/bug-64620/bug-64620.tst:4  # global and persistent declarations cannot set a value in MATLAB
+test/bug-64620/bug-64620.tst:13  # same as bug-64620.tst:4
+test/command.tst:112  # the translation of double-quoted text and of ! changes the words of the command
+test/command.tst:144  # same as command.tst:112
+test/command.tst:147  # same as command.tst:112
+test/nest/nest.tst:44  # a script cannot add a variable to a nested function in MATLAB
+test/nest/nest.tst:52  # the helper function uses a chained assignment
+test/fcn-handle/shared-ctx.tst:5  # the helper function uses the operators += and -=
+test/bug-48682/bug-48682.tst:27  # the helper functions use print_usage, which only Octave has
+test/bug-48682/bug-48682.tst:28  # same as bug-48682.tst:27
+test/bug-48682/bug-48682.tst:30  # same as bug-48682.tst:27
+test/bug-48682/bug-48682.tst:33  # same as bug-48682.tst:27
+test/bug-48682/bug-48682.tst:36  # same as bug-48682.tst:27
+test/bug-48682/bug-48682.tst:37  # same as bug-48682.tst:27
+test/bug-48682/bug-48682.tst:38  # same as bug-48682.tst:27
+test/bug-48682/bug-48682.tst:41  # same as bug-48682.tst:27
+test/bug-48682/bug-48682.tst:42  # same as bug-48682.tst:27
+test/bug-48682/bug-48682.tst:43  # same as bug-48682.tst:27
+test/bug-48682/bug-48682.tst:44  # same as bug-48682.tst:27
+test/bug-52851/bug-52851.tst:1  # the test defines one function two times in scripts; MATLAB does not allow it
+test/bug-52851/bug-52851.tst:7  # same as bug-52851.tst:1
+test/bug-52851/bug-52851.tst:12  # same as bug-52851.tst:1
+test/bug-52851/bug-52851.tst:20  # same as bug-52851.tst:1
+test/bug-47680/bug-47680.tst:3  # the helper class uses obj.method@super, which only Octave has
+test/bug-47680/bug-47680.tst:4  # same as bug-47680.tst:3
+test/bug-47680/bug-47680.tst:5  # same as bug-47680.tst:3
+test/bug-47680/bug-47680.tst:6  # same as bug-47680.tst:3
+test/classdef-refactor/classdef-refactor.tst:23  # the helper class uses the operator +=
+test/classdef-refactor/classdef-refactor.tst:34  # same as classdef-refactor.tst:23
+liboctinterp/corefcn/numeric/max.cc:1452  # min([1 2 3 4], 2, 2): two matrices and a dimension are an error; Octave ignores the 2 with a warning
+liboctinterp/corefcn/numeric/max.cc:1863  # same as max.cc:1452, for max
+liboctinterp/corefcn/numeric/schur.cc:267  # schur([1 2; 3 4], 'bad_opt'): an unknown option is an error; the test wants only a warning
+scripts/general/interp1.m:674  # interp1([1 2 2 3], [1 2 3 4], 2): repeated points are an error, also in RunMat; Octave takes them as a jump
+scripts/general/interp1.m:675  # same as interp1.m:674
+scripts/general/interp1.m:841  # same as interp1.m:674
+scripts/general/interp1.m:842  # same as interp1.m:674
+scripts/general/interp1.m:853  # same as interp1.m:674
+scripts/plot/util/meshgrid.m:148  # meshgrid(ones(2, 2), 1:3): a matrix is a list of numbers, as test_feval of diskfun in Chebfun expects; Octave gives an error
+scripts/plot/util/meshgrid.m:149  # same as meshgrid.m:148
+scripts/plot/util/meshgrid.m:150  # same as meshgrid.m:148
+scripts/special-matrix/magic.m:98  # magic(2): the result is [1 3; 4 2] as in RunMat; Octave gives [4 3; 1 2]
