@@ -95,6 +95,7 @@ class Run:
         with self.lock:
             self.count += 1
             folder = self.work / "tests" / str(self.count)
+        shutil.rmtree(folder, ignore_errors=True)
         folder.mkdir(parents=True)
         (folder / "tmp").mkdir()
         file = folder / name

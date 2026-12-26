@@ -1,6 +1,9 @@
+import types
+import tempfile
+import pathlib
 import unittest
 
-from runmat_oss import behaviors, octave, packages, process, report, workarounds
+from runmat_oss import behaviors, octave, packages, process, report, runner, workarounds
 
 
 class Translate(unittest.TestCase):
@@ -71,6 +74,17 @@ class Limits(unittest.TestCase):
     def test_notice(self):
         self.assertTrue(packages.MATHWORKS.search(b"% Copyright 1984-2004 The MathWorks, Inc."))
         self.assertFalse(packages.MATHWORKS.search(b"% Copyright 2004 A. Person"))
+
+
+class Folders(unittest.TestCase):
+    def test_folder_of_a_stopped_run(self):
+        options = types.SimpleNamespace(cpu=10, memory=1, min_free=0, keep=False)
+        program = types.SimpleNamespace(gpu=False, is_octave=False)
+        with tempfile.TemporaryDirectory() as work:
+            old = pathlib.Path(work) / "tests" / "1" / "tmp"
+            old.mkdir(parents=True)
+            r = runner.Run(program, work, options).execute("echo ok\n", command=lambda f: ["/bin/sh", str(f)])
+            self.assertEqual(r.out.strip(), "ok")
 
 
 class Behaviors(unittest.TestCase):
