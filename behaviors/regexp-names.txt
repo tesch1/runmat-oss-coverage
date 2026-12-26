@@ -1,0 +1,12 @@
+# `regexp` with the option `names` gives a structure
+# 
+--- run.m
+q = regexp('k=v', '(?<key>\w)=(?<val>\w)', 'names');
+disp([q.key q.val])
+t = regexp('a,b', ',', 'split');
+disp(iscell(t) && ischar(t{1}))
+disp(strjoin(t, '-'))
+--- expect
+kv
+1
+a-b

@@ -5,7 +5,7 @@ import json
 import pathlib
 import re
 
-from . import octave, packages, runner, suites
+from . import behaviors, octave, packages, runner, suites
 
 RESULTS = packages.ROOT / "results"
 README = packages.ROOT / "README.md"
@@ -161,7 +161,8 @@ def readme():
     parse_names = [n for n in (f"parse-{p}" for p in runner.PARSE) if n in every]
     for label in labels:
         gaps(label)
-    out = [BEGIN, ""]
+    out = [BEGIN, "", "### Behaviors to correct, the most used first", "", *behaviors.overview(), "",
+           "All behaviors, each with an example: [BEHAVIORS.md](BEHAVIORS.md).", ""]
     if package_names:
         out += ["### Tests of the packages", "", *table(package_names, labels, "Package"), "",
                 "All outcomes of these tests:", "", *outcome_table(package_names, labels), ""]

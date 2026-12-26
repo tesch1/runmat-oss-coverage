@@ -1,0 +1,10 @@
+# A function file is called by its file name, not by the name in its first line
+# `function ok = test()` in the file `erot_value.m` is the function `erot_value`.
+--- run.m
+disp(real_name(2))
+--- real_name.m
+function y = other_name(x)
+y = x + 1;
+end
+--- expect
+3

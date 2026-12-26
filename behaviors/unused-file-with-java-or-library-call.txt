@@ -1,0 +1,17 @@
+# A file that is not used does not stop the other functions of its folder
+# The unused file calls `usejava`, `javaaddpath` or `calllib`. In LTFAT one such file, `ltfatstop.m`, stops all tests.
+--- run.m
+addpath(fullfile(pwd, 'lib'))
+disp(good(1))
+--- lib/good.m
+function r = good(x)
+r = x;
+end
+--- lib/unused.m
+function r = unused(p)
+r = usejava('jvm');
+javaaddpath(p);
+r = calllib('a', 'b', 1);
+end
+--- expect
+1

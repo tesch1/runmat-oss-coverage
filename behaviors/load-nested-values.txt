@@ -1,0 +1,16 @@
+# `load` gives back structures that hold cell arrays
+# `save` and `load` keep the class of each value.
+--- run.m
+s.b = {'x', [1 2]};
+n = int8(4);
+f = [tempname '.mat'];
+save(f, 's', 'n');
+q = load(f);
+delete(f);
+disp(q.s.b{1})
+disp(q.s.b{2})
+disp(class(q.n))
+--- expect
+x
+1 2
+int8

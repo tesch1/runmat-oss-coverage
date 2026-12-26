@@ -1,0 +1,28 @@
+# A method in its own file can call the method of the superclass
+# `name@Super(obj)` is valid in a file of an `@` folder, and not only in the classdef file.
+--- run.m
+addpath(fullfile(pwd, 'lib'))
+d = derived();
+disp(area(d))
+--- lib/@base/base.m
+classdef base
+  methods
+    r = area(b)
+  end
+end
+--- lib/@base/area.m
+function r = area(b)
+r = 10;
+end
+--- lib/@derived/derived.m
+classdef derived < base
+  methods
+    r = area(d)
+  end
+end
+--- lib/@derived/area.m
+function r = area(d)
+r = 1 + area@base(d);
+end
+--- expect
+11

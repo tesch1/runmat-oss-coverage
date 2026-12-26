@@ -71,7 +71,24 @@ def function_end(text):
     return "".join(p + ("" if p.endswith("\n") else "\n") + "end\n" for p in parts)
 
 
-ALL = {"function-end": function_end}
+def utf8(text):
+    """Text that is not valid UTF-8 is ISO 8859-1; the bytes are given back as UTF-8."""
+    try:
+        text.encode("latin-1").decode("utf-8")
+        return text
+    except UnicodeDecodeError:
+        return text.encode("utf-8").decode("latin-1")
+
+
+SIGNATURE = re.compile(r"\A((?:[ \t\r]*(?:%[^\n]*)?\n)*[ \t]*function\b[ \t]*(?:(?:\[[^\]\n]*\]|\w+)[ \t]*=[ \t]*)?)([A-Za-z]\w*)")
+
+
+def file_name(text, stem):
+    """Give the first function of a function file the name of the file."""
+    return SIGNATURE.sub(lambda m: m[1] + stem, text, count=1) if stem.isidentifier() else text
+
+
+ALL = {"function-end": lambda text, stem: function_end(text), "utf8": lambda text, stem: utf8(text), "file-name": file_name}
 
 
 def apply(name, root):
@@ -80,7 +97,7 @@ def apply(name, root):
     for path in root.rglob("*.m"):
         if path.is_file() and not path.is_symlink():
             text = path.read_bytes().decode("latin-1")
-            new = ALL[name](text)
+            new = ALL[name](text, path.stem)
             if new != text:
                 path.write_bytes(new.encode("latin-1"))
                 count += 1

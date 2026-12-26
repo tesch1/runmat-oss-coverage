@@ -1,0 +1,11 @@
+# `lasterr` and `lasterror` give the last error in a `catch` without a variable
+# 
+--- run.m
+try, error('q:r', 'm %d', 3);
+catch, disp(lasterr)
+  e = lasterror;
+  disp(e.identifier)
+end
+--- expect
+m 3
+q:r

@@ -1,6 +1,7 @@
 """Run the tests of open source packages through RunMat.
 
   python3 -m runmat_oss selftest --runmat v0.7.8
+  python3 -m runmat_oss behaviors --runmat v0.7.8
   python3 -m runmat_oss run --runmat ./target/release/runmat --label dev --suite jsonlab,chebfun
   python3 -m runmat_oss show --runmat v0.7.8 chebfun chebtech/test_abs
   python3 -m runmat_oss compare v0.7.8 dev
@@ -9,12 +10,13 @@
 import argparse
 import collections
 import concurrent.futures
+import json
 import os
 import pathlib
 import shutil
 import sys
 
-from . import packages, releases, report, runner, suites, workarounds
+from . import behaviors, packages, releases, report, runner, suites, usage, workarounds
 
 EVERY = [*suites.NAMES, "octave", *(f"parse-{p}" for p in runner.PARSE)]
 GROUPS = {"all": EVERY, "packages": suites.NAMES, "parse": [n for n in EVERY if n.startswith("parse-")]}
@@ -91,6 +93,7 @@ def run(args):
 
 def show(args):
     """Run one test and print its script and its complete output."""
+    shutil.rmtree(pathlib.Path(args.work) / "show", ignore_errors=True)
     r = runner.Run(program(args), pathlib.Path(args.work) / "show", args)
     args.pattern = ""
     if args.name == "octave":
@@ -127,6 +130,26 @@ def selftest(args):
             print(f"  {name}: {status} {message}; expected {expected}")
     print(f"selftest of {r.program.label}: {len(SELFTEST) - bad} of {len(SELFTEST)} correct")
     return 1 if bad else 0
+
+
+def run_behaviors(args):
+    r = runner.Run(program(args), pathlib.Path(args.work) / "behaviors" / pathlib.Path(args.runmat).name, args)
+    results = behaviors.run(r, args.jobs, args.pattern)
+    for name, (status, message) in results.items():
+        print(f"{status:8} {name}  {message}")
+    print(f"{r.program.label}: {sum(s == 'PASS' for s, _ in results.values())} of {len(results)} behaviors are correct")
+    if not args.pattern:
+        behaviors.record(r.program.label, results)
+
+
+def count_uses(args):
+    table = usage.count()
+    (report.RESULTS / "usage.json").write_text(json.dumps(table, indent=1) + "\n")
+
+
+def write_report(args):
+    report.readme()
+    behaviors.page()
 
 
 def compare(args):
@@ -181,8 +204,14 @@ def main():
     p.add_argument("new")
     p.add_argument("--limit", type=int, default=20)
     p.set_defaults(call=compare)
-    p = sub.add_parser("report", help="write the tables of README.md and the GAPS.md files")
-    p.set_defaults(call=lambda a: report.readme())
+    p = sub.add_parser("report", help="write README.md tables, BEHAVIORS.md and the GAPS.md files")
+    p.set_defaults(call=write_report)
+    p = sub.add_parser("behaviors", parents=[common], help="run the small examples of single behaviors")
+    p.add_argument("--pattern", default="", help="only examples that match this regular expression; nothing is recorded")
+    p.add_argument("--label", help="name of the result folder (default: the version)")
+    p.set_defaults(call=run_behaviors)
+    p = sub.add_parser("usage", help="count the files of the packages that use each behavior")
+    p.set_defaults(call=count_uses)
     p = sub.add_parser("list", help="print the names of the suites")
     p.set_defaults(call=lambda a: print("\n".join(EVERY)))
     p = sub.add_parser("update", help="move the pins of packages to their newest commits")

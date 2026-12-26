@@ -1,0 +1,17 @@
+# A function file on the path replaces a library function with the same name
+# Packages have files with the names of library functions, and need their own version.
+--- run.m
+addpath(fullfile(pwd, 'lib'))
+disp(bar(3))
+disp(double_bar(3))
+--- lib/bar.m
+function y = bar(x)
+y = x + 100;
+end
+--- lib/double_bar.m
+function y = double_bar(x)
+y = 2 * bar(x);
+end
+--- expect
+103
+206

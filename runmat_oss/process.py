@@ -80,7 +80,7 @@ class Monitor(threading.Thread):
                         kill(pid)
 
 
-MONITOR = Monitor()
+MONITOR, START = Monitor(), threading.Lock()
 
 
 def kill(pid):
@@ -100,11 +100,9 @@ def tail(path):
 
 def run(cmd, folder, env, cpu, memory):
     """Run cmd with folder as current folder. cpu is in seconds, memory in bytes; the wall limit is 20 times cpu."""
-    if not MONITOR.is_alive():
-        try:
+    with START:
+        if not MONITOR.is_alive():
             MONITOR.start()
-        except RuntimeError:
-            pass
     folder = pathlib.Path(folder)
     out, err = folder / "stdout.txt", folder / "stderr.txt"
     with open(out, "wb") as o, open(err, "wb") as e:

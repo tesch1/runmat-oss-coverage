@@ -1,0 +1,21 @@
+# A function without arguments is called by its name alone, also with several outputs
+# The usual form for functions that return named constants.
+--- run.m
+addpath(fullfile(pwd, 'lib'))
+disp(use_it())
+--- lib/use_it.m
+function r = use_it()
+[A, B] = constants;
+r = A + B + one;
+end
+--- lib/constants.m
+function [a, b] = constants
+a = 1;
+b = 2;
+end
+--- lib/one.m
+function r = one
+r = 1;
+end
+--- expect
+4

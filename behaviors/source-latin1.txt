@@ -1,0 +1,11 @@
+# A source file can have bytes that are not valid UTF-8
+# Old files have names of authors or units in ISO 8859-1 in their comments.
+--- run.m
+disp(older(1))
+--- older.m latin-1
+function y = older(x)
+% Author: J. Müller, angle in °
+y = x + 1;
+end
+--- expect
+2

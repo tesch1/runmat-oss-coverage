@@ -1,0 +1,288 @@
+test_apodisation_exp_window	ERROR	Could not lower function source 'spinach/tests/kernel/test_apodisation_exp_window.m': undefined variable 'mexext'
+test_basis_hash	ERROR	Could not lower function source 'spinach/tests/kernel/test_basis_hash.m': undefined variable 'mexext'
+test_bmrb_parser	ERROR	Could not lower function source 'spinach/tests/interfaces/test_bmrb_parser.m': tensor literal rows must have consistent column counts
+test_c2spinach	ERROR	Could not lower function source 'spinach/tests/interfaces/test_c2spinach.m': tensor literal rows must have consistent column counts
+test_cache_temp_scratch	ERROR	Could not lower function source 'spinach/tests/kernel/test_cache_temp_scratch.m': undefined variable 'mexext'
+test_cce_analysis	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_analysis.m': undefined variable 'mexext'
+test_cce_analytic	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_analytic.m': tensor literal rows must have consistent column counts
+test_cce_bath	ERROR	Could not parse function source 'spinach/tests/kernel/test_cce_bath.m': Syntax error at position 0: expected multi-assignment target
+test_cce_ccex_fixtures	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_ccex_fixtures.m': undefined variable 'mexext'
+test_cce_checkpoint	ERROR	Could not parse function source 'spinach/tests/kernel/test_cce_checkpoint.m': Syntax error at position 0: expected '}' to close cell literal
+test_cce_clusters	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_clusters.m': undefined variable 'mexext'
+test_cce_conditioning	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_conditioning.m': undefined variable 'mexext'
+test_cce_controls	ERROR	Could not parse function source 'spinach/tests/kernel/test_cce_controls.m': Syntax error at position 0: expected member name after '.'
+test_cce_convergence	ERROR	Could not parse function source 'spinach/tests/kernel/test_cce_convergence.m': Syntax error at position 0: expected ']' to close matrix literal
+test_cce_deer	ERROR	Could not parse function source 'spinach/tests/kernel/test_cce_deer.m': Syntax error at position 0: unexpected token: Events
+test_cce_diagnostics	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_diagnostics.m': undefined variable 'mexext'
+test_cce_erbium_s12	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_erbium_s12.m': tensor literal rows must have consistent column counts
+test_cce_exact	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_exact.m': tensor literal rows must have consistent column counts
+test_cce_examples	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_examples.m': tensor literal rows must have consistent column counts
+test_cce_hamiltonian	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_hamiltonian.m': undefined variable 'mexext'
+test_cce_interlacing	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_interlacing.m': undefined variable 'mexext'
+test_cce_isotopologues	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_isotopologues.m': undefined variable 'mexext'
+test_cce_lunghi_fixtures	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_lunghi_fixtures.m': undefined variable 'mexext'
+test_cce_noise	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_noise.m': tensor literal rows must have consistent column counts
+test_cce_parallel	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_parallel.m': undefined variable 'mexext'
+test_cce_partition	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_partition.m': tensor literal rows must have consistent column counts
+test_cce_projection	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_projection.m': undefined variable 'mexext'
+test_cce_pycce_fixtures	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_pycce_fixtures.m': undefined variable 'mexext'
+test_cce_reduction	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_reduction.m': undefined variable 'mexext'
+test_cce_sampling	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_sampling.m': undefined variable 'mexext'
+test_cce_spectrum	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_spectrum.m': undefined variable 'mexext'
+test_cce_units	ERROR	Could not lower function source 'spinach/tests/kernel/test_cce_units.m': undefined variable 'mexext'
+test_cg_consumers	ERROR	Could not lower function source 'spinach/tests/kernel/test_cg_consumers.m': undefined variable 'mexext'
+test_chemical_exchange_conservation	ERROR	Could not parse function source 'spinach/tests/kernel/test_chemical_exchange_conservation.m': Syntax error at position 0: expected '}' to close cell literal
+test_clexpn_context	ERROR	Could not lower function source 'spinach/tests/kernel/test_clexpn_context.m': undefined variable 'mexext'
+test_clexpn_descriptors	ERROR	Could not lower function source 'spinach/tests/kernel/test_clexpn_descriptors.m': undefined variable 'mexext'
+test_clexpn_ensemble	ERROR	Could not lower function source 'spinach/tests/kernel/test_clexpn_ensemble.m': undefined variable 'mexext'
+test_clexpn_experiments	ERROR	Could not parse function source 'spinach/tests/kernel/test_clexpn_experiments.m': Syntax error at position 0: expected identifier
+test_clexpn_fixtures	ERROR	Could not lower function source 'spinach/tests/kernel/test_clexpn_fixtures.m': undefined variable 'mexext'
+test_clexpn_generators	ERROR	Could not parse function source 'spinach/tests/kernel/test_clexpn_generators.m': Syntax error at position 0: expected 'function' after function modifier
+test_clexpn_master	ERROR	Could not lower function source 'spinach/tests/kernel/test_clexpn_master.m': undefined variable 'mexext'
+test_clexpn_noise	ERROR	Could not lower function source 'spinach/tests/kernel/test_clexpn_noise.m': undefined variable 'mexext'
+test_clexpn_observation	ERROR	Could not lower function source 'spinach/tests/kernel/test_clexpn_observation.m': tensor literal rows must have consistent column counts
+test_clexpn_options	ERROR	Could not lower function source 'spinach/tests/kernel/test_clexpn_options.m': undefined variable 'mexext'
+test_clexpn_orientation	ERROR	Could not parse function source 'spinach/tests/kernel/test_clexpn_orientation.m': Syntax error at position 0: expected identifier
+test_clexpn_subsystem	ERROR	Could not lower function source 'spinach/tests/kernel/test_clexpn_subsystem.m': undefined variable 'mexext'
+test_clexpn_transition	ERROR	Could not lower function source 'spinach/tests/kernel/test_clexpn_transition.m': undefined variable 'mexext'
+test_coherent	ERROR	Could not lower function source 'spinach/tests/kernel/test_coherent.m': undefined variable 'mexext'
+test_commutator_utility	ERROR	Could not lower function source 'spinach/tests/kernel/test_commutator_utility.m': undefined variable 'mexext'
+test_coop_gradient	ERROR	Could not parse function source 'spinach/tests/kernel/test_coop_gradient.m': Syntax error at position 0: unexpected token: Methods
+test_ctx_custom_grids_hilbert	ERROR	Could not parse function source 'spinach/tests/kernel/test_ctx_custom_grids_hilbert.m': Syntax error at position 0: expected identifier
+test_ctx_doublerot_acquire	ERROR	Could not lower function source 'spinach/tests/kernel/test_ctx_doublerot_acquire.m': undefined variable 'mexext'
+test_ctx_floquet_acquire	ERROR	Could not parse function source 'spinach/tests/kernel/test_ctx_floquet_acquire.m': Syntax error at position 0: expected identifier
+test_ctx_gridfree_acquire	ERROR	Could not parse function source 'spinach/tests/kernel/test_ctx_gridfree_acquire.m': Syntax error at position 0: expected identifier
+test_ctx_liquid_acquire	ERROR	Could not lower function source 'spinach/tests/kernel/test_ctx_liquid_acquire.m': undefined variable 'mexext'
+test_ctx_powder_average	ERROR	Could not lower function source 'spinach/tests/kernel/test_ctx_powder_average.m': undefined variable 'mexext'
+test_ctx_powder_crystal	ERROR	Could not lower function source 'spinach/tests/kernel/test_ctx_powder_crystal.m': undefined variable 'mexext'
+test_ctx_singlerot_acquire	ERROR	Could not lower function source 'spinach/tests/kernel/test_ctx_singlerot_acquire.m': undefined variable 'mexext'
+test_cuda_product	ERROR	Could not lower function source 'spinach/tests/kernel/test_cuda_product.m': undefined variable 'mexext'
+test_cwdm_blocks	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_blocks.m': undefined variable 'mexext'
+test_cwdm_contexts	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_contexts.m': undefined variable 'mexext'
+test_cwdm_filters	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_filters.m': undefined variable 'mexext'
+test_cwdm_flux	ERROR	Could not parse function source 'spinach/tests/kernel/test_cwdm_flux.m': Syntax error at position 0: expected '}' to close cell literal
+test_cwdm_formalisms	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_formalisms.m': undefined variable 'mexext'
+test_cwdm_kinetics	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_kinetics.m': undefined variable 'mexext'
+test_cwdm_records	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_records.m': undefined variable 'mexext'
+test_cwdm_rejections	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_rejections.m': undefined variable 'mexext'
+test_cwdm_relaxation	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_relaxation.m': undefined variable 'mexext'
+test_cwdm_retired	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_retired.m': undefined variable 'mexext'
+test_cwdm_selectors	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_selectors.m': undefined variable 'mexext'
+test_cwdm_sequences	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_sequences.m': undefined variable 'mexext'
+test_cwdm_spatial	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_spatial.m': undefined variable 'mexext'
+test_cwdm_states	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_states.m': undefined variable 'mexext'
+test_cwdm_thermalisation	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_thermalisation.m': undefined variable 'mexext'
+test_cwdm_zeeman	ERROR	Could not lower function source 'spinach/tests/kernel/test_cwdm_zeeman.m': undefined variable 'mexext'
+test_cwdm_zeeman_kin	ERROR	Could not parse function source 'spinach/tests/kernel/test_cwdm_zeeman_kin.m': Syntax error at position 0: expected identifier
+test_dac_solvent	ERROR	Could not lower function source 'spinach/tests/kernel/test_dac_solvent.m': undefined variable 'mexext'
+test_dac_symmetry	ERROR	Could not lower function source 'spinach/tests/kernel/test_dac_symmetry.m': undefined variable 'mexext'
+test_ddf_bore	ERROR	Could not parse function source 'spinach/tests/kernel/test_ddf_bore.m': Syntax error at position 0: expected identifier
+test_ddf_cartesian	ERROR	Could not lower function source 'spinach/tests/kernel/test_ddf_cartesian.m': undefined variable 'mexext'
+test_ddf_chen_helix	ERROR	Could not lower function source 'spinach/tests/kernel/test_ddf_chen_helix.m': undefined variable 'mexext'
+test_ddf_galerkin	ERROR	Could not lower function source 'spinach/tests/kernel/test_ddf_galerkin.m': undefined variable 'mexext'
+test_ddf_homogenized	ERROR	Could not lower function source 'spinach/tests/kernel/test_ddf_homogenized.m': undefined variable 'mexext'
+test_ddf_imaging	ERROR	Could not parse function source 'spinach/tests/kernel/test_ddf_imaging.m': Syntax error at position 0: expected identifier
+test_ddf_maxcrazed	ERROR	Could not lower function source 'spinach/tests/kernel/test_ddf_maxcrazed.m': undefined variable 'mexext'
+test_ddf_pgse	ERROR	Could not lower function source 'spinach/tests/kernel/test_ddf_pgse.m': undefined variable 'mexext'
+test_ddf_sphere	ERROR	Could not lower function source 'spinach/tests/kernel/test_ddf_sphere.m': undefined variable 'mexext'
+test_ddf_tracer	ERROR	Could not lower function source 'spinach/tests/kernel/test_ddf_tracer.m': undefined variable 'mexext'
+test_ddf_waveform	ERROR	Could not parse function source 'spinach/tests/kernel/test_ddf_waveform.m': Syntax error at position 0: expected identifier
+test_diagonal_guard	ERROR	Could not lower function source 'spinach/tests/kernel/test_diagonal_guard.m': undefined variable 'mexext'
+test_diff_btensor	ERROR	Could not lower function source 'spinach/tests/kernel/test_diff_btensor.m': undefined variable 'mexext'
+test_dipshift	ERROR	Could not parse function source 'spinach/tests/kernel/test_dipshift.m': Syntax error at position 0: expected '}' to close cell literal
+test_dnp_fft	ERROR	Could not lower function source 'spinach/tests/kernel/test_dnp_fft.m': undefined variable 'mexext'
+test_dnp_train	ERROR	Could not lower function source 'spinach/tests/kernel/test_dnp_train.m': tensor literal rows must have consistent column counts
+test_drift_weights	ERROR	Could not lower function source 'spinach/tests/kernel/test_drift_weights.m': undefined variable 'mexext'
+test_dynamic_chem_geometry_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_chem_geometry_suite.m': undefined variable 'mexext'
+test_dynamic_cubic_mex_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_cubic_mex_suite.m': undefined variable 'mexext'
+test_dynamic_equilibrium_frontends	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_equilibrium_frontends.m': undefined variable 'mexext'
+test_dynamic_examples_smoke	ERROR	Could not parse function source 'spinach/tests/kernel/test_dynamic_examples_smoke.m': Syntax error at position 0: expected '}' to close cell literal
+test_dynamic_filter_frontends	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_filter_frontends.m': undefined variable 'mexext'
+test_dynamic_fp_contexts	ERROR	Could not parse function source 'spinach/tests/kernel/test_dynamic_fp_contexts.m': Syntax error at position 0: expected identifier
+test_dynamic_frame_frontends	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_frame_frontends.m': undefined variable 'mexext'
+test_dynamic_grid_plot	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_grid_plot.m': undefined variable 'mexext'
+test_dynamic_integrity_includes_mex_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_integrity_includes_mex_suite.m': undefined variable 'autoexec'
+test_dynamic_iserstep_highorder	ERROR	Could not parse function source 'spinach/tests/kernel/test_dynamic_iserstep_highorder.m': Syntax error at position 0: unexpected token: Methods
+test_dynamic_metadata_partition_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_metadata_partition_suite.m': undefined variable 'mexext'
+test_dynamic_optimcon_remaining	ERROR	Could not parse function source 'spinach/tests/kernel/test_dynamic_optimcon_remaining.m': Syntax error at position 0: unexpected token: Methods
+test_dynamic_overload_cell_struct_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_overload_cell_struct_suite.m': undefined variable 'mexext'
+test_dynamic_overload_sparse_polyadic_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_overload_sparse_polyadic_suite.m': undefined variable 'mexext'
+test_dynamic_overload_ttclass_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_overload_ttclass_suite.m': undefined variable 'mexext'
+test_dynamic_parse_text_reporting_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_parse_text_reporting_suite.m': undefined variable 'mexext'
+test_dynamic_physics_formulae_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_physics_formulae_suite.m': undefined variable 'mexext'
+test_dynamic_propagation_frontends	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_propagation_frontends.m': undefined variable 'mexext'
+test_dynamic_pulse_utilities_deep	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_pulse_utilities_deep.m': undefined variable 'mexext'
+test_dynamic_relaxation_models_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_relaxation_models_suite.m': undefined variable 'mexext'
+test_dynamic_remaining_core_suite	ERROR	Could not parse function source 'spinach/tests/kernel/test_dynamic_remaining_core_suite.m': Syntax error at position 0: expected '}' to close cell literal
+test_dynamic_remaining_parallel_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_remaining_parallel_suite.m': undefined variable 'mexext'
+test_dynamic_remaining_regularisation_suite	ERROR	Could not parse function source 'spinach/tests/kernel/test_dynamic_remaining_regularisation_suite.m': Syntax error at position 0: unexpected token: Minus
+test_dynamic_remaining_spectral_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_remaining_spectral_suite.m': undefined variable 'mexext'
+test_dynamic_rlx_split_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_rlx_split_suite.m': undefined variable 'mexext'
+test_dynamic_shaped_pulses_deep	ERROR	Could not parse function source 'spinach/tests/kernel/test_dynamic_shaped_pulses_deep.m': Syntax error at position 0: unexpected token: Methods
+test_dynamic_spin_edit_suite	ERROR	Could not parse function source 'spinach/tests/kernel/test_dynamic_spin_edit_suite.m': Syntax error at position 0: expected '}' to close cell literal
+test_dynamic_state_equilibrium_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_state_equilibrium_suite.m': undefined variable 'mexext'
+test_dynamic_state_projection_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_state_projection_suite.m': undefined variable 'mexext'
+test_dynamic_superop	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_superop.m': undefined variable 'mexext'
+test_dynamic_trajectory_frontends	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_trajectory_frontends.m': undefined variable 'mexext'
+test_dynamic_voitlander	ERROR	Could not lower function source 'spinach/tests/kernel/test_dynamic_voitlander.m': undefined variable 'mexext'
+test_echo_sweep_liouv	ERROR	Could not lower function source 'spinach/tests/kernel/test_echo_sweep_liouv.m': undefined variable 'mexext'
+test_ens_weight_traj	ERROR	Could not lower function source 'spinach/tests/kernel/test_ens_weight_traj.m': undefined variable 'mexext'
+test_ens_weights	ERROR	Could not lower function source 'spinach/tests/kernel/test_ens_weights.m': undefined variable 'mexext'
+test_ens_zeros	ERROR	Could not lower function source 'spinach/tests/kernel/test_ens_zeros.m': undefined variable 'mexext'
+test_epr_orisel	ERROR	Could not lower function source 'spinach/tests/kernel/test_epr_orisel.m': undefined variable 'ishold'
+test_eseem_3p	ERROR	Could not lower function source 'spinach/tests/kernel/test_eseem_3p.m': undefined variable 'mexext'
+test_euler_inv	ERROR	Could not lower function source 'spinach/tests/kernel/test_euler_inv.m': undefined variable 'mexext'
+test_euler_rotation_matrix	ERROR	Could not lower function source 'spinach/tests/kernel/test_euler_rotation_matrix.m': undefined variable 'mexext'
+test_exorcise_block_layout	ERROR	Could not lower function source 'spinach/tests/kernel/test_exorcise_block_layout.m': undefined variable 'mexext'
+test_exponential_krylov_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_exponential_krylov_suite.m': undefined variable 'mexext'
+test_fdnb_j	ERROR	Could not lower function source 'spinach/tests/interfaces/test_fdnb_j.m': tensor literal rows must have consistent column counts
+test_fft_echo	ERROR	Could not parse function source 'spinach/tests/kernel/test_fft_echo.m': Syntax error at position 0: expected '}' to close cell literal
+test_fft_polyadic	ERROR	Could not lower function source 'spinach/tests/kernel/test_fft_polyadic.m': undefined variable 'mexext'
+test_fieldsweep_custom_grid	ERROR	Could not lower function source 'spinach/tests/kernel/test_fieldsweep_custom_grid.m': undefined variable 'mexext'
+test_finite_difference_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_finite_difference_suite.m': undefined variable 'mexext'
+test_floquet_magnus	ERROR	Could not lower function source 'spinach/tests/kernel/test_floquet_magnus.m': undefined variable 'mexext'
+test_flux_relaxation	ERROR	Could not parse function source 'spinach/tests/kernel/test_flux_relaxation.m': Syntax error at position 0: expected '}' to close cell literal
+test_fme_context	ERROR	Could not lower function source 'spinach/tests/kernel/test_fme_context.m': undefined variable 'mexext'
+test_fourier_poly	ERROR	Could not parse function source 'spinach/tests/kernel/test_fourier_poly.m': Syntax error at position 0: unexpected token: Methods
+test_fourlap_poly	ERROR	Could not lower function source 'spinach/tests/kernel/test_fourlap_poly.m': undefined variable 'mexext'
+test_freeze_map	ERROR	Could not parse function source 'spinach/tests/kernel/test_freeze_map.m': Syntax error at position 0: expected ']'
+test_gamma_groups	ERROR	Could not lower function source 'spinach/tests/kernel/test_gamma_groups.m': undefined variable 'mexext'
+test_gcce_density	ERROR	Could not lower function source 'spinach/tests/kernel/test_gcce_density.m': tensor literal rows must have consistent column counts
+test_gcce_exact	ERROR	Could not lower function source 'spinach/tests/kernel/test_gcce_exact.m': tensor literal rows must have consistent column counts
+test_gcce_observed_mediation	ERROR	Could not lower function source 'spinach/tests/kernel/test_gcce_observed_mediation.m': tensor literal rows must have consistent column counts
+test_giant_cache	ERROR	Could not lower function source 'spinach/tests/kernel/test_giant_cache.m': undefined variable 'mexext'
+test_giant_ham_descr	ERROR	Could not lower function source 'spinach/tests/kernel/test_giant_ham_descr.m': undefined variable 'mexext'
+test_grape_gate	ERROR	Could not lower function source 'spinach/tests/kernel/test_grape_gate.m': undefined variable 'mexext'
+test_grape_repeat	ERROR	Could not lower function source 'spinach/tests/kernel/test_grape_repeat.m': undefined variable 'mexext'
+test_graph_geometry_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_graph_geometry_suite.m': undefined variable 'mexext'
+test_grid_geometry_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_grid_geometry_suite.m': undefined variable 'mexext'
+test_gridfree_pot	ERROR	Could not parse function source 'spinach/tests/kernel/test_gridfree_pot.m': Syntax error at position 0: expected identifier
+test_gridfree_tilt	ERROR	Could not parse function source 'spinach/tests/kernel/test_gridfree_tilt.m': Syntax error at position 0: expected identifier
+test_hades_cache	ERROR	Could not parse function source 'spinach/tests/kernel/test_hades_cache.m': Syntax error at position 0: expected identifier
+test_hades_control	ERROR	Could not parse function source 'spinach/tests/kernel/test_hades_control.m': Syntax error at position 0: expected identifier
+test_hades_coords	ERROR	Could not lower function source 'spinach/tests/kernel/test_hades_coords.m': undefined variable 'mexext'
+test_hades_counts	ERROR	Could not lower function source 'spinach/tests/kernel/test_hades_counts.m': undefined variable 'mexext'
+test_hades_freeze	ERROR	Could not parse function source 'spinach/tests/kernel/test_hades_freeze.m': Syntax error at position 0: expected identifier
+test_hades_groups	ERROR	Could not lower function source 'spinach/tests/kernel/test_hades_groups.m': undefined variable 'mexext'
+test_hades_input	ERROR	Could not parse function source 'spinach/tests/kernel/test_hades_input.m': Syntax error at position 0: expected identifier
+test_hades_monitor	ERROR	Could not lower function source 'spinach/tests/kernel/test_hades_monitor.m': undefined variable 'mexext'
+test_hades_plot	ERROR	Could not lower function source 'spinach/tests/kernel/test_hades_plot.m': undefined variable 'mexext'
+test_hades_restart	ERROR	Could not parse function source 'spinach/tests/kernel/test_hades_restart.m': Syntax error at position 0: expected identifier
+test_hades_search	ERROR	Could not parse function source 'spinach/tests/kernel/test_hades_search.m': Syntax error at position 0: expected identifier
+test_hades_spin	ERROR	Could not lower function source 'spinach/tests/kernel/test_hades_spin.m': undefined variable 'mexext'
+test_hades_zero	ERROR	Could not lower function source 'spinach/tests/kernel/test_hades_zero.m': undefined variable 'mexext'
+test_hfc_isotopes	ERROR	Could not lower function source 'spinach/tests/interfaces/test_hfc_isotopes.m': tensor literal rows must have consistent column counts
+test_hilb_pulse_prop	ERROR	Could not parse function source 'spinach/tests/kernel/test_hilb_pulse_prop.m': Syntax error at position 0: unexpected token: Methods
+test_hilbert_operator	ERROR	Could not lower function source 'spinach/tests/kernel/test_hilbert_operator.m': undefined variable 'mexext'
+test_hilbert_state	ERROR	Could not lower function source 'spinach/tests/kernel/test_hilbert_state.m': undefined variable 'mexext'
+test_homodec_adapt	ERROR	Could not parse function source 'spinach/tests/kernel/test_homodec_adapt.m': Syntax error at position 0: expected '}' to close cell literal
+test_hydro_fft	ERROR	Could not lower function source 'spinach/tests/kernel/test_hydro_fft.m': undefined variable 'mexext'
+test_indexing_inverse_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_indexing_inverse_suite.m': undefined variable 'mexext'
+test_indexing_roundtrip_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_indexing_roundtrip_suite.m': tensor literal rows must have consistent column counts
+test_isot2elem	ERROR	Could not lower function source 'spinach/tests/kernel/test_isot2elem.m': undefined variable 'mexext'
+test_jcamp_export	ERROR	Could not lower function source 'spinach/tests/interfaces/test_jcamp_export.m': tensor literal rows must have consistent column counts
+test_jcamp_spinach	ERROR	Could not lower function source 'spinach/tests/interfaces/test_jcamp_spinach.m': tensor literal rows must have consistent column counts
+test_keyhole_guard	ERROR	Could not parse function source 'spinach/tests/kernel/test_keyhole_guard.m': Syntax error at position 0: unexpected token: Methods
+test_kill_spin_duplicates	ERROR	Could not lower function source 'spinach/tests/kernel/test_kill_spin_duplicates.m': undefined variable 'mexext'
+test_kinetics_flux_report	ERROR	Could not lower function source 'spinach/tests/kernel/test_kinetics_flux_report.m': undefined variable 'reported'
+test_kinetics_generator_suite	ERROR	Could not parse function source 'spinach/tests/kernel/test_kinetics_generator_suite.m': Syntax error at position 0: expected '}' to close cell literal
+test_kinetics_invariants_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_kinetics_invariants_suite.m': undefined variable 'mexext'
+test_kpcs_grid	ERROR	Could not lower function source 'spinach/tests/kernel/test_kpcs_grid.m': undefined variable 'mexext'
+test_lcce_echo	ERROR	Could not lower function source 'spinach/tests/kernel/test_lcce_echo.m': undefined variable 'mexext'
+test_linear_perturbation_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_linear_perturbation_suite.m': undefined variable 'mexext'
+test_liouville_commutator	ERROR	Could not lower function source 'spinach/tests/kernel/test_liouville_commutator.m': undefined variable 'mexext'
+test_liquid_single_spin_fid	ERROR	Could not lower function source 'spinach/tests/kernel/test_liquid_single_spin_fid.m': undefined variable 'mexext'
+test_lowlevel_utilities_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_lowlevel_utilities_suite.m': tensor literal rows must have consistent column counts
+test_mas_frames	ERROR	Could not lower function source 'spinach/tests/kernel/test_mas_frames.m': undefined variable 'mexext'
+test_matrix_utility_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_matrix_utility_suite.m': undefined variable 'mexext'
+test_mecce_exact	ERROR	Could not lower function source 'spinach/tests/kernel/test_mecce_exact.m': tensor literal rows must have consistent column counts
+test_mecce_rates	ERROR	Could not lower function source 'spinach/tests/kernel/test_mecce_rates.m': undefined variable 'mexext'
+test_merge_inp	ERROR	Could not lower function source 'spinach/tests/kernel/test_merge_inp.m': undefined variable 'mexext'
+test_mode_removal	ERROR	Could not lower function source 'spinach/tests/kernel/test_mode_removal.m': undefined variable 'mexext'
+test_multiprop_adaptive	ERROR	Could not lower function source 'spinach/tests/kernel/test_multiprop_adaptive.m': undefined variable 'mexext'
+test_nmr_liquids_alignment_suite	ERROR	Could not parse function source 'spinach/tests/kernel/test_nmr_liquids_alignment_suite.m': Syntax error at position 0: expected '}' to close cell literal
+test_nqi_isotopes	ERROR	Could not lower function source 'spinach/tests/interfaces/test_nqi_isotopes.m': tensor literal rows must have consistent column counts
+test_ocparse	ERROR	Could not lower function source 'spinach/tests/interfaces/test_ocparse.m': tensor literal rows must have consistent column counts
+test_oia_pulse	ERROR	Could not lower function source 'spinach/tests/kernel/test_oia_pulse.m': undefined variable 'mexext'
+test_operator_basis_suite	ERROR	Could not parse function source 'spinach/tests/kernel/test_operator_basis_suite.m': Syntax error at position 0: expected '}' to close cell literal
+test_operator_conversion_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_operator_conversion_suite.m': undefined variable 'mexext'
+test_operator_elementary_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_operator_elementary_suite.m': undefined variable 'mexext'
+test_operator_expansion_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_operator_expansion_suite.m': undefined variable 'mexext'
+test_optimcon_grape_one_spin	ERROR	Could not lower function source 'spinach/tests/kernel/test_optimcon_grape_one_spin.m': undefined variable 'mexext'
+test_optimcon_parfor_worker	ERROR	Could not parse function source 'spinach/tests/kernel/test_optimcon_parfor_worker.m': Syntax error at position 0: expected '}' to close cell literal
+test_optimcon_support_paths	ERROR	Could not parse function source 'spinach/tests/kernel/test_optimcon_support_paths.m': Syntax error at position 0: expected identifier
+test_orca_parser	ERROR	Could not lower function source 'spinach/tests/interfaces/test_orca_parser.m': tensor literal rows must have consistent column counts
+test_orientation_average_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_orientation_average_suite.m': undefined variable 'mexext'
+test_overload_arithmetic_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_overload_arithmetic_suite.m': undefined variable 'mexext'
+test_pauli_spin_half_algebra	ERROR	Could not lower function source 'spinach/tests/kernel/test_pauli_spin_half_algebra.m': tensor literal rows must have consistent column counts
+test_pauli_spin_one_algebra	ERROR	Could not lower function source 'spinach/tests/kernel/test_pauli_spin_one_algebra.m': undefined variable 'mexext'
+test_pcs_covariance	ERROR	Could not lower function source 'spinach/tests/kernel/test_pcs_covariance.m': undefined variable 'mexext'
+test_pdb_residues	ERROR	Could not lower function source 'spinach/tests/interfaces/test_pdb_residues.m': tensor literal rows must have consistent column counts
+test_period_lines	ERROR	Could not parse function source 'spinach/tests/kernel/test_period_lines.m': Syntax error at position 0: expected ']' to close matrix literal
+test_periodic_fid	ERROR	Could not lower function source 'spinach/tests/kernel/test_periodic_fid.m': tensor literal rows must have consistent column counts
+test_perm_group_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_perm_group_suite.m': undefined variable 'mexext'
+test_pi_pulse_rotation	ERROR	Could not lower function source 'spinach/tests/kernel/test_pi_pulse_rotation.m': undefined variable 'mexext'
+test_pisema_trace	ERROR	Could not parse function source 'spinach/tests/kernel/test_pisema_trace.m': Syntax error at position 0: expected '}' to close cell literal
+test_plotting_helpers_offscreen	ERROR	Could not lower function source 'spinach/tests/kernel/test_plotting_helpers_offscreen.m': undefined variable 'mexext'
+test_plotting_remaining_suite	ERROR	Could not parse function source 'spinach/tests/kernel/test_plotting_remaining_suite.m': Syntax error at position 0: 'axis' command syntax does not support 'vis3d'
+test_polyadic_kron	ERROR	Could not lower function source 'spinach/tests/kernel/test_polyadic_kron.m': undefined variable 'mexext'
+test_ppm_hz_roundtrip	ERROR	Could not lower function source 'spinach/tests/kernel/test_ppm_hz_roundtrip.m': undefined variable 'mexext'
+test_prop_cache	ERROR	Could not lower function source 'spinach/tests/kernel/test_prop_cache.m': undefined variable 'mexext'
+test_prop_unrounded	ERROR	Could not lower function source 'spinach/tests/kernel/test_prop_unrounded.m': undefined variable 'mexext'
+test_protein_csa	ERROR	Could not lower function source 'spinach/tests/interfaces/test_protein_csa.m': undefined variable 'legacy'
+test_pulses_propagation_suite	ERROR	Could not parse function source 'spinach/tests/kernel/test_pulses_propagation_suite.m': Syntax error at position 0: expected identifier
+test_pulses_waveform_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_pulses_waveform_suite.m': undefined variable 'mexext'
+test_quad_iso_shift	ERROR	Could not lower function source 'spinach/tests/kernel/test_quad_iso_shift.m': undefined variable 'mexext'
+test_relaxation_t2_rate	ERROR	Could not lower function source 'spinach/tests/kernel/test_relaxation_t2_rate.m': undefined variable 'mexext'
+test_relay_echo	ERROR	Could not parse function source 'spinach/tests/kernel/test_relay_echo.m': Syntax error at position 0: expected '}' to close cell literal
+test_remtrace_tensor	ERROR	Could not lower function source 'spinach/tests/kernel/test_remtrace_tensor.m': undefined variable 'mexext'
+test_respdor	ERROR	Could not parse function source 'spinach/tests/kernel/test_respdor.m': Syntax error at position 0: expected ']'
+test_rf_cartesian_polar	ERROR	Could not lower function source 'spinach/tests/kernel/test_rf_cartesian_polar.m': undefined variable 'mexext'
+test_rf_gain	ERROR	Could not lower function source 'spinach/tests/kernel/test_rf_gain.m': undefined variable 'mexext'
+test_rotcorr	ERROR	Could not lower function source 'spinach/tests/kernel/test_rotcorr.m': undefined variable 'mexext'
+test_rotor_assume	ERROR	Could not lower function source 'spinach/tests/kernel/test_rotor_assume.m': undefined variable 'mexext'
+test_rotor_orient	ERROR	Could not lower function source 'spinach/tests/kernel/test_rotor_orient.m': undefined variable 'mexext'
+test_rotor_rf	ERROR	Could not lower function source 'spinach/tests/kernel/test_rotor_rf.m': undefined variable 'mexext'
+test_rspt_field_ref	ERROR	Could not lower function source 'spinach/tests/kernel/test_rspt_field_ref.m': undefined variable 'mexext'
+test_runner_output	ERROR	Could not lower function source 'spinach/tests/kernel/test_runner_output.m': undefined variable 'mexext'
+test_s2spinach	ERROR	Could not lower function source 'spinach/tests/interfaces/test_s2spinach.m': tensor literal rows must have consistent column counts
+test_sat_transfer	ERROR	Could not lower function source 'spinach/tests/kernel/test_sat_transfer.m': undefined variable 'mexext'
+test_scalar_coupling_hamiltonian	ERROR	Could not lower function source 'spinach/tests/kernel/test_scalar_coupling_hamiltonian.m': undefined variable 'mexext'
+test_scan2kin	ERROR	Could not lower function source 'spinach/tests/kernel/test_scan2kin.m': undefined variable 'mexext'
+test_shaped_pulse_rotation	ERROR	Could not lower function source 'spinach/tests/kernel/test_shaped_pulse_rotation.m': undefined variable 'mexext'
+test_sim2liouv_cache	ERROR	Could not lower function source 'spinach/tests/kernel/test_sim2liouv_cache.m': undefined variable 'mexext'
+test_sle2rlx	ERROR	Could not lower function source 'spinach/tests/kernel/test_sle2rlx.m': undefined variable 'mexext'
+test_sle_xlk	ERROR	Could not lower function source 'spinach/tests/kernel/test_sle_xlk.m': undefined variable 'mexext'
+test_slowpass_fft_parity	ERROR	Could not lower function source 'spinach/tests/kernel/test_slowpass_fft_parity.m': undefined variable 'mexext'
+test_slowpass_sat	ERROR	Could not lower function source 'spinach/tests/kernel/test_slowpass_sat.m': undefined variable 'mexext'
+test_slowpass_unit_states	ERROR	Could not lower function source 'spinach/tests/kernel/test_slowpass_unit_states.m': undefined variable 'mexext'
+test_slr_pulse	ERROR	Could not lower function source 'spinach/tests/kernel/test_slr_pulse.m': tensor literal rows must have consistent column counts
+test_snapshot_pod	ERROR	Could not parse function source 'spinach/tests/kernel/test_snapshot_pod.m': Syntax error at position 0: unexpected token: Minus
+test_sparse_tensor_graph_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_sparse_tensor_graph_suite.m': undefined variable 'mexext'
+test_sparse_tensor_utility_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_sparse_tensor_utility_suite.m': undefined variable 'mexext'
+test_spin_table	ERROR	Could not lower function source 'spinach/tests/kernel/test_spin_table.m': undefined variable 'mexext'
+test_spsortrows_mex_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_spsortrows_mex_suite.m': undefined variable 'mexext'
+test_spunicols_mex_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_spunicols_mex_suite.m': undefined variable 'mexext'
+test_srsk_form	ERROR	Could not lower function source 'spinach/tests/kernel/test_srsk_form.m': undefined variable 'mexext'
+test_srsk_thermal	ERROR	Could not parse function source 'spinach/tests/kernel/test_srsk_thermal.m': Syntax error at position 0: unexpected token: Methods
+test_stack_reduce	ERROR	Could not lower function source 'spinach/tests/kernel/test_stack_reduce.m': undefined variable 'poolsize'
+test_state_constructor_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_state_constructor_suite.m': undefined variable 'mexext'
+test_states_composite_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_states_composite_suite.m': undefined variable 'mexext'
+test_step_matches_expm	ERROR	Could not lower function source 'spinach/tests/kernel/test_step_matches_expm.m': undefined variable 'mexext'
+test_step_sparse_gpu	ERROR	Could not lower function source 'spinach/tests/kernel/test_step_sparse_gpu.m': undefined variable 'mexext'
+test_step_zero_time	ERROR	Could not lower function source 'spinach/tests/kernel/test_step_zero_time.m': undefined variable 'mexext'
+test_stmas	ERROR	Could not lower function source 'spinach/tests/kernel/test_stmas.m': undefined variable 'mexext'
+test_stmas_filter	ERROR	Could not lower function source 'spinach/tests/kernel/test_stmas_filter.m': undefined variable 'mexext'
+test_tedor	ERROR	Could not parse function source 'spinach/tests/kernel/test_tedor.m': Syntax error at position 0: expected '}' to close cell literal
+test_tensor_vector_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_tensor_vector_suite.m': undefined variable 'mexext'
+test_transform_rotation_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_transform_rotation_suite.m': undefined variable 'mexext'
+test_transform_roundtrip_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_transform_roundtrip_suite.m': undefined variable 'mexext'
+test_transform_tensor_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_transform_tensor_suite.m': undefined variable 'mexext'
+test_transform_units_coordinates_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_transform_units_coordinates_suite.m': undefined variable 'mexext'
+test_tsar	ERROR	Could not parse function source 'spinach/tests/kernel/test_tsar.m': Syntax error at position 0: expected '}' to close cell literal
+test_tt_phase	ERROR	Could not lower function source 'spinach/tests/kernel/test_tt_phase.m': tensor literal rows must have consistent column counts
+test_unit_conversion_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_unit_conversion_suite.m': undefined variable 'mexext'
+test_wave_basis_orthonormality	ERROR	Could not lower function source 'spinach/tests/kernel/test_wave_basis_orthonormality.m': undefined variable 'mexext'
+test_wigner_angular_suite	ERROR	Could not lower function source 'spinach/tests/kernel/test_wigner_angular_suite.m': undefined variable 'mexext'
+test_wlg4	ERROR	Could not lower function source 'spinach/tests/kernel/test_wlg4.m': undefined variable 'mexext'
+test_zeeman_hamiltonian	ERROR	Could not lower function source 'spinach/tests/kernel/test_zeeman_hamiltonian.m': undefined variable 'mexext'

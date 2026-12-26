@@ -1,0 +1,13 @@
+# The name of a function alone is a statement that calls it
+# `setup` is the same as `setup()`.
+--- run.m
+addpath(fullfile(pwd, 'lib'))
+setup
+setup;
+--- lib/setup.m
+function setup
+disp('called')
+end
+--- expect
+called
+called

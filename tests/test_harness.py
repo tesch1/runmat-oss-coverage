@@ -1,6 +1,6 @@
 import unittest
 
-from runmat_oss import octave, packages, process, report, workarounds
+from runmat_oss import behaviors, octave, packages, process, report, workarounds
 
 
 class Translate(unittest.TestCase):
@@ -37,6 +37,20 @@ class FunctionEnd(unittest.TestCase):
                      "function f\nproperties = 1;\ns.end = 2;\nend\n"):
             self.assertEqual(workarounds.function_end(text), text)
 
+    def test_file_name(self):
+        text = "% note\nfunction [a, b] = test(x)\na = test2(x);\n"
+        self.assertEqual(workarounds.file_name(text, "erot"), text.replace("= test(", "= erot("))
+        self.assertEqual(workarounds.file_name("function test\nend\n", "a"), "function a\nend\n")
+        self.assertEqual(workarounds.file_name("x = 1;\nfunction test\nend\n", "a"), "x = 1;\nfunction test\nend\n")
+
+    def test_file_name_with_many_comment_lines(self):
+        text = "% note\r\n" * 200 + "x = 1;\r\n"
+        self.assertEqual(workarounds.file_name(text, "a"), text)
+
+    def test_utf8(self):
+        self.assertEqual(workarounds.utf8("M\xfcller").encode("latin-1"), "M\xfcller".encode())
+        self.assertEqual(workarounds.utf8("M\xc3\xbcller"), "M\xc3\xbcller")
+
 
 class Report(unittest.TestCase):
     def test_cause(self):
@@ -57,6 +71,16 @@ class Limits(unittest.TestCase):
     def test_notice(self):
         self.assertTrue(packages.MATHWORKS.search(b"% Copyright 1984-2004 The MathWorks, Inc."))
         self.assertFalse(packages.MATHWORKS.search(b"% Copyright 2004 A. Person"))
+
+
+class Behaviors(unittest.TestCase):
+    def test_files(self):
+        for name, b in behaviors.load().items():
+            with self.subTest(name):
+                self.assertIn("run.m", b["files"])
+                self.assertTrue(b["expect"].strip())
+                self.assertNotIn("#", b["title"])
+                self.assertNotIn("\n", b["title"])
 
 
 if __name__ == "__main__":

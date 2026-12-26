@@ -1,0 +1,17 @@
+# `nargin` and `nargout` accept the name or the handle of a function
+# Test runners use them to select the form of the call.
+--- run.m
+disp(nargin('two'))
+disp(nargout('two'))
+disp(nargin(@two))
+disp(nargin(@(a, b) a))
+--- two.m
+function [a, b] = two(x, y, z)
+a = 1;
+b = 2;
+end
+--- expect
+3
+2
+3
+2

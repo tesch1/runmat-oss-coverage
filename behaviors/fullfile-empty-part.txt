@@ -1,0 +1,9 @@
+# `fullfile` accepts an empty part
+# `fullfile(root, '')` in a loop over subfolders.
+--- run.m
+p = fullfile('a', '', 'b');
+disp(strrep(p, filesep, '/'))
+disp(ischar(fullfile('a', '')))
+--- expect
+a/b
+1

@@ -1,0 +1,15 @@
+# A nested function shares the variables of its parent
+# 
+--- run.m
+disp(total(3))
+--- total.m
+function r = total(x)
+t = 0;
+add_x; add_x;
+r = t;
+  function add_x
+    t = t + x;
+  end
+end
+--- expect
+6

@@ -1,0 +1,11 @@
+# `version`, `ver`, `computer` and `exist` answer the usual questions about the program
+# `exist('OCTAVE_VERSION', 'builtin')` is the usual test for Octave.
+--- run.m
+disp(ischar(version))
+v = ver;
+disp(numel(v) > 0)
+disp(ischar(computer))
+--- expect
+1
+1
+1

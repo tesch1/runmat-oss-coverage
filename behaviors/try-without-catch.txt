@@ -1,0 +1,10 @@
+# A `try` block can have no `catch`
+# The error is ignored.
+--- run.m
+try
+  x = 1;
+  error('a:b', 'text');
+end
+disp(x)
+--- expect
+1

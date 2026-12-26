@@ -1,0 +1,62 @@
+fuzz	ERROR	Could not parse function source 'jsonlab/test/test_jsonlab_fuzz.m': Syntax error at position 0: expected '}' to close cell literal
+main/bj	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/bjext	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/bjo	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/bjsoa	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/bjsoaadv	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/bjsoastr	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/bmap	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/bugs	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/jdata4	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/jdict	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/jdictadv	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/jdictcorner	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/jdictedge	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/jdreplace	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/jmap	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/jpath	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/js	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/jso	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/kind	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/labelac	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/msgpack	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/schema	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/schemaadv	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/specfix	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/xarray	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/yaml	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/yamledge	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+main/yamlopt	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 0: expected member name after '.'
+nifti/affine	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 0: expected 'end'
+nifti/analyze	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 0: expected 'end'
+nifti/bigendian	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 0: expected 'end'
+nifti/create	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 0: expected 'end'
+nifti/extension	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 0: expected 'end'
+nifti/header	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 0: expected 'end'
+nifti/jnii2nii	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 0: expected 'end'
+nifti/order	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 0: expected 'end'
+nifti/readers	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 0: expected 'end'
+nifti/roundtrip	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 0: expected 'end'
+nifti/scale	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 0: expected 'end'
+units/bidstsv	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/bjdata	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/codecs	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/fuzz	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/gaps	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/hdf5	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/javaio	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/jdata	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/jdatahash	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/jdict	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/json	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/jsonget	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/misc	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/msgpack	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/neuroj	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/options	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/savers	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/schema	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/transposemat	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/yaml	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/yaml2json	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal
+units/yamlsave	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 0: expected '}' to close cell literal

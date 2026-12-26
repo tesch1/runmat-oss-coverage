@@ -1,0 +1,62 @@
+fuzz	ERROR	the fuzz test failed < run_test.m:3
+main/bj	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/bjext	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/bjo	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/bjsoa	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/bjsoaadv	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/bjsoastr	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/bmap	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/bugs	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/jdata4	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/jdict	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/jdictadv	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/jdictcorner	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/jdictedge	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/jdreplace	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/jmap	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/jpath	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/js	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/jso	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/kind	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/labelac	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/msgpack	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/schema	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/schemaadv	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/specfix	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/xarray	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/yaml	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/yamledge	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+main/yamlopt	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_test.m': Syntax error at position 186411: expected ']' to close matrix literal (found: 'end') (expected: ']') < run_test.m:3
+nifti/affine	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 19296: expected 'end' < run_test.m:3
+nifti/analyze	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 19296: expected 'end' < run_test.m:3
+nifti/bigendian	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 19296: expected 'end' < run_test.m:3
+nifti/create	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 19296: expected 'end' < run_test.m:3
+nifti/extension	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 19296: expected 'end' < run_test.m:3
+nifti/header	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 19296: expected 'end' < run_test.m:3
+nifti/jnii2nii	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 19296: expected 'end' < run_test.m:3
+nifti/order	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 19296: expected 'end' < run_test.m:3
+nifti/readers	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 19296: expected 'end' < run_test.m:3
+nifti/roundtrip	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 19296: expected 'end' < run_test.m:3
+nifti/scale	ERROR	Could not parse function source 'jsonlab/test/run_jnifty_test.m': Syntax error at position 19296: expected 'end' < run_test.m:3
+units/bidstsv	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/bjdata	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/codecs	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/fuzz	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/gaps	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/hdf5	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/javaio	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/jdata	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/jdatahash	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/jdict	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/json	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/jsonget	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/misc	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/msgpack	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/neuroj	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/options	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/savers	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/schema	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/transposemat	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/yaml	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/yaml2json	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3
+units/yamlsave	ERROR	Could not parse function source 'jsonlab/test/run_jsonlab_unit_test.m': Syntax error at position 210684: expected 'end' < run_test.m:3

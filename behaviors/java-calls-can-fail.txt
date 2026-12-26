@@ -1,0 +1,12 @@
+# `usejava` exists, and a Java call that fails raises an error that `try` can catch
+# Packages test for Java and continue without it.
+--- run.m
+disp(islogical(usejava('jvm')))
+try
+  x = java.lang.String('a');
+catch
+end
+disp('continues')
+--- expect
+1
+continues

@@ -1,0 +1,11 @@
+# `inputParser` with calls through a dot and through a function
+# `p.addRequired(...)`, `addParamValue(p, ...)` and `p.Results`.
+--- run.m
+p = inputParser;
+p.addRequired('a');
+p.addOptional('n', 7);
+addParamValue(p, 'b', 2);
+p.parse(1, 'b', 5);
+disp(p.Results.a + p.Results.n + p.Results.b)
+--- expect
+13

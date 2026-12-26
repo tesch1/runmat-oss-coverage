@@ -1,0 +1,10 @@
+# `prod`, `cumsum` and `cumprod` accept complex input
+# 
+--- run.m
+disp(isequal(prod([1i 1i]), -1))
+disp(isequal(cumsum([1 1i]), [1 1+1i]))
+disp(isequal(cumprod([1i 1i]), [1i -1]))
+--- expect
+1
+1
+1

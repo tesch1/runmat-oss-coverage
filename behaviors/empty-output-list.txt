@@ -1,0 +1,10 @@
+# A function can have an empty output list
+# `function [] = f(x)` is a function without outputs.
+--- run.m
+show_it(5)
+--- show_it.m
+function [] = show_it(x)
+disp(x)
+end
+--- expect
+5

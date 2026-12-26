@@ -1,0 +1,9 @@
+# `strsplit` accepts the options `CollapseDelimiters` and `DelimiterType` in any case
+# Names of options are not case sensitive.
+--- run.m
+c = strsplit('a,,b', ',', 'collapsedelimiters', false);
+disp(numel(c))
+disp(numel(strsplit('a,,b', ',')))
+--- expect
+3
+2

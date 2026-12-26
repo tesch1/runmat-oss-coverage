@@ -1,0 +1,8 @@
+# The Bessel functions of all kinds exist
+# `besselj`, `bessely`, `besseli`, `besselk` and `besselh`.
+--- run.m
+fprintf('%.6f %.6f %.6f %.6f\n', besselj(0, 1), bessely(0, 1), besseli(0, 1), besselk(0, 1));
+fprintf('%.6f\n', imag(besselh(0, 1, 1)));
+--- expect
+0.765198 0.088257 1.266066 0.421024
+0.088257

@@ -1,0 +1,11 @@
+# Command syntax of `axis` accepts all its words, also several
+# `axis square`, `axis vis3d`, `axis image off`.
+--- run.m
+f = figure('Visible', 'off');
+plot(1:3)
+axis square
+axis image off, hold on
+axis vis3d
+disp('done')
+--- expect
+done

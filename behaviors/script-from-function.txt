@@ -1,0 +1,14 @@
+# A function can call a script, which uses the variables of the function
+# 
+--- run.m
+disp(caller(2))
+--- caller.m
+function r = caller(x)
+z = 0;
+set_z
+r = z;
+end
+--- set_z.m
+z = 10 * x;
+--- expect
+20

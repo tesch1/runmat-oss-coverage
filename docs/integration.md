@@ -5,7 +5,8 @@ RunMat can use this harness from outside, or keep a copy of it in its own tree. 
 ## A work loop for a developer or a coding agent
 
 1. `python3 -m runmat_oss selftest --runmat <program>` must be fully correct.
-2. Open `results/<version>/GAPS.md`. Take a cause that stops many tests in several suites.
+2. Take a behavior from the top of `BEHAVIORS.md`, and run its example with `behaviors --pattern <name> --keep`. When all
+   examples are correct, open `results/<version>/GAPS.md`. Take a cause that stops many tests in several suites.
 3. `python3 -m runmat_oss show --runmat <program> <suite> <test>` repeats the example of that line.
 4. Make the smallest script that shows the gap. Correct RunMat, and add a new, small test to RunMat's own tests. Do not
    copy the test of the package.

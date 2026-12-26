@@ -90,7 +90,7 @@ class Run:
             text = text.replace(f"/private{folder}", name).replace(str(folder), name)
         return re.sub(r"<work>/(?:tests|root)/(?:\d+/)?", "", text)[:300]
 
-    def execute(self, script, command=None, name="run_test.m"):
+    def execute(self, script, command=None, name="run_test.m", files={}):
         """Run a script in a folder of its own."""
         with self.lock:
             self.count += 1
@@ -98,6 +98,9 @@ class Run:
         folder.mkdir(parents=True)
         (folder / "tmp").mkdir()
         file = folder / name
+        for other, data in files.items():
+            (folder / other).parent.mkdir(parents=True, exist_ok=True)
+            (folder / other).write_bytes(data)
         if isinstance(script, pathlib.Path):
             shutil.copy(script, file)
         else:

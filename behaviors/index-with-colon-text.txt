@@ -1,0 +1,11 @@
+# A `:` in a cell array can be an index
+# `idx{2} = ':'; x(idx{:})` selects the complete dimension.
+--- run.m
+x = magic(4);
+idx = {2, ':'};
+disp(isequal(x(idx{:}), x(2, :)))
+x(idx{:}) = 0;
+disp(sum(x(2, :)))
+--- expect
+1
+0

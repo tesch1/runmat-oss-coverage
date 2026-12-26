@@ -336,7 +336,7 @@ def cases(root, work):
             # A block that assigns to a shared variable changes it for the later blocks; its other variables end with it.
             if (kind in ("test", "assert") and any(assigns(block, x) for x in names) and
                     not exclusion(block, banned)[1] and not re.search(r"\.[*/^\\]=", block)):
-                shared += f"try\n{block}\nend\nclearvars -except {' '.join(names)}\n"
+                shared += f"try\n{block}\ncatch\nend\nclearvars -except {' '.join(names)}\n"
     return found, excluded
 
 

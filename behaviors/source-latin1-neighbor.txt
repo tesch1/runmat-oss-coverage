@@ -1,0 +1,15 @@
+# A file that is not valid UTF-8 does not stop other functions in its folder
+# The function that is called is valid UTF-8; only an unused file beside it is not.
+--- run.m
+disp(good(1))
+--- good.m
+function y = good(x)
+y = x + 1;
+end
+--- unused.m latin-1
+function y = unused(x)
+% Müller
+y = x;
+end
+--- expect
+2

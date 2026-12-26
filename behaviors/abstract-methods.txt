@@ -1,0 +1,29 @@
+# A method block with `Abstract` accepts all forms of a signature
+# `[a, b] = parts(s)` with several outputs, and `out = make` without parentheses. GNU Octave accepts such signatures only in an `@` folder.
+--- run.m
+disp(get_size(impl()))
+--- shape.m
+classdef shape
+  methods (Abstract = true)
+    % The size of the shape.
+    n = get_size(s);
+    [a, b] = parts(s, varargin)
+    out = make
+  end
+end
+--- impl.m
+classdef impl < shape
+  methods
+    function n = get_size(s)
+      n = 4;
+    end
+    function [a, b] = parts(s, varargin)
+      a = 1; b = 2;
+    end
+    function out = make()
+      out = 0;
+    end
+  end
+end
+--- expect
+4

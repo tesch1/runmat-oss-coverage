@@ -1,0 +1,15 @@
+# A function file can leave out the closing `end` of its functions
+# The most frequent form in older code. A file uses `end` for all of its functions or for none.
+--- run.m
+disp(first(3))
+--- first.m
+function y = first(x)
+% FIRST  Add one, then call a second function of this file.
+if x > 0
+  y = second(x + 1);
+end
+
+function z = second(x)
+z = 2 * x;
+--- expect
+8

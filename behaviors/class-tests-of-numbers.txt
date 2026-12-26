@@ -1,0 +1,12 @@
+# `isinteger`, `isfloat`, `isstruct` and `cast` exist
+# 
+--- run.m
+disp(isinteger(int8(1)) && ~isinteger(1))
+disp(isfloat(single(1)) && ~isfloat(int8(1)))
+disp(isstruct(struct()) && ~isstruct(1))
+disp(class(cast(3, 'uint8')))
+--- expect
+1
+1
+1
+uint8

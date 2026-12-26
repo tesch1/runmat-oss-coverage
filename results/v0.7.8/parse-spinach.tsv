@@ -1,0 +1,120 @@
+examples/cce/cce_nv_diamond.m	FAIL	expected 'function' after function modifier; found `=` < line 69
+examples/dnp_liq/jdnp/fig_5_spatial_distribution.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 94
+examples/dnp_sol/steady_state/novel_x_rep_time_ensemble_b1.m	FAIL	dynamic output count is not supported for expanded static calls < line 54
+examples/dnp_sol/steady_state/novel_x_rep_time_ensemble_b1_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 56
+examples/dnp_sol/steady_state/novel_x_rep_time_ensemble_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 54
+examples/dnp_sol/steady_state/novel_x_rep_time_single.m	FAIL	dynamic output count is not supported for expanded static calls < line 44
+examples/dnp_sol/steady_state/top_q_con_time_ensemble_b1.m	FAIL	dynamic output count is not supported for expanded static calls < line 47
+examples/dnp_sol/steady_state/top_q_con_time_ensemble_b1_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 59
+examples/dnp_sol/steady_state/top_q_con_time_ensemble_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 54
+examples/dnp_sol/steady_state/top_q_con_time_single.m	FAIL	dynamic output count is not supported for expanded static calls < line 34
+examples/dnp_sol/steady_state/top_q_nutation_ensemble_b1_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 80
+examples/dnp_sol/steady_state/top_q_rep_time_ensemble_b1.m	FAIL	dynamic output count is not supported for expanded static calls < line 53
+examples/dnp_sol/steady_state/top_q_rep_time_ensemble_b1_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 55
+examples/dnp_sol/steady_state/top_q_rep_time_ensemble_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 53
+examples/dnp_sol/steady_state/top_q_rep_time_single.m	FAIL	dynamic output count is not supported for expanded static calls < line 44
+examples/dnp_sol/steady_state/tppm_q_con_time_ensemble_b1.m	FAIL	dynamic output count is not supported for expanded static calls < line 50
+examples/dnp_sol/steady_state/tppm_q_con_time_ensemble_b1_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 55
+examples/dnp_sol/steady_state/tppm_q_con_time_ensemble_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 53
+examples/dnp_sol/steady_state/tppm_q_con_time_single.m	FAIL	dynamic output count is not supported for expanded static calls < line 34
+examples/dnp_sol/steady_state/tppm_q_rep_time_ensemble_b1.m	FAIL	dynamic output count is not supported for expanded static calls < line 53
+examples/dnp_sol/steady_state/tppm_q_rep_time_ensemble_b1_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 55
+examples/dnp_sol/steady_state/tppm_q_rep_time_ensemble_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 53
+examples/dnp_sol/steady_state/tppm_q_rep_time_single.m	FAIL	dynamic output count is not supported for expanded static calls < line 44
+examples/dnp_sol/steady_state/xix_q_con_time_ensemble_b1.m	FAIL	dynamic output count is not supported for expanded static calls < line 50
+examples/dnp_sol/steady_state/xix_q_con_time_ensemble_b1_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 55
+examples/dnp_sol/steady_state/xix_q_con_time_ensemble_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 53
+examples/dnp_sol/steady_state/xix_q_con_time_ensemble_r_T1e.m	FAIL	dynamic output count is not supported for expanded static calls < line 79
+examples/dnp_sol/steady_state/xix_q_con_time_ensemble_r_T2e.m	FAIL	dynamic output count is not supported for expanded static calls < line 79
+examples/dnp_sol/steady_state/xix_q_con_time_ensemble_r_T2n.m	FAIL	dynamic output count is not supported for expanded static calls < line 79
+examples/dnp_sol/steady_state/xix_q_con_time_single.m	FAIL	dynamic output count is not supported for expanded static calls < line 34
+examples/dnp_sol/steady_state/xix_q_field_profile_ensemble_b1.m	FAIL	dynamic output count is not supported for expanded static calls < line 34
+examples/dnp_sol/steady_state/xix_q_field_profile_ensemble_b1_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 55
+examples/dnp_sol/steady_state/xix_q_field_profile_ensemble_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 51
+examples/dnp_sol/steady_state/xix_q_field_profile_ensemble_r_T1e.m	FAIL	dynamic output count is not supported for expanded static calls < line 76
+examples/dnp_sol/steady_state/xix_q_field_profile_ensemble_r_T2e.m	FAIL	dynamic output count is not supported for expanded static calls < line 77
+examples/dnp_sol/steady_state/xix_q_field_profile_ensemble_r_T2n.m	FAIL	dynamic output count is not supported for expanded static calls < line 77
+examples/dnp_sol/steady_state/xix_q_field_profile_single.m	FAIL	dynamic output count is not supported for expanded static calls < line 34
+examples/dnp_sol/steady_state/xix_q_nutation_ensemble_b1_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 83
+examples/dnp_sol/steady_state/xix_q_rep_time_ensemble_b1.m	FAIL	dynamic output count is not supported for expanded static calls < line 53
+examples/dnp_sol/steady_state/xix_q_rep_time_ensemble_b1_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 55
+examples/dnp_sol/steady_state/xix_q_rep_time_ensemble_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 53
+examples/dnp_sol/steady_state/xix_q_rep_time_ensemble_r_T1e.m	FAIL	dynamic output count is not supported for expanded static calls < line 79
+examples/dnp_sol/steady_state/xix_q_rep_time_ensemble_r_T2e.m	FAIL	dynamic output count is not supported for expanded static calls < line 79
+examples/dnp_sol/steady_state/xix_q_rep_time_ensemble_r_T2n.m	FAIL	dynamic output count is not supported for expanded static calls < line 79
+examples/dnp_sol/steady_state/xix_q_rep_time_single.m	FAIL	dynamic output count is not supported for expanded static calls < line 44
+examples/dnp_sol/steady_state/xix_w_field_profile_ensemble_b1.m	FAIL	dynamic output count is not supported for expanded static calls < line 34
+examples/dnp_sol/steady_state/xix_w_field_profile_ensemble_b1_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 55
+examples/dnp_sol/steady_state/xix_w_field_profile_ensemble_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 51
+examples/dnp_sol/steady_state/xix_w_field_profile_single.m	FAIL	dynamic output count is not supported for expanded static calls < line 34
+examples/dnp_sol/steady_state/xix_w_pulse_dur_ensemble_b1.m	FAIL	dynamic output count is not supported for expanded static calls < line 50
+examples/dnp_sol/steady_state/xix_w_pulse_dur_ensemble_b1_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 59
+examples/dnp_sol/steady_state/xix_w_pulse_dur_ensemble_r.m	FAIL	dynamic output count is not supported for expanded static calls < line 56
+examples/dnp_sol/steady_state/xix_w_pulse_dur_single.m	FAIL	dynamic output count is not supported for expanded static calls < line 46
+examples/esr_sol_pulsed/hpa_triplet.m	FAIL	dynamic output count is not supported for expanded static calls < line 53
+examples/fitting/nmr_rdc/saupe_example.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 46
+examples/fundamentals/spin_lock.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 66
+examples/imaging/distant_dipolar/ddf_bore_image.m	FAIL	'axis' command syntax accepts only one argument; found `;` < line 106
+examples/microfluidics/plain_diff.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 90
+examples/microfluidics/plain_flow.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 91
+examples/microfluidics/reacting_flow.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 78
+examples/optimal_control/case_studies/Lindale_arXiv_2026/alanine_64p.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 191
+examples/optimal_control/case_studies/Lindale_arXiv_2026/alanine_64p_cs.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 197
+examples/optimal_control/case_studies/Lindale_arXiv_2026/alanine_8p.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 196
+examples/optimal_control/case_studies/Lindale_arXiv_2026/alanine_timing.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 133
+examples/optimal_control/case_studies/Skinner_JMR_2011/toroid_oc_optim.m	FAIL	dynamic output count is not supported for expanded static calls < line 91
+examples/optimal_control/steady_orbit/rise_hiper.m	FAIL	dynamic output count is not supported for expanded static calls < line 33
+examples/optimal_control/steady_orbit/rise_ideal.m	FAIL	dynamic output count is not supported for expanded static calls < line 33
+examples/optimal_control/steady_orbit/solid_effect_chirp.m	FAIL	dynamic output count is not supported for expanded static calls < line 35
+examples/optimal_control/steady_orbit/solid_effect_dq.m	FAIL	dynamic output count is not supported for expanded static calls < line 35
+examples/optimal_control/steady_orbit/solid_effect_int.m	FAIL	dynamic output count is not supported for expanded static calls < line 35
+examples/optimal_control/steady_orbit/solid_effect_xix.m	FAIL	dynamic output count is not supported for expanded static calls < line 35
+examples/quantum_tech/circuit_qed/cavity_binomial_safe.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 216
+examples/quantum_tech/circuit_qed/cavity_dual_rail_safe.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 100
+examples/relaxation_theory/from_md/rwalk_plot.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 30
+examples/relaxation_theory/sle_esr_pot_psi_1.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 69
+examples/relaxation_theory/sle_esr_pot_psi_2.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 69
+examples/relaxation_theory/sle_esr_pot_psi_3.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 70
+examples/spin_chemistry/singlet_yield_anisotropy_1.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 54
+examples/spin_chemistry/singlet_yield_anisotropy_2.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 69
+experiments/acquire.m	FAIL	dynamic output count is not supported for expanded static calls < line 51
+experiments/cce/hahn_echo.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 4973: {43, 44} versus {} < line 1
+experiments/cce/noise_correlation.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 1126: {8} versus {} < line 1
+experiments/imaging/crazed_echo.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 28: {0, 1, 2, 3} versus {} < line 1
+experiments/imaging/maxcrazed.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 236: {0, 1, 2} versus {} < line 1
+experiments/nmr_liquids/noesy.m	FAIL	dynamic output count is not supported for expanded static calls < line 84
+experiments/nmr_solids/dante.m	FAIL	dynamic output count is not supported for expanded static calls < line 59
+experiments/nmr_solids/mqmas.m	FAIL	dynamic output count is not supported for expanded static calls < line 55
+experiments/nmr_solids/wise.m	FAIL	dynamic output count is not supported for expanded static calls < line 54
+experiments/rdc/rdc_fit.m	FAIL	dynamic output count is not supported for expanded static calls < line 37
+experiments/traject.m	FAIL	dynamic output count is not supported for expanded static calls < line 39
+kernel/cce/cce_compile.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 298: {0, 1} versus {} < line 1
+kernel/cce/cce_graph.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 210: {0, 1} versus {} < line 1
+kernel/coherence.m	FAIL	dynamic output count is not supported for expanded static calls < line 67
+kernel/contexts/device.m	FAIL	dynamic output count is not supported for expanded static calls < line 152
+kernel/create.m	TIMEOUT	stopped at the limit of 60 s
+kernel/grids/grid_plot.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 77
+kernel/grids/repulsion.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 107
+kernel/hamiltonian.m	TIMEOUT	stopped at the limit of 60 s
+kernel/kinetics/react_gen.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 95: {0} versus {} < line 1
+kernel/optimcon/ens_block.m	FAIL	dynamic output count is not supported for expanded static calls < line 188
+kernel/optimcon/hades_iter.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 77
+kernel/optimcon/mas_drifts.m	FAIL	dynamic output count is not supported for expanded static calls < line 70
+kernel/optimcon/optimcon.m	FAIL	dynamic output count is not supported for expanded static calls < line 1522
+kernel/overloads/@ttclass/amensolve.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 369
+kernel/plotting/cst_display.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 250
+kernel/plotting/efg_display.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 256
+kernel/plotting/hfc_display.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 252
+kernel/plotting/plot_2d.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 192
+kernel/plotting/write_movie.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 27
+kernel/relaxation.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 2621: {} versus {20} < line 1
+kernel/utilities/ddf_hamiltonian.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 151: {0} versus {} < line 1
+tests/kernel/test_cce_bath.m	FAIL	expected multi-assignment target; found `isolated` < line 337
+tests/kernel/test_cce_convergence.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 129
+tests/kernel/test_cce_deer.m	FAIL	dynamic output count is not supported for expanded static calls < line 458
+tests/kernel/test_cce_examples.m	TIMEOUT	stopped at the limit of 60 s
+tests/kernel/test_clexpn_generators.m	FAIL	expected 'function' after function modifier; found `=` < line 98
+tests/kernel/test_period_lines.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 83
+tests/kernel/test_plotting_remaining_suite.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 422
+tests/kernel/test_snapshot_pod.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 1060
+tests/lib/test_execute.m	FAIL	expected member name after '.'; expected identifier; found `function` < line 54

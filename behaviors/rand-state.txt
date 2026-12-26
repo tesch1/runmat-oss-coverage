@@ -1,0 +1,12 @@
+# `rand` and `randn` accept the option `state` or `seed`
+# The old form to set the generator. Many tests start with it.
+--- run.m
+rand('state', 1); a = rand(1, 3);
+rand('state', 1); b = rand(1, 3);
+disp(isequal(a, b))
+randn('state', 1); a = randn;
+randn('state', 1);
+disp(isequal(a, randn))
+--- expect
+1
+1

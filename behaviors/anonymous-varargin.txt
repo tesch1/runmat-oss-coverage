@@ -1,0 +1,17 @@
+# An anonymous function can pass `varargin{:}` to another function
+# The number of arguments is known only at the call.
+--- run.m
+g = @(varargin) numel_of(varargin{:}, 'x');
+disp(g(1, 2))
+disp(g())
+c = {4, 2};
+h = @() max(c{:});
+disp(h())
+--- numel_of.m
+function n = numel_of(varargin)
+n = nargin;
+end
+--- expect
+3
+1
+4

@@ -1,0 +1,9 @@
+# `eval(a, b)` runs `b` when `a` raises an error
+# 
+--- run.m
+eval('error(''x'')', 'disp(''second'')')
+eval('q = 3;', 'q = 4;')
+disp(q)
+--- expect
+second
+3

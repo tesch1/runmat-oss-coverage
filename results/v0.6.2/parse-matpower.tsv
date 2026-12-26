@@ -1,0 +1,810 @@
+data/case10ba.m	FAIL	expected '(' < line 1
+data/case118.m	FAIL	expected '(' < line 1
+data/case118zh.m	FAIL	expected '(' < line 1
+data/case1197.m	FAIL	expected '(' < line 1
+data/case11kundur.m	FAIL	expected '(' < line 1
+data/case12da.m	FAIL	expected '(' < line 1
+data/case1354pegase.m	FAIL	expected '(' < line 1
+data/case13659pegase.m	FAIL	expected '(' < line 1
+data/case136ma.m	FAIL	expected '(' < line 1
+data/case14.m	FAIL	expected '(' < line 1
+data/case141.m	FAIL	expected '(' < line 1
+data/case145.m	FAIL	expected '(' < line 1
+data/case15da.m	FAIL	expected '(' < line 1
+data/case15nbr.m	FAIL	expected '(' < line 1
+data/case16am.m	FAIL	expected '(' < line 1
+data/case16ci.m	FAIL	expected '(' < line 1
+data/case17me.m	FAIL	expected '(' < line 1
+data/case18.m	FAIL	expected '(' < line 1
+data/case1888rte.m	FAIL	expected '(' < line 1
+data/case18nbr.m	FAIL	expected '(' < line 1
+data/case1951rte.m	FAIL	expected '(' < line 1
+data/case22.m	FAIL	expected '(' < line 1
+data/case2383wp.m	FAIL	expected '(' < line 1
+data/case24_ieee_rts.m	FAIL	expected '(' < line 1
+data/case2736sp.m	FAIL	expected '(' < line 1
+data/case2737sop.m	FAIL	expected '(' < line 1
+data/case2746wop.m	FAIL	expected '(' < line 1
+data/case2746wp.m	FAIL	expected '(' < line 1
+data/case2848rte.m	FAIL	expected '(' < line 1
+data/case2868rte.m	FAIL	expected '(' < line 1
+data/case2869pegase.m	FAIL	expected '(' < line 1
+data/case28da.m	FAIL	expected '(' < line 1
+data/case30.m	FAIL	expected '(' < line 1
+data/case300.m	FAIL	expected '(' < line 1
+data/case3012wp.m	FAIL	expected '(' < line 1
+data/case30Q.m	FAIL	expected '(' < line 1
+data/case30pwl.m	FAIL	expected '(' < line 1
+data/case3120sp.m	FAIL	expected '(' < line 1
+data/case3375wp.m	FAIL	expected '(' < line 1
+data/case33bw.m	FAIL	expected '(' < line 1
+data/case33mg.m	FAIL	expected '(' < line 1
+data/case34sa.m	FAIL	expected '(' < line 1
+data/case38si.m	FAIL	expected '(' < line 1
+data/case39.m	FAIL	expected '(' < line 1
+data/case4_dist.m	FAIL	expected '(' < line 1
+data/case4gs.m	FAIL	expected '(' < line 1
+data/case5.m	FAIL	expected '(' < line 1
+data/case51ga.m	FAIL	expected '(' < line 1
+data/case51he.m	FAIL	expected '(' < line 1
+data/case533mt_hi.m	FAIL	expected '(' < line 1
+data/case533mt_lo.m	FAIL	expected '(' < line 1
+data/case57.m	FAIL	expected '(' < line 1
+data/case59.m	FAIL	expected '(' < line 1
+data/case60nordic.m	FAIL	expected '(' < line 1
+data/case6468rte.m	FAIL	expected '(' < line 1
+data/case6470rte.m	FAIL	expected '(' < line 1
+data/case6495rte.m	FAIL	expected '(' < line 1
+data/case6515rte.m	FAIL	expected '(' < line 1
+data/case69.m	FAIL	expected '(' < line 1
+data/case6ww.m	FAIL	expected '(' < line 1
+data/case70da.m	FAIL	expected '(' < line 1
+data/case74ds.m	FAIL	expected '(' < line 1
+data/case8387pegase.m	FAIL	expected '(' < line 1
+data/case85.m	FAIL	expected '(' < line 1
+data/case89pegase.m	FAIL	expected '(' < line 1
+data/case9.m	FAIL	expected '(' < line 1
+data/case9241pegase.m	FAIL	expected '(' < line 1
+data/case94pi.m	FAIL	expected '(' < line 1
+data/case9Q.m	FAIL	expected '(' < line 1
+data/case9target.m	FAIL	expected '(' < line 1
+data/case_ACTIVSg10k.m	FAIL	expected '(' < line 1
+data/case_ACTIVSg200.m	FAIL	expected '(' < line 1
+data/case_ACTIVSg2000.m	FAIL	expected '(' < line 1
+data/case_ACTIVSg25k.m	FAIL	expected '(' < line 1
+data/case_ACTIVSg500.m	FAIL	expected '(' < line 1
+data/case_ACTIVSg70k.m	FAIL	expected '(' < line 1
+data/case_RTS_GMLC.m	FAIL	expected '(' < line 1
+data/case_SyntheticUSA.m	FAIL	expected '(' < line 1
+data/case_ieee30.m	FAIL	expected '(' < line 1
+data/contab_ACTIVSg10k.m	FAIL	expected '(' < line 1
+data/contab_ACTIVSg200.m	FAIL	expected '(' < line 1
+data/contab_ACTIVSg2000.m	FAIL	expected '(' < line 1
+data/contab_ACTIVSg500.m	FAIL	expected '(' < line 1
+data/scenarios_ACTIVSg200.m	FAIL	expected '(' < line 1
+data/scenarios_ACTIVSg2000.m	FAIL	expected '(' < line 1
+install_matpower.m	FAIL	expected 'end' < line 1
+lib/+mp/data_model.m	FAIL	expected identifier < line 1
+lib/+mp/dm_converter.m	FAIL	expected identifier < line 1
+lib/+mp/dm_converter_mpc2.m	FAIL	expected identifier < line 1
+lib/+mp/dm_converter_mpc2_legacy.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+lib/+mp/dmc_element.m	FAIL	expected identifier < line 1
+lib/+mp/dmce_line3p_mpc2.m	FAIL	expected identifier < line 1
+lib/+mp/dmce_reserve_gen_mpc2.m	FAIL	expected identifier < line 1
+lib/+mp/dme_branch.m	FAIL	unexpected token: Newline < line 1
+lib/+mp/dme_branch_opf.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/dme_bus3p_opf.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/dme_bus_opf.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/dme_buslink_opf.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/dme_gen.m	FAIL	unexpected token: Newline < line 1
+lib/+mp/dme_gen3p_opf.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/dme_gen_opf.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/dme_line3p_opf.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/dme_load.m	FAIL	unexpected token: Newline < line 1
+lib/+mp/dme_load3p_opf.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/dme_load_opf.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/dme_reserve_gen.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/dme_reserve_zone.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/dme_shunt.m	FAIL	unexpected token: Newline < line 1
+lib/+mp/dme_shunt3p_opf.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/dme_shunt_opf.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/dme_xfmr3p_opf.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/form_ac.m	CRASH	panic: panicked at
+lib/+mp/form_dc.m	CRASH	panic: panicked at
+lib/+mp/load_dm.m	FAIL	expected 'end' < line 1
+lib/+mp/mapped_array.m	CRASH	panic: panicked at
+lib/+mp/math_model.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_cpf.m	FAIL	Syntax error at position 9750: expected member name after '.' (found: 'events') (expected: identifier) < line 1
+lib/+mp/math_model_cpf_acci.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_cpf_accs.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_cpf_acp.m	FAIL	expected member name after '.' < line 1
+lib/+mp/math_model_cpf_acpi.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_cpf_acps.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_opf_acci_legacy.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_opf_accs_legacy.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_opf_acpi_legacy.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_opf_acps_legacy.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_opf_dc_legacy.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_pf_acci.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_pf_accs.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_pf_acpi.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_pf_acps.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/math_model_pf_dc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/mm_shared_opf_legacy.m	CRASH	panic: panicked at
+lib/+mp/mm_shared_pfcpf_ac.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+lib/+mp/mm_shared_pfcpf_acci.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/mm_shared_pfcpf_acpi.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/net_model.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/net_model_ac.m	FAIL	MIR cell index lowering expects expression selectors or end-relative selectors < line 230
+lib/+mp/net_model_acc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/net_model_acp.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/net_model_dc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nm_element.m	FAIL	MIR cell index lowering expects expression selectors or end-relative selectors < line 528
+lib/+mp/nme_branch_acc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_branch_acp.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_branch_dc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_bus3p_acc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_bus3p_acp.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_bus_acc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_bus_acp.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_bus_dc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_buslink_acc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_buslink_acp.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_gen3p_acc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_gen3p_acp.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_gen_acc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_gen_acp.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_gen_dc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_line3p.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_load3p.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_load_acc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_load_acp.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_load_dc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_shunt3p.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_shunt_acc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_shunt_acp.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_shunt_dc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/nme_xfmr3p.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/task_cpf_legacy.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/task_opf_legacy.m	FAIL	unexpected token: And; found `&` < line 1
+lib/+mp/task_pf_legacy.m	FAIL	unexpected token: And; found `&` < line 1
+lib/@opf_model/add_legacy_cost.m	FAIL	expected 'end' < line 1
+lib/@opf_model/add_named_set.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+lib/@opf_model/display.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+lib/@opf_model/eval_legacy_cost.m	FAIL	expected 'end' < line 1
+lib/@opf_model/get_mpc.m	FAIL	expected 'end' < line 1
+lib/@opf_model/opf_model.m	CRASH	panic: panicked at
+lib/@opf_model/params_legacy_cost.m	FAIL	expected 'end' < line 1
+lib/add_userfcn.m	FAIL	Syntax error at position 4631: expected member name after '.' (found: 'function') (expected: identifier) < line 1
+lib/apply_changes.m	FAIL	expected 'end' < line 1
+lib/bustypes.m	FAIL	expected 'end' < line 1
+lib/calc_branch_angle.m	FAIL	expected 'end' < line 1
+lib/calc_v_i_sum.m	FAIL	unexpected token: Minus < line 1
+lib/calc_v_pq_sum.m	FAIL	unexpected token: Minus < line 1
+lib/calc_v_y_sum.m	FAIL	unexpected token: Minus < line 1
+lib/case_info.m	FAIL	Invalid token: '''; found `'` < line 283
+lib/cdf2mpc.m	FAIL	expected ']' < line 1
+lib/compare_case.m	FAIL	expected 'end' < line 1
+lib/connected_components.m	FAIL	expected 'function' after function modifier < line 1
+lib/cpf_corrector.m	FAIL	expected 'end' < line 1
+lib/cpf_current_mpc.m	FAIL	expected 'end' < line 1
+lib/cpf_default_callback.m	FAIL	expected 'end' < line 1
+lib/cpf_detect_events.m	FAIL	expected 'end' < line 1
+lib/cpf_flim_event.m	FAIL	expected 'end' < line 1
+lib/cpf_flim_event_cb.m	FAIL	expected 'end' < line 1
+lib/cpf_nose_event.m	FAIL	expected 'end' < line 1
+lib/cpf_nose_event_cb.m	FAIL	expected 'end' < line 1
+lib/cpf_p.m	FAIL	expected 'end' < line 1
+lib/cpf_p_jac.m	FAIL	expected 'end' < line 1
+lib/cpf_plim_event.m	FAIL	expected 'end' < line 1
+lib/cpf_plim_event_cb.m	FAIL	expected 'end' < line 1
+lib/cpf_predictor.m	FAIL	expected 'end' < line 1
+lib/cpf_qlim_event.m	FAIL	expected 'end' < line 1
+lib/cpf_qlim_event_cb.m	FAIL	expected 'end' < line 1
+lib/cpf_register_callback.m	FAIL	expected 'end' < line 1
+lib/cpf_register_event.m	FAIL	expected 'end' < line 1
+lib/cpf_tangent.m	FAIL	expected 'end' < line 1
+lib/cpf_target_lam_event.m	FAIL	expected 'end' < line 1
+lib/cpf_target_lam_event_cb.m	FAIL	expected 'end' < line 1
+lib/cpf_vlim_event.m	FAIL	expected 'end' < line 1
+lib/cpf_vlim_event_cb.m	FAIL	expected 'end' < line 1
+lib/d2Abr_dV2.m	FAIL	expected 'end' < line 1
+lib/d2Ibr_dV2.m	FAIL	expected 'end' < line 1
+lib/d2Imis_dV2.m	FAIL	expected 'end' < line 1
+lib/d2Imis_dVdSg.m	FAIL	expected 'end' < line 1
+lib/d2Sbr_dV2.m	FAIL	expected 'end' < line 1
+lib/d2Sbus_dV2.m	FAIL	expected 'end' < line 1
+lib/dAbr_dV.m	FAIL	expected 'end' < line 1
+lib/dIbr_dV.m	FAIL	expected 'end' < line 1
+lib/dImis_dV.m	FAIL	expected 'end' < line 1
+lib/dSbr_dV.m	FAIL	expected 'end' < line 1
+lib/dSbus_dV.m	FAIL	expected 'end' < line 1
+lib/dcopf.m	FAIL	expected 'end' < line 1
+lib/dcopf_solver.m	FAIL	expected 'end' < line 1
+lib/dcpf.m	FAIL	expected 'end' < line 1
+lib/e2i_data.m	FAIL	expected 'end' < line 1
+lib/e2i_field.m	FAIL	expected 'end' < line 1
+lib/ext2int.m	FAIL	expected 'end' < line 1
+lib/extract_islands.m	FAIL	expected 'end' < line 1
+lib/fdpf.m	FAIL	expected 'end' < line 1
+lib/feval_w_path.m	FAIL	expected 'end' < line 1
+lib/find_islands.m	FAIL	expected identifier or '~' < line 1
+lib/fmincopf.m	FAIL	expected 'end' < line 1
+lib/gausspf.m	FAIL	expected 'end' < line 1
+lib/genfuels.m	FAIL	expected 'end' < line 1
+lib/gentypes.m	FAIL	expected 'end' < line 1
+lib/get_losses.m	FAIL	expected 'end' < line 1
+lib/get_reorder.m	FAIL	expected 'end' < line 1
+lib/hasPQcap.m	FAIL	expected 'end' < line 1
+lib/have_feature_e4st.m	FAIL	expected 'end' < line 1
+lib/have_feature_minopf.m	FAIL	expected 'end' < line 1
+lib/have_feature_most.m	FAIL	expected 'end' < line 1
+lib/have_feature_mp_core.m	FAIL	expected 'end' < line 1
+lib/have_feature_pdipmopf.m	FAIL	expected 'end' < line 1
+lib/have_feature_regexp_split.m	FAIL	expected 'end' < line 1
+lib/have_feature_scpdipmopf.m	FAIL	expected 'end' < line 1
+lib/have_feature_sdp_pf.m	FAIL	expected 'end' < line 1
+lib/have_feature_smartmarket.m	FAIL	expected 'end' < line 1
+lib/have_feature_syngrid.m	FAIL	expected 'end' < line 1
+lib/have_feature_table.m	FAIL	expected 'end' < line 1
+lib/have_feature_tralmopf.m	FAIL	expected 'end' < line 1
+lib/i2e_data.m	FAIL	expected 'end' < line 1
+lib/i2e_field.m	FAIL	expected 'end' < line 1
+lib/idx_brch.m	FAIL	expected '(' < line 1
+lib/idx_bus.m	FAIL	expected '(' < line 1
+lib/idx_cost.m	FAIL	expected '(' < line 1
+lib/idx_ct.m	FAIL	expected '(' < line 1
+lib/idx_dcline.m	FAIL	expected '(' < line 1
+lib/idx_gen.m	FAIL	expected '(' < line 1
+lib/int2ext.m	FAIL	expected 'end' < line 1
+lib/isload.m	FAIL	expected 'end' < line 1
+lib/load2disp.m	FAIL	unexpected token: RBracket < line 1
+lib/loadcase.m	FAIL	expected 'end' < line 1
+lib/loadshed.m	FAIL	expected 'end' < line 1
+lib/makeAang.m	FAIL	expected 'end' < line 1
+lib/makeApq.m	FAIL	expected 'end' < line 1
+lib/makeAvl.m	FAIL	expected 'end' < line 1
+lib/makeAy.m	FAIL	expected 'end' < line 1
+lib/makeB.m	FAIL	expected 'end' < line 1
+lib/makeBdc.m	FAIL	expected 'end' < line 1
+lib/makeJac.m	FAIL	expected 'end' < line 1
+lib/makeLODF.m	FAIL	expected 'end' < line 1
+lib/makePTDF.m	FAIL	expected 'end' < line 1
+lib/makeSbus.m	FAIL	expected 'end' < line 1
+lib/makeSdzip.m	FAIL	expected 'end' < line 1
+lib/makeYbus.m	FAIL	expected 'end' < line 1
+lib/make_vcorr.m	FAIL	expected 'end' < line 1
+lib/make_zpv.m	FAIL	expected 'end' < line 1
+lib/margcost.m	FAIL	expected 'end' < line 1
+lib/miqps_matpower.m	FAIL	expected 'end' < line 1
+lib/modcost.m	FAIL	expected 'end' < line 1
+lib/mp_table.m	FAIL	expected identifier < line 1
+lib/mp_table_class.m	FAIL	expected 'end' < line 1
+lib/mp_table_subclass.m	FAIL	expected identifier < line 1
+lib/mpoption.m	FAIL	expected '(' < line 1
+lib/mpoption_info_clp.m	FAIL	expected 'end' < line 1
+lib/mpoption_info_cplex.m	FAIL	expected 'end' < line 1
+lib/mpoption_info_fmincon.m	FAIL	expected 'end' < line 1
+lib/mpoption_info_glpk.m	FAIL	expected 'end' < line 1
+lib/mpoption_info_gurobi.m	FAIL	expected 'end' < line 1
+lib/mpoption_info_highs.m	FAIL	expected 'end' < line 1
+lib/mpoption_info_intlinprog.m	FAIL	expected 'end' < line 1
+lib/mpoption_info_ipopt.m	FAIL	expected 'end' < line 1
+lib/mpoption_info_knitro.m	FAIL	expected 'end' < line 1
+lib/mpoption_info_linprog.m	FAIL	expected 'end' < line 1
+lib/mpoption_info_mips.m	FAIL	expected 'end' < line 1
+lib/mpoption_info_mosek.m	FAIL	expected 'end' < line 1
+lib/mpoption_info_osqp.m	FAIL	expected 'end' < line 1
+lib/mpoption_info_quadprog.m	FAIL	expected 'end' < line 1
+lib/mpoption_old.m	FAIL	expected 'end' < line 1
+lib/mpver.m	FAIL	expected 'end' < line 1
+lib/newtonpf.m	FAIL	expected 'end' < line 1
+lib/newtonpf_I_cart.m	FAIL	expected 'end' < line 1
+lib/newtonpf_I_hybrid.m	FAIL	expected 'end' < line 1
+lib/newtonpf_I_polar.m	FAIL	expected 'end' < line 1
+lib/newtonpf_S_cart.m	FAIL	expected 'end' < line 1
+lib/newtonpf_S_hybrid.m	FAIL	expected 'end' < line 1
+lib/nlpopf_solver.m	FAIL	expected 'end' < line 1
+lib/opf.m	FAIL	expected 'end' < line 1
+lib/opf_args.m	FAIL	expected 'end' < line 1
+lib/opf_branch_ang_fcn.m	FAIL	expected 'end' < line 1
+lib/opf_branch_ang_hess.m	FAIL	expected 'end' < line 1
+lib/opf_branch_flow_fcn.m	FAIL	expected 'end' < line 1
+lib/opf_branch_flow_hess.m	FAIL	expected 'end' < line 1
+lib/opf_current_balance_fcn.m	FAIL	expected 'end' < line 1
+lib/opf_current_balance_hess.m	FAIL	expected 'end' < line 1
+lib/opf_execute.m	FAIL	expected 'end' < line 1
+lib/opf_gen_cost_fcn.m	FAIL	expected 'end' < line 1
+lib/opf_legacy_user_cost_fcn.m	FAIL	expected 'end' < line 1
+lib/opf_power_balance_fcn.m	FAIL	expected 'end' < line 1
+lib/opf_power_balance_hess.m	FAIL	expected 'end' < line 1
+lib/opf_setup.m	FAIL	expected ']' < line 1
+lib/opf_veq_fcn.m	FAIL	expected 'end' < line 1
+lib/opf_veq_hess.m	FAIL	expected 'end' < line 1
+lib/opf_vlim_fcn.m	FAIL	expected 'end' < line 1
+lib/opf_vlim_hess.m	FAIL	expected 'end' < line 1
+lib/opf_vref_fcn.m	FAIL	expected 'end' < line 1
+lib/opf_vref_hess.m	FAIL	expected 'end' < line 1
+lib/order_radial.m	FAIL	expected 'end' < line 1
+lib/pfsoln.m	FAIL	expected 'end' < line 1
+lib/poly2pwl.m	FAIL	expected 'end' < line 1
+lib/polycost.m	FAIL	expected 'end' < line 1
+lib/pqcost.m	FAIL	expected 'end' < line 1
+lib/printpf.m	FAIL	expected 'end' < line 1
+lib/psse2mpc.m	FAIL	expected 'end' < line 1
+lib/psse_convert.m	FAIL	expected 'end' < line 1
+lib/psse_convert_hvdc.m	FAIL	expected 'end' < line 1
+lib/psse_convert_xfmr.m	FAIL	expected 'end' < line 1
+lib/psse_parse.m	FAIL	expected 'end' < line 1
+lib/psse_parse_line.m	FAIL	expected 'end' < line 1
+lib/psse_parse_section.m	FAIL	expected 'end' < line 1
+lib/psse_read.m	FAIL	expected 'end' < line 1
+lib/qps_matpower.m	FAIL	expected 'end' < line 1
+lib/radial_pf.m	FAIL	expected 'end' < line 1
+lib/remove_userfcn.m	FAIL	Syntax error at position 991: expected member name after '.' (found: 'function') (expected: identifier) < line 1
+lib/run_cpf.m	FAIL	expected 'end' < line 1
+lib/run_mp.m	FAIL	expected 'end' < line 1
+lib/run_opf.m	FAIL	expected 'end' < line 1
+lib/run_pf.m	FAIL	expected 'end' < line 1
+lib/run_userfcn.m	FAIL	expected 'end' < line 1
+lib/runcpf.m	FAIL	Syntax error at position 28054: expected member name after '.' (found: 'events') (expected: identifier) < line 1
+lib/rundcopf.m	FAIL	expected 'end' < line 1
+lib/rundcpf.m	FAIL	expected 'end' < line 1
+lib/runduopf.m	FAIL	expected 'end' < line 1
+lib/runopf.m	FAIL	expected 'end' < line 1
+lib/runopf_w_res.m	FAIL	expected 'end' < line 1
+lib/runpf.m	FAIL	expected 'end' < line 1
+lib/runuopf.m	FAIL	expected 'end' < line 1
+lib/save2psse.m	FAIL	expected 'end' < line 1
+lib/save2psse_rop.m	FAIL	expected '(' < line 1
+lib/savecase.m	FAIL	expected 'end' < line 1
+lib/savechgtab.m	FAIL	expected 'end' < line 1
+lib/scale_load.m	FAIL	expected 'end' < line 1
+lib/set_reorder.m	FAIL	expected 'end' < line 1
+lib/t/+mp/dme_legacy_dcline_opf.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_branch_acc_nln.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_branch_acp_nln.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_gen_acc_nln.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_gen_acp_nln.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_gizmo_acc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_gizmo_acc_nln.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_gizmo_acp.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_gizmo_acp_nln.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_legacy_dcline_acc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_legacy_dcline_acp.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_legacy_dcline_dc.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_load_acc_nln.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_load_acp_nln.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_shunt_acc_nln.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/+mp/nme_shunt_acp_nln.m	FAIL	unexpected token: And; found `&` < line 1
+lib/t/generate_autodoc_stubs.m	FAIL	expected 'end' < line 1
+lib/t/generate_matpower_autodoc.m	FAIL	unexpected token: RBrace < line 1
+lib/t/generate_source_symlinks.m	FAIL	expected 'end' < line 1
+lib/t/opf_nle_fcn1.m	FAIL	expected 'end' < line 1
+lib/t/t_apply_changes.m	FAIL	expected 'end' < line 1
+lib/t/t_auction_case.m	FAIL	expected '(' < line 1
+lib/t/t_auction_minopf.m	FAIL	expected 'end' < line 1
+lib/t/t_auction_mips.m	FAIL	expected 'end' < line 1
+lib/t/t_auction_tspopf_pdipm.m	FAIL	expected 'end' < line 1
+lib/t/t_case24_ieee_rts_3p.m	FAIL	expected '(' < line 1
+lib/t/t_case30_userfcns.m	FAIL	expected '(' < line 1
+lib/t/t_case3p_a.m	FAIL	expected '(' < line 1
+lib/t/t_case3p_b.m	FAIL	expected '(' < line 1
+lib/t/t_case3p_c.m	FAIL	expected '(' < line 1
+lib/t/t_case3p_d.m	FAIL	expected '(' < line 1
+lib/t/t_case3p_e.m	FAIL	expected '(' < line 1
+lib/t/t_case3p_f.m	FAIL	expected '(' < line 1
+lib/t/t_case3p_g.m	FAIL	expected '(' < line 1
+lib/t/t_case3p_h.m	FAIL	expected '(' < line 1
+lib/t/t_case9_dcline.m	FAIL	expected '(' < line 1
+lib/t/t_case9_gizmo.m	FAIL	expected '(' < line 1
+lib/t/t_case9_opf.m	FAIL	expected '(' < line 1
+lib/t/t_case9_opfv2.m	FAIL	expected '(' < line 1
+lib/t/t_case9_pf.m	FAIL	expected '(' < line 1
+lib/t/t_case9_pfv2.m	FAIL	expected '(' < line 1
+lib/t/t_case9_save2psse.m	FAIL	expected '(' < line 1
+lib/t/t_case_ext.m	FAIL	expected '(' < line 1
+lib/t/t_case_int.m	FAIL	expected '(' < line 1
+lib/t/t_chgtab.m	FAIL	expected '(' < line 1
+lib/t/t_convert_1p_to_3p.m	FAIL	expected 'end' < line 1
+lib/t/t_cpf.m	FAIL	expected member name after '.' < line 1
+lib/t/t_cpf_cb1.m	FAIL	expected 'end' < line 1
+lib/t/t_cpf_cb2.m	FAIL	expected 'end' < line 1
+lib/t/t_dcline.m	FAIL	expected 'end' < line 1
+lib/t/t_dmc_element.m	FAIL	expected member name after '.' < line 1
+lib/t/t_ext2int2ext.m	FAIL	expected 'end' < line 1
+lib/t/t_feval_w_path.m	FAIL	expected 'end' < line 1
+lib/t/t_feval_w_path/rithmaticker.m	FAIL	expected 'end' < line 1
+lib/t/t_feval_w_path/rithmaticker_timeser.m	FAIL	expected 'end' < line 1
+lib/t/t_get_losses.m	FAIL	expected 'end' < line 1
+lib/t/t_hasPQcap.m	FAIL	expected 'end' < line 1
+lib/t/t_hessian.m	FAIL	expected 'end' < line 1
+lib/t/t_islands.m	FAIL	expected multi-assignment target < line 1
+lib/t/t_jacobian.m	FAIL	expected 'end' < line 1
+lib/t/t_load2disp.m	FAIL	expected 'end' < line 1
+lib/t/t_loadcase.m	FAIL	expected 'end' < line 1
+lib/t/t_loadcase/case_for_off_path_test.m	FAIL	expected '(' < line 1
+lib/t/t_makeLODF.m	FAIL	expected 'end' < line 1
+lib/t/t_makePTDF.m	FAIL	expected 'end' < line 1
+lib/t/t_margcost.m	FAIL	expected 'end' < line 1
+lib/t/t_miqps_matpower.m	FAIL	expected 'end' < line 1
+lib/t/t_modcost.m	FAIL	expected 'end' < line 1
+lib/t/t_mp_data_model.m	FAIL	unexpected token: Newline < line 1
+lib/t/t_mp_dm_converter_mpc2.m	FAIL	expected 'end' < line 1
+lib/t/t_mp_mapped_array.m	FAIL	expected 'end' < line 1
+lib/t/t_mp_table.m	FAIL	expected 'end' < line 1
+lib/t/t_mpoption.m	FAIL	unexpected token: RBrace < line 1
+lib/t/t_mpoption_ov.m	FAIL	expected 'end' < line 1
+lib/t/t_mpxt_legacy_dcline.m	FAIL	expected 'end' < line 1
+lib/t/t_mpxt_reserves.m	FAIL	expected 'end' < line 1
+lib/t/t_nm_element.m	FAIL	expected 'end' < line 1
+lib/t/t_node_test.m	FAIL	expected 'end' < line 1
+lib/t/t_off2case.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_dc_bpmpd.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_dc_clp.m	FAIL	unexpected token: Newline < line 1
+lib/t/t_opf_dc_cplex.m	FAIL	unexpected token: Newline < line 1
+lib/t/t_opf_dc_default.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_dc_glpk.m	FAIL	unexpected token: Newline < line 1
+lib/t/t_opf_dc_gurobi.m	FAIL	unexpected token: Newline < line 1
+lib/t/t_opf_dc_highs.m	FAIL	unexpected token: Newline < line 1
+lib/t/t_opf_dc_ipopt.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_dc_knitro.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_dc_mips.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_dc_mips_sc.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_dc_mosek.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_dc_osqp.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_dc_ot.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_default.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_fmincon.m	FAIL	unexpected token: Newline < line 1
+lib/t/t_opf_ipopt.m	FAIL	unexpected token: Newline < line 1
+lib/t/t_opf_knitro.m	FAIL	unexpected token: Newline < line 1
+lib/t/t_opf_minopf.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_mips.m	FAIL	unexpected token: Newline < line 1
+lib/t/t_opf_model.m	FAIL	expected ']' < line 1
+lib/t/t_opf_softlims.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_tspopf_pdipm.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_tspopf_scpdipm.m	FAIL	expected 'end' < line 1
+lib/t/t_opf_tspopf_tralm.m	FAIL	expected ']' < line 1
+lib/t/t_opf_userfcns.m	FAIL	expected member name after '.' < line 1
+lib/t/t_pf_ac.m	FAIL	unexpected token: RBracket < line 1
+lib/t/t_pf_dc.m	FAIL	expected 'end' < line 1
+lib/t/t_pf_radial.m	FAIL	expected '}' to close cell literal < line 1
+lib/t/t_port_inj_current_acc.m	FAIL	expected 'end' < line 1
+lib/t/t_port_inj_current_acp.m	FAIL	expected 'end' < line 1
+lib/t/t_port_inj_power_acc.m	FAIL	expected 'end' < line 1
+lib/t/t_port_inj_power_acp.m	FAIL	expected 'end' < line 1
+lib/t/t_pretty_print.m	FAIL	expected 'end' < line 1
+lib/t/t_printpf.m	FAIL	expected 'end' < line 1
+lib/t/t_psse.m	FAIL	unexpected token: RBrace < line 1
+lib/t/t_psse_case2.m	FAIL	expected '(' < line 1
+lib/t/t_psse_case3.m	FAIL	expected '(' < line 1
+lib/t/t_qps_matpower.m	FAIL	expected 'end' < line 1
+lib/t/t_run_mp.m	FAIL	unexpected token: Newline < line 1
+lib/t/t_run_mp_3p.m	FAIL	unexpected token: Newline < line 1
+lib/t/t_run_opf_default.m	FAIL	expected 'end' < line 1
+lib/t/t_runmarket.m	FAIL	expected 'end' < line 1
+lib/t/t_runopf_w_res.m	FAIL	expected 'end' < line 1
+lib/t/t_scale_load.m	FAIL	expected 'end' < line 1
+lib/t/t_total_load.m	FAIL	expected 'end' < line 1
+lib/t/t_totcost.m	FAIL	expected 'end' < line 1
+lib/t/t_vdep_load.m	FAIL	expected 'end' < line 1
+lib/t/test_matpower.m	FAIL	expected 'end' < line 1
+lib/toggle_dcline.m	FAIL	expected 'end' < line 1
+lib/toggle_iflims.m	FAIL	Syntax error at position 2140: expected member name after '.' (found: 'if') (expected: identifier) < line 1
+lib/toggle_reserves.m	FAIL	expected 'end' < line 1
+lib/toggle_softlims.m	FAIL	expected ']' < line 1
+lib/total_load.m	FAIL	expected 'end' < line 1
+lib/totcost.m	FAIL	expected 'end' < line 1
+lib/uopf.m	FAIL	expected 'end' < line 1
+lib/update_mupq.m	FAIL	expected 'end' < line 1
+lib/zgausspf.m	FAIL	expected 'end' < line 1
+mips/examples/mips_example1.m	FAIL	expected '(' < line 1
+mips/examples/mips_example2.m	FAIL	expected '(' < line 1
+mips/lib/have_feature_lu_vec.m	FAIL	expected 'end' < line 1
+mips/lib/have_feature_mips.m	FAIL	expected 'end' < line 1
+mips/lib/have_feature_pardiso.m	FAIL	expected 'end' < line 1
+mips/lib/have_feature_pardiso_legacy.m	FAIL	expected 'end' < line 1
+mips/lib/have_feature_pardiso_object.m	FAIL	expected 'end' < line 1
+mips/lib/mips.m	FAIL	expected 'end' < line 1
+mips/lib/mipsver.m	FAIL	expected 'end' < line 1
+mips/lib/mplinsolve.m	FAIL	expected 'end' < line 1
+mips/lib/qps_mips.m	FAIL	expected 'end' < line 1
+mips/lib/t/generate_mips_autodoc.m	FAIL	unexpected token: RBrace < line 1
+mips/lib/t/t_mips.m	FAIL	expected 'end' < line 1
+mips/lib/t/t_mips_pardiso.m	FAIL	expected 'end' < line 1
+mips/lib/t/t_mplinsolve.m	FAIL	expected 'end' < line 1
+mips/lib/t/t_qps_mips.m	FAIL	expected 'end' < line 1
+mips/lib/t/test_mips.m	FAIL	expected 'end' < line 1
+most/examples/ex_case3a.m	FAIL	expected '(' < line 1
+most/examples/ex_case3b.m	FAIL	expected '(' < line 1
+most/examples/ex_contab.m	FAIL	expected '(' < line 1
+most/examples/ex_load_profile.m	FAIL	expected '(' < line 1
+most/examples/ex_storage.m	FAIL	unexpected token: RBrace < line 1
+most/examples/ex_transmat.m	FAIL	expected 'end' < line 1
+most/examples/ex_wind.m	FAIL	unexpected token: RBrace < line 1
+most/examples/ex_wind_profile.m	FAIL	expected '(' < line 1
+most/examples/ex_wind_profile_d.m	FAIL	expected '(' < line 1
+most/examples/ex_wind_uc.m	FAIL	unexpected token: RBrace < line 1
+most/examples/ex_xgd.m	FAIL	unexpected token: RBrace < line 1
+most/examples/ex_xgd_ramp.m	FAIL	unexpected token: RBrace < line 1
+most/examples/ex_xgd_res.m	FAIL	unexpected token: RBrace < line 1
+most/examples/ex_xgd_uc.m	FAIL	unexpected token: RBrace < line 1
+most/examples/most_ex1_ed.m	FAIL	expected 'end' < line 1
+most/examples/most_ex2_dcopf.m	FAIL	expected 'end' < line 1
+most/examples/most_ex3_dcopf_w_uc.m	FAIL	expected 'end' < line 1
+most/examples/most_ex4_dcopf_ss.m	FAIL	expected 'end' < line 1
+most/examples/most_ex5_mpopf.m	FAIL	expected 'end' < line 1
+most/examples/most_ex6_uc.m	FAIL	expected 'end' < line 1
+most/examples/most_ex7_suc.m	FAIL	expected 'end' < line 1
+most/lib/addgen2mpc.m	FAIL	expected 'end' < line 1
+most/lib/addstorage.m	FAIL	expected 'end' < line 1
+most/lib/addwind.m	FAIL	expected 'end' < line 1
+most/lib/apply_profile.m	FAIL	expected 'end' < line 1
+most/lib/filter_ramp_transitions.m	FAIL	expected 'end' < line 1
+most/lib/getprofiles.m	FAIL	expected 'end' < line 1
+most/lib/idx_profile.m	FAIL	expected '(' < line 1
+most/lib/loadgenericdata.m	FAIL	expected 'end' < line 1
+most/lib/loadmd.m	FAIL	unexpected token: RBrace < line 1
+most/lib/loadstoragedata.m	FAIL	expected 'end' < line 1
+most/lib/loadxgendata.m	FAIL	expected 'end' < line 1
+most/lib/md_init.m	FAIL	expected '(' < line 1
+most/lib/most.m	FAIL	expected 'end' < line 1
+most/lib/most_summary.m	FAIL	expected 'end' < line 1
+most/lib/mostver.m	FAIL	expected 'end' < line 1
+most/lib/mpoption_info_most.m	FAIL	expected 'end' < line 1
+most/lib/plot_gen.m	FAIL	expected 'end' < line 1
+most/lib/plot_storage.m	FAIL	unexpected token: Minus < line 1
+most/lib/plot_uc.m	FAIL	expected 'end' < line 1
+most/lib/plot_uc_data.m	FAIL	expected 'end' < line 1
+most/lib/t/c118swf.m	FAIL	expected '(' < line 1
+most/lib/t/generate_most_autodoc.m	FAIL	unexpected token: RBrace < line 1
+most/lib/t/t_case30_most.m	FAIL	expected '(' < line 1
+most/lib/t/t_case3_most.m	FAIL	expected '(' < line 1
+most/lib/t/t_case_tlmp.m	FAIL	expected '(' < line 1
+most/lib/t/t_case_tlmp_storage.m	FAIL	expected '(' < line 1
+most/lib/t/t_most_30b_1_1_0.m	FAIL	unexpected token: RBrace < line 1
+most/lib/t/t_most_30b_1_1_0_uc.m	FAIL	unexpected token: RBrace < line 1
+most/lib/t/t_most_30b_1_1_17.m	FAIL	unexpected token: RBrace < line 1
+most/lib/t/t_most_30b_3_1_0.m	FAIL	unexpected token: RBrace < line 1
+most/lib/t/t_most_30b_3_1_17.m	FAIL	unexpected token: RBrace < line 1
+most/lib/t/t_most_3b_1_1_0.m	FAIL	unexpected token: RBrace < line 1
+most/lib/t/t_most_3b_1_1_2.m	FAIL	unexpected token: RBrace < line 1
+most/lib/t/t_most_3b_3_1_0.m	FAIL	unexpected token: RBrace < line 1
+most/lib/t/t_most_3b_3_1_2.m	FAIL	unexpected token: RBrace < line 1
+most/lib/t/t_most_fixed_res.m	FAIL	unexpected token: RBrace < line 1
+most/lib/t/t_most_mpopf.m	FAIL	expected 'end' < line 1
+most/lib/t/t_most_sp.m	FAIL	expected 'end' < line 1
+most/lib/t/t_most_spuc.m	FAIL	unexpected token: RBrace < line 1
+most/lib/t/t_most_suc.m	FAIL	expected 'end' < line 1
+most/lib/t/t_most_tlmp.m	FAIL	unexpected token: RBrace < line 1
+most/lib/t/t_most_uc.m	FAIL	expected 'end' < line 1
+most/lib/t/t_most_w_ds.m	FAIL	expected 'end' < line 1
+most/lib/t/test_most.m	FAIL	expected 'end' < line 1
+most/lib/t/uniformwindprofile.m	FAIL	expected 'end' < line 1
+mp-opt-model/examples/lp_ex1.m	FAIL	expected '(' < line 1
+mp-opt-model/examples/milp_ex1.m	FAIL	expected '(' < line 1
+mp-opt-model/examples/nleqs_master_ex1.m	FAIL	expected 'end' < line 1
+mp-opt-model/examples/nleqs_master_ex2.m	FAIL	expected 'end' < line 1
+mp-opt-model/examples/nlps_master_ex1.m	FAIL	expected '(' < line 1
+mp-opt-model/examples/nlps_master_ex2.m	FAIL	expected 'end' < line 1
+mp-opt-model/examples/pne_ex1.m	FAIL	expected '(' < line 1
+mp-opt-model/examples/qcqp_ex1.m	FAIL	expected '(' < line 1
+mp-opt-model/examples/qp_ex1.m	FAIL	expected '(' < line 1
+mp-opt-model/lib/+mp/opt_model.m	CRASH	panic: panicked at
+mp-opt-model/lib/+mp/set_manager.m	CRASH	panic: panicked at
+mp-opt-model/lib/+mp/set_manager_opt_model.m	FAIL	expected 'catch' after try < line 1
+mp-opt-model/lib/+mp/sm_lin_constraint.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+mp-opt-model/lib/+mp/sm_quad_constraint.m	FAIL	MIR cell index lowering expects expression selectors or end-relative selectors < line 916
+mp-opt-model/lib/+mp/sm_variable.m	FAIL	MIR cell index lowering expects expression selectors or end-relative selectors < line 991
+mp-opt-model/lib/+mp/struct2object.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@mp_idx_manager/add_named_set.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@mp_idx_manager/describe_idx.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@mp_idx_manager/get.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@mp_idx_manager/getN.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@mp_idx_manager/get_idx.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@mp_idx_manager/get_userdata.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@mp_idx_manager/init_indexed_name.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@mp_idx_manager/mp_idx_manager.m	CRASH	panic: panicked at
+mp-opt-model/lib/@mp_idx_manager/set_type_idx_map.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@mp_idx_manager/valid_named_set_type.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/add_lin_constraint.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/add_nln_constraint.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/add_nln_cost.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/add_quad_cost.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/add_var.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/display.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/display_soln.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/eval_lin_constraint.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/eval_nln_constraint.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/eval_nln_constraint_hess.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/eval_nln_cost.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/eval_quad_cost.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/get_idx.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+mp-opt-model/lib/@opt_model/get_soln.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/init_indexed_name.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/is_mixed_integer.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/opt_model.m	CRASH	panic: panicked at
+mp-opt-model/lib/@opt_model/params_lin_constraint.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/params_nln_constraint.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/params_nln_cost.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/params_quad_cost.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/params_var.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/parse_soln.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/problem_type.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/set_params.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/solve.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/varsets_cell2struct.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/varsets_idx.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/varsets_len.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/@opt_model/varsets_x.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/artelys_knitro_options.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/clp_options.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/convert_constraint_multipliers.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/convert_lin_constraint.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/convert_lin_constraint_multipliers.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/convert_quad_constraint.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/cplex_options.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/glpk_options.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/gurobi_options.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/gurobiver.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_fcn.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_bpmpd.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_catchme.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_clp.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_cplex.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_evalc.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_fmincon.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_fmincon_ipm.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_fsolve.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_glpk.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_gurobi.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_highs.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_highs_hipo.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_intlinprog.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_ipopt.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_ipopt_auxdata.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_isequaln.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_knitro.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_knitromatlab.m	FAIL	expected 'catch' after try < line 1
+mp-opt-model/lib/have_feature_linprog.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_linprog_ds.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_mosek.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_opti_clp.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_optim.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_optimoptions.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_osqp.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_quadprog.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_quadprog_ls.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_sdpt3.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_sedumi.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/have_feature_yalmip.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/highs_options.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/highsver.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/ipopt_options.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/knitrover.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/miqcqps_gurobi.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/miqcqps_master.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/miqps_cplex.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/miqps_glpk.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/miqps_gurobi.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/miqps_highs.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/miqps_master.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/miqps_mosek.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/miqps_ot.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/mosek_log_callback.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/mosek_options.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/mosek_symbcon.m	FAIL	expected '(' < line 1
+mp-opt-model/lib/mpomver.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/mpopt2nleqopt.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/mpopt2nlpopt.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/mpopt2pneopt.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/mpopt2qcqpopt.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/mpopt2qpopt.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nested_struct_copy.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nleqs_core.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nleqs_fd_newton.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nleqs_fsolve.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nleqs_gauss_seidel.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nleqs_master.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nleqs_newton.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nlp_consfcn.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nlp_costfcn.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nlp_hessfcn.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nlps_fmincon.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nlps_ipopt.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nlps_knitro.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/nlps_master.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/osqp_options.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/osqpver.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/pne_callback_default.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/pne_callback_nose.m	FAIL	expected member name after '.' < line 1
+mp-opt-model/lib/pne_callback_target_lam.m	FAIL	expected member name after '.' < line 1
+mp-opt-model/lib/pne_detect_events.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/pne_detected_event.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/pne_event_nose.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/pne_event_target_lam.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/pne_pfcn_arc_len.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/pne_pfcn_natural.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/pne_pfcn_pseudo_arc_len.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/pne_register_callbacks.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/pne_register_events.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/pnes_master.m	FAIL	expected member name after '.' < line 1
+mp-opt-model/lib/qcqp_nlp_consfcn.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/qcqp_nlp_costfcn.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/qcqp_nlp_hessfcn.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/qcqps_gurobi.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/qcqps_knitro.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/qcqps_master.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/qcqps_nlps.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/qps_bpmpd.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/qps_clp.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/qps_cplex.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/qps_glpk.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/qps_gurobi.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/qps_highs.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/qps_ipopt.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/qps_knitro.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/qps_master.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/qps_mosek.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/qps_osqp.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/qps_ot.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/generate_mpom_autodoc.m	FAIL	unexpected token: RBrace < line 1
+mp-opt-model/lib/t/t_have_fcn.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_have_fcn/rithmaticker.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_have_fcn/rithmaticker_timeser.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_miqcqps_master.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_miqps_master.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_mm_solve_leqs.m	FAIL	unexpected token: RBracket < line 1
+mp-opt-model/lib/t/t_mm_solve_miqcqps.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_mm_solve_miqps.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_mm_solve_nleqs.m	FAIL	unexpected token: RBracket < line 1
+mp-opt-model/lib/t/t_mm_solve_nlps.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/t/t_mm_solve_pne.m	FAIL	unexpected token: RBracket < line 1
+mp-opt-model/lib/t/t_mm_solve_qcqps.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_mm_solve_qps.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_mp_opt_model.m	FAIL	expected ']' < line 1
+mp-opt-model/lib/t/t_nested_struct_copy.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_nleqs_master.m	FAIL	unexpected token: RBracket < line 1
+mp-opt-model/lib/t/t_nlps_master.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/t/t_om_solve_leqs.m	FAIL	unexpected token: RBracket < line 1
+mp-opt-model/lib/t/t_om_solve_miqcqps.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_om_solve_miqps.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_om_solve_nleqs.m	FAIL	unexpected token: RBracket < line 1
+mp-opt-model/lib/t/t_om_solve_nlps.m	FAIL	unexpected token: Newline < line 1
+mp-opt-model/lib/t/t_om_solve_pne.m	FAIL	unexpected token: RBracket < line 1
+mp-opt-model/lib/t/t_om_solve_qcqps.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_om_solve_qps.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_opt_model.m	FAIL	expected ']' < line 1
+mp-opt-model/lib/t/t_pnes_master.m	FAIL	unexpected token: RBracket < line 1
+mp-opt-model/lib/t/t_qcqps_master.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/t_qps_master.m	FAIL	expected 'end' < line 1
+mp-opt-model/lib/t/test_mp_opt_model.m	FAIL	expected 'end' < line 1
+mptest/lib/+mp/logger.m	CRASH	panic: panicked at
+mptest/lib/debug_assert.m	FAIL	expected 'end' < line 1
+mptest/lib/have_feature.m	FAIL	expected 'end' < line 1
+mptest/lib/have_feature_matlab.m	FAIL	expected 'end' < line 1
+mptest/lib/have_feature_octave.m	FAIL	expected 'end' < line 1
+mptest/lib/mp_disp.m	FAIL	expected 'end' < line 1
+mptest/lib/mp_printf.m	FAIL	expected 'end' < line 1
+mptest/lib/mp_warning.m	FAIL	expected 'end' < line 1
+mptest/lib/mptestver.m	FAIL	expected 'end' < line 1
+mptest/lib/t/generate_mptest_autodoc.m	FAIL	unexpected token: RBrace < line 1
+mptest/lib/t/have_feature_rithmaticker.m	FAIL	expected 'end' < line 1
+mptest/lib/t/mptest_ex1.m	FAIL	expected 'end' < line 1
+mptest/lib/t/t_debug_assert.m	FAIL	expected 'end' < line 1
+mptest/lib/t/t_have_feature.m	FAIL	expected 'end' < line 1
+mptest/lib/t/t_have_feature/rithmaticker.m	FAIL	expected 'end' < line 1
+mptest/lib/t/t_have_feature/rithmaticker_timeser.m	FAIL	expected 'end' < line 1
+mptest/lib/t/t_mp_logger.m	FAIL	unexpected token: Newline < line 1
+mptest/lib/t/t_test_fcns.m	FAIL	expected 'end' < line 1
+mptest/lib/t/test_everything_ex1.m	FAIL	expected 'end' < line 1
+mptest/lib/t/test_mptest.m	FAIL	expected 'end' < line 1
+mptest/lib/t_begin.m	FAIL	expected 'end' < line 1
+mptest/lib/t_end.m	FAIL	expected '(' < line 1
+mptest/lib/t_file_match.m	FAIL	expected 'end' < line 1
+mptest/lib/t_is.m	FAIL	expected 'end' < line 1
+mptest/lib/t_ok.m	FAIL	expected 'end' < line 1
+mptest/lib/t_run_tests.m	FAIL	expected 'end' < line 1
+mptest/lib/t_skip.m	FAIL	expected 'end' < line 1
+mptest/lib/t_str_match.m	FAIL	expected 'end' < line 1
+mptest/lib/toggle_debug_mode.m	FAIL	expected 'end' < line 1

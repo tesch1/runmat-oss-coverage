@@ -1,0 +1,12 @@
+# `cart2pol`, `pol2cart`, `cart2sph` and `sph2cart` exist
+# 
+--- run.m
+[t, r] = cart2pol(3, 4);
+[x, y] = pol2cart(t, r);
+disp(abs(r - 5) + abs(x - 3) + abs(y - 4) < 1e-12)
+[a, e, r] = cart2sph(1, 2, 2);
+[x, y, z] = sph2cart(a, e, r);
+disp(abs(r - 3) + abs(x - 1) + abs(y - 2) + abs(z - 2) < 1e-12)
+--- expect
+1
+1

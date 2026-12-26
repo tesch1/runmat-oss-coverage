@@ -1,0 +1,11 @@
+# `filesep`, `pathsep`, `mexext`, `computer` and `ispc` work without parentheses in a function
+# 
+--- run.m
+addpath(fullfile(pwd, 'lib'))
+disp(sys_names())
+--- lib/sys_names.m
+function r = sys_names()
+r = ischar(filesep) && ischar(pathsep) && ischar(mexext) && ischar(computer) && islogical(ispc);
+end
+--- expect
+1

@@ -1,0 +1,12 @@
+# A line break ends a row of a matrix literal, also after an expression with a transpose
+# 
+--- run.m
+V = eye(2); e = [5; 6];
+M = [ V*V'  e(:,1)
+      1 2  3 ];
+disp(isequal(M, [1 0 5; 0 1 6; 1 2 3]))
+q = [1 -2]; r = [1 - 2]; s = [q' q'];
+disp([numel(q) numel(r) size(s)])
+--- expect
+1
+     2     1     2     2

@@ -1,0 +1,11 @@
+# Element-wise power accepts a sparse operand
+# 
+--- run.m
+S = sparse([1 2], [1 2], [3 4]);
+T = S .^ 2;
+disp(issparse(T))
+disp(full(T))
+--- expect
+1
+9 0
+0 16

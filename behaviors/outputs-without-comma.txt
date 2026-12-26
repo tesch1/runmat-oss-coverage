@@ -1,0 +1,12 @@
+# The outputs of a call can be separated by spaces
+# `[a b] = f(x)` is the same as `[a, b] = f(x)`.
+--- run.m
+[r c] = size(ones(2, 3));
+disp(r)
+disp(c)
+[v tmp2] = max([3 9 4]);
+disp(tmp2)
+--- expect
+2
+3
+2

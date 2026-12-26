@@ -1,0 +1,218 @@
+{
+ "abstract-methods": [
+  "ERROR",
+  "Invalid abstract method declaration in class shape"
+ ],
+ "anonymous-varargin": [
+  "ERROR",
+  "dynamic output count is not supported for expanded semantic calls"
+ ],
+ "assign-to-all-elements": [
+  "ERROR",
+  "Index out of bounds"
+ ],
+ "axis-command-words": [
+  "ERROR",
+  "'axis' command syntax does not support 'square' (found '"
+ ],
+ "bessel-functions": [
+  "ERROR",
+  "Undefined function: bessely"
+ ],
+ "call-without-parentheses": [
+  "PASS",
+  ""
+ ],
+ "char-results": [
+  "FAIL",
+  "output: 0 1 1 <text>"
+ ],
+ "class-folder-on-path": [
+  "ERROR",
+  "Undefined function: pt"
+ ],
+ "class-folder-static-method": [
+  "ERROR",
+  "Undefined function: calc.double_it"
+ ],
+ "class-tests-of-numbers": [
+  "ERROR",
+  "Undefined function: isinteger"
+ ],
+ "command-syntax-words": [
+  "PASS",
+  ""
+ ],
+ "complex-prod": [
+  "ERROR",
+  "prod: complex inputs are not yet supported"
+ ],
+ "coordinate-transforms": [
+  "ERROR",
+  "Undefined function: cart2pol"
+ ],
+ "empty-output-list": [
+  "ERROR",
+  "Could not parse function source 'show_it.m': Syntax error at position 10: expected identifier or '~' (found: ']') (expected: identifier or '~')"
+ ],
+ "end-in-nested-brackets": [
+  "ERROR",
+  "expected ']' to close matrix literal (expected ']') (found 'end')"
+ ],
+ "eval-with-second-text": [
+  "ERROR",
+  "eval takes 1 arguments"
+ ],
+ "forward-all-outputs": [
+  "PASS",
+  ""
+ ],
+ "forward-to-java-optional": [
+  "PASS",
+  ""
+ ],
+ "fullfile-empty-part": [
+  "ERROR",
+  "fullfile: arguments must be character vectors, string arrays, or cell arrays of character vectors"
+ ],
+ "function-as-statement": [
+  "ERROR",
+  "semantic function setup expected 0 outputs, got 1"
+ ],
+ "function-name-from-file": [
+  "ERROR",
+  "source does not define requested function 'real_name'"
+ ],
+ "function-without-end": [
+  "ERROR",
+  "Could not parse function source 'first.m': Syntax error at position 151: expected 'end'"
+ ],
+ "grow-from-nothing": [
+  "ERROR",
+  "Index out of bounds"
+ ],
+ "import-package": [
+  "ERROR",
+  "Undefined function: add_one"
+ ],
+ "index-with-colon-text": [
+  "ERROR",
+  "Unsupported index type for slicing"
+ ],
+ "input-parser": [
+  "ERROR",
+  "getfield: invalid textual index 'a'"
+ ],
+ "java-calls-can-fail": [
+  "PASS",
+  ""
+ ],
+ "keyword-field-names": [
+  "ERROR",
+  "expected identifier (expected identifier) (found 'import')"
+ ],
+ "last-error": [
+  "ERROR",
+  "Unrecognized function or variable 'lasterr'."
+ ],
+ "load-nested-values": [
+  "PASS",
+  ""
+ ],
+ "matrix-exponential": [
+  "ERROR",
+  "Undefined function: expm"
+ ],
+ "names-of-the-system": [
+  "FAIL",
+  "output: 0"
+ ],
+ "nargin-of-function": [
+  "PASS",
+  ""
+ ],
+ "nested-functions": [
+  "PASS",
+  ""
+ ],
+ "old-style-class": [
+  "ERROR",
+  "Undefined function: pair"
+ ],
+ "output-into-cell-element": [
+  "PASS",
+  ""
+ ],
+ "outputs-without-comma": [
+  "ERROR",
+  "expected ']' (found 'c')"
+ ],
+ "path-before-builtin": [
+  "ERROR",
+  "Plot export failed."
+ ],
+ "rand-state": [
+  "ERROR",
+  "rand: unrecognised option 'state'"
+ ],
+ "regexp-names": [
+  "ERROR",
+  "LoadMember on non-object"
+ ],
+ "row-separator-in-literal": [
+  "PASS",
+  ""
+ ],
+ "scalar-constant-times-array": [
+  "PASS",
+  ""
+ ],
+ "script-from-function": [
+  "ERROR",
+  "source does not define requested function 'set_z'"
+ ],
+ "source-latin1-neighbor": [
+  "ERROR",
+  "project composition failed: failed to read companion source './unused.m': invalid utf-8 sequence of 1 bytes from index 26"
+ ],
+ "source-latin1": [
+  "ERROR",
+  "project composition failed: failed to read companion source './older.m': invalid utf-8 sequence of 1 bytes from index 36"
+ ],
+ "sparse-power": [
+  "ERROR",
+  "power: invalid input: unsupported operand type 2x2 double; expected numeric, logical, or char data"
+ ],
+ "sparse-reductions": [
+  "ERROR",
+  "sum: invalid input: sum: unsupported input type SparseTensor(SparseTensor { rows: 2, cols: 3, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 2, 2, 3]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 1]) } }, storage: Numeric(HostNumericBuffer { sto"
+ ],
+ "strsplit-options": [
+  "PASS",
+  ""
+ ],
+ "superclass-method-in-own-file": [
+  "ERROR",
+  "Unrecognized function or variable 'derived'."
+ ],
+ "try-without-catch": [
+  "PASS",
+  ""
+ ],
+ "unused-file-with-java-or-library-call": [
+  "ERROR",
+  "selected foreign interop has no exact bundle"
+ ],
+ "unused-file-with-other-gap": [
+  "PASS",
+  ""
+ ],
+ "varargin-through-path": [
+  "PASS",
+  ""
+ ],
+ "which-program": [
+  "ERROR",
+  "Unrecognized function or variable 'ver'."
+ ]
+}

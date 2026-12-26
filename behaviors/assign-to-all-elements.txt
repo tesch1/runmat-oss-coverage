@@ -1,0 +1,15 @@
+# A field of all elements of a structure array can be the output of one call
+# `[s.a] = deal(0)` and `[s.a] = c{:}`.
+--- run.m
+s = struct('a', {1, 2, 3});
+[s.a] = deal(0);
+disp([s.a])
+c = {4, 5, 6};
+[s.a] = c{:};
+disp([s.a])
+[t(1:2).b] = deal('x');
+disp([t.b])
+--- expect
+0 0 0
+4 5 6
+xx

@@ -1,0 +1,12 @@
+# An output of a call can go into an element of a cell array or a structure
+# `[c{k}, s.d] = f(c{k})` with an argument that is also a cell element.
+--- run.m
+c = {[3 9 4], 0};
+k = 2;
+s = struct();
+[c{k}, s.d] = max(c{1});
+disp(c{2})
+disp(s.d)
+--- expect
+9
+2

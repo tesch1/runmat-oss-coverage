@@ -1,0 +1,17 @@
+# Library functions give `char` and `cell` results for `char` input
+# `class`, `strsplit`, `strtok` and the `message` of an error are not of class `string`.
+--- run.m
+p = strsplit('a,b', ',');
+disp(iscell(p) && ischar(p{1}))
+disp(ischar(class(1)))
+try
+  error('a:b', 'text');
+catch e
+  disp(ischar(e.message) && ischar(e.identifier))
+  disp(['<' e.message '>'])
+end
+--- expect
+1
+1
+1
+<text>

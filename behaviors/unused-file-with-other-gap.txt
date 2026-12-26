@@ -1,0 +1,15 @@
+# A file with a form that is not supported yet stops only its own functions
+# 
+--- run.m
+addpath(fullfile(pwd, 'lib'))
+disp(good(1))
+--- lib/good.m
+function r = good(x)
+r = x;
+end
+--- lib/unused.m
+function r = unused(p)
+[r q] = max(p);
+end
+--- expect
+1

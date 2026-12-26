@@ -1,0 +1,1102 @@
+adchebfun/test_airy	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_airy.m': Syntax error at position 0: expected '('
+adchebfun/test_bessel	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_bessel.m': Syntax error at position 0: expected '('
+adchebfun/test_cumprodProd	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_cumprodProd.m': Syntax error at position 0: expected '('
+adchebfun/test_cumsumDiffSumMean	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_cumsumDiffSumMean.m': Syntax error at position 0: expected '('
+adchebfun/test_deflationFun	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_deflationFun.m': Syntax error at position 0: expected identifier
+adchebfun/test_ellipj	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_ellipj.m': Syntax error at position 0: expected '('
+adchebfun/test_erf	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_erf.m': Syntax error at position 0: expected '('
+adchebfun/test_expLog	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_expLog.m': Syntax error at position 0: expected '('
+adchebfun/test_fevalJump	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_fevalJump.m': Syntax error at position 0: expected '('
+adchebfun/test_fred	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_fred.m': Syntax error at position 0: expected '('
+adchebfun/test_innerProduct	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_innerProduct.m': Syntax error at position 0: expected '('
+adchebfun/test_linearityDetection	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_linearityDetection.m': Syntax error at position 0: expected '('
+adchebfun/test_lintest_rdivide	ERROR	Undefined function: chebfun
+adchebfun/test_lintest_times	ERROR	Undefined function: chebfun
+adchebfun/test_norm	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_norm.m': Syntax error at position 0: expected '('
+adchebfun/test_plusMinus	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_plusMinus.m': Syntax error at position 0: expected '('
+adchebfun/test_pow2Sqrt	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_pow2Sqrt.m': Syntax error at position 0: expected '('
+adchebfun/test_power	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_power.m': Syntax error at position 0: expected '('
+adchebfun/test_rdivide	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_rdivide.m': Syntax error at position 0: expected '('
+adchebfun/test_seed	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_seed.m': Syntax error at position 0: expected 'end'
+adchebfun/test_times	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_times.m': Syntax error at position 0: expected '('
+adchebfun/test_trig1	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_trig1.m': Syntax error at position 0: expected '('
+adchebfun/test_trig2	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_trig2.m': Syntax error at position 0: expected '('
+adchebfun/test_trig3	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_trig3.m': Syntax error at position 0: expected '('
+adchebfun/test_trig4	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_trig4.m': Syntax error at position 0: expected '('
+adchebfun/test_volt	ERROR	Could not parse function source 'chebfun/tests/adchebfun/test_volt.m': Syntax error at position 0: expected '('
+ballfun/test_abs	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_abs.m': local may be read before it is assigned
+ballfun/test_ballfun	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_ballfun.m': local may be read before it is assigned
+ballfun/test_coeffs2vals	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_coeffs2vals.m': local may be read before it is assigned
+ballfun/test_coeffs3	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_coeffs3.m': local may be read before it is assigned
+ballfun/test_conj	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_conj.m': local may be read before it is assigned
+ballfun/test_constructor	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_constructor.m': local may be read before it is assigned
+ballfun/test_cos	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_cos.m': local may be read before it is assigned
+ballfun/test_cosh	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_cosh.m': local may be read before it is assigned
+ballfun/test_diff	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_diff.m': local may be read before it is assigned
+ballfun/test_diskfun	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_diskfun.m': local may be read before it is assigned
+ballfun/test_exp	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_exp.m': local may be read before it is assigned
+ballfun/test_feval	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_feval.m': local may be read before it is assigned
+ballfun/test_gradient	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_gradient.m': local may be read before it is assigned
+ballfun/test_helmholtz	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_helmholtz.m': local may be read before it is assigned
+ballfun/test_imag	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_imag.m': local may be read before it is assigned
+ballfun/test_isempty	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_isempty.m': local may be read before it is assigned
+ballfun/test_isequal	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_isequal.m': local may be read before it is assigned
+ballfun/test_iszero	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_iszero.m': local may be read before it is assigned
+ballfun/test_laplacian	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_laplacian.m': local may be read before it is assigned
+ballfun/test_log	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_log.m': local may be read before it is assigned
+ballfun/test_mean	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_mean.m': local may be read before it is assigned
+ballfun/test_mean2	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_mean2.m': local may be read before it is assigned
+ballfun/test_mean3	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_mean3.m': local may be read before it is assigned
+ballfun/test_minus	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_minus.m': local may be read before it is assigned
+ballfun/test_mrdivide	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_mrdivide.m': local may be read before it is assigned
+ballfun/test_mtimes	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_mtimes.m': local may be read before it is assigned
+ballfun/test_norm	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_norm.m': local may be read before it is assigned
+ballfun/test_plus	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_plus.m': local may be read before it is assigned
+ballfun/test_poisson	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_poisson.m': local may be read before it is assigned
+ballfun/test_power	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_power.m': local may be read before it is assigned
+ballfun/test_real	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_real.m': local may be read before it is assigned
+ballfun/test_rotate	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_rotate.m': local may be read before it is assigned
+ballfun/test_sample	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_sample.m': local may be read before it is assigned
+ballfun/test_sin	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_sin.m': local may be read before it is assigned
+ballfun/test_sinh	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_sinh.m': local may be read before it is assigned
+ballfun/test_size	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_size.m': local may be read before it is assigned
+ballfun/test_solharm	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_solharm.m': local may be read before it is assigned
+ballfun/test_spherefun	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_spherefun.m': local may be read before it is assigned
+ballfun/test_sqrt	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_sqrt.m': local may be read before it is assigned
+ballfun/test_sum	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_sum.m': local may be read before it is assigned
+ballfun/test_sum2	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_sum2.m': local may be read before it is assigned
+ballfun/test_sum3	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_sum3.m': local may be read before it is assigned
+ballfun/test_tan	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_tan.m': local may be read before it is assigned
+ballfun/test_tanh	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_tanh.m': local may be read before it is assigned
+ballfun/test_times	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_times.m': local may be read before it is assigned
+ballfun/test_uminus	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_uminus.m': local may be read before it is assigned
+ballfun/test_uplus	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_uplus.m': local may be read before it is assigned
+ballfun/test_vals2coeffs	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_vals2coeffs.m': local may be read before it is assigned
+ballfun/test_vscale	ERROR	Could not compile function source 'chebfun/tests/ballfun/test_vscale.m': local may be read before it is assigned
+ballfunv/test_HelmholtzDecomposition	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_HelmholtzDecomposition.m': undefined variable 'spherefunv'
+ballfunv/test_PTdecomposition	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_PTdecomposition.m': undefined variable 'spherefunv'
+ballfunv/test_conj	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_conj.m': undefined variable 'spherefunv'
+ballfunv/test_constructor	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_constructor.m': undefined variable 'spherefunv'
+ballfunv/test_cross	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_cross.m': undefined variable 'spherefunv'
+ballfunv/test_curl	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_curl.m': undefined variable 'spherefunv'
+ballfunv/test_divergence	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_divergence.m': undefined variable 'spherefunv'
+ballfunv/test_dot	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_dot.m': undefined variable 'spherefunv'
+ballfunv/test_feval	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_feval.m': undefined variable 'spherefunv'
+ballfunv/test_imag	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_imag.m': undefined variable 'spherefunv'
+ballfunv/test_isempty	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_isempty.m': undefined variable 'spherefunv'
+ballfunv/test_isequal	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_isequal.m': undefined variable 'spherefunv'
+ballfunv/test_iszero	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_iszero.m': undefined variable 'spherefunv'
+ballfunv/test_laplacian	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_laplacian.m': undefined variable 'spherefunv'
+ballfunv/test_minus	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_minus.m': undefined variable 'spherefunv'
+ballfunv/test_mrdivide	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_mrdivide.m': undefined variable 'spherefunv'
+ballfunv/test_mtimes	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_mtimes.m': undefined variable 'spherefunv'
+ballfunv/test_norm	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_norm.m': undefined variable 'spherefunv'
+ballfunv/test_plus	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_plus.m': undefined variable 'spherefunv'
+ballfunv/test_power	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_power.m': undefined variable 'spherefunv'
+ballfunv/test_real	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_real.m': undefined variable 'spherefunv'
+ballfunv/test_size	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_size.m': undefined variable 'spherefunv'
+ballfunv/test_times	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_times.m': undefined variable 'spherefunv'
+ballfunv/test_uminus	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_uminus.m': undefined variable 'spherefunv'
+ballfunv/test_uplus	ERROR	Could not lower function source 'chebfun/tests/ballfunv/test_uplus.m': undefined variable 'spherefunv'
+bndfun/test_changeMap	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_changeMap.m': tensor literal rows must have consistent column counts
+bndfun/test_compose	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_compose.m': tensor literal rows must have consistent column counts
+bndfun/test_constructor	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_constructor.m': tensor literal rows must have consistent column counts
+bndfun/test_createMap	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_createMap.m': tensor literal rows must have consistent column counts
+bndfun/test_cumsum	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_cumsum.m': tensor literal rows must have consistent column counts
+bndfun/test_diff	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_diff.m': tensor literal rows must have consistent column counts
+bndfun/test_feval	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_feval.m': tensor literal rows must have consistent column counts
+bndfun/test_innerProduct	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_innerProduct.m': tensor literal rows must have consistent column counts
+bndfun/test_mldivide	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_mldivide.m': tensor literal rows must have consistent column counts
+bndfun/test_mrdivide	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_mrdivide.m': tensor literal rows must have consistent column counts
+bndfun/test_poly	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_poly.m': tensor literal rows must have consistent column counts
+bndfun/test_qr	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_qr.m': tensor literal rows must have consistent column counts
+bndfun/test_restrict	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_restrict.m': tensor literal rows must have consistent column counts
+bndfun/test_sum	ERROR	Could not lower function source 'chebfun/tests/bndfun/test_sum.m': tensor literal rows must have consistent column counts
+cheb/test_bernoulli	ERROR	Could not parse function source 'chebfun/tests/cheb/test_bernoulli.m': Syntax error at position 0: expected identifier
+cheb/test_bspline	ERROR	Could not parse function source 'chebfun/tests/cheb/test_bspline.m': Syntax error at position 0: expected identifier
+cheb/test_gallery	ERROR	Could not parse function source 'chebfun/tests/cheb/test_gallery.m': Syntax error at position 0: expected identifier
+cheb/test_gallery2	ERROR	Could not parse function source 'chebfun/tests/cheb/test_gallery2.m': Syntax error at position 0: expected identifier
+cheb/test_galleryball	ERROR	Could not compile function source 'chebfun/tests/cheb/test_galleryball.m': local may be read before assignment on some control-flow paths
+cheb/test_gallerytrig	ERROR	Could not parse function source 'chebfun/tests/cheb/test_gallerytrig.m': Syntax error at position 0: expected 'catch' after try
+cheb/test_normal2	ERROR	Could not parse function source 'chebfun/tests/cheb/test_normal2.m': Syntax error at position 0: expected identifier
+cheb/test_revolution	ERROR	Could not parse function source 'chebfun/tests/cheb/test_revolution.m': Syntax error at position 0: expected identifier
+chebfun/test_aaa	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_aaa.m': Syntax error at position 0: unexpected token: Minus
+chebfun/test_aaatrig	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_aaatrig.m': Syntax error at position 0: unexpected token: Minus
+chebfun/test_abs	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_abs.m': undefined variable 'chebfunpref'
+chebfun/test_addBreaks	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_addBreaks.m': undefined variable 'chebfunpref'
+chebfun/test_addBreaksAtRoots	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_addBreaksAtRoots.m': undefined variable 'chebfunpref'
+chebfun/test_airy	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_airy.m': undefined variable 'chebfunpref'
+chebfun/test_all	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_all.m': undefined variable 'chebfunpref'
+chebfun/test_and	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_and.m': undefined variable 'chebfunpref'
+chebfun/test_any	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_any.m': undefined variable 'chebfunpref'
+chebfun/test_arclength	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_arclength.m': Syntax error at position 0: expected '}' to close cell literal
+chebfun/test_assignColumns	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_assignColumns.m': undefined variable 'chebfunpref'
+chebfun/test_atan2	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_atan2.m': Syntax error at position 0: expected ']' to close matrix literal
+chebfun/test_besselh	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_besselh.m': undefined variable 'chebfunpref'
+chebfun/test_besselj	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_besselj.m': undefined variable 'chebfunpref'
+chebfun/test_besselyk	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_besselyk.m': Syntax error at position 0: expected identifier
+chebfun/test_bvp4c	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_bvp4c.m': undefined variable 'chebfunpref'
+chebfun/test_bvp5c	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_bvp5c.m': undefined variable 'chebfunpref'
+chebfun/test_cell2quasi	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_cell2quasi.m': undefined variable 'chebfunpref'
+chebfun/test_cf	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_cf.m': undefined variable 'chebfunpref'
+chebfun/test_changeTech	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_changeTech.m': undefined variable 'chebfunpref'
+chebfun/test_chebcoeffs	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_chebcoeffs.m': undefined variable 'chebfunpref'
+chebfun/test_chebfun_lu	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_chebfun_lu.m': undefined variable 'chebfunpref'
+chebfun/test_chebpade	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_chebpade.m': undefined variable 'chebfunpref'
+chebfun/test_chebpoly	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_chebpoly.m': undefined variable 'chebfunpref'
+chebfun/test_circconv	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_circconv.m': undefined variable 'chebfunpref'
+chebfun/test_comet	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_comet.m': undefined variable 'chebfunpref'
+chebfun/test_comet3	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_comet3.m': undefined variable 'chebfunpref'
+chebfun/test_complex	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_complex.m': undefined variable 'chebfunpref'
+chebfun/test_compose_binary	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_compose_binary.m': undefined variable 'chebfunpref'
+chebfun/test_compose_chebfuns	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_compose_chebfuns.m': undefined variable 'cheb'
+chebfun/test_compose_unary	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_compose_unary.m': undefined variable 'chebfunpref'
+chebfun/test_constructor_basic	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_constructor_basic.m': undefined variable 'chebfunpref'
+chebfun/test_constructor_basic_periodic	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_constructor_basic_periodic.m': undefined variable 'chebfunpref'
+chebfun/test_constructor_equi	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_constructor_equi.m': undefined variable 'chebfunpref'
+chebfun/test_constructor_inputs	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_constructor_inputs.m': undefined variable 'chebfunpref'
+chebfun/test_constructor_inputs_periodic	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_constructor_inputs_periodic.m': undefined variable 'chebfunpref'
+chebfun/test_constructor_singfun	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_constructor_singfun.m': Syntax error at position 0: expected '}' to close cell literal
+chebfun/test_constructor_splitting	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_constructor_splitting.m': undefined variable 'chebfunpref'
+chebfun/test_constructor_turbo	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_constructor_turbo.m': undefined variable 'chebfunpref'
+chebfun/test_constructor_unbndfun	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_constructor_unbndfun.m': undefined variable 'chebfunpref'
+chebfun/test_conv	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_conv.m': undefined variable 'cheb'
+chebfun/test_cov	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_cov.m': undefined variable 'chebfunpref'
+chebfun/test_cummax	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_cummax.m': Syntax error at position 0: expected 'end'
+chebfun/test_cummin	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_cummin.m': undefined variable 'chebfunpref'
+chebfun/test_cumsum	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_cumsum.m': Syntax error at position 0: expected '}' to close cell literal
+chebfun/test_dct	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_dct.m': undefined variable 'chebfunpref'
+chebfun/test_defineInterval	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_defineInterval.m': undefined variable 'chebfunpref'
+chebfun/test_definePoint	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_definePoint.m': undefined variable 'chebfunpref'
+chebfun/test_deltaOps	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_deltaOps.m': undefined variable 'chebfunpref'
+chebfun/test_deriv	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_deriv.m': Syntax error at position 0: expected identifier
+chebfun/test_diag	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_diag.m': undefined variable 'chebfunpref'
+chebfun/test_diff	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_diff.m': undefined variable 'chebfunpref'
+chebfun/test_dlt	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_dlt.m': undefined variable 'chebfunpref'
+chebfun/test_doubleLength	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_doubleLength.m': undefined variable 'chebfunpref'
+chebfun/test_dst	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_dst.m': undefined variable 'chebfunpref'
+chebfun/test_ellipj	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_ellipj.m': undefined variable 'chebfunpref'
+chebfun/test_ellipke	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_ellipke.m': undefined variable 'chebfunpref'
+chebfun/test_end	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_end.m': undefined variable 'chebfunpref'
+chebfun/test_eq	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_eq.m': undefined variable 'chebfunpref'
+chebfun/test_erfX	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_erfX.m': undefined variable 'chebfunpref'
+chebfun/test_exp	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_exp.m': Syntax error at position 0: expected identifier
+chebfun/test_extractColumns	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_extractColumns.m': undefined variable 'chebfunpref'
+chebfun/test_feval	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_feval.m': undefined variable 'chebfunpref'
+chebfun/test_find	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_find.m': undefined variable 'chebfunpref'
+chebfun/test_fix	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_fix.m': undefined variable 'chebfunpref'
+chebfun/test_fliplr	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_fliplr.m': undefined variable 'chebfunpref'
+chebfun/test_flipud	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_flipud.m': undefined variable 'chebfunpref'
+chebfun/test_floor	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_floor.m': undefined variable 'chebfunpref'
+chebfun/test_fracCalc	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_fracCalc.m': undefined variable 'chebfunpref'
+chebfun/test_fred	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_fred.m': undefined variable 'chebfunpref'
+chebfun/test_get	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_get.m': undefined variable 'chebfunpref'
+chebfun/test_getValuesAtBreakpoints	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_getValuesAtBreakpoints.m': undefined variable 'chebfunpref'
+chebfun/test_gmres	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_gmres.m': undefined variable 'chebfunpref'
+chebfun/test_horzcat	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_horzcat.m': undefined variable 'chebfunpref'
+chebfun/test_hypot	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_hypot.m': undefined variable 'chebfunpref'
+chebfun/test_idlt	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_idlt.m': undefined variable 'chebfunpref'
+chebfun/test_imag	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_imag.m': undefined variable 'chebfunpref'
+chebfun/test_innerProduct	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_innerProduct.m': undefined variable 'chebfunpref'
+chebfun/test_interp1	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_interp1.m': undefined variable 'chebfunpref'
+chebfun/test_inv	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_inv.m': undefined variable 'chebfunpref'
+chebfun/test_isempty	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_isempty.m': undefined variable 'chebfunpref'
+chebfun/test_isequal	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_isequal.m': undefined variable 'chebfunpref'
+chebfun/test_isfinite	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_isfinite.m': undefined variable 'chebfunpref'
+chebfun/test_isinf	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_isinf.m': undefined variable 'chebfunpref'
+chebfun/test_isnan	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_isnan.m': undefined variable 'chebfunpref'
+chebfun/test_iszero	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_iszero.m': undefined variable 'chebfunpref'
+chebfun/test_ivp	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_ivp.m': undefined variable 'chebfunpref'
+chebfun/test_jaccoeffs	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_jaccoeffs.m': undefined variable 'chebfunpref'
+chebfun/test_join	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_join.m': undefined variable 'chebfunpref'
+chebfun/test_kron	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_kron.m': undefined variable 'chebfunpref'
+chebfun/test_kronOp	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_kronOp.m': undefined variable 'chebfunpref'
+chebfun/test_le	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_le.m': undefined variable 'chebfunpref'
+chebfun/test_legcoeffs	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_legcoeffs.m': undefined variable 'chebfunpref'
+chebfun/test_log	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_log.m': Syntax error at position 0: expected identifier
+chebfun/test_logical	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_logical.m': Syntax error at position 0: expected '}' to close cell literal
+chebfun/test_lt	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_lt.m': undefined variable 'chebfunpref'
+chebfun/test_mat2cell	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_mat2cell.m': undefined variable 'chebfunpref'
+chebfun/test_max	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_max.m': undefined variable 'chebfunpref'
+chebfun/test_mean	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_mean.m': Syntax error at position 0: expected '}' to close cell literal
+chebfun/test_merge	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_merge.m': undefined variable 'chebfunpref'
+chebfun/test_min	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_min.m': undefined variable 'chebfunpref'
+chebfun/test_minandmax	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_minandmax.m': undefined variable 'chebfunpref'
+chebfun/test_minus	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_minus.m': undefined variable 'chebfunpref'
+chebfun/test_mldivide	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_mldivide.m': undefined variable 'chebfunpref'
+chebfun/test_mrdivide	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_mrdivide.m': undefined variable 'chebfunpref'
+chebfun/test_mtimes	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_mtimes.m': undefined variable 'chebfunpref'
+chebfun/test_ne	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_ne.m': undefined variable 'chebfunpref'
+chebfun/test_nextpow2	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_nextpow2.m': undefined variable 'chebfunpref'
+chebfun/test_nodots	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_nodots.m': undefined variable 'chebfunpref'
+chebfun/test_norm	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_norm.m': undefined variable 'chebfunpref'
+chebfun/test_not	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_not.m': Syntax error at position 0: expected '}' to close cell literal
+chebfun/test_null	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_null.m': undefined variable 'chebfunpref'
+chebfun/test_or	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_or.m': Syntax error at position 0: expected '}' to close cell literal
+chebfun/test_orth	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_orth.m': undefined variable 'chebfunpref'
+chebfun/test_overlap	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_overlap.m': undefined variable 'chebfunpref'
+chebfun/test_pchip	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_pchip.m': undefined variable 'chebfunpref'
+chebfun/test_permute	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_permute.m': undefined variable 'chebfunpref'
+chebfun/test_pinv	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_pinv.m': undefined variable 'chebfunpref'
+chebfun/test_plot	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_plot.m': undefined variable 'chebfunpref'
+chebfun/test_plot_xylim	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_plot_xylim.m': Syntax error at position 0: expected 'end'
+chebfun/test_plotcoeffs	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_plotcoeffs.m': undefined variable 'chebfunpref'
+chebfun/test_plus	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_plus.m': undefined variable 'chebfunpref'
+chebfun/test_points	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_points.m': Syntax error at position 0: expected 'end'
+chebfun/test_polyfit	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_polyfit.m': undefined variable 'chebfunpref'
+chebfun/test_polyfitL1	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_polyfitL1.m': undefined variable 'chebfunpref'
+chebfun/test_polyval	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_polyval.m': undefined variable 'chebfunpref'
+chebfun/test_power	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_power.m': Syntax error at position 0: expected ']' to close matrix literal
+chebfun/test_prod	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_prod.m': undefined variable 'chebfunpref'
+chebfun/test_qr	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_qr.m': undefined variable 'chebfunpref'
+chebfun/test_range	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_range.m': undefined variable 'chebfunpref'
+chebfun/test_rdivide	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_rdivide.m': Syntax error at position 0: unexpected token: Minus
+chebfun/test_real	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_real.m': undefined variable 'chebfunpref'
+chebfun/test_realpow	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_realpow.m': undefined variable 'chebfunpref'
+chebfun/test_realsqrt	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_realsqrt.m': undefined variable 'chebfunpref'
+chebfun/test_removeDeltas	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_removeDeltas.m': undefined variable 'chebfunpref'
+chebfun/test_repmat	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_repmat.m': undefined variable 'chebfunpref'
+chebfun/test_residue	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_residue.m': undefined variable 'chebfunpref'
+chebfun/test_restrict	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_restrict.m': Syntax error at position 0: expected '}' to close cell literal
+chebfun/test_roots	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_roots.m': tensor literal rows must have consistent column counts
+chebfun/test_round	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_round.m': undefined variable 'chebfunpref'
+chebfun/test_sign	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_sign.m': undefined variable 'chebfunpref'
+chebfun/test_simplify	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_simplify.m': Syntax error at position 0: expected 'end'
+chebfun/test_spline	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_spline.m': tensor literal rows must have consistent column counts
+chebfun/test_splitting_abs	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_splitting_abs.m': undefined variable 'chebfunpref'
+chebfun/test_sqrt	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_sqrt.m': undefined variable 'chebfunpref'
+chebfun/test_subspace	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_subspace.m': undefined variable 'chebfunpref'
+chebfun/test_subsref	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_subsref.m': undefined variable 'chebfunpref'
+chebfun/test_sum	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_sum.m': Syntax error at position 0: expected '}' to close cell literal
+chebfun/test_svd	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_svd.m': undefined variable 'chebfunpref'
+chebfun/test_tan	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_tan.m': undefined variable 'chebfunpref'
+chebfun/test_times	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_times.m': undefined variable 'chebfunpref'
+chebfun/test_trig	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_trig.m': undefined variable 'chebfunpref'
+chebfun/test_trigcasting	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_trigcasting.m': undefined variable 'chebfunpref'
+chebfun/test_trigcoeffs	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_trigcoeffs.m': undefined variable 'chebfunpref'
+chebfun/test_trigpade	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_trigpade.m': undefined variable 'chebfun'
+chebfun/test_trigratinterp	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_trigratinterp.m': undefined variable 'chebfunpref'
+chebfun/test_trigremez	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_trigremez.m': undefined variable 'chebfun'
+chebfun/test_truncate	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_truncate.m': undefined variable 'chebfunpref'
+chebfun/test_tweakDomain	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_tweakDomain.m': undefined variable 'chebfunpref'
+chebfun/test_ultracoeffs	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_ultracoeffs.m': Syntax error at position 0: expected identifier
+chebfun/test_unwrap	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_unwrap.m': undefined variable 'chebfunpref'
+chebfun/test_var	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_var.m': undefined variable 'chebfunpref'
+chebfun/test_vectorCheck	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_vectorCheck.m': undefined variable 'chebfunpref'
+chebfun/test_vertcat	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_vertcat.m': undefined variable 'chebfunpref'
+chebfun/test_volt	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_volt.m': undefined variable 'chebfunpref'
+chebfun/test_waterfall	ERROR	Could not lower function source 'chebfun/tests/chebfun/test_waterfall.m': undefined variable 'chebfunpref'
+chebfun2/test_CLA	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_CLA.m': undefined variable 'chebfunpref'
+chebfun2/test_abs	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_abs.m': undefined variable 'chebfunpref'
+chebfun2/test_battery	ERROR	Could not parse function source 'chebfun/tests/chebfun2/test_battery.m': Syntax error at position 0: unexpected token: RBrace
+chebfun2/test_biharm	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_biharm.m': undefined variable 'chebfunpref'
+chebfun2/test_cdr	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_cdr.m': undefined variable 'chebfunpref'
+chebfun2/test_chebcoeffs2	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_chebcoeffs2.m': undefined variable 'chebfunpref'
+chebfun2/test_chebpolyval2	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_chebpolyval2.m': undefined variable 'chebfunpref'
+chebfun2/test_chebpts2	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_chebpts2.m': undefined variable 'chebfunpref'
+chebfun2/test_chol	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_chol.m': undefined variable 'chebfunpref'
+chebfun2/test_coefficients	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_coefficients.m': undefined variable 'chebfunpref'
+chebfun2/test_complex	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_complex.m': undefined variable 'chebfunpref'
+chebfun2/test_composition_operators	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_composition_operators.m': undefined variable 'chebfunpref'
+chebfun2/test_conj	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_conj.m': undefined variable 'chebfunpref'
+chebfun2/test_constructor	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_constructor.m': undefined variable 'chebfunpref'
+chebfun2/test_constructor2	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_constructor2.m': undefined variable 'chebfunpref'
+chebfun2/test_contour	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_contour.m': undefined variable 'chebfunpref'
+chebfun2/test_contour3	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_contour3.m': undefined variable 'chebfunpref'
+chebfun2/test_ctorsyntax	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_ctorsyntax.m': undefined variable 'chebfunpref'
+chebfun2/test_cumsum	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_cumsum.m': undefined variable 'chebfunpref'
+chebfun2/test_diag	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_diag.m': undefined variable 'chebfunpref'
+chebfun2/test_diff	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_diff.m': undefined variable 'chebfunpref'
+chebfun2/test_divide	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_divide.m': undefined variable 'chebfunpref'
+chebfun2/test_eig	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_eig.m': undefined variable 'chebfunpref'
+chebfun2/test_emptyObjects	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_emptyObjects.m': undefined variable 'chebfunpref'
+chebfun2/test_end	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_end.m': undefined variable 'chebfunpref'
+chebfun2/test_equiOption	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_equiOption.m': undefined variable 'chebfunpref'
+chebfun2/test_feval	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_feval.m': undefined variable 'chebfunpref'
+chebfun2/test_fevalm	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_fevalm.m': undefined variable 'chebfunpref'
+chebfun2/test_gradys_function1	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_gradys_function1.m': undefined variable 'chebfunpref'
+chebfun2/test_gradys_function2	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_gradys_function2.m': undefined variable 'chebfunpref'
+chebfun2/test_guide	ERROR	Could not parse function source 'chebfun/tests/chebfun2/test_guide.m': Syntax error at position 0: expected 'end'
+chebfun2/test_imag	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_imag.m': undefined variable 'chebfunpref'
+chebfun2/test_integral	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_integral.m': undefined variable 'chebfunpref'
+chebfun2/test_integral2	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_integral2.m': undefined variable 'chebfunpref'
+chebfun2/test_integralEqns	ERROR	Could not parse function source 'chebfun/tests/chebfun2/test_integralEqns.m': Syntax error at position 0: expected 'end'
+chebfun2/test_interpaccuracy	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_interpaccuracy.m': undefined variable 'chebfunpref'
+chebfun2/test_isPeriodicTech	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_isPeriodicTech.m': undefined variable 'chebfunpref'
+chebfun2/test_isequal	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_isequal.m': undefined variable 'chebfunpref'
+chebfun2/test_lu	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_lu.m': undefined variable 'chebfunpref'
+chebfun2/test_max	ERROR	Could not parse function source 'chebfun/tests/chebfun2/test_max.m': Syntax error at position 0: expected 'end'
+chebfun2/test_mean	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_mean.m': undefined variable 'chebfunpref'
+chebfun2/test_min	ERROR	Could not parse function source 'chebfun/tests/chebfun2/test_min.m': Syntax error at position 0: expected 'end'
+chebfun2/test_minandmax2est	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_minandmax2est.m': undefined variable 'chebfunpref'
+chebfun2/test_minus	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_minus.m': undefined variable 'chebfunpref'
+chebfun2/test_mixed_tech	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_mixed_tech.m': undefined variable 'chebfunpref'
+chebfun2/test_norm	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_norm.m': undefined variable 'chebfunpref'
+chebfun2/test_ode45	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_ode45.m': undefined variable 'chebfunpref'
+chebfun2/test_optimization	ERROR	Could not parse function source 'chebfun/tests/chebfun2/test_optimization.m': Syntax error at position 0: unexpected token: Minus
+chebfun2/test_padua	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_padua.m': undefined variable 'chebfunpref'
+chebfun2/test_plotting	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_plotting.m': undefined variable 'ishold'
+chebfun2/test_plus	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_plus.m': undefined variable 'chebfunpref'
+chebfun2/test_poisson	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_poisson.m': undefined variable 'chebfunpref'
+chebfun2/test_poldec	ERROR	Could not parse function source 'chebfun/tests/chebfun2/test_poldec.m': Syntax error at position 0: expected 'end'
+chebfun2/test_qr	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_qr.m': undefined variable 'chebfunpref'
+chebfun2/test_rank	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_rank.m': undefined variable 'chebfunpref'
+chebfun2/test_repeatedArithmetic	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_repeatedArithmetic.m': undefined variable 'chebfunpref'
+chebfun2/test_restriction	ERROR	Could not parse function source 'chebfun/tests/chebfun2/test_restriction.m': Syntax error at position 0: expected '}' to close cell literal
+chebfun2/test_roots	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_roots.m': undefined variable 'chebfun'
+chebfun2/test_roots_syntax	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_roots_syntax.m': undefined variable 'chebfunpref'
+chebfun2/test_scl	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_scl.m': undefined variable 'chebfunpref'
+chebfun2/test_squeeze	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_squeeze.m': undefined variable 'chebfunpref'
+chebfun2/test_std	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_std.m': undefined variable 'chebfunpref'
+chebfun2/test_subsref	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_subsref.m': undefined variable 'chebfunpref'
+chebfun2/test_sum	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_sum.m': undefined variable 'chebfunpref'
+chebfun2/test_sumdisk	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_sumdisk.m': undefined variable 'chebfunpref'
+chebfun2/test_surf	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_surf.m': undefined variable 'chebfunpref'
+chebfun2/test_techs	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_techs.m': undefined variable 'chebfunpref'
+chebfun2/test_times	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_times.m': undefined variable 'chebfunpref'
+chebfun2/test_transpose	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_transpose.m': undefined variable 'chebfunpref'
+chebfun2/test_trig	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_trig.m': undefined variable 'chebfunpref'
+chebfun2/test_uminus	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_uminus.m': undefined variable 'chebfunpref'
+chebfun2/test_uplus	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_uplus.m': undefined variable 'chebfunpref'
+chebfun2/test_vectoriseFlag	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_vectoriseFlag.m': undefined variable 'chebfunpref'
+chebfun2/test_vertcat	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_vertcat.m': undefined variable 'chebfunpref'
+chebfun2/test_zerofunction	ERROR	Could not lower function source 'chebfun/tests/chebfun2/test_zerofunction.m': undefined variable 'chebfunpref'
+chebfun2v/test_arithmetic	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_arithmetic.m': undefined variable 'chebfunpref'
+chebfun2v/test_coeffs_vals	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_coeffs_vals.m': undefined variable 'chebfunpref'
+chebfun2v/test_compose	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_compose.m': undefined variable 'chebfunpref'
+chebfun2v/test_conj	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_conj.m': undefined variable 'chebfunpref'
+chebfun2v/test_constructor	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_constructor.m': undefined variable 'chebfunpref'
+chebfun2v/test_constructor2	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_constructor2.m': undefined variable 'chebfunpref'
+chebfun2v/test_cross	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_cross.m': undefined variable 'chebfunpref'
+chebfun2v/test_curl	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_curl.m': undefined variable 'chebfunpref'
+chebfun2v/test_divergence	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_divergence.m': undefined variable 'chebfunpref'
+chebfun2v/test_divgrad	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_divgrad.m': undefined variable 'chebfunpref'
+chebfun2v/test_dot	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_dot.m': undefined variable 'chebfunpref'
+chebfun2v/test_empty	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_empty.m': undefined variable 'chebfun2v'
+chebfun2v/test_imag	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_imag.m': undefined variable 'chebfunpref'
+chebfun2v/test_integral	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_integral.m': undefined variable 'chebfunpref'
+chebfun2v/test_isPeriodicTech	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_isPeriodicTech.m': undefined variable 'chebfunpref'
+chebfun2v/test_isreal	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_isreal.m': undefined variable 'chebfunpref'
+chebfun2v/test_jacobian	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_jacobian.m': undefined variable 'chebfunpref'
+chebfun2v/test_laplacian	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_laplacian.m': undefined variable 'chebfunpref'
+chebfun2v/test_minandmax2est	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_minandmax2est.m': undefined variable 'chebfunpref'
+chebfun2v/test_plotting	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_plotting.m': undefined variable 'ishold'
+chebfun2v/test_real	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_real.m': undefined variable 'chebfunpref'
+chebfun2v/test_roots01	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_roots01.m': undefined variable 'chebfunpref'
+chebfun2v/test_roots02	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_roots02.m': undefined variable 'chebfunpref'
+chebfun2v/test_roots03	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_roots03.m': undefined variable 'chebfunpref'
+chebfun2v/test_roots04	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_roots04.m': undefined variable 'chebfunpref'
+chebfun2v/test_roots05	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_roots05.m': undefined variable 'chebfunpref'
+chebfun2v/test_roots06	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_roots06.m': undefined variable 'chebfunpref'
+chebfun2v/test_roots07	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_roots07.m': undefined variable 'chebfunpref'
+chebfun2v/test_roots08	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_roots08.m': undefined variable 'chebfunpref'
+chebfun2v/test_roots09	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_roots09.m': undefined variable 'chebfunpref'
+chebfun2v/test_roots10	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_roots10.m': undefined variable 'chebfunpref'
+chebfun2v/test_roots_slow	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_roots_slow.m': undefined variable 'chebfunpref'
+chebfun2v/test_roots_syntax	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_roots_syntax.m': undefined variable 'chebfunpref'
+chebfun2v/test_size	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_size.m': undefined variable 'chebfunpref'
+chebfun2v/test_subsref	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_subsref.m': undefined variable 'chebfunpref'
+chebfun2v/test_syntax	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_syntax.m': undefined variable 'chebfunpref'
+chebfun2v/test_threecomponents	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_threecomponents.m': undefined variable 'chebfunpref'
+chebfun2v/test_times	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_times.m': undefined variable 'chebfunpref'
+chebfun2v/test_twocomponents	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_twocomponents.m': undefined variable 'chebfunpref'
+chebfun2v/test_vertcat	ERROR	Could not lower function source 'chebfun/tests/chebfun2v/test_vertcat.m': undefined variable 'chebfunpref'
+chebfun3/test_abs	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_abs.m': undefined variable 'chebfunpref'
+chebfun3/test_battery	ERROR	Could not parse function source 'chebfun/tests/chebfun3/test_battery.m': Syntax error at position 0: unexpected token: RBrace
+chebfun3/test_biharm	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_biharm.m': undefined variable 'chebfunpref'
+chebfun3/test_chebcoeffs3	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_chebcoeffs3.m': undefined variable 'chebfunpref'
+chebfun3/test_chebfun3f	ERROR	Could not parse function source 'chebfun/tests/chebfun3/test_chebfun3f.m': Syntax error at position 0: unexpected token: RBrace
+chebfun3/test_chebpolyval3	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_chebpolyval3.m': undefined variable 'chebfunpref'
+chebfun3/test_chebpts3	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_chebpts3.m': undefined variable 'chebfunpref'
+chebfun3/test_coefficients	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_coefficients.m': undefined variable 'chebfunpref'
+chebfun3/test_complex	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_complex.m': undefined variable 'chebfunpref'
+chebfun3/test_compose	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_compose.m': undefined variable 'chebfunpref'
+chebfun3/test_conj	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_conj.m': undefined variable 'chebfunpref'
+chebfun3/test_constructor	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_constructor.m': undefined variable 'chebfunpref'
+chebfun3/test_constructor2	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_constructor2.m': undefined variable 'chebfunpref'
+chebfun3/test_construnctorsyntax	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_construnctorsyntax.m': undefined variable 'chebfunpref'
+chebfun3/test_cumsum	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_cumsum.m': undefined variable 'chebfunpref'
+chebfun3/test_cumsum3	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_cumsum3.m': undefined variable 'chebfunpref'
+chebfun3/test_diff	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_diff.m': undefined variable 'chebfunpref'
+chebfun3/test_diffx	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_diffx.m': undefined variable 'chebfunpref'
+chebfun3/test_diffy	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_diffy.m': undefined variable 'chebfunpref'
+chebfun3/test_diffz	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_diffz.m': undefined variable 'chebfunpref'
+chebfun3/test_divide	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_divide.m': undefined variable 'chebfunpref'
+chebfun3/test_domainChck	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_domainChck.m': undefined variable 'chebfunpref'
+chebfun3/test_domainvolume	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_domainvolume.m': undefined variable 'chebfunpref'
+chebfun3/test_emptyObjects	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_emptyObjects.m': undefined variable 'chebfunpref'
+chebfun3/test_equiFlag	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_equiFlag.m': undefined variable 'chebfunpref'
+chebfun3/test_feval	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_feval.m': undefined variable 'chebfunpref'
+chebfun3/test_fevalt	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_fevalt.m': undefined variable 'chebfunpref'
+chebfun3/test_fold_unfold	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_fold_unfold.m': undefined variable 'chebfunpref'
+chebfun3/test_get	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_get.m': undefined variable 'chebfunpref'
+chebfun3/test_gradient	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_gradient.m': undefined variable 'chebfunpref'
+chebfun3/test_guide	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_guide.m': undefined variable 'chebfunpref'
+chebfun3/test_hosvd	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_hosvd.m': undefined variable 'chebfunpref'
+chebfun3/test_imag	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_imag.m': undefined variable 'chebfunpref'
+chebfun3/test_integral	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_integral.m': undefined variable 'chebfunpref'
+chebfun3/test_integral2	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_integral2.m': undefined variable 'chebfunpref'
+chebfun3/test_integral3	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_integral3.m': undefined variable 'chebfunpref'
+chebfun3/test_isPeriodicTech	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_isPeriodicTech.m': undefined variable 'chebfunpref'
+chebfun3/test_isequal	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_isequal.m': undefined variable 'chebfunpref'
+chebfun3/test_isreal	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_isreal.m': undefined variable 'chebfunpref'
+chebfun3/test_iszero	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_iszero.m': undefined variable 'chebfunpref'
+chebfun3/test_laplacian	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_laplacian.m': undefined variable 'chebfunpref'
+chebfun3/test_max	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_max.m': undefined variable 'chebfunpref'
+chebfun3/test_max2	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_max2.m': undefined variable 'chebfunpref'
+chebfun3/test_max3	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_max3.m': undefined variable 'chebfunpref'
+chebfun3/test_mean	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_mean.m': undefined variable 'chebfunpref'
+chebfun3/test_mean2	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_mean2.m': undefined variable 'chebfunpref'
+chebfun3/test_mean3	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_mean3.m': undefined variable 'chebfunpref'
+chebfun3/test_min	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_min.m': undefined variable 'chebfunpref'
+chebfun3/test_min2	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_min2.m': undefined variable 'chebfunpref'
+chebfun3/test_min3	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_min3.m': undefined variable 'chebfunpref'
+chebfun3/test_minandmax3est	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_minandmax3est.m': undefined variable 'chebfunpref'
+chebfun3/test_minus	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_minus.m': undefined variable 'chebfunpref'
+chebfun3/test_mtimes	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_mtimes.m': undefined variable 'chebfunpref'
+chebfun3/test_ndf	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_ndf.m': undefined variable 'chebfunpref'
+chebfun3/test_norm	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_norm.m': undefined variable 'chebfunpref'
+chebfun3/test_optimization	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_optimization.m': undefined variable 'chebfunpref'
+chebfun3/test_permute	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_permute.m': undefined variable 'chebfunpref'
+chebfun3/test_plotting	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_plotting.m': undefined variable 'chebfunpref'
+chebfun3/test_plus	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_plus.m': undefined variable 'chebfunpref'
+chebfun3/test_rank	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_rank.m': undefined variable 'chebfunpref'
+chebfun3/test_repeatedArithmetic	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_repeatedArithmetic.m': undefined variable 'chebfunpref'
+chebfun3/test_restrict	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_restrict.m': undefined variable 'chebfunpref'
+chebfun3/test_root	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_root.m': undefined variable 'chebfunpref'
+chebfun3/test_scl	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_scl.m': undefined variable 'chebfunpref'
+chebfun3/test_sin	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_sin.m': undefined variable 'chebfunpref'
+chebfun3/test_squeeze	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_squeeze.m': undefined variable 'chebfunpref'
+chebfun3/test_std	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_std.m': undefined variable 'chebfunpref'
+chebfun3/test_std2	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_std2.m': undefined variable 'chebfunpref'
+chebfun3/test_std3	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_std3.m': undefined variable 'chebfunpref'
+chebfun3/test_subsref	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_subsref.m': undefined variable 'chebfunpref'
+chebfun3/test_sum	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_sum.m': undefined variable 'chebfunpref'
+chebfun3/test_sum2	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_sum2.m': undefined variable 'chebfunpref'
+chebfun3/test_sum3	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_sum3.m': undefined variable 'chebfunpref'
+chebfun3/test_techs	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_techs.m': undefined variable 'chebfunpref'
+chebfun3/test_times	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_times.m': undefined variable 'chebfunpref'
+chebfun3/test_trigs	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_trigs.m': undefined variable 'chebfunpref'
+chebfun3/test_tucker	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_tucker.m': undefined variable 'chebfunpref'
+chebfun3/test_uminus	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_uminus.m': undefined variable 'chebfunpref'
+chebfun3/test_uplus	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_uplus.m': undefined variable 'chebfunpref'
+chebfun3/test_vectoriseFlag	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_vectoriseFlag.m': undefined variable 'chebfunpref'
+chebfun3/test_vertcat	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_vertcat.m': undefined variable 'chebfunpref'
+chebfun3/test_zerofunction	ERROR	Could not lower function source 'chebfun/tests/chebfun3/test_zerofunction.m': undefined variable 'chebfunpref'
+chebfun3t/test_battery	ERROR	Could not parse function source 'chebfun/tests/chebfun3t/test_battery.m': Syntax error at position 0: unexpected token: RBrace
+chebfun3t/test_compose	ERROR	Could not lower function source 'chebfun/tests/chebfun3t/test_compose.m': undefined variable 'chebfunpref'
+chebfun3t/test_constructor	ERROR	Could not lower function source 'chebfun/tests/chebfun3t/test_constructor.m': undefined variable 'chebfunpref'
+chebfun3t/test_feval	ERROR	Could not lower function source 'chebfun/tests/chebfun3t/test_feval.m': undefined variable 'chebfunpref'
+chebfun3t/test_get	ERROR	Could not lower function source 'chebfun/tests/chebfun3t/test_get.m': undefined variable 'chebfunpref'
+chebfun3t/test_ndf	ERROR	Could not lower function source 'chebfun/tests/chebfun3t/test_ndf.m': undefined variable 'chebfunpref'
+chebfun3t/test_sum3	ERROR	Could not lower function source 'chebfun/tests/chebfun3t/test_sum3.m': undefined variable 'chebfunpref'
+chebfun3v/test_arithmetic	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_arithmetic.m': undefined variable 'chebfunpref'
+chebfun3v/test_compose	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_compose.m': undefined variable 'chebfunpref'
+chebfun3v/test_conj	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_conj.m': undefined variable 'chebfunpref'
+chebfun3v/test_constructor	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_constructor.m': undefined variable 'chebfunpref'
+chebfun3v/test_constructor2	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_constructor2.m': undefined variable 'chebfunpref'
+chebfun3v/test_cross	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_cross.m': undefined variable 'chebfunpref'
+chebfun3v/test_curl	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_curl.m': undefined variable 'chebfunpref'
+chebfun3v/test_divergence	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_divergence.m': undefined variable 'chebfunpref'
+chebfun3v/test_divgrad	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_divgrad.m': undefined variable 'chebfunpref'
+chebfun3v/test_dot	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_dot.m': undefined variable 'chebfunpref'
+chebfun3v/test_empty	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_empty.m': undefined variable 'chebfun3v'
+chebfun3v/test_imag	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_imag.m': undefined variable 'chebfunpref'
+chebfun3v/test_integral	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_integral.m': undefined variable 'chebfunpref'
+chebfun3v/test_integral2	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_integral2.m': undefined variable 'chebfunpref'
+chebfun3v/test_isPeriodicTech	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_isPeriodicTech.m': undefined variable 'chebfunpref'
+chebfun3v/test_isreal	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_isreal.m': undefined variable 'chebfunpref'
+chebfun3v/test_jacobian	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_jacobian.m': undefined variable 'chebfunpref'
+chebfun3v/test_laplacian	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_laplacian.m': undefined variable 'chebfunpref'
+chebfun3v/test_minandmax3est	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_minandmax3est.m': undefined variable 'chebfunpref'
+chebfun3v/test_quiver3	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_quiver3.m': undefined variable 'ishold'
+chebfun3v/test_real	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_real.m': undefined variable 'chebfunpref'
+chebfun3v/test_root	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_root.m': undefined variable 'chebfunpref'
+chebfun3v/test_size	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_size.m': undefined variable 'chebfunpref'
+chebfun3v/test_subsref	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_subsref.m': undefined variable 'chebfunpref'
+chebfun3v/test_syntax	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_syntax.m': undefined variable 'chebfunpref'
+chebfun3v/test_threecomponents	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_threecomponents.m': undefined variable 'chebfunpref'
+chebfun3v/test_times	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_times.m': undefined variable 'chebfunpref'
+chebfun3v/test_twocomponents	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_twocomponents.m': undefined variable 'chebfunpref'
+chebfun3v/test_vertcat	ERROR	Could not lower function source 'chebfun/tests/chebfun3v/test_vertcat.m': undefined variable 'chebfunpref'
+chebgui/test_multipleOutputs	ERROR	Could not parse function source 'chebfun/tests/chebgui/test_multipleOutputs.m': Syntax error at position 0: expected '}' to close cell literal
+chebgui/test_parSimp	ERROR	Could not parse function source 'chebfun/tests/chebgui/test_parSimp.m': Syntax error at position 0: expected '('
+chebgui/test_stringParser	ERROR	Could not parse function source 'chebfun/tests/chebgui/test_stringParser.m': Syntax error at position 0: expected '}' to close cell literal
+chebgui/test_toFileBVP	ERROR	Could not compile function source 'chebfun/tests/chebgui/test_toFileBVP.m': member access requires a struct or object value
+chebgui/test_toFileEIG	ERROR	Could not compile function source 'chebfun/tests/chebgui/test_toFileEIG.m': member access requires a struct or object value
+chebgui/test_toFileIVP	ERROR	Could not compile function source 'chebfun/tests/chebgui/test_toFileIVP.m': member access requires a struct or object value
+chebgui/test_toFilePDE	ERROR	Could not compile function source 'chebfun/tests/chebgui/test_toFilePDE.m': member access requires a struct or object value
+chebmatrix/test_cellfun	ERROR	Could not lower function source 'chebfun/tests/chebmatrix/test_cellfun.m': undefined variable 'operatorBlock'
+chebmatrix/test_changeTech	ERROR	Could not lower function source 'chebfun/tests/chebmatrix/test_changeTech.m': undefined variable 'operatorBlock'
+chebmatrix/test_constructor	ERROR	Could not lower function source 'chebfun/tests/chebmatrix/test_constructor.m': undefined variable 'operatorBlock'
+chebmatrix/test_deal	ERROR	Could not lower function source 'chebfun/tests/chebmatrix/test_deal.m': undefined variable 'operatorBlock'
+chebmatrix/test_flip	ERROR	Could not lower function source 'chebfun/tests/chebmatrix/test_flip.m': undefined variable 'operatorBlock'
+chebmatrix/test_isNotMultOrDiff	ERROR	Could not parse function source 'chebfun/tests/chebmatrix/test_isNotMultOrDiff.m': Syntax error at position 0: expected identifier
+chebmatrix/test_length	ERROR	Could not lower function source 'chebfun/tests/chebmatrix/test_length.m': undefined variable 'operatorBlock'
+chebmatrix/test_matrixOutput	ERROR	Could not parse function source 'chebfun/tests/chebmatrix/test_matrixOutput.m': Syntax error at position 0: expected identifier
+chebmatrix/test_norm	ERROR	Could not lower function source 'chebfun/tests/chebmatrix/test_norm.m': undefined variable 'operatorBlock'
+chebmatrix/test_plot	ERROR	Could not lower function source 'chebfun/tests/chebmatrix/test_plot.m': undefined variable 'operatorBlock'
+chebmatrix/test_plotcoeffs	ERROR	Could not lower function source 'chebfun/tests/chebmatrix/test_plotcoeffs.m': undefined variable 'operatorBlock'
+chebmatrix/test_size	ERROR	Could not lower function source 'chebfun/tests/chebmatrix/test_size.m': undefined variable 'operatorBlock'
+chebmatrix/test_subsassgn	ERROR	Could not lower function source 'chebfun/tests/chebmatrix/test_subsassgn.m': undefined variable 'operatorBlock'
+chebmatrix/test_times	ERROR	Could not lower function source 'chebfun/tests/chebmatrix/test_times.m': undefined variable 'operatorBlock'
+chebmatrix/test_waterfall	ERROR	Could not lower function source 'chebfun/tests/chebmatrix/test_waterfall.m': undefined variable 'operatorBlock'
+chebop/test_LorenzIVP	ERROR	Could not parse function source 'chebfun/tests/chebop/test_LorenzIVP.m': Syntax error at position 0: expected identifier
+chebop/test_adjoint	ERROR	Could not lower function source 'chebfun/tests/chebop/test_adjoint.m': undefined variable 'cheboppref'
+chebop/test_autoVectorize	ERROR	Could not parse function source 'chebfun/tests/chebop/test_autoVectorize.m': Syntax error at position 0: expected '('
+chebop/test_basic_arithmetic	ERROR	Could not lower function source 'chebfun/tests/chebop/test_basic_arithmetic.m': undefined variable 'cheboppref'
+chebop/test_bc	ERROR	Could not lower function source 'chebfun/tests/chebop/test_bc.m': undefined variable 'cheboppref'
+chebop/test_bcVectorInput	ERROR	Could not parse function source 'chebfun/tests/chebop/test_bcVectorInput.m': Syntax error at position 0: expected identifier
+chebop/test_bcsyntax	ERROR	Could not parse function source 'chebfun/tests/chebop/test_bcsyntax.m': Syntax error at position 0: expected '('
+chebop/test_carrier_C1	ERROR	Could not lower function source 'chebfun/tests/chebop/test_carrier_C1.m': undefined variable 'cheboppref'
+chebop/test_carrier_C2	ERROR	Could not lower function source 'chebfun/tests/chebop/test_carrier_C2.m': undefined variable 'cheboppref'
+chebop/test_carrier_US	ERROR	Could not lower function source 'chebfun/tests/chebop/test_carrier_US.m': undefined variable 'cheboppref'
+chebop/test_cellOperator	ERROR	Could not parse function source 'chebfun/tests/chebop/test_cellOperator.m': Syntax error at position 0: expected '('
+chebop/test_chap21	ERROR	Could not parse function source 'chebfun/tests/chebop/test_chap21.m': Syntax error at position 0: expected ']' to close matrix literal
+chebop/test_cumsum	ERROR	Could not lower function source 'chebfun/tests/chebop/test_cumsum.m': undefined variable 'cheboppref'
+chebop/test_deflate_bratu	ERROR	Could not parse function source 'chebfun/tests/chebop/test_deflate_bratu.m': Syntax error at position 0: expected identifier
+chebop/test_deflate_herceg	ERROR	Could not parse function source 'chebfun/tests/chebop/test_deflate_herceg.m': Syntax error at position 0: expected identifier
+chebop/test_deflate_painleve	ERROR	Could not parse function source 'chebfun/tests/chebop/test_deflate_painleve.m': Syntax error at position 0: expected identifier
+chebop/test_determineDiscretization	ERROR	Could not lower function source 'chebfun/tests/chebop/test_determineDiscretization.m': undefined variable 'cheboppref'
+chebop/test_diff	ERROR	Could not lower function source 'chebfun/tests/chebop/test_diff.m': undefined variable 'cheboppref'
+chebop/test_domain	ERROR	Could not parse function source 'chebfun/tests/chebop/test_domain.m': Syntax error at position 0: expected identifier
+chebop/test_eigs_basic	ERROR	Could not lower function source 'chebfun/tests/chebop/test_eigs_basic.m': undefined variable 'cheboppref'
+chebop/test_eigs_drum	ERROR	Could not lower function source 'chebfun/tests/chebop/test_eigs_drum.m': undefined variable 'cheboppref'
+chebop/test_eigs_foxli	ERROR	Could not lower function source 'chebfun/tests/chebop/test_eigs_foxli.m': undefined variable 'cheboppref'
+chebop/test_eigs_orrsom	ERROR	Could not lower function source 'chebfun/tests/chebop/test_eigs_orrsom.m': undefined variable 'cheboppref'
+chebop/test_eigs_periodic	ERROR	Could not lower function source 'chebfun/tests/chebop/test_eigs_periodic.m': undefined variable 'cheboppref'
+chebop/test_eigs_piecewise	ERROR	Could not lower function source 'chebfun/tests/chebop/test_eigs_piecewise.m': undefined variable 'cheboppref'
+chebop/test_eigs_schrodinger	ERROR	Could not lower function source 'chebfun/tests/chebop/test_eigs_schrodinger.m': undefined variable 'cheboppref'
+chebop/test_eigs_system	ERROR	Could not lower function source 'chebfun/tests/chebop/test_eigs_system.m': undefined variable 'cheboppref'
+chebop/test_eigs_system2	ERROR	Could not lower function source 'chebfun/tests/chebop/test_eigs_system2.m': undefined variable 'cheboppref'
+chebop/test_ellipjODE	ERROR	Could not lower function source 'chebfun/tests/chebop/test_ellipjODE.m': undefined variable 'cheboppref'
+chebop/test_exactInitial	ERROR	Could not lower function source 'chebfun/tests/chebop/test_exactInitial.m': undefined variable 'cheboppref'
+chebop/test_expm	ERROR	Could not lower function source 'chebfun/tests/chebop/test_expm.m': undefined variable 'cheboppref'
+chebop/test_feval	ERROR	Could not lower function source 'chebfun/tests/chebop/test_feval.m': undefined variable 'cheboppref'
+chebop/test_feval2	ERROR	Could not lower function source 'chebfun/tests/chebop/test_feval2.m': undefined variable 'cheboppref'
+chebop/test_firstOrderIntegralEqn	ERROR	Could not parse function source 'chebfun/tests/chebop/test_firstOrderIntegralEqn.m': Syntax error at position 0: expected identifier
+chebop/test_followpath	ERROR	Could not parse function source 'chebfun/tests/chebop/test_followpath.m': Syntax error at position 0: expected identifier
+chebop/test_gmres	ERROR	Could not lower function source 'chebfun/tests/chebop/test_gmres.m': undefined variable 'cheboppref'
+chebop/test_initialConditions	ERROR	Could not lower function source 'chebfun/tests/chebop/test_initialConditions.m': undefined variable 'cheboppref'
+chebop/test_intops	ERROR	Could not lower function source 'chebfun/tests/chebop/test_intops.m': undefined variable 'cheboppref'
+chebop/test_ivp	ERROR	Could not lower function source 'chebfun/tests/chebop/test_ivp.m': undefined variable 'cheboppref'
+chebop/test_ivp_chebmatrix_syntax	ERROR	Could not parse function source 'chebfun/tests/chebop/test_ivp_chebmatrix_syntax.m': Syntax error at position 0: expected '('
+chebop/test_jump_scaled	ERROR	Could not parse function source 'chebfun/tests/chebop/test_jump_scaled.m': Syntax error at position 0: expected '('
+chebop/test_jumps_manual	ERROR	Could not lower function source 'chebfun/tests/chebop/test_jumps_manual.m': undefined variable 'cheboppref'
+chebop/test_linearInit	ERROR	Could not parse function source 'chebfun/tests/chebop/test_linearInit.m': Syntax error at position 0: expected 'end'
+chebop/test_linearScalarODEs	ERROR	Could not lower function source 'chebfun/tests/chebop/test_linearScalarODEs.m': undefined variable 'cheboppref'
+chebop/test_linearSystem1	ERROR	Could not lower function source 'chebfun/tests/chebop/test_linearSystem1.m': undefined variable 'cheboppref'
+chebop/test_linearSystem2	ERROR	Could not lower function source 'chebfun/tests/chebop/test_linearSystem2.m': undefined variable 'cheboppref'
+chebop/test_linearizationDimensions	ERROR	Could not parse function source 'chebfun/tests/chebop/test_linearizationDimensions.m': Syntax error at position 0: expected '('
+chebop/test_linearize	ERROR	Could not lower function source 'chebfun/tests/chebop/test_linearize.m': undefined variable 'cheboppref'
+chebop/test_linearize_init_fails	ERROR	Could not parse function source 'chebfun/tests/chebop/test_linearize_init_fails.m': Syntax error at position 0: expected identifier
+chebop/test_manualNewton	ERROR	Could not lower function source 'chebfun/tests/chebop/test_manualNewton.m': undefined variable 'cheboppref'
+chebop/test_matrix	ERROR	Could not lower function source 'chebfun/tests/chebop/test_matrix.m': tensor literal rows must have consistent column counts
+chebop/test_maxnorm	ERROR	Could not parse function source 'chebfun/tests/chebop/test_maxnorm.m': Syntax error at position 0: expected identifier
+chebop/test_minres	ERROR	Could not lower function source 'chebfun/tests/chebop/test_minres.m': undefined variable 'cheboppref'
+chebop/test_mtimes	ERROR	Could not lower function source 'chebfun/tests/chebop/test_mtimes.m': undefined variable 'cheboppref'
+chebop/test_multOutputs_simplify	ERROR	Could not parse function source 'chebfun/tests/chebop/test_multOutputs_simplify.m': Syntax error at position 0: expected identifier
+chebop/test_multipleOutputs	ERROR	Could not parse function source 'chebfun/tests/chebop/test_multipleOutputs.m': Syntax error at position 0: expected identifier
+chebop/test_nonlinSys1Breaks_C1	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSys1Breaks_C1.m': undefined variable 'cheboppref'
+chebop/test_nonlinSys1Breaks_C2	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSys1Breaks_C2.m': undefined variable 'cheboppref'
+chebop/test_nonlinSys1Breaks_US	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSys1Breaks_US.m': undefined variable 'cheboppref'
+chebop/test_nonlinSys1_C1	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSys1_C1.m': undefined variable 'cheboppref'
+chebop/test_nonlinSys1_C2	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSys1_C2.m': undefined variable 'cheboppref'
+chebop/test_nonlinSys1_US	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSys1_US.m': undefined variable 'cheboppref'
+chebop/test_nonlinSys2_C1	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSys2_C1.m': undefined variable 'cheboppref'
+chebop/test_nonlinSys2_C2	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSys2_C2.m': undefined variable 'cheboppref'
+chebop/test_nonlinSys2_US	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSys2_US.m': undefined variable 'cheboppref'
+chebop/test_nonlinSysDampingBreaks_C1	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSysDampingBreaks_C1.m': undefined variable 'cheboppref'
+chebop/test_nonlinSysDampingBreaks_C2	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSysDampingBreaks_C2.m': undefined variable 'cheboppref'
+chebop/test_nonlinSysDampingBreaks_US	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSysDampingBreaks_US.m': undefined variable 'cheboppref'
+chebop/test_nonlinSysDamping_C1	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSysDamping_C1.m': undefined variable 'cheboppref'
+chebop/test_nonlinSysDamping_C2	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSysDamping_C2.m': undefined variable 'cheboppref'
+chebop/test_nonlinSysDamping_US	ERROR	Could not lower function source 'chebfun/tests/chebop/test_nonlinSysDamping_US.m': undefined variable 'cheboppref'
+chebop/test_null	ERROR	Could not lower function source 'chebfun/tests/chebop/test_null.m': undefined variable 'cheboppref'
+chebop/test_pantograph	ERROR	Could not parse function source 'chebfun/tests/chebop/test_pantograph.m': Syntax error at position 0: expected 'end'
+chebop/test_paramODE	ERROR	Could not lower function source 'chebfun/tests/chebop/test_paramODE.m': undefined variable 'cheboppref'
+chebop/test_paramODE_inBCs	ERROR	Could not lower function source 'chebfun/tests/chebop/test_paramODE_inBCs.m': undefined variable 'cheboppref'
+chebop/test_paramODE_linearization	ERROR	Could not parse function source 'chebfun/tests/chebop/test_paramODE_linearization.m': Syntax error at position 0: expected '('
+chebop/test_paramODE_nonlin_C1	ERROR	Could not lower function source 'chebfun/tests/chebop/test_paramODE_nonlin_C1.m': undefined variable 'cheboppref'
+chebop/test_paramODE_nonlin_C2	ERROR	Could not lower function source 'chebfun/tests/chebop/test_paramODE_nonlin_C2.m': undefined variable 'cheboppref'
+chebop/test_paramODE_nonlin_US	ERROR	Could not lower function source 'chebfun/tests/chebop/test_paramODE_nonlin_US.m': undefined variable 'cheboppref'
+chebop/test_pcg	ERROR	Could not lower function source 'chebfun/tests/chebop/test_pcg.m': undefined variable 'cheboppref'
+chebop/test_periodic	ERROR	Could not lower function source 'chebfun/tests/chebop/test_periodic.m': undefined variable 'cheboppref'
+chebop/test_periodic_nonlin	ERROR	Could not lower function source 'chebfun/tests/chebop/test_periodic_nonlin.m': undefined variable 'cheboppref'
+chebop/test_periodic_system	ERROR	Could not lower function source 'chebfun/tests/chebop/test_periodic_system.m': undefined variable 'cheboppref'
+chebop/test_promote_functional	ERROR	Could not parse function source 'chebfun/tests/chebop/test_promote_functional.m': Syntax error at position 0: expected identifier
+chebop/test_quiver	ERROR	Could not parse function source 'chebfun/tests/chebop/test_quiver.m': Syntax error at position 0: expected identifier
+chebop/test_scalarODE	ERROR	Could not lower function source 'chebfun/tests/chebop/test_scalarODE.m': undefined variable 'cheboppref'
+chebop/test_scalarODE_breakpoints	ERROR	Could not lower function source 'chebfun/tests/chebop/test_scalarODE_breakpoints.m': undefined variable 'cheboppref'
+chebop/test_scalarODE_damping	ERROR	Could not lower function source 'chebfun/tests/chebop/test_scalarODE_damping.m': undefined variable 'cheboppref'
+chebop/test_scalarODE_sign	ERROR	Could not lower function source 'chebfun/tests/chebop/test_scalarODE_sign.m': undefined variable 'cheboppref'
+chebop/test_shortPulses	ERROR	Could not parse function source 'chebfun/tests/chebop/test_shortPulses.m': Syntax error at position 0: expected identifier
+chebop/test_stringConstructor	ERROR	Could not parse function source 'chebfun/tests/chebop/test_stringConstructor.m': Syntax error at position 0: expected identifier
+chebop/test_svds	ERROR	Could not lower function source 'chebfun/tests/chebop/test_svds.m': undefined variable 'cheboppref'
+chebop/test_system3	ERROR	Could not lower function source 'chebfun/tests/chebop/test_system3.m': undefined variable 'cheboppref'
+chebop/test_uminusOp	ERROR	Could not parse function source 'chebfun/tests/chebop/test_uminusOp.m': Syntax error at position 0: expected identifier
+chebop/test_undampedNewton	ERROR	Could not parse function source 'chebfun/tests/chebop/test_undampedNewton.m': Syntax error at position 0: expected 'end'
+chebop/test_vdpIVP	ERROR	Could not parse function source 'chebfun/tests/chebop/test_vdpIVP.m': Syntax error at position 0: expected identifier
+chebop/test_vectorizeOp	ERROR	Could not lower function source 'chebfun/tests/chebop/test_vectorizeOp.m': undefined variable 'cheboppref'
+chebop/test_wronskian	ERROR	Could not lower function source 'chebfun/tests/chebop/test_wronskian.m': undefined variable 'cheboppref'
+chebop/test_zerothOrder	ERROR	Could not parse function source 'chebfun/tests/chebop/test_zerothOrder.m': Syntax error at position 0: expected identifier
+chebop2/test_BartelsStewart	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_BartelsStewart.m': local may be read before assignment on some control-flow paths
+chebop2/test_adaptivity	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_adaptivity.m': local may be read before assignment on some control-flow paths
+chebop2/test_adtest	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_adtest.m': local may be read before assignment on some control-flow paths
+chebop2/test_advectionDiffusion1	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_advectionDiffusion1.m': local may be read before assignment on some control-flow paths
+chebop2/test_advectionDiffusion2	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_advectionDiffusion2.m': local may be read before assignment on some control-flow paths
+chebop2/test_backwardsWaveEquation	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_backwardsWaveEquation.m': local may be read before assignment on some control-flow paths
+chebop2/test_basicArithmetic	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_basicArithmetic.m': local may be read before assignment on some control-flow paths
+chebop2/test_battery	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_battery.m': local may be read before assignment on some control-flow paths
+chebop2/test_bc	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_bc.m': local may be read before assignment on some control-flow paths
+chebop2/test_construction	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_construction.m': local may be read before assignment on some control-flow paths
+chebop2/test_domain	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_domain.m': local may be read before assignment on some control-flow paths
+chebop2/test_eulerTricomi	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_eulerTricomi.m': local may be read before assignment on some control-flow paths
+chebop2/test_generalVariableCoefficients	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_generalVariableCoefficients.m': local may be read before assignment on some control-flow paths
+chebop2/test_heatequation	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_heatequation.m': local may be read before assignment on some control-flow paths
+chebop2/test_helmholtz	ERROR	Could not parse function source 'chebfun/tests/chebop2/test_helmholtz.m': Syntax error at position 0: expected 'end'
+chebop2/test_linearKDV	ERROR	Could not parse function source 'chebfun/tests/chebop2/test_linearKDV.m': Syntax error at position 0: expected 'end'
+chebop2/test_linearSchrodinger	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_linearSchrodinger.m': local may be read before assignment on some control-flow paths
+chebop2/test_neumann	ERROR	Could not parse function source 'chebfun/tests/chebop2/test_neumann.m': Syntax error at position 0: expected 'end'
+chebop2/test_plus	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_plus.m': local may be read before assignment on some control-flow paths
+chebop2/test_rhs	ERROR	Could not parse function source 'chebfun/tests/chebop2/test_rhs.m': Syntax error at position 0: expected 'end'
+chebop2/test_rhs2	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_rhs2.m': local may be read before assignment on some control-flow paths
+chebop2/test_schrodinger	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_schrodinger.m': local may be read before assignment on some control-flow paths
+chebop2/test_separableFormat	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_separableFormat.m': local may be read before assignment on some control-flow paths
+chebop2/test_squarewaveequation	ERROR	Could not parse function source 'chebfun/tests/chebop2/test_squarewaveequation.m': Syntax error at position 0: expected 'end'
+chebop2/test_subsref	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_subsref.m': local may be read before assignment on some control-flow paths
+chebop2/test_transport	ERROR	Could not parse function source 'chebfun/tests/chebop2/test_transport.m': Syntax error at position 0: expected 'end'
+chebop2/test_univariate	ERROR	Could not parse function source 'chebfun/tests/chebop2/test_univariate.m': Syntax error at position 0: expected 'end'
+chebop2/test_waveequation	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_waveequation.m': local may be read before assignment on some control-flow paths
+chebop2/test_weakcornersingularities	ERROR	Could not compile function source 'chebfun/tests/chebop2/test_weakcornersingularities.m': local may be read before assignment on some control-flow paths
+chebop2/test_withoutAD	ERROR	Could not parse function source 'chebfun/tests/chebop2/test_withoutAD.m': Syntax error at position 0: expected '}' to close cell literal
+chebpref/test_chebfunpref	ERROR	Could not lower function source 'chebfun/tests/chebpref/test_chebfunpref.m': undefined variable 'cheboppref'
+chebpref/test_cheboppref	ERROR	Could not lower function source 'chebfun/tests/chebpref/test_cheboppref.m': undefined variable 'cheboppref'
+chebtech/test_abs	ERROR	Could not parse function source 'chebfun/tests/chebtech/test_abs.m': Syntax error at position 0: expected 'end'
+chebtech/test_alias	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_alias.m': tensor literal rows must have consistent column counts
+chebtech/test_angles	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_angles.m': tensor literal rows must have consistent column counts
+chebtech/test_any	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_any.m': tensor literal rows must have consistent column counts
+chebtech/test_assignColumns	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_assignColumns.m': tensor literal rows must have consistent column counts
+chebtech/test_bary	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_bary.m': tensor literal rows must have consistent column counts
+chebtech/test_cell2mat	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_cell2mat.m': tensor literal rows must have consistent column counts
+chebtech/test_chebTcoeffs2chebUcoeffs	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_chebTcoeffs2chebUcoeffs.m': tensor literal rows must have consistent column counts
+chebtech/test_clenshaw	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_clenshaw.m': tensor literal rows must have consistent column counts
+chebtech/test_compose	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_compose.m': tensor literal rows must have consistent column counts
+chebtech/test_conj	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_conj.m': tensor literal rows must have consistent column counts
+chebtech/test_cumsum	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_cumsum.m': tensor literal rows must have consistent column counts
+chebtech/test_diff	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_diff.m': tensor literal rows must have consistent column counts
+chebtech/test_extractBoundaryRoots	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_extractBoundaryRoots.m': tensor literal rows must have consistent column counts
+chebtech/test_feval	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_feval.m': tensor literal rows must have consistent column counts
+chebtech/test_fliplr	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_fliplr.m': tensor literal rows must have consistent column counts
+chebtech/test_flipud	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_flipud.m': tensor literal rows must have consistent column counts
+chebtech/test_happinessCheck	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_happinessCheck.m': tensor literal rows must have consistent column counts
+chebtech/test_imag	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_imag.m': tensor literal rows must have consistent column counts
+chebtech/test_innerProduct	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_innerProduct.m': tensor literal rows must have consistent column counts
+chebtech/test_isempty	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_isempty.m': tensor literal rows must have consistent column counts
+chebtech/test_isequal	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_isequal.m': tensor literal rows must have consistent column counts
+chebtech/test_isfinite	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_isfinite.m': tensor literal rows must have consistent column counts
+chebtech/test_isinf	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_isinf.m': tensor literal rows must have consistent column counts
+chebtech/test_isnan	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_isnan.m': tensor literal rows must have consistent column counts
+chebtech/test_isreal	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_isreal.m': tensor literal rows must have consistent column counts
+chebtech/test_iszero	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_iszero.m': tensor literal rows must have consistent column counts
+chebtech/test_legcoeffs	ERROR	Could not parse function source 'chebfun/tests/chebtech/test_legcoeffs.m': Syntax error at position 0: expected 'end'
+chebtech/test_length	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_length.m': tensor literal rows must have consistent column counts
+chebtech/test_mat2cell	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_mat2cell.m': tensor literal rows must have consistent column counts
+chebtech/test_max	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_max.m': tensor literal rows must have consistent column counts
+chebtech/test_min	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_min.m': tensor literal rows must have consistent column counts
+chebtech/test_minandmax	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_minandmax.m': tensor literal rows must have consistent column counts
+chebtech/test_minus	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_minus.m': tensor literal rows must have consistent column counts
+chebtech/test_mldivide	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_mldivide.m': tensor literal rows must have consistent column counts
+chebtech/test_mrdivide	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_mrdivide.m': tensor literal rows must have consistent column counts
+chebtech/test_mtimes	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_mtimes.m': tensor literal rows must have consistent column counts
+chebtech/test_plus	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_plus.m': tensor literal rows must have consistent column counts
+chebtech/test_poly	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_poly.m': tensor literal rows must have consistent column counts
+chebtech/test_prolong	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_prolong.m': tensor literal rows must have consistent column counts
+chebtech/test_qr	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_qr.m': tensor literal rows must have consistent column counts
+chebtech/test_quadpts	ERROR	Could not parse function source 'chebfun/tests/chebtech/test_quadpts.m': Syntax error at position 0: expected 'end'
+chebtech/test_rdivide	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_rdivide.m': tensor literal rows must have consistent column counts
+chebtech/test_real	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_real.m': tensor literal rows must have consistent column counts
+chebtech/test_restrict	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_restrict.m': tensor literal rows must have consistent column counts
+chebtech/test_roots	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_roots.m': tensor literal rows must have consistent column counts
+chebtech/test_sample	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_sample.m': tensor literal rows must have consistent column counts
+chebtech/test_scaleInvariance	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_scaleInvariance.m': tensor literal rows must have consistent column counts
+chebtech/test_sign	ERROR	Could not parse function source 'chebfun/tests/chebtech/test_sign.m': Syntax error at position 0: expected 'end'
+chebtech/test_simplify	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_simplify.m': tensor literal rows must have consistent column counts
+chebtech/test_size	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_size.m': tensor literal rows must have consistent column counts
+chebtech/test_sum	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_sum.m': tensor literal rows must have consistent column counts
+chebtech/test_times	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_times.m': tensor literal rows must have consistent column counts
+chebtech/test_trigcoeffs	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_trigcoeffs.m': tensor literal rows must have consistent column counts
+chebtech/test_turbo	ERROR	Could not lower function source 'chebfun/tests/chebtech/test_turbo.m': tensor literal rows must have consistent column counts
+chebtech1/test_alias	ERROR	Could not lower function source 'chebfun/tests/chebtech1/test_alias.m': tensor literal rows must have consistent column counts
+chebtech1/test_chebpts	ERROR	Could not lower function source 'chebfun/tests/chebtech1/test_chebpts.m': tensor literal rows must have consistent column counts
+chebtech1/test_coeffs2vals	ERROR	Could not lower function source 'chebfun/tests/chebtech1/test_coeffs2vals.m': tensor literal rows must have consistent column counts
+chebtech1/test_constructor	ERROR	Could not lower function source 'chebfun/tests/chebtech1/test_constructor.m': undefined variable 'chebtech1'
+chebtech1/test_extrapolate	ERROR	Could not lower function source 'chebfun/tests/chebtech1/test_extrapolate.m': undefined variable 'chebtech1'
+chebtech1/test_vals2coeffs	ERROR	Could not lower function source 'chebfun/tests/chebtech1/test_vals2coeffs.m': tensor literal rows must have consistent column counts
+chebtech2/test_alias	ERROR	Could not lower function source 'chebfun/tests/chebtech2/test_alias.m': tensor literal rows must have consistent column counts
+chebtech2/test_chebpts	ERROR	Could not lower function source 'chebfun/tests/chebtech2/test_chebpts.m': tensor literal rows must have consistent column counts
+chebtech2/test_coeffs2vals	ERROR	Could not lower function source 'chebfun/tests/chebtech2/test_coeffs2vals.m': tensor literal rows must have consistent column counts
+chebtech2/test_constructor	ERROR	Could not lower function source 'chebfun/tests/chebtech2/test_constructor.m': undefined variable 'chebtech2'
+chebtech2/test_extrapolate	ERROR	Could not lower function source 'chebfun/tests/chebtech2/test_extrapolate.m': undefined variable 'chebtech2'
+chebtech2/test_vals2coeffs	ERROR	Could not lower function source 'chebfun/tests/chebtech2/test_vals2coeffs.m': tensor literal rows must have consistent column counts
+classicfun/test_isempty	ERROR	Could not lower function source 'chebfun/tests/classicfun/test_isempty.m': tensor literal rows must have consistent column counts
+classicfun/test_isequal	ERROR	Could not lower function source 'chebfun/tests/classicfun/test_isequal.m': tensor literal rows must have consistent column counts
+classicfun/test_mat2cell	ERROR	Could not lower function source 'chebfun/tests/classicfun/test_mat2cell.m': tensor literal rows must have consistent column counts
+classicfun/test_max	ERROR	Could not lower function source 'chebfun/tests/classicfun/test_max.m': tensor literal rows must have consistent column counts
+classicfun/test_min	ERROR	Could not lower function source 'chebfun/tests/classicfun/test_min.m': tensor literal rows must have consistent column counts
+classicfun/test_minandmax	ERROR	Could not lower function source 'chebfun/tests/classicfun/test_minandmax.m': tensor literal rows must have consistent column counts
+classicfun/test_minus	ERROR	Could not lower function source 'chebfun/tests/classicfun/test_minus.m': tensor literal rows must have consistent column counts
+classicfun/test_mtimes	ERROR	Could not lower function source 'chebfun/tests/classicfun/test_mtimes.m': tensor literal rows must have consistent column counts
+classicfun/test_plus	ERROR	Could not lower function source 'chebfun/tests/classicfun/test_plus.m': tensor literal rows must have consistent column counts
+classicfun/test_rdivide	ERROR	Could not parse function source 'chebfun/tests/classicfun/test_rdivide.m': Syntax error at position 0: unexpected token: Minus
+classicfun/test_roots	ERROR	Could not lower function source 'chebfun/tests/classicfun/test_roots.m': tensor literal rows must have consistent column counts
+classicfun/test_times	ERROR	Could not lower function source 'chebfun/tests/classicfun/test_times.m': tensor literal rows must have consistent column counts
+deltafun/test_anyDelta	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_anyDelta.m': tensor literal rows must have consistent column counts
+deltafun/test_chebcoeffs	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_chebcoeffs.m': tensor literal rows must have consistent column counts
+deltafun/test_constructor	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_constructor.m': tensor literal rows must have consistent column counts
+deltafun/test_conv	ERROR	Could not parse function source 'chebfun/tests/deltafun/test_conv.m': Syntax error at position 0: expected 'end'
+deltafun/test_cumsum	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_cumsum.m': tensor literal rows must have consistent column counts
+deltafun/test_diff	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_diff.m': tensor literal rows must have consistent column counts
+deltafun/test_feval	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_feval.m': tensor literal rows must have consistent column counts
+deltafun/test_imag	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_imag.m': tensor literal rows must have consistent column counts
+deltafun/test_innerProduct	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_innerProduct.m': tensor literal rows must have consistent column counts
+deltafun/test_isempty	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_isempty.m': tensor literal rows must have consistent column counts
+deltafun/test_isequal	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_isequal.m': tensor literal rows must have consistent column counts
+deltafun/test_iszero	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_iszero.m': tensor literal rows must have consistent column counts
+deltafun/test_minandmax	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_minandmax.m': tensor literal rows must have consistent column counts
+deltafun/test_plus	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_plus.m': tensor literal rows must have consistent column counts
+deltafun/test_real	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_real.m': tensor literal rows must have consistent column counts
+deltafun/test_restrict	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_restrict.m': tensor literal rows must have consistent column counts
+deltafun/test_sum	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_sum.m': tensor literal rows must have consistent column counts
+deltafun/test_times	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_times.m': tensor literal rows must have consistent column counts
+deltafun/test_zeroDeltaFun	ERROR	Could not lower function source 'chebfun/tests/deltafun/test_zeroDeltaFun.m': tensor literal rows must have consistent column counts
+diskfun/test_BMCsvd	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_BMCsvd.m': undefined variable 'chebfunpref'
+diskfun/test_Poisson	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_Poisson.m': undefined variable 'chebfunpref'
+diskfun/test_abs	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_abs.m': undefined variable 'chebfunpref'
+diskfun/test_biharm	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_biharm.m': undefined variable 'chebfunpref'
+diskfun/test_cdr	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_cdr.m': undefined variable 'chebfunpref'
+diskfun/test_coeffs2	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_coeffs2.m': undefined variable 'chebfunpref'
+diskfun/test_coeffs2diskfun	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_coeffs2diskfun.m': undefined variable 'chebfunpref'
+diskfun/test_coeffs2vals_vals2coeffs	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_coeffs2vals_vals2coeffs.m': undefined variable 'chebfunpref'
+diskfun/test_composition_operators	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_composition_operators.m': undefined variable 'chebfunpref'
+diskfun/test_constructor	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_constructor.m': undefined variable 'chebfunpref'
+diskfun/test_contour3	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_contour3.m': undefined variable 'chebfunpref'
+diskfun/test_curl	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_curl.m': undefined variable 'chebfunpref'
+diskfun/test_diag	ERROR	Could not parse function source 'chebfun/tests/diskfun/test_diag.m': Syntax error at position 0: expected 'end'
+diskfun/test_diff	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_diff.m': undefined variable 'chebfunpref'
+diskfun/test_emptyObjects	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_emptyObjects.m': undefined variable 'chebfunpref'
+diskfun/test_feval	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_feval.m': undefined variable 'chebfunpref'
+diskfun/test_fevalm	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_fevalm.m': undefined variable 'chebfunpref'
+diskfun/test_flipshiftrotate	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_flipshiftrotate.m': undefined variable 'chebfunpref'
+diskfun/test_get	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_get.m': undefined variable 'chebfunpref'
+diskfun/test_grad	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_grad.m': undefined variable 'diskfun'
+diskfun/test_harmonic	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_harmonic.m': undefined variable 'chebfunpref'
+diskfun/test_helmholtz	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_helmholtz.m': undefined variable 'chebfunpref'
+diskfun/test_inherited	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_inherited.m': undefined variable 'chebfunpref'
+diskfun/test_integral	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_integral.m': undefined variable 'chebfunpref'
+diskfun/test_integral2	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_integral2.m': undefined variable 'chebfunpref'
+diskfun/test_isempty	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_isempty.m': undefined variable 'chebfunpref'
+diskfun/test_iszero	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_iszero.m': undefined variable 'chebfunpref'
+diskfun/test_laplacian	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_laplacian.m': undefined variable 'chebfunpref'
+diskfun/test_mean	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_mean.m': undefined variable 'chebfunpref'
+diskfun/test_median	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_median.m': undefined variable 'chebfunpref'
+diskfun/test_minandmax2est	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_minandmax2est.m': undefined variable 'chebfunpref'
+diskfun/test_norm	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_norm.m': undefined variable 'chebfunpref'
+diskfun/test_optimization	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_optimization.m': undefined variable 'chebfunpref'
+diskfun/test_partitionCombine	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_partitionCombine.m': undefined variable 'diskfun'
+diskfun/test_plotting	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_plotting.m': undefined variable 'ishold'
+diskfun/test_plus	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_plus.m': undefined variable 'chebfunpref'
+diskfun/test_power	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_power.m': undefined variable 'chebfunpref'
+diskfun/test_projection	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_projection.m': undefined variable 'chebfunpref'
+diskfun/test_rank	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_rank.m': undefined variable 'chebfunpref'
+diskfun/test_roots	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_roots.m': undefined variable 'chebfunpref'
+diskfun/test_sample	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_sample.m': undefined variable 'chebfunpref'
+diskfun/test_subsref	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_subsref.m': undefined variable 'chebfunpref'
+diskfun/test_sum	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_sum.m': undefined variable 'chebfunpref'
+diskfun/test_sum2	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_sum2.m': undefined variable 'chebfunpref'
+diskfun/test_svd	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_svd.m': undefined variable 'chebfunpref'
+diskfun/test_times	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_times.m': undefined variable 'chebfunpref'
+diskfun/test_vertcat	ERROR	Could not lower function source 'chebfun/tests/diskfun/test_vertcat.m': undefined variable 'chebfunpref'
+diskfunv/test_arithmetic	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_arithmetic.m': undefined variable 'chebfunpref'
+diskfunv/test_coeffs_vals	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_coeffs_vals.m': undefined variable 'chebfunpref'
+diskfunv/test_compose	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_compose.m': undefined variable 'chebfunpref'
+diskfunv/test_conj_imag_real	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_conj_imag_real.m': undefined variable 'chebfunpref'
+diskfunv/test_constructor	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_constructor.m': undefined variable 'chebfunpref'
+diskfunv/test_cross	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_cross.m': undefined variable 'diskfunv'
+diskfunv/test_curl	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_curl.m': undefined variable 'diskfunv'
+diskfunv/test_diff	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_diff.m': undefined variable 'diskfunv'
+diskfunv/test_div	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_div.m': undefined variable 'diskfunv'
+diskfunv/test_dot	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_dot.m': undefined variable 'diskfunv'
+diskfunv/test_empty	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_empty.m': undefined variable 'diskfunv'
+diskfunv/test_feval	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_feval.m': undefined variable 'chebfunpref'
+diskfunv/test_get	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_get.m': undefined variable 'chebfunpref'
+diskfunv/test_jacobian	ERROR	Could not parse function source 'chebfun/tests/diskfunv/test_jacobian.m': Syntax error at position 0: unexpected token: Assign
+diskfunv/test_minandmax2est	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_minandmax2est.m': undefined variable 'chebfunpref'
+diskfunv/test_plotting	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_plotting.m': undefined variable 'ishold'
+diskfunv/test_size	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_size.m': undefined variable 'chebfunpref'
+diskfunv/test_subsref	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_subsref.m': undefined variable 'chebfunpref'
+diskfunv/test_syntax	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_syntax.m': undefined variable 'chebfunpref'
+diskfunv/test_times_divide	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_times_divide.m': undefined variable 'chebfunpref'
+diskfunv/test_transpose	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_transpose.m': undefined variable 'diskfunv'
+diskfunv/test_vectorRelations	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_vectorRelations.m': undefined variable 'chebfunpref'
+diskfunv/test_vertcat	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_vertcat.m': undefined variable 'chebfunpref'
+diskfunv/test_vscale	ERROR	Could not lower function source 'chebfun/tests/diskfunv/test_vscale.m': undefined variable 'chebfunpref'
+domain/test_merge	ERROR	Could not compile function source 'chebfun/tests/domain/test_merge.m': local may be read before it is assigned
+domain/test_poly	ERROR	Could not compile function source 'chebfun/tests/domain/test_poly.m': local may be read before it is assigned
+domain/test_polyfit	ERROR	Could not parse function source 'chebfun/tests/domain/test_polyfit.m': Syntax error at position 0: expected 'end'
+fun/test_detectEdge	ERROR	Could not lower function source 'chebfun/tests/fun/test_detectEdge.m': undefined variable 'chebfunpref'
+functionalBlock/test_isNotMultOrDiff	ERROR	Could not parse function source 'chebfun/tests/functionalBlock/test_isNotMultOrDiff.m': Syntax error at position 0: expected identifier
+linop/test_chebmatrix	ERROR	Could not parse function source 'chebfun/tests/linop/test_chebmatrix.m': Syntax error at position 0: expected '('
+linop/test_coeffs	ERROR	Could not parse function source 'chebfun/tests/linop/test_coeffs.m': Syntax error at position 0: expected '('
+linop/test_concatenation	ERROR	Could not parse function source 'chebfun/tests/linop/test_concatenation.m': Syntax error at position 0: expected '('
+linop/test_discretization	ERROR	Could not parse function source 'chebfun/tests/linop/test_discretization.m': Syntax error at position 0: expected '('
+linop/test_eigs	ERROR	Could not lower function source 'chebfun/tests/linop/test_eigs.m': undefined variable 'cheboppref'
+linop/test_eigsGeneralized	ERROR	Could not lower function source 'chebfun/tests/linop/test_eigsGeneralized.m': undefined variable 'cheboppref'
+linop/test_eigsGeneralizedSys	ERROR	Could not lower function source 'chebfun/tests/linop/test_eigsGeneralizedSys.m': undefined variable 'cheboppref'
+linop/test_eigsPiecewise	ERROR	Could not lower function source 'chebfun/tests/linop/test_eigsPiecewise.m': undefined variable 'cheboppref'
+linop/test_eigsRayleigh	ERROR	Could not lower function source 'chebfun/tests/linop/test_eigsRayleigh.m': undefined variable 'cheboppref'
+linop/test_expm	ERROR	Could not parse function source 'chebfun/tests/linop/test_expm.m': Syntax error at position 0: expected '('
+linop/test_feval_lr	ERROR	Could not parse function source 'chebfun/tests/linop/test_feval_lr.m': Syntax error at position 0: expected '('
+linop/test_fitBCs	ERROR	Could not lower function source 'chebfun/tests/linop/test_fitBCs.m': undefined variable 'cheboppref'
+linop/test_functionForm	ERROR	Could not parse function source 'chebfun/tests/linop/test_functionForm.m': Syntax error at position 0: expected '('
+linop/test_functionals	ERROR	Could not parse function source 'chebfun/tests/linop/test_functionals.m': Syntax error at position 0: expected '('
+linop/test_integralops	ERROR	Could not parse function source 'chebfun/tests/linop/test_integralops.m': Syntax error at position 0: expected '('
+linop/test_iszero	ERROR	Could not parse function source 'chebfun/tests/linop/test_iszero.m': Syntax error at position 0: expected '('
+linop/test_linearsystems	ERROR	Could not parse function source 'chebfun/tests/linop/test_linearsystems.m': Syntax error at position 0: expected '('
+linop/test_linjump	ERROR	Could not parse function source 'chebfun/tests/linop/test_linjump.m': Syntax error at position 0: expected '('
+linop/test_linop	ERROR	Could not parse function source 'chebfun/tests/linop/test_linop.m': Syntax error at position 0: expected '('
+linop/test_linopAdjoint	ERROR	Could not lower function source 'chebfun/tests/linop/test_linopAdjoint.m': undefined variable 'cheboppref'
+linop/test_mult_op	ERROR	Could not parse function source 'chebfun/tests/linop/test_mult_op.m': Syntax error at position 0: expected '('
+linop/test_oldschool	ERROR	Could not parse function source 'chebfun/tests/linop/test_oldschool.m': Syntax error at position 0: expected '('
+linop/test_operarith	ERROR	Could not parse function source 'chebfun/tests/linop/test_operarith.m': Syntax error at position 0: expected '('
+linop/test_periodicbvp	ERROR	Could not parse function source 'chebfun/tests/linop/test_periodicbvp.m': Syntax error at position 0: expected '('
+linop/test_svds	ERROR	Could not lower function source 'chebfun/tests/linop/test_svds.m': undefined variable 'cheboppref'
+linop/test_systemapply	ERROR	Could not parse function source 'chebfun/tests/linop/test_systemapply.m': Syntax error at position 0: expected '('
+linop/test_times	ERROR	Could not lower function source 'chebfun/tests/linop/test_times.m': undefined variable 'cheboppref'
+misc/test_bary	ERROR	Could not lower function source 'chebfun/tests/misc/test_bary.m': undefined variable 'chebfunpref'
+misc/test_besselroots	ERROR	Could not lower function source 'chebfun/tests/misc/test_besselroots.m': undefined variable 'chebfunpref'
+misc/test_blowup	ERROR	Could not lower function source 'chebfun/tests/misc/test_blowup.m': undefined variable 'chebfunpref'
+misc/test_cheb2jac	ERROR	Could not lower function source 'chebfun/tests/misc/test_cheb2jac.m': undefined variable 'chebfunpref'
+misc/test_cheb2leg	ERROR	Could not lower function source 'chebfun/tests/misc/test_cheb2leg.m': undefined variable 'chebfunpref'
+misc/test_chebpoly	ERROR	Could not lower function source 'chebfun/tests/misc/test_chebpoly.m': undefined variable 'chebfunpref'
+misc/test_chebpolyval	ERROR	Could not lower function source 'chebfun/tests/misc/test_chebpolyval.m': undefined variable 'chebfunpref'
+misc/test_chebpolyvalm	ERROR	Could not lower function source 'chebfun/tests/misc/test_chebpolyvalm.m': undefined variable 'chebfunpref'
+misc/test_chebvar	ERROR	Could not parse function source 'chebfun/tests/misc/test_chebvar.m': Syntax error at position 0: Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).
+misc/test_coeffs2vals	ERROR	Could not lower function source 'chebfun/tests/misc/test_coeffs2vals.m': undefined variable 'chebfunpref'
+misc/test_conformal	ERROR	Could not lower function source 'chebfun/tests/misc/test_conformal.m': undefined variable 'chebfunpref'
+misc/test_conformal2	ERROR	Could not lower function source 'chebfun/tests/misc/test_conformal2.m': undefined variable 'chebfunpref'
+misc/test_cumsummat	ERROR	Could not lower function source 'chebfun/tests/misc/test_cumsummat.m': undefined variable 'chebfunpref'
+misc/test_diffmat	ERROR	Could not parse function source 'chebfun/tests/misc/test_diffmat.m': Syntax error at position 0: expected '}' to close cell literal
+misc/test_fov	ERROR	Could not lower function source 'chebfun/tests/misc/test_fov.m': undefined variable 'chebfunpref'
+misc/test_gpr	ERROR	Could not lower function source 'chebfun/tests/misc/test_gpr.m': undefined variable 'chebfunpref'
+misc/test_hermpoly	ERROR	Could not parse function source 'chebfun/tests/misc/test_hermpoly.m': Syntax error at position 0: expected 'end'
+misc/test_hermpts	ERROR	Could not lower function source 'chebfun/tests/misc/test_hermpts.m': undefined variable 'chebfunpref'
+misc/test_inufft	ERROR	Could not lower function source 'chebfun/tests/misc/test_inufft.m': undefined variable 'chebfunpref'
+misc/test_isSubset	ERROR	Could not lower function source 'chebfun/tests/misc/test_isSubset.m': undefined variable 'chebfunpref'
+misc/test_jac2cheb	ERROR	Could not lower function source 'chebfun/tests/misc/test_jac2cheb.m': undefined variable 'chebfunpref'
+misc/test_jac2jac	ERROR	Could not lower function source 'chebfun/tests/misc/test_jac2jac.m': undefined variable 'chebtech1'
+misc/test_jacpoly	ERROR	Could not lower function source 'chebfun/tests/misc/test_jacpoly.m': undefined variable 'chebfunpref'
+misc/test_jacpts	ERROR	Could not lower function source 'chebfun/tests/misc/test_jacpts.m': undefined variable 'chebfunpref'
+misc/test_lagpoly	ERROR	Could not parse function source 'chebfun/tests/misc/test_lagpoly.m': Syntax error at position 0: expected 'end'
+misc/test_lagpts	ERROR	Could not lower function source 'chebfun/tests/misc/test_lagpts.m': undefined variable 'chebfunpref'
+misc/test_lebesgue	ERROR	Could not lower function source 'chebfun/tests/misc/test_lebesgue.m': undefined variable 'chebfunpref'
+misc/test_leg2cheb	ERROR	Could not lower function source 'chebfun/tests/misc/test_leg2cheb.m': undefined variable 'chebfunpref'
+misc/test_legpoly	ERROR	Could not lower function source 'chebfun/tests/misc/test_legpoly.m': undefined variable 'chebfunpref'
+misc/test_legpts	ERROR	Could not lower function source 'chebfun/tests/misc/test_legpts.m': undefined variable 'chebfunpref'
+misc/test_lobpts	ERROR	Could not lower function source 'chebfun/tests/misc/test_lobpts.m': undefined variable 'chebfunpref'
+misc/test_minimax	ERROR	Could not lower function source 'chebfun/tests/misc/test_minimax.m': undefined variable 'chebfunpref'
+misc/test_nufft	ERROR	Could not lower function source 'chebfun/tests/misc/test_nufft.m': undefined variable 'chebfunpref'
+misc/test_nufft2	ERROR	Could not lower function source 'chebfun/tests/misc/test_nufft2.m': undefined variable 'chebfunpref'
+misc/test_padeapprox	ERROR	Could not lower function source 'chebfun/tests/misc/test_padeapprox.m': undefined variable 'chebfunpref'
+misc/test_pde15s	ERROR	Could not lower function source 'chebfun/tests/misc/test_pde15s.m': undefined variable 'shg'
+misc/test_pswf	ERROR	Could not lower function source 'chebfun/tests/misc/test_pswf.m': undefined variable 'chebfunpref'
+misc/test_pswfpts	ERROR	Could not lower function source 'chebfun/tests/misc/test_pswfpts.m': undefined variable 'chebfunpref'
+misc/test_quantumstates	ERROR	Could not lower function source 'chebfun/tests/misc/test_quantumstates.m': undefined variable 'chebfunpref'
+misc/test_radaupts	ERROR	Could not lower function source 'chebfun/tests/misc/test_radaupts.m': undefined variable 'chebfunpref'
+misc/test_randnfun	ERROR	Could not lower function source 'chebfun/tests/misc/test_randnfun.m': undefined variable 'chebfunpref'
+misc/test_randnfun2	ERROR	Could not parse function source 'chebfun/tests/misc/test_randnfun2.m': Syntax error at position 0: expected 'end'
+misc/test_randnfundisk	ERROR	Could not parse function source 'chebfun/tests/misc/test_randnfundisk.m': Syntax error at position 0: expected 'end'
+misc/test_randnfunsphere	ERROR	Could not parse function source 'chebfun/tests/misc/test_randnfunsphere.m': Syntax error at position 0: expected 'end'
+misc/test_ratinterp	ERROR	Could not lower function source 'chebfun/tests/misc/test_ratinterp.m': undefined variable 'chebfunpref'
+misc/test_scribble	ERROR	Could not lower function source 'chebfun/tests/misc/test_scribble.m': undefined variable 'chebfunpref'
+misc/test_smoothie	ERROR	Could not lower function source 'chebfun/tests/misc/test_smoothie.m': undefined variable 'smoothie'
+misc/test_splitting	ERROR	Could not lower function source 'chebfun/tests/misc/test_splitting.m': undefined variable 'chebfunpref'
+misc/test_trigBary	ERROR	Could not lower function source 'chebfun/tests/misc/test_trigBary.m': undefined variable 'chebfunpref'
+misc/test_ultra2ultra	ERROR	Could not lower function source 'chebfun/tests/misc/test_ultra2ultra.m': undefined variable 'chebfunpref'
+misc/test_ultrapoly	ERROR	Could not lower function source 'chebfun/tests/misc/test_ultrapoly.m': undefined variable 'chebfunpref'
+misc/test_ultrapts	ERROR	Could not lower function source 'chebfun/tests/misc/test_ultrapts.m': undefined variable 'chebfunpref'
+operatorBlock/test_isNotMultOrDiff	ERROR	Could not parse function source 'chebfun/tests/operatorBlock/test_isNotMultOrDiff.m': Syntax error at position 0: expected identifier
+singfun/test_chebcoeffs	ERROR	Could not lower function source 'chebfun/tests/singfun/test_chebcoeffs.m': feval: function argument cannot be a comma-list expansion
+singfun/test_compose	ERROR	Could not lower function source 'chebfun/tests/singfun/test_compose.m': feval: function argument cannot be a comma-list expansion
+singfun/test_conj	ERROR	Could not lower function source 'chebfun/tests/singfun/test_conj.m': feval: function argument cannot be a comma-list expansion
+singfun/test_cumsum	ERROR	Could not lower function source 'chebfun/tests/singfun/test_cumsum.m': feval: function argument cannot be a comma-list expansion
+singfun/test_diff	ERROR	Could not lower function source 'chebfun/tests/singfun/test_diff.m': feval: function argument cannot be a comma-list expansion
+singfun/test_feval	ERROR	Could not lower function source 'chebfun/tests/singfun/test_feval.m': feval: function argument cannot be a comma-list expansion
+singfun/test_flipud	ERROR	Could not lower function source 'chebfun/tests/singfun/test_flipud.m': feval: function argument cannot be a comma-list expansion
+singfun/test_imag	ERROR	Could not lower function source 'chebfun/tests/singfun/test_imag.m': feval: function argument cannot be a comma-list expansion
+singfun/test_innerProduct	ERROR	Could not lower function source 'chebfun/tests/singfun/test_innerProduct.m': feval: function argument cannot be a comma-list expansion
+singfun/test_isempty	ERROR	Could not parse function source 'chebfun/tests/singfun/test_isempty.m': Syntax error at position 0: expected 'end'
+singfun/test_isequal	ERROR	Could not parse function source 'chebfun/tests/singfun/test_isequal.m': Syntax error at position 0: expected 'end'
+singfun/test_isfinite	ERROR	Could not lower function source 'chebfun/tests/singfun/test_isfinite.m': feval: function argument cannot be a comma-list expansion
+singfun/test_isnan	ERROR	Could not lower function source 'chebfun/tests/singfun/test_isnan.m': feval: function argument cannot be a comma-list expansion
+singfun/test_make	ERROR	Could not parse function source 'chebfun/tests/singfun/test_make.m': Syntax error at position 0: expected 'end'
+singfun/test_minandmax	ERROR	Could not lower function source 'chebfun/tests/singfun/test_minandmax.m': feval: function argument cannot be a comma-list expansion
+singfun/test_plus	ERROR	Could not lower function source 'chebfun/tests/singfun/test_plus.m': feval: function argument cannot be a comma-list expansion
+singfun/test_rdivide	ERROR	Could not parse function source 'chebfun/tests/singfun/test_rdivide.m': Syntax error at position 0: unexpected token: Minus
+singfun/test_real	ERROR	Could not lower function source 'chebfun/tests/singfun/test_real.m': feval: function argument cannot be a comma-list expansion
+singfun/test_restrict	ERROR	Could not lower function source 'chebfun/tests/singfun/test_restrict.m': feval: function argument cannot be a comma-list expansion
+singfun/test_roots	ERROR	Could not lower function source 'chebfun/tests/singfun/test_roots.m': feval: function argument cannot be a comma-list expansion
+singfun/test_singfun_constructor	ERROR	Could not lower function source 'chebfun/tests/singfun/test_singfun_constructor.m': feval: function argument cannot be a comma-list expansion
+singfun/test_sum	ERROR	Could not lower function source 'chebfun/tests/singfun/test_sum.m': feval: function argument cannot be a comma-list expansion
+singfun/test_times	ERROR	Could not lower function source 'chebfun/tests/singfun/test_times.m': feval: function argument cannot be a comma-list expansion
+singfun/test_zeroSingFun	ERROR	Could not lower function source 'chebfun/tests/singfun/test_zeroSingFun.m': feval: function argument cannot be a comma-list expansion
+spherefun/test_BMCsvd	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_BMCsvd.m': tensor literal rows must have consistent column counts
+spherefun/test_HelmholtzSolver	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_HelmholtzSolver.m': tensor literal rows must have consistent column counts
+spherefun/test_Poisson	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_Poisson.m': tensor literal rows must have consistent column counts
+spherefun/test_abs	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_abs.m': tensor literal rows must have consistent column counts
+spherefun/test_biharm	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_biharm.m': tensor literal rows must have consistent column counts
+spherefun/test_cdr	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_cdr.m': tensor literal rows must have consistent column counts
+spherefun/test_coeffs2	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_coeffs2.m': tensor literal rows must have consistent column counts
+spherefun/test_coeffs2vals_vals2coeffs	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_coeffs2vals_vals2coeffs.m': tensor literal rows must have consistent column counts
+spherefun/test_composition_operators	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_composition_operators.m': undefined variable 'chebfunpref'
+spherefun/test_constructor	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_constructor.m': tensor literal rows must have consistent column counts
+spherefun/test_contour3	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_contour3.m': undefined variable 'chebfunpref'
+spherefun/test_curl	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_curl.m': tensor literal rows must have consistent column counts
+spherefun/test_diff	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_diff.m': tensor literal rows must have consistent column counts
+spherefun/test_emptyObjects	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_emptyObjects.m': tensor literal rows must have consistent column counts
+spherefun/test_feval	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_feval.m': tensor literal rows must have consistent column counts
+spherefun/test_fevalm	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_fevalm.m': undefined variable 'chebfunpref'
+spherefun/test_gaussfilt	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_gaussfilt.m': tensor literal rows must have consistent column counts
+spherefun/test_get	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_get.m': undefined variable 'chebfunpref'
+spherefun/test_grad	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_grad.m': undefined variable 'spherefun'
+spherefun/test_inherited	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_inherited.m': tensor literal rows must have consistent column counts
+spherefun/test_isempty	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_isempty.m': tensor literal rows must have consistent column counts
+spherefun/test_iszero	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_iszero.m': tensor literal rows must have consistent column counts
+spherefun/test_laplacian	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_laplacian.m': tensor literal rows must have consistent column counts
+spherefun/test_minandmax2est	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_minandmax2est.m': undefined variable 'chebfunpref'
+spherefun/test_norm	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_norm.m': tensor literal rows must have consistent column counts
+spherefun/test_optimization	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_optimization.m': undefined variable 'chebfunpref'
+spherefun/test_partitionCombine	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_partitionCombine.m': undefined variable 'spherefun'
+spherefun/test_plotting	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_plotting.m': undefined variable 'ishold'
+spherefun/test_plus	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_plus.m': tensor literal rows must have consistent column counts
+spherefun/test_power	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_power.m': tensor literal rows must have consistent column counts
+spherefun/test_projection	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_projection.m': tensor literal rows must have consistent column counts
+spherefun/test_rank	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_rank.m': undefined variable 'chebfunpref'
+spherefun/test_roots	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_roots.m': undefined variable 'chebfunpref'
+spherefun/test_rotate	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_rotate.m': undefined variable 'chebfunpref'
+spherefun/test_sample	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_sample.m': tensor literal rows must have consistent column counts
+spherefun/test_sphharm	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_sphharm.m': tensor literal rows must have consistent column counts
+spherefun/test_subsref	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_subsref.m': undefined variable 'chebfunpref'
+spherefun/test_sum2	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_sum2.m': tensor literal rows must have consistent column counts
+spherefun/test_svd	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_svd.m': tensor literal rows must have consistent column counts
+spherefun/test_times	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_times.m': tensor literal rows must have consistent column counts
+spherefun/test_vertcat	ERROR	Could not lower function source 'chebfun/tests/spherefun/test_vertcat.m': tensor literal rows must have consistent column counts
+spherefunv/test_arithmetic	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_arithmetic.m': undefined variable 'chebfunpref'
+spherefunv/test_coeffs_vals	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_coeffs_vals.m': undefined variable 'chebfunpref'
+spherefunv/test_compose	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_compose.m': undefined variable 'chebfunpref'
+spherefunv/test_conj_imag_real	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_conj_imag_real.m': undefined variable 'chebfunpref'
+spherefunv/test_constructor	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_constructor.m': undefined variable 'chebfunpref'
+spherefunv/test_cross	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_cross.m': undefined variable 'spherefunv'
+spherefunv/test_curl	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_curl.m': undefined variable 'spherefunv'
+spherefunv/test_div	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_div.m': undefined variable 'spherefunv'
+spherefunv/test_dot	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_dot.m': undefined variable 'spherefunv'
+spherefunv/test_empty	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_empty.m': undefined variable 'spherefunv'
+spherefunv/test_feval	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_feval.m': undefined variable 'chebfunpref'
+spherefunv/test_helmholtzdecomp	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_helmholtzdecomp.m': undefined variable 'spherefunv'
+spherefunv/test_minandmax2est	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_minandmax2est.m': undefined variable 'chebfunpref'
+spherefunv/test_plotting	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_plotting.m': undefined variable 'ishold'
+spherefunv/test_size	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_size.m': undefined variable 'chebfunpref'
+spherefunv/test_subsref	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_subsref.m': undefined variable 'chebfunpref'
+spherefunv/test_syntax	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_syntax.m': undefined variable 'chebfunpref'
+spherefunv/test_tangentnormal	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_tangentnormal.m': undefined variable 'chebfunpref'
+spherefunv/test_times_divide	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_times_divide.m': undefined variable 'chebfunpref'
+spherefunv/test_transpose	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_transpose.m': undefined variable 'spherefunv'
+spherefunv/test_vectorRelations	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_vectorRelations.m': undefined variable 'chebfunpref'
+spherefunv/test_vertcat	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_vertcat.m': undefined variable 'chebfunpref'
+spherefunv/test_vort	ERROR	Could not lower function source 'chebfun/tests/spherefunv/test_vort.m': undefined variable 'spherefunv'
+spinop/test_spin	ERROR	Undefined function: spinop
+spinop/test_spinop	ERROR	Undefined function: spinop
+spinop2/test_spin2	ERROR	Undefined function: spinop2
+spinop2/test_spinop2	ERROR	Undefined function: spinop2
+spinop3/test_spin3	ERROR	Could not compile function source 'chebfun/tests/spinop3/test_spin3.m': brace indexing requires a cell-like value
+spinop3/test_spinop3	ERROR	Could not compile function source 'chebfun/tests/spinop3/test_spinop3.m': brace indexing requires a cell-like value
+spinopsphere/test_spinopsphere	ERROR	Undefined function: spinopsphere
+spinopsphere/test_spinsphere	ERROR	Undefined function: spinopsphere
+spinpref/test_spinpref	ERROR	Undefined function: spinpref
+spinpref2/test_spinpref2	ERROR	Undefined function: spinpref2
+spinpref3/test_spinpref3	ERROR	Undefined function: spinpref3
+spinprefsphere/test_spinprefsphere	ERROR	Undefined function: spinprefsphere
+spinscheme/test_phiFun	ERROR	Could not compile function source 'chebfun/tests/spinscheme/test_phiFun.m': operator is not defined for the proven operand value category
+spinscheme/test_startMultistep	ERROR	Could not compile function source 'chebfun/tests/spinscheme/test_startMultistep.m': operator is not defined for the proven operand value category
+treeVar/test_bivariate	ERROR	Could not parse function source 'chebfun/tests/treeVar/test_bivariate.m': Syntax error at position 0: expected identifier
+treeVar/test_diffArguments	ERROR	Could not parse function source 'chebfun/tests/treeVar/test_diffArguments.m': Syntax error at position 0: expected identifier
+treeVar/test_plotTree	ERROR	Could not parse function source 'chebfun/tests/treeVar/test_plotTree.m': Syntax error at position 0: expected identifier
+treeVar/test_printTree	ERROR	Could not parse function source 'chebfun/tests/treeVar/test_printTree.m': Syntax error at position 0: expected identifier
+treeVar/test_sortConditions	ERROR	Could not parse function source 'chebfun/tests/treeVar/test_sortConditions.m': Syntax error at position 0: expected identifier
+treeVar/test_toFirstOrder	ERROR	Could not parse function source 'chebfun/tests/treeVar/test_toFirstOrder.m': Syntax error at position 0: expected ')' to close parentheses
+treeVar/test_univariate	ERROR	Could not parse function source 'chebfun/tests/treeVar/test_univariate.m': Syntax error at position 0: expected identifier
+trigspec/test_multmat	ERROR	Could not compile function source 'chebfun/tests/trigspec/test_multmat.m': local may be read before it is assigned
+trigtech/test_abs	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_abs.m': undefined variable 'trigtech'
+trigtech/test_alias	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_alias.m': undefined variable 'trigtech'
+trigtech/test_any	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_any.m': undefined variable 'trigtech'
+trigtech/test_assignColumns	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_assignColumns.m': undefined variable 'trigtech'
+trigtech/test_cell2mat	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_cell2mat.m': undefined variable 'trigtech'
+trigtech/test_circconv	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_circconv.m': undefined variable 'trigtech'
+trigtech/test_coeffs2vals	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_coeffs2vals.m': undefined variable 'trigtech'
+trigtech/test_compose	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_compose.m': undefined variable 'trigtech'
+trigtech/test_conj	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_conj.m': undefined variable 'trigtech'
+trigtech/test_constructor	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_constructor.m': undefined variable 'trigtech'
+trigtech/test_cumsum	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_cumsum.m': undefined variable 'trigtech'
+trigtech/test_diff	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_diff.m': undefined variable 'trigtech'
+trigtech/test_diffmat	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_diffmat.m': undefined variable 'trigtech'
+trigtech/test_feval	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_feval.m': undefined variable 'trigtech'
+trigtech/test_fliplr	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_fliplr.m': undefined variable 'trigtech'
+trigtech/test_flipud	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_flipud.m': undefined variable 'trigtech'
+trigtech/test_happinessCheck	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_happinessCheck.m': undefined variable 'trigtech'
+trigtech/test_imag	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_imag.m': undefined variable 'trigtech'
+trigtech/test_innerProduct	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_innerProduct.m': undefined variable 'trigtech'
+trigtech/test_isempty	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_isempty.m': undefined variable 'trigtech'
+trigtech/test_isequal	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_isequal.m': undefined variable 'trigtech'
+trigtech/test_isfinite	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_isfinite.m': undefined variable 'trigtech'
+trigtech/test_isinf	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_isinf.m': undefined variable 'trigtech'
+trigtech/test_isnan	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_isnan.m': undefined variable 'trigtech'
+trigtech/test_isreal	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_isreal.m': undefined variable 'trigtech'
+trigtech/test_iszero	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_iszero.m': undefined variable 'trigtech'
+trigtech/test_length	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_length.m': undefined variable 'trigtech'
+trigtech/test_mat2cell	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_mat2cell.m': undefined variable 'trigtech'
+trigtech/test_max	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_max.m': undefined variable 'trigtech'
+trigtech/test_min	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_min.m': undefined variable 'trigtech'
+trigtech/test_minandmax	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_minandmax.m': undefined variable 'trigtech'
+trigtech/test_minus	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_minus.m': undefined variable 'trigtech'
+trigtech/test_mldivide	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_mldivide.m': undefined variable 'trigtech'
+trigtech/test_mrdivide	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_mrdivide.m': undefined variable 'trigtech'
+trigtech/test_mtimes	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_mtimes.m': undefined variable 'trigtech'
+trigtech/test_plus	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_plus.m': undefined variable 'trigtech'
+trigtech/test_poly	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_poly.m': undefined variable 'trigtech'
+trigtech/test_prolong	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_prolong.m': undefined variable 'trigtech'
+trigtech/test_qr	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_qr.m': undefined variable 'trigtech'
+trigtech/test_quadpts	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_quadpts.m': undefined variable 'trigtech'
+trigtech/test_rdivide	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_rdivide.m': undefined variable 'trigtech'
+trigtech/test_real	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_real.m': undefined variable 'trigtech'
+trigtech/test_restrict	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_restrict.m': undefined variable 'trigtech'
+trigtech/test_roots	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_roots.m': undefined variable 'trigtech'
+trigtech/test_sample	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_sample.m': undefined variable 'trigtech'
+trigtech/test_scaleInvariance	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_scaleInvariance.m': undefined variable 'trigtech'
+trigtech/test_sign	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_sign.m': undefined variable 'trigtech'
+trigtech/test_simplify	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_simplify.m': undefined variable 'trigtech'
+trigtech/test_size	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_size.m': undefined variable 'trigtech'
+trigtech/test_sum	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_sum.m': undefined variable 'trigtech'
+trigtech/test_times	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_times.m': undefined variable 'trigtech'
+trigtech/test_trigcoeffs	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_trigcoeffs.m': undefined variable 'trigtech'
+trigtech/test_vals2coeffs	ERROR	Could not lower function source 'chebfun/tests/trigtech/test_vals2coeffs.m': undefined variable 'trigtech'
+unbndfun/test_changeMap	ERROR	Could not lower function source 'chebfun/tests/unbndfun/test_changeMap.m': undefined variable 'fail'
+unbndfun/test_compose	ERROR	Could not lower function source 'chebfun/tests/unbndfun/test_compose.m': undefined variable 'fail'
+unbndfun/test_constructor	ERROR	Could not lower function source 'chebfun/tests/unbndfun/test_constructor.m': undefined variable 'fail'
+unbndfun/test_createMap	ERROR	Could not lower function source 'chebfun/tests/unbndfun/test_createMap.m': undefined variable 'fail'
+unbndfun/test_cumsum	ERROR	Could not lower function source 'chebfun/tests/unbndfun/test_cumsum.m': undefined variable 'fail'
+unbndfun/test_diff	ERROR	Could not lower function source 'chebfun/tests/unbndfun/test_diff.m': undefined variable 'fail'
+unbndfun/test_innerProduct	ERROR	Could not lower function source 'chebfun/tests/unbndfun/test_innerProduct.m': undefined variable 'fail'
+unbndfun/test_mldivide	ERROR	Could not lower function source 'chebfun/tests/unbndfun/test_mldivide.m': undefined variable 'fail'
+unbndfun/test_mrdivide	ERROR	Could not lower function source 'chebfun/tests/unbndfun/test_mrdivide.m': undefined variable 'fail'
+unbndfun/test_restrict	ERROR	Could not lower function source 'chebfun/tests/unbndfun/test_restrict.m': undefined variable 'fail'
+unbndfun/test_sum	ERROR	Could not lower function source 'chebfun/tests/unbndfun/test_sum.m': undefined variable 'fail'

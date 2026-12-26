@@ -1,0 +1,13 @@
+# Command syntax passes its words as text
+# `f a b` is `f('a', 'b')`, also with parentheses inside the words.
+--- run.m
+words x(3) y
+words -all
+--- words.m
+function words(varargin)
+fprintf('%s|', varargin{:});
+fprintf('\n');
+end
+--- expect
+x(3)|y|
+-all|

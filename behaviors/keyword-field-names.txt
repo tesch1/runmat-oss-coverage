@@ -1,0 +1,13 @@
+# A keyword after a dot is a field name
+# `s.import`, `s.end` and `s.properties` are usual names of fields.
+--- run.m
+s = struct();
+s.import = {'a', 'b'};
+s.end = 7;
+s.properties = 1;
+s.if = 2;
+disp(numel(s.import))
+disp(s.end + s.properties + s.if)
+--- expect
+2
+10

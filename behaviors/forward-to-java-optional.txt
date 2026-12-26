@@ -1,0 +1,15 @@
+# A file that names Java classes in a branch that does not run is no error
+# 
+--- run.m
+disp(maybe(1))
+--- maybe.m
+function r = maybe(x)
+r = x;
+if x > 5
+  import java.awt.*
+  ge = java.awt.GraphicsEnvironment.getLocalGraphicsEnvironment();
+  r = javaMethod('valueOf', 'java.lang.Integer', 3);
+end
+end
+--- expect
+1

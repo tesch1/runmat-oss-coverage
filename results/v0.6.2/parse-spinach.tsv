@@ -1,0 +1,507 @@
+etc/data_processing/destreak.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 51
+etc/estimators/guess_j_nuc.m	FAIL	expected '}' to close cell literal < line 1
+etc/estimators/guess_j_pro.m	FAIL	expected '}' to close cell literal < line 1
+etc/hebrew/hebrew.m	FAIL	expected identifier < line 1
+etc/molecules/allyl_pyruvate.m	FAIL	expected '}' to close cell literal < line 1
+etc/molecules/dac_reaction.m	FAIL	expected '}' to close cell literal < line 1
+etc/molecules/lactate.m	FAIL	expected '}' to close cell literal < line 1
+etc/textbook/lorentz.m	FAIL	expected '}' to close cell literal < line 1
+examples/cce/case_studies/Jeschke_2026/lcce_glycerol_orders.m	FAIL	expected '}' to close cell literal < line 1
+examples/cce/case_studies/Jeschke_2026/lcce_glycerol_pulses.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 87
+examples/cce/case_studies/Jeschke_2026/lcce_glycerol_radial.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 51
+examples/cce/cce_erbium_cawo4.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 82
+examples/cce/cce_nv_diamond.m	FAIL	expected 'function' after function modifier < line 1
+examples/dnp_liq/ccdnp/freq_scan_main_text.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 67
+examples/dnp_liq/ccdnp/freq_scan_si_sys_a.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 70
+examples/dnp_liq/ccdnp/freq_scan_si_sys_b.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 70
+examples/dnp_liq/ccdnp/tau_scan_main_text.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 72
+examples/dnp_liq/ccdnp/tau_scan_si_sys_a.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 69
+examples/dnp_liq/ccdnp/tau_scan_si_sys_b.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 69
+examples/dnp_liq/jdnp/energy_levels.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_liq/jdnp/fig_1_exch_and_field_scan.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 48
+examples/dnp_liq/jdnp/fig_5_spatial_distribution.m	FAIL	'axis' command syntax does not support 'square' < line 1
+examples/dnp_liq/odnp_liquid_1.m	FAIL	expected ']' < line 1
+examples/dnp_liq/odnp_liquid_2.m	FAIL	expected ']' < line 1
+examples/dnp_liq/odnp_liquid_3.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/beam_dnp/beam_parameter_scan.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 73
+examples/dnp_sol/cross_effect_field_scan_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/cross_effect_freq_scan_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/cross_effect_freq_scan_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/cross_effect_freq_scan_3.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/crosspol_powder_static_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/novel_dnp/novel_parameter_scan.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 80
+examples/dnp_sol/solid_effect_field_scan_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/novel_x_rep_time_ensemble_b1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/novel_x_rep_time_ensemble_b1_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/novel_x_rep_time_ensemble_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/novel_x_rep_time_single.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/top_q_con_time_ensemble_b1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/top_q_con_time_ensemble_b1_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/top_q_con_time_ensemble_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/top_q_con_time_single.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/top_q_nutation_ensemble_b1_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/top_q_rep_time_ensemble_b1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/top_q_rep_time_ensemble_b1_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/top_q_rep_time_ensemble_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/top_q_rep_time_single.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/tppm_q_con_time_ensemble_b1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/tppm_q_con_time_ensemble_b1_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/tppm_q_con_time_ensemble_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/tppm_q_con_time_single.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/tppm_q_rep_time_ensemble_b1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/tppm_q_rep_time_ensemble_b1_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/tppm_q_rep_time_ensemble_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/tppm_q_rep_time_single.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_con_time_ensemble_b1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_con_time_ensemble_b1_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_con_time_ensemble_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_con_time_ensemble_r_T1e.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_con_time_ensemble_r_T1n.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_con_time_ensemble_r_T2e.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_con_time_ensemble_r_T2n.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_con_time_single.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_field_profile_ensemble_b1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_field_profile_ensemble_b1_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_field_profile_ensemble_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_field_profile_ensemble_r_T1e.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_field_profile_ensemble_r_T1n.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_field_profile_ensemble_r_T2e.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_field_profile_ensemble_r_T2n.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_field_profile_single.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_nutation_ensemble_b1_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_rep_time_ensemble_b1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_rep_time_ensemble_b1_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_rep_time_ensemble_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_rep_time_ensemble_r_T1e.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_rep_time_ensemble_r_T1n.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_rep_time_ensemble_r_T2e.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_rep_time_ensemble_r_T2n.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_q_rep_time_single.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_w_field_profile_ensemble_b1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_w_field_profile_ensemble_b1_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_w_field_profile_ensemble_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_w_field_profile_single.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_w_pulse_dur_ensemble_b1.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_w_pulse_dur_ensemble_b1_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_w_pulse_dur_ensemble_r.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/steady_state/xix_w_pulse_dur_single.m	FAIL	expected '}' to close cell literal < line 1
+examples/dnp_sol/top_dnp/top_parameter_scan.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 74
+examples/dnp_sol/tppm_dnp/tppm_parameter_scan.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 74
+examples/dnp_sol/xix_dnp/xix_parameter_scan.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 74
+examples/esr_liq_pulsed/endor_benzoquinone.m	FAIL	expected '}' to close cell literal < line 1
+examples/esr_liq_pulsed/endor_methyl.m	FAIL	expected '}' to close cell literal < line 1
+examples/esr_liq_pulsed/endor_phenyl.m	FAIL	expected '}' to close cell literal < line 1
+examples/esr_liq_pulsed/pulse_acquire_benzoquinone.m	FAIL	expected '}' to close cell literal < line 1
+examples/esr_sol_pulsed/endor_davies_nox_crystal.m	FAIL	expected '}' to close cell literal < line 1
+examples/esr_sol_pulsed/endor_davies_nox_powder.m	FAIL	expected '}' to close cell literal < line 1
+examples/esr_sol_pulsed/endor_mims_bdpa.m	FAIL	expected '}' to close cell literal < line 1
+examples/esr_sol_pulsed/hard_3_pulse_deer_gd_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/esr_sol_pulsed/hard_3_pulse_deer_gd_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/esr_sol_pulsed/hard_3_pulse_deer_no.m	FAIL	expected '}' to close cell literal < line 1
+examples/esr_sol_pulsed/hard_3_pulse_echo_gd.m	FAIL	expected '}' to close cell literal < line 1
+examples/esr_sol_pulsed/hard_3_pulse_echo_no.m	FAIL	expected '}' to close cell literal < line 1
+examples/esr_sol_pulsed/hyscore_nitroxide_powder.m	FAIL	expected '}' to close cell literal < line 1
+examples/esr_sol_pulsed/ridme_cu_nitroxide.m	FAIL	expected '}' to close cell literal < line 1
+examples/extremes/high_symmetry_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/extremes/high_symmetry_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/fitting/fumarate_global.m	FAIL	expected '}' to close cell literal < line 1
+examples/fitting/maleate_global.m	FAIL	expected '}' to close cell literal < line 1
+examples/fitting/nmr_kinetics/glucose_exsy_a.m	FAIL	expected '}' to close cell literal < line 1
+examples/fitting/nmr_kinetics/glucose_exsy_b.m	FAIL	expected '}' to close cell literal < line 1
+examples/fitting/nmr_rdc/saupe_example.m	FAIL	'axis' command syntax does not support 'square' < line 1
+examples/fundamentals/convention_tests/rotations_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/derivative_tests/dirdiff_3_rect.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/derivative_tests/dirdiff_3_trap.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/derivative_tests/dirdiff_4_rect.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/derivative_tests/dirdiff_4_trap.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/derivative_tests/dirdiff_5_rect.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/derivative_tests/dirdiff_6_rect.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/derivative_tests/dirdiff_7_rect.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/derivative_tests/dirdiff_8_rect.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/high_spin_system_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/mas_fplanck_powder.m	FAIL	expected identifier < line 1
+examples/fundamentals/mas_fplanck_slices.m	FAIL	expected identifier < line 1
+examples/fundamentals/operator_tests/commutation_3.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/operator_tests/commutation_4.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/pfg_test_1.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 69
+examples/fundamentals/pfg_test_2.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 77
+examples/fundamentals/quadratures/mas_benchmark.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/roof_effect.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/snapshot_pod_nmr.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/spin_lock.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/state_tests/normalization_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/state_tests/normalization_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/state_tests/state_consistency_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/state_tests/state_consistency_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/state_tests/state_consistency_3.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/state_tests/thermal_equilibrium_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/state_tests/thermal_equilibrium_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/state_tests/thermal_equilibrium_5.m	FAIL	unexpected token: Methods < line 1
+examples/fundamentals/strong_coupling.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/symmetry_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/symmetry_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/symmetry_3.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/symmetry_4.m	FAIL	expected '}' to close cell literal < line 1
+examples/fundamentals/tensor_structures/polyadic_test_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/giant_spin/case_studies/ho_twelfth_rank/dimer_exchange_types.m	FAIL	expected '}' to close cell literal < line 1
+examples/giant_spin/case_studies/ho_twelfth_rank/mn3_trimer_levels.m	FAIL	expected '}' to close cell literal < line 1
+examples/giant_spin/case_studies/ho_twelfth_rank/mn3_trimer_magn.m	FAIL	expected '}' to close cell literal < line 1
+examples/giant_spin/nuclear_relaxation_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/giant_spin/triple_dy_eqmag_field.m	FAIL	expected '}' to close cell literal < line 1
+examples/giant_spin/triple_dy_eqmag_temp.m	FAIL	expected '}' to close cell literal < line 1
+examples/giant_spin/triple_dy_levels.m	FAIL	expected '}' to close cell literal < line 1
+examples/giant_spin/triple_dy_magn.m	FAIL	expected '}' to close cell literal < line 1
+examples/giant_spin/triple_tb_eqmag_field.m	FAIL	expected '}' to close cell literal < line 1
+examples/giant_spin/triple_tb_eqmag_temp.m	FAIL	expected '}' to close cell literal < line 1
+examples/imaging/distant_dipolar/ddf_bore_image.m	FAIL	'axis' command syntax accepts only one argument < line 1
+examples/imaging/dpfgse_signal_select.m	FAIL	expected '}' to close cell literal < line 1
+examples/imaging/dpfgse_signal_suppress.m	FAIL	expected '}' to close cell literal < line 1
+examples/imaging/press_2d_example.m	FAIL	expected '}' to close cell literal < line 1
+examples/imaging/press_3d_example.m	FAIL	expected '}' to close cell literal < line 1
+examples/kinetics/aziridine_exsy_1.m	FAIL	expected ']' < line 1
+examples/kinetics/aziridine_exsy_2.m	FAIL	expected ']' < line 1
+examples/kinetics/exchange_symmetric.m	FAIL	expected '}' to close cell literal < line 1
+examples/kinetics/flux_symmetric.m	FAIL	expected '}' to close cell literal < line 1
+examples/kinetics/frydman_pump_a.m	FAIL	expected identifier < line 1
+examples/kinetics/frydman_pump_b.m	FAIL	expected identifier < line 1
+examples/kinetics/glucose_exsy_a.m	FAIL	expected '}' to close cell literal < line 1
+examples/kinetics/glucose_exsy_b.m	FAIL	expected '}' to close cell literal < line 1
+examples/kinetics/mas_exchange_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/kinetics/nonlinear/diels_alder_spec.m	FAIL	expected '}' to close cell literal < line 1
+examples/kinetics/relayed_hyperpol.m	FAIL	expected '}' to close cell literal < line 1
+examples/liquid_crystals/rdc_fourspin.m	FAIL	expected '}' to close cell literal < line 1
+examples/liquid_crystals/rdc_twospin.m	FAIL	expected '}' to close cell literal < line 1
+examples/microfluidics/plain_diff.m	FAIL	'axis' command syntax does not support 'vis3d' < line 1
+examples/microfluidics/plain_flow.m	FAIL	'axis' command syntax does not support 'vis3d' < line 1
+examples/microfluidics/reacting_flow.m	FAIL	'axis' command syntax does not support 'vis3d' < line 1
+examples/nmr_liquids/clip_hsqc_camphor.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 58
+examples/nmr_liquids/clip_hsqc_sucrose.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 61
+examples/nmr_liquids/coloc_test.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/cosy45_rotenone.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/cosy90_derome.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/cosy90_rotenone.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/ct_cosy_2spins.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/ct_cosy_rotenone.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/ct_cosy_three_spin.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/ct_hsqc_2spins.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/ct_hsqc_strychnine.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 47
+examples/nmr_liquids/ct_hsqc_sucrose.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 58
+examples/nmr_liquids/dept_strychnine.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 47
+examples/nmr_liquids/deptq_strychnine.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 47
+examples/nmr_liquids/hetcor_strychnine.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 47
+examples/nmr_liquids/hetcor_sucrose.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 58
+examples/nmr_liquids/hmbc_camphor.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 51
+examples/nmr_liquids/hmbc_cyprinol.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 48
+examples/nmr_liquids/hmbc_sucrose.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 58
+examples/nmr_liquids/hmqc_cyprinol.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 50
+examples/nmr_liquids/hmqc_strychnine.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 48
+examples/nmr_liquids/hmqc_sucrose.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 59
+examples/nmr_liquids/hoesy_strychnine.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 58
+examples/nmr_liquids/hsqc_cyprinol.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 50
+examples/nmr_liquids/hsqc_strychnine.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 48
+examples/nmr_liquids/hsqc_sucrose.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 59
+examples/nmr_liquids/inad_cyprinol.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 51
+examples/nmr_liquids/inad_sucrose.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 60
+examples/nmr_liquids/inad_three_spin.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/inad_three_spin_2d.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/inept_strychnine.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 46
+examples/nmr_liquids/mqs_six_spin.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/noe_four_spin.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/noe_two_spin_het.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/noe_two_spin_hom.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/noe_zq_beats.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/pa_rotenone.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/pa_styrene.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/pansy_dual_ch.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 48
+examples/nmr_liquids/radiation_damping/rd_coupled_pair.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_liquids/radiation_damping/rd_coupled_spectrum.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_overtone/cpmas_glycine_accum.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_overtone/cpmas_glycine_match_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_overtone/cpmas_glycine_match_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_overtone/cpmas_glycine_simple.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_overtone/cpmas_valine_accum.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_overtone/cpmas_valine_match_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_overtone/cpmas_valine_match_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_overtone/cpmas_valine_simple.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_paramag/calbindin/tm_1igv_lcurve.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 42
+examples/nmr_paramag/carb_anh/s166c_lcurve.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 47
+examples/nmr_paramag/carb_anh/s217c_lcurve.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 47
+examples/nmr_paramag/carb_anh/s220c_lcurve.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 47
+examples/nmr_paramag/carb_anh/s50c_lcurve.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 47
+examples/nmr_proteins/hcanh_simple.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_proteins/hcch_cosy_simple.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_proteins/hnca_simple.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_proteins/hncaco_simple.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_proteins/hnco_simple.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_proteins/hncoca_simple.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/case_studies/cp_square_vs_ramp/cp_adiabatic_vs_optimcon.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/case_studies/cp_square_vs_ramp/cp_square_vs_ramp.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/cp_contact_mas_nh_floquet.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/cp_contact_mas_nh_fplanck.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/cp_contact_mas_nh_gridfree.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/cp_contact_mas_nhh.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/cp_crystal_static_nh.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/cp_crystal_static_nhh.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/cp_matching_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/cp_matching_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/cp_matching_3.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/cp_matching_4.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/cp_powder_static_nh.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/cp_powder_static_nhh.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/cp_respiration.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/fitting/bromide_csa_nqi/kbr_mas_fitting.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/hmqc_mas_dq.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/hmqc_mas_sq.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/pdsd_simple.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/pisema_tilt.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/redor_curve.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/respdor_pair.m	FAIL	expected ']' < line 1
+examples/nmr_solids/sr26_relay.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/static_powder_nqi_b.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_solids/tedor_filter.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_spen/dosy_oneshot_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_spen/psyche_rotenone.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_spen/psycosy_acrolein.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_spen/psycosy_dbpa.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_spen/psycosy_salsalate.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_spen/ufcosy_2spin.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_spen/ufcosy_3spin.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_spen/ufmq_6spin.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_zerofield/earth_field_dfp.m	FAIL	expected '}' to close cell literal < line 1
+examples/nmr_zerofield/zero_field_methanol.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/bloch_siegert/bloch_siegert_a.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/bloch_siegert/bloch_siegert_b.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/bloch_siegert/yusuke_dec.m	FAIL	expected identifier < line 1
+examples/optimal_control/case_studies/Lindale_arXiv_2026/alanine_64p.m	FAIL	expected ']' to close matrix literal < line 1
+examples/optimal_control/case_studies/Lindale_arXiv_2026/alanine_64p_cs.m	FAIL	expected ']' to close matrix literal < line 1
+examples/optimal_control/case_studies/Lindale_arXiv_2026/alanine_8p.m	FAIL	expected ']' to close matrix literal < line 1
+examples/optimal_control/case_studies/Lindale_arXiv_2026/alanine_timing.m	FAIL	expected ']' to close matrix literal < line 1
+examples/optimal_control/case_studies/Smelko_ChemRxiv_2026/mqmas_efficiency.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 113
+examples/optimal_control/distortions/distortions_figure_3.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/distortions/distortions_figure_4_bot.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/distortions/distortions_figure_4_top.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/features_curv.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/features_diss_drift.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/magic_pulse_cart.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/magic_pulse_phase.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/mas_powder_control.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 92
+examples/optimal_control/steady_orbit/rise_hiper.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/steady_orbit/rise_ideal.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/steady_orbit/solid_effect_chirp.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/steady_orbit/solid_effect_dq.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/steady_orbit/solid_effect_int.m	FAIL	expected '}' to close cell literal < line 1
+examples/optimal_control/steady_orbit/solid_effect_xix.m	FAIL	expected '}' to close cell literal < line 1
+examples/parahydrogen/altadena_propanal.m	FAIL	expected '}' to close cell literal < line 1
+examples/parahydrogen/case_studies/hyperpolarised_deuterium/bubble_pulse_acquire.m	FAIL	expected '}' to close cell literal < line 1
+examples/parahydrogen/case_studies/hyperpolarised_deuterium/just_bubbling.m	FAIL	expected '}' to close cell literal < line 1
+examples/parahydrogen/case_studies/hyperpolarised_deuterium/kinetic_isotope_effect.m	FAIL	expected '}' to close cell literal < line 1
+examples/parahydrogen/case_studies/spontaneous_singlet_to_z/rlx_trajectory.m	FAIL	expected '}' to close cell literal < line 1
+examples/parahydrogen/ortho_deuterium.m	FAIL	expected '}' to close cell literal < line 1
+examples/parahydrogen/pasadena_ethylbenzene.m	FAIL	expected '}' to close cell literal < line 1
+examples/parahydrogen/pasadena_propanal.m	FAIL	expected '}' to close cell literal < line 1
+examples/parahydrogen/sabre_pyridine.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/circuit_qed/cavity_binomial_safe.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/circuit_qed/cavity_dual_rail_safe.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/circuit_qed/cavity_fock_grape_a.m	FAIL	unexpected token: RBracket < line 1
+examples/quantum_tech/circuit_qed/cavity_fock_grape_b.m	FAIL	unexpected token: RBracket < line 1
+examples/quantum_tech/circuit_qed/cavity_safe_dephasing.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/circuit_qed/cross_resonance.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/circuit_qed/parametric_beam_splitter.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/circuit_qed/transmon_stark_ramp.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/geometric_phase_gate.m	FAIL	unexpected token: RBracket < line 1
+examples/quantum_tech/jaynes_cummings_a.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/jaynes_cummings_b.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/jaynes_cummings_c.m	FAIL	unexpected token: RBracket < line 1
+examples/quantum_tech/optomechanics/optomech_sideband.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/spin_cavity_purcell_effect.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/spin_cavity_vacuum_rabi.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/spin_phonon_avoided_crossing.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/spin_phonon_dephasing.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/spin_phonon_swap.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/transmon_cavity_swap.m	FAIL	expected '}' to close cell literal < line 1
+examples/quantum_tech/transmon_transfer.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/cpmg_echo_train.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/csa_csa_xcorr_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/csa_csa_xcorr_2.m	FAIL	expected ']' < line 1
+examples/relaxation_theory/dd_csa_xcorr_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/dd_quad_xcorr_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/dd_relaxation_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/dd_relaxation_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/dd_relaxation_3.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/from_md/ngce_test.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/from_md/rwalk_plot.m	FAIL	'axis' command syntax does not support 'square' < line 1
+examples/relaxation_theory/from_md/sucrose_eight_spins.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 58
+examples/relaxation_theory/from_md/sucrose_three_spins.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 57
+examples/relaxation_theory/hfc_relaxation_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/maz_noesy_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/maz_noesy_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/maz_pulse_acquire.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/nz_vs_redfield_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/scalar_relaxation_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/sle2rlx_vs_redfield.m	FAIL	expected '}' to close cell literal < line 1
+examples/relaxation_theory/sle_esr_pot_psi_1.m	FAIL	unexpected token: RBracket < line 1
+examples/relaxation_theory/sle_esr_pot_psi_2.m	FAIL	unexpected token: RBracket < line 1
+examples/relaxation_theory/sle_esr_pot_psi_3.m	FAIL	unexpected token: RBracket < line 1
+examples/relaxation_theory/sle_nmr_dd_csa.m	FAIL	expected '}' to close cell literal < line 1
+examples/singlet_states/carbon_singlet.m	FAIL	expected '}' to close cell literal < line 1
+examples/singlet_states/dipolar_singlet.m	FAIL	expected '}' to close cell literal < line 1
+examples/singlet_states/eigenstate_analysis.m	FAIL	expected '}' to close cell literal < line 1
+examples/singlet_states/warren_singlet.m	FAIL	expected '}' to close cell literal < line 1
+examples/spin_chemistry/cidnp_geminate.m	FAIL	expected '}' to close cell literal < line 1
+examples/spin_chemistry/cidnp_nz_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/spin_chemistry/singlet_yield_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/spin_chemistry/singlet_yield_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/spin_chemistry/singlet_yield_3.m	FAIL	expected '}' to close cell literal < line 1
+examples/spin_chemistry/singlet_yield_4.m	FAIL	expected '}' to close cell literal < line 1
+examples/spin_chemistry/singlet_yield_5.m	FAIL	expected '}' to close cell literal < line 1
+examples/spin_chemistry/singlet_yield_anisotropy_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/spin_chemistry/singlet_yield_anisotropy_2.m	FAIL	expected '}' to close cell literal < line 1
+examples/spin_chemistry/singlet_yield_anisotropy_3.m	FAIL	expected '}' to close cell literal < line 1
+examples/spin_chemistry/singlet_yield_nz_1.m	FAIL	expected '}' to close cell literal < line 1
+examples/spin_chemistry/singlet_yield_nz_2.m	FAIL	expected '}' to close cell literal < line 1
+experiments/epr_orisel_transitions.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 114
+experiments/esr_hyperfine/endor_davies.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 107
+experiments/esr_hyperfine/endor_mims_ideal.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 102
+experiments/hyperpol/dnp_field_scan.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 100
+experiments/hyperpol/dnp_freq_scan.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 149
+experiments/imaging/crazed_ddf.m	FAIL	expected identifier < line 1
+experiments/imaging/phase_enc_2d.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 97
+experiments/imaging/phase_enc_3d.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 127
+experiments/microfluidics/simple_flow.m	FAIL	expected identifier < line 1
+experiments/nmr_liquids/ct_cosy.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 83
+experiments/nmr_solids/stmas_filter.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+experiments/nmr_solids/tsar.m	FAIL	expected identifier < line 1
+experiments/nmr_solids/wlg4.m	FAIL	unexpected token: Events < line 1
+experiments/pseudocon/interpmat.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 56
+experiments/pseudocon/pcs_combi_fit.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 96
+experiments/relaxan.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 63
+experiments/slowpass.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 196
+experiments/spen/spencosy.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 143
+experiments/spen/spendosy.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 169
+experiments/spen/spendosycosy.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 173
+experiments/spin_chem/rydmr_exp.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 81
+interfaces/jcamp/jcamp_export.m	FAIL	unexpected token: Methods < line 1
+kernel/average.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 173
+kernel/cache/cacheman.m	FAIL	expected 'catch' after try < line 1
+kernel/cache/sle_operators.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 175
+kernel/cce/cce_acquire.m	FAIL	unexpected token: Events < line 1
+kernel/cce/cce_pulse_events.m	FAIL	expected identifier < line 1
+kernel/cce/cce_schedule.m	FAIL	unexpected token: Events < line 1
+kernel/cce/cce_segments.m	FAIL	expected identifier < line 1
+kernel/coherent.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+kernel/contexts/crystal.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+kernel/contexts/device.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+kernel/contexts/floquet.m	FAIL	expected identifier < line 1
+kernel/contexts/gridfree.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+kernel/contexts/imaging.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+kernel/contexts/liquid.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+kernel/contexts/powder.m	FAIL	expected identifier < line 1
+kernel/contexts/singlerot.m	FAIL	expected identifier < line 1
+kernel/conventions/transforms/gauss2mhz.m	FAIL	unexpected token: Minus < line 1
+kernel/conventions/transforms/mhz2gauss.m	FAIL	unexpected token: Minus < line 1
+kernel/conventions/transforms/mt2hz.m	FAIL	unexpected token: Minus < line 1
+kernel/derivatives/fdhess.m	FAIL	expected '}' to close cell literal < line 1
+kernel/eigenfields/eigenfields.m	FAIL	expected '}' to close cell literal < line 1
+kernel/grids/grid_plot.m	FAIL	'axis' command syntax does not support 'square' < line 1
+kernel/grids/repulsion.m	FAIL	'axis' command syntax does not support 'square' < line 1
+kernel/hamiltonian.m	FAIL	expected identifier < line 1
+kernel/kinetics/equilibrate.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+kernel/krylov.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+kernel/operators/sin_tran.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 40
+kernel/operators/twospinist.m	FAIL	expected '}' to close cell literal < line 1
+kernel/optimcon/ens_block.m	FAIL	MIR cell index lowering expects expression selectors or end-relative selectors < line 148
+kernel/optimcon/mas_drifts.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 118
+kernel/optimcon/optimcon.m	FAIL	Syntax error at position 42865: expected '}' to close cell literal (found: ''amp_controls'') (expected: '}') < line 1
+kernel/overloads/@rcv/rcv.m	CRASH	panic: panicked at
+kernel/overloads/@ttclass/amensolve.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+kernel/plotting/cst_display.m	FAIL	'axis' command syntax does not support 'square' < line 1
+kernel/plotting/efg_display.m	FAIL	'axis' command syntax does not support 'square' < line 1
+kernel/plotting/fig2tiles.m	FAIL	expected identifier < line 1
+kernel/plotting/hfc_display.m	FAIL	'axis' command syntax does not support 'square' < line 1
+kernel/plotting/kbox.m	FAIL	expected identifier < line 1
+kernel/plotting/plot_2d.m	FAIL	'axis' command syntax does not support 'square' < line 1
+kernel/plotting/write_movie.m	FAIL	'axis' command syntax does not support 'vis3d' < line 1
+kernel/pulses/pulse_demod.m	FAIL	expected identifier < line 1
+kernel/pulses/vg_pulse.m	FAIL	expected '}' to close cell literal < line 1
+kernel/pulses/wave_basis.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 51
+kernel/relaxation.m	FAIL	Syntax error at position 31304: expected '}' to close cell literal (found: ''redfield'') (expected: '}') < line 1
+kernel/states/partner_state.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 130
+kernel/utilities/apodisation.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 190
+kernel/utilities/ddf_hamiltonian.m	FAIL	expected identifier < line 1
+kernel/utilities/hash_ismember.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 35
+kernel/utilities/hash_unique.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 28
+kernel/utilities/kill_spin.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+kernel/utilities/ngce.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 121
+kernel/utilities/path_trace.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 121
+kernel/utilities/pod_evolve.m	FAIL	expected ')' to close parentheses < line 1
+kernel/utilities/report.m	FAIL	expected 'catch' after try < line 1
+kernel/utilities/rotor_stack.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 111
+kernel/utilities/rwalk.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 57
+kernel/utilities/sim2liouv.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+kernel/utilities/sphten2zeeman.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 48
+kernel/utilities/spin_bath.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+kernel/utilities/svd_shrink.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+kernel/utilities/symmetry.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 146
+tests/kernel/private/slice_click/ginput.m	FAIL	expected identifier < line 1
+tests/kernel/test_cce_bath.m	FAIL	expected multi-assignment target < line 1
+tests/kernel/test_cce_checkpoint.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_cce_controls.m	FAIL	expected member name after '.' < line 1
+tests/kernel/test_cce_convergence.m	FAIL	expected ']' to close matrix literal < line 1
+tests/kernel/test_cce_deer.m	FAIL	unexpected token: Events < line 1
+tests/kernel/test_chemical_exchange_conservation.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_clexpn_experiments.m	FAIL	expected identifier < line 1
+tests/kernel/test_clexpn_generators.m	FAIL	expected 'function' after function modifier < line 1
+tests/kernel/test_clexpn_orientation.m	FAIL	expected identifier < line 1
+tests/kernel/test_coop_gradient.m	FAIL	unexpected token: Methods < line 1
+tests/kernel/test_ctx_custom_grids_hilbert.m	FAIL	expected identifier < line 1
+tests/kernel/test_ctx_floquet_acquire.m	FAIL	expected identifier < line 1
+tests/kernel/test_ctx_gridfree_acquire.m	FAIL	expected identifier < line 1
+tests/kernel/test_cwdm_flux.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_cwdm_kinetics.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+tests/kernel/test_cwdm_zeeman_kin.m	FAIL	expected identifier < line 1
+tests/kernel/test_ddf_bore.m	FAIL	expected identifier < line 1
+tests/kernel/test_ddf_imaging.m	FAIL	expected identifier < line 1
+tests/kernel/test_ddf_waveform.m	FAIL	expected identifier < line 1
+tests/kernel/test_dipshift.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_dynamic_examples_smoke.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_dynamic_fp_contexts.m	FAIL	expected identifier < line 1
+tests/kernel/test_dynamic_iserstep_highorder.m	FAIL	unexpected token: Methods < line 1
+tests/kernel/test_dynamic_optimcon_remaining.m	FAIL	unexpected token: Methods < line 1
+tests/kernel/test_dynamic_remaining_core_suite.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_dynamic_remaining_regularisation_suite.m	FAIL	unexpected token: Minus < line 1
+tests/kernel/test_dynamic_shaped_pulses_deep.m	FAIL	unexpected token: Methods < line 1
+tests/kernel/test_dynamic_spin_edit_suite.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_dynamic_state_equilibrium_suite.m	FAIL	MIR cell index lowering expects expression selectors or end-relative selectors < line 61
+tests/kernel/test_fft_echo.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_flux_relaxation.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_fourier_poly.m	FAIL	unexpected token: Methods < line 1
+tests/kernel/test_freeze_map.m	FAIL	expected ']' < line 1
+tests/kernel/test_gridfree_pot.m	FAIL	expected identifier < line 1
+tests/kernel/test_gridfree_tilt.m	FAIL	expected identifier < line 1
+tests/kernel/test_hades_cache.m	FAIL	expected identifier < line 1
+tests/kernel/test_hades_control.m	FAIL	expected identifier < line 1
+tests/kernel/test_hades_counts.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+tests/kernel/test_hades_freeze.m	FAIL	expected identifier < line 1
+tests/kernel/test_hades_input.m	FAIL	expected identifier < line 1
+tests/kernel/test_hades_restart.m	FAIL	expected identifier < line 1
+tests/kernel/test_hades_search.m	FAIL	expected identifier < line 1
+tests/kernel/test_hilb_pulse_prop.m	FAIL	unexpected token: Methods < line 1
+tests/kernel/test_homodec_adapt.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_keyhole_guard.m	FAIL	unexpected token: Methods < line 1
+tests/kernel/test_kinetics_generator_suite.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_mode_removal.m	FAIL	parallel-region MIR requires the structured scheduler lowering capability < line 28
+tests/kernel/test_nmr_liquids_alignment_suite.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_operator_basis_suite.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_optimcon_parfor_worker.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_optimcon_support_paths.m	FAIL	expected identifier < line 1
+tests/kernel/test_period_lines.m	FAIL	expected ']' to close matrix literal < line 1
+tests/kernel/test_pisema_trace.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_plotting_remaining_suite.m	FAIL	'axis' command syntax does not support 'vis3d' < line 1
+tests/kernel/test_pulses_propagation_suite.m	FAIL	expected identifier < line 1
+tests/kernel/test_relay_echo.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_respdor.m	FAIL	expected ']' < line 1
+tests/kernel/test_snapshot_pod.m	FAIL	unexpected token: Minus < line 1
+tests/kernel/test_srsk_thermal.m	FAIL	unexpected token: Methods < line 1
+tests/kernel/test_tedor.m	FAIL	expected '}' to close cell literal < line 1
+tests/kernel/test_tsar.m	FAIL	expected '}' to close cell literal < line 1
+tests/lib/test_execute.m	FAIL	Syntax error at position 1626: expected member name after '.' (found: 'function') (expected: identifier) < line 1

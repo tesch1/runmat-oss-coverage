@@ -1,0 +1,17 @@
+# A static method in its own file of an `@` folder is called through the class name
+# The classdef file has only the signature of the method.
+--- run.m
+addpath(fullfile(pwd, 'lib'))
+disp(calc.double_it(4))
+--- lib/@calc/calc.m
+classdef calc
+  methods (Static)
+    r = double_it(x)
+  end
+end
+--- lib/@calc/double_it.m
+function r = double_it(x)
+r = 2 * x;
+end
+--- expect
+8

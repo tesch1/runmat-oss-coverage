@@ -1,0 +1,22 @@
+# A function that is found through `addpath` can use `varargin`, `nargin` and optional inputs
+# 
+--- run.m
+addpath(fullfile(pwd, 'lib'))
+disp(opt(1))
+disp(opt(1, 5))
+disp(va(1, 2, 3))
+--- lib/opt.m
+function r = opt(a, b)
+if nargin < 2
+  b = 10;
+end
+r = a + b;
+end
+--- lib/va.m
+function r = va(varargin)
+r = varargin{1} + numel(varargin);
+end
+--- expect
+11
+6
+4

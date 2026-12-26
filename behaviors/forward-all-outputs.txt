@@ -1,0 +1,15 @@
+# A wrapper can forward all inputs and outputs
+# `[varargout{1:nargout}] = f(varargin{:})` is the usual form of a wrapper.
+--- run.m
+[m, k] = wrap([3 9 4]);
+disp(m)
+disp(k)
+disp(wrap([1 2]))
+--- wrap.m
+function varargout = wrap(varargin)
+[varargout{1:max(1, nargout)}] = max(varargin{:});
+end
+--- expect
+9
+2
+2

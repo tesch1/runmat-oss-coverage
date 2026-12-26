@@ -1,0 +1,18 @@
+# An indexed assignment can make a new variable
+# `s(3).a = 1`, `c{2} = 1`, `x(end + 1).n = 2` from `[]`.
+--- run.m
+s(3).a = 1;
+disp(numel(s))
+c{2} = 1;
+disp(numel(c))
+x = [];
+x(end + 1).n = 2;
+x(end + 1).n = 3;
+disp([x.n])
+z.p.q(2) = 5;
+disp(z.p.q)
+--- expect
+3
+2
+2 3
+0 5

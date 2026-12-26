@@ -1,0 +1,646 @@
++cheb/choreo.m	FAIL	expected '(' < line 1
++cheb/choreosphere.m	FAIL	expected '(' < line 1
++cheb/gallerydisk.m	FAIL	expected '}' to close cell literal < line 1
++cheb/gallerysphere.m	FAIL	expected '}' to close cell literal < line 1
++cheb/gallerytrig.m	FAIL	unexpected token: Minus < line 1
++cheb/readme.m	FAIL	expected '(' < line 1
++cheb/revolution.m	FAIL	expected 'end' < line 1
++cheb/x.m	FAIL	expected '(' < line 1
++cheb/xy.m	FAIL	expected '(' < line 1
++cheb/xydisk.m	FAIL	expected '(' < line 1
++cheb/xyz.m	FAIL	expected '(' < line 1
++cheb/xyzsphere.m	FAIL	expected '(' < line 1
+@adchebfun/adchebfun.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 942
+@adchebfun/domain.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 12
+@ballfun/coeffs3.m	FAIL	expected 'end' < line 1
+@ballfun/constructor.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@ballfun/diskfun.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@ballfun/get.m	FAIL	expected 'end' < line 1
+@ballfun/lap.m	FAIL	dynamic output count is not supported for expanded static calls < line 12
+@ballfun/plot.m	FAIL	expected ']' to close matrix literal < line 1
+@ballfun/rotate.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@ballfun/subsref.m	FAIL	expected 'end' < line 1
+@ballfun/sum.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@ballfun/sum2.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@ballfunv/get.m	FAIL	expected 'end' < line 1
+@ballfunv/quiver.m	FAIL	'axis' command syntax does not support 'square' < line 1
+@blockCoeff/blockCoeff.m	CRASH	panic: panicked at
+@bndfun/poly.m	FAIL	expected 'end' < line 1
+@chebcolloc1/chebcolloc1.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@chebcolloc2/chebcolloc2.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@chebdouble/chebdouble.m	FAIL	dynamic output count is not supported for expanded static calls < line 437
+@chebfun/assignColumns.m	FAIL	expected 'end' < line 1
+@chebfun/besseli.m	FAIL	unexpected token: DotCaret < line 1
+@chebfun/chebellipseplot.m	FAIL	MIR cell index lowering expects expression selectors or end-relative selectors < line 16
+@chebfun/chebfun.m	FAIL	expected ']' to close matrix literal < line 1
+@chebfun/chebpade.m	FAIL	expected ']' to close matrix literal < line 1
+@chebfun/cumsum.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@chebfun/dimCheck.m	FAIL	expected identifier < line 1
+@chebfun/domain.m	FAIL	expected ']' to close matrix literal < line 1
+@chebfun/end.m	FAIL	expected identifier < line 1
+@chebfun/fill.m	MEMORY	stopped at the limit of 8 GB
+@chebfun/get.m	FAIL	expected identifier < line 1
+@chebfun/horzcat.m	FAIL	expected ']' to close matrix literal < line 1
+@chebfun/mean.m	FAIL	expected 'end' < line 1
+@chebfun/mesh.m	MEMORY	stopped at the limit of 8 GB
+@chebfun/mldivide.m	FAIL	expected 'end' < line 1
+@chebfun/mpower.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 8
+@chebfun/not.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@chebfun/pde15s.m	FAIL	dynamic output count is not supported for expanded static calls < line 112
+@chebfun/pde23t.m	FAIL	dynamic output count is not supported for expanded static calls < line 31
+@chebfun/pdeSolve.m	FAIL	expected identifier < line 1
+@chebfun/pinv.m	FAIL	expected 'end' < line 1
+@chebfun/polyfitL1.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@chebfun/remez.m	FAIL	expected identifier < line 1
+@chebfun/repmat.m	FAIL	expected 'end' < line 1
+@chebfun/sample.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 37
+@chebfun/spy.m	FAIL	expected ']' to close matrix literal < line 1
+@chebfun/surf.m	FAIL	dynamic output count is not supported for expanded static calls < line 40
+@chebfun/surface.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 8
+@chebfun/surfc.m	FAIL	dynamic output count is not supported for expanded static calls < line 40
+@chebfun/trigcoeffs.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@chebfun/truncate.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@chebfun/why.m	FAIL	expected 'end' < line 1
+@chebfun2/abs.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/biharm.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/biharmonic.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/cdr.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/chebpolyplot.m	FAIL	dynamic output count is not supported for expanded static calls < line 14
+@chebfun2/chol.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/complex.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/conj.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/constructor.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@chebfun2/contour.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/contour3.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/contourf.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/cos.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/cosh.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/ctranspose.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/cumprod.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/cumsum.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/cumsum2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/dblquad.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/diag.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/diff.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/domainCheck.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/domainarea.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/exp.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/explain.m	FAIL	'axis' command syntax does not support 'square' < line 1
+@chebfun2/feval.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/fevalm.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/flipdim.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/fliplr.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/flipud.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/get.m	FAIL	expected 'end' < line 1
+@chebfun2/grad.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/gradient.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/horzcat.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/imag.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/integral.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/integral2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/isempty.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/isequal.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/isreal.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/iszero.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/lap.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/laplacian.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/ldivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/length.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/log.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/lu.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/max.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/max2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/mean.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/mean2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/median.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/mesh.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/min.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/min2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/minandmax2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/minandmax2est.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/minus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/mldivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/mrdivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/norm.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/normalizePivots.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/normalizeRowsAndCols.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/pivotplot.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/pivots.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/plot.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/plotcoeffs.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/plotcoeffs2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/plus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/poisson.m	FAIL	unexpected token: Minus < line 1
+@chebfun2/power.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/prod.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/qr.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/quad2d.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/quiver.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/quiver3.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/rank.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/real.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/restrict.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/roots.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/sampleTest.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/simplify.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/sin.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/singleSignTest.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/sinh.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/size.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/sqrt.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/squeeze.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/std.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/std2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/sum.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/sum2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/surf.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/surface.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/surfacearea.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/svd.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/tan.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/tand.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/tanh.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/trace.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/transpose.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/uminus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/uplus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/vals2coeffs.m	FAIL	expected '}' to close cell literal < line 1
+@chebfun2/vertcat.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/vscale.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2/waterfall.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebfun2v/ode45.m	FAIL	expected ']' to close matrix literal < line 1
+@chebfun2v/roots.m	FAIL	expected ']' < line 1
+@chebfun3/get.m	FAIL	expected 'end' < line 1
+@chebfun3/isosurface.m	FAIL	expected identifier < line 1
+@chebfun3/permute.m	FAIL	expected 'end' < line 1
+@chebfun3/plot.m	FAIL	expected '}' to close cell literal < line 1
+@chebfun3/slice.m	FAIL	expected identifier < line 1
+@chebfun3/times.m	FAIL	expected 'end' < line 1
+@chebfun3t/get.m	FAIL	expected 'end' < line 1
+@chebgui/chebgui.m	CRASH	panic: panicked at
+@chebgui/displayIVPinfo.m	FAIL	unexpected token: Semicolon < line 1
+@chebgui/setupFields.m	FAIL	Syntax error at position 6032: expected ']' to close matrix literal (found: 'end') (expected: ']') < line 1
+@chebgui/solveGUIbvp.m	FAIL	expected ']' to close matrix literal < line 1
+@chebgui/solveGUIivp.m	FAIL	expected ']' to close matrix literal < line 1
+@chebgui/solveGUIpde.m	FAIL	expected ']' to close matrix literal < line 1
+@chebguiController/callbackBCs.m	FAIL	expected 'end' < line 1
+@chebguiExporterBVP/printSetup.m	FAIL	expected 'end' < line 1
+@chebguiExporterIVP/printSetup.m	FAIL	expected 'end' < line 1
+@chebguiExporterPDE/chebguiExporterPDE.m	FAIL	expected ']' < line 1
+@chebmatrix/chebmatrix.m	FAIL	expected identifier < line 1
+@chebmatrix/deal.m	FAIL	expected 'end' < line 1
+@chebmatrix/pde15s.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 21
+@chebmatrix/pde23t.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 21
+@chebmatrix/plot.m	FAIL	dynamic output count is not supported for expanded static calls < line 33
+@chebmatrix/plotcoeffs.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 35
+@chebmatrix/size.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 12
+@chebop/displayInfoIter.m	FAIL	expected 'end' < line 1
+@chebop/eigs.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 109
+@chebop/mldivide.m	FAIL	dynamic output count is not supported for expanded static calls < line 49
+@chebop/numVars.m	FAIL	expected 'end' < line 1
+@chebop/polyeigs.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 22
+@chebop/quiver.m	FAIL	expected 'end' < line 1
+@chebop/subsref.m	FAIL	expected 'end' < line 1
+@chebop/svds.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 89
+@chebop2/discretize.m	FAIL	expected '}' to close cell literal < line 1
+@chebop2/get.m	FAIL	expected 'end' < line 1
+@chebop2/mldivide.m	FAIL	dynamic output count is not supported for expanded static calls < line 20
+@chebop2/subsref.m	FAIL	expected 'end' < line 1
+@chebop2/uplus.m	FAIL	expected 'end' < line 1
+@chebtech/polyfit.m	FAIL	expected 'end' < line 1
+@chebtech/qr.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@chebtech/techPref.m	FAIL	unexpected token: Minus < line 1
+@chebtech1/compose.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@chebtech2/chebtech2.m	FAIL	expected ']' to close matrix literal < line 1
+@chebtech2/compose.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@classicfun/plotcoeffs.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 21
+@classicfun/sample.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 15
+@coeffsDiscretization/expm.m	FAIL	expected 'end' < line 1
+@coeffsDiscretization/extractBlock.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@coeffsDiscretization/merge.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@coeffsDiscretization/sptoeplitz.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@deltafun/innerProduct.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@deltafun/plotcoeffs.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 21
+@deltafun/sample.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 15
+@deltafun/size.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 13
+@deltafun/transferDeltas.m	FAIL	expected 'end' < line 1
+@diskfun/abs.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/cdr.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/chebcoeffs2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/chol.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/coeffs2diskfun.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@diskfun/coeffs2vals.m	FAIL	expected '}' to close cell literal < line 1
+@diskfun/conj.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/contour.m	FAIL	'axis' command syntax does not support 'square' < line 1
+@diskfun/contour3.m	FAIL	'axis' command syntax does not support 'square' < line 1
+@diskfun/contourf.m	FAIL	'axis' command syntax does not support 'square' < line 1
+@diskfun/cos.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/cosh.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/exp.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/feval.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/fevalm.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/get.m	FAIL	expected 'end' < line 1
+@diskfun/helmholtz.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@diskfun/horzcat.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/imag.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/integral2.m	FAIL	dynamic output count is not supported for expanded static calls < line 17
+@diskfun/isempty.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/isequal.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/isreal.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/iszero.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/lap.m	FAIL	dynamic output count is not supported for expanded static calls < line 12
+@diskfun/ldivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/length.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/log.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/max.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/max2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/mean2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/median.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/mesh.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/min.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/min2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/minandmax2est.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/minus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/mldivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/mrdivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/normalizePivots.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/normalizeRowsAndCols.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/pivotplot.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/pivots.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/plot.m	FAIL	expected ']' < line 1
+@diskfun/plotcoeffs.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/plus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/power.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/prod.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/qr.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/quad2d.m	FAIL	expected 'end' < line 1
+@diskfun/rank.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/real.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/roots.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/simplify.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/sin.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/singleSignTest.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/sinh.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/size.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/sqrt.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/squeeze.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/std.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/std2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/surf.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/surface.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/surfacearea.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/svd.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@diskfun/tan.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/tand.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/tanh.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/transpose.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/uminus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/uplus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/vals2coeffs.m	FAIL	expected '}' to close cell literal < line 1
+@diskfun/vscale.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfun/waterfall.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@diskfunv/roots.m	FAIL	expected 'end' < line 1
+@domain/domain.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 83
+@domain/merge.m	FAIL	expected ']' to close matrix literal < line 1
+@expinteg/oneStep.m	FAIL	expected identifier < line 1
+@fun/extractBoundaryRoots.m	FAIL	expected 'end' < line 1
+@functionalBlock/functionalBlock.m	FAIL	expected '}' to close cell literal < line 1
+@imex/computeCoeffs.m	FAIL	expected identifier < line 1
+@imex/startMultistep.m	FAIL	expected identifier < line 1
+@linBlock/linBlock.m	CRASH	panic: panicked at
+@linop/cat.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@linop/fitBCs.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@linop/gmres.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 20
+@linop/horzcat.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@linop/linop.m	CRASH	panic: panicked at
+@linop/linsolve.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@linop/mpower.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@linop/null.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@linop/polyeigs.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 22
+@linop/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@linop/svds.m	FAIL	expected 'end' < line 1
+@linop/vertcat.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@separableApprox/end.m	FAIL	expected identifier < line 1
+@separableApprox/plot.m	FAIL	'colormap' command syntax does not support 'default' < line 1
+@separableApprox/quiver.m	TIMEOUT	stopped at the limit of 60 s
+@separableApprox/quiver3.m	TIMEOUT	stopped at the limit of 60 s
+@separableApprox/surface.m	FAIL	expected '}' to close cell literal < line 1
+@singfun/plotcoeffs.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 21
+@spherefun/abs.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/cdr.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/chebcoeffs2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/chol.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/coeffs2vals.m	FAIL	expected '}' to close cell literal < line 1
+@spherefun/contourf.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/cos.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/cosh.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/ctranspose.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/dblquad.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/diag.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/domainCheck.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/exp.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/feval.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/fevalm.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/flipdim.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/fliplr.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/flipud.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/get.m	FAIL	expected 'end' < line 1
+@spherefun/helmholtz.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@spherefun/horzcat.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/imag.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/integral.m	FAIL	dynamic output count is not supported for expanded static calls < line 12
+@spherefun/integral2.m	FAIL	dynamic output count is not supported for expanded static calls < line 11
+@spherefun/isempty.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/isequal.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/isreal.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/iszero.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/lap.m	FAIL	dynamic output count is not supported for expanded static calls < line 12
+@spherefun/ldivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/length.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/log.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/max.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/max2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/mean2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/median.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/mesh.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/min.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/min2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/minandmax2est.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/minus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/mldivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/mrdivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/normalizePivots.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/normalizeRowsAndCols.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/pivotplot.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/pivots.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/plot.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/plotcoeffs.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/plus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/power.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/prod.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/projectOntoBMCI.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@spherefun/qr.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/quad2d.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/rank.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/real.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/roots.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/rotate.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@spherefun/simplify.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/sin.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/singleSignTest.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/sinh.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/size.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/sqrt.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/squeeze.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/std.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/std2.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/surface.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/surfacearea.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/svd.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@spherefun/tan.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/tand.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/tanh.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/trace.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/transpose.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/uminus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/uplus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/vals2coeffs.m	FAIL	expected '}' to close cell literal < line 1
+@spherefun/vscale.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spherefun/waterfall.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+@spinop/getChebfunType.m	FAIL	expected identifier < line 1
+@spinop/getCoeffs2ValsTransform.m	FAIL	expected identifier < line 1
+@spinop/getDealiasingIndexes.m	FAIL	expected identifier < line 1
+@spinop/getDimension.m	FAIL	expected identifier < line 1
+@spinop/getGrid.m	FAIL	expected identifier < line 1
+@spinop/getPreference.m	FAIL	expected identifier < line 1
+@spinop/getVals2CoeffsTransform.m	FAIL	expected identifier < line 1
+@spinop/isDiag.m	FAIL	expected identifier < line 1
+@spinop/reshapeData.m	FAIL	expected identifier < line 1
+@spinop/reshapeGrid.m	FAIL	expected identifier < line 1
+@spinop2/getChebfunType.m	FAIL	expected identifier < line 1
+@spinop2/getCoeffs2ValsTransform.m	FAIL	expected identifier < line 1
+@spinop2/getDealiasingIndexes.m	FAIL	expected identifier < line 1
+@spinop2/getDimension.m	FAIL	expected identifier < line 1
+@spinop2/getGrid.m	FAIL	expected identifier < line 1
+@spinop2/getPreference.m	FAIL	expected identifier < line 1
+@spinop2/getVals2CoeffsTransform.m	FAIL	expected identifier < line 1
+@spinop2/isDiag.m	FAIL	expected identifier < line 1
+@spinop2/reshapeData.m	FAIL	expected identifier < line 1
+@spinop2/reshapeGrid.m	FAIL	expected identifier < line 1
+@spinop3/getChebfunType.m	FAIL	expected identifier < line 1
+@spinop3/getCoeffs2ValsTransform.m	FAIL	expected identifier < line 1
+@spinop3/getDealiasingIndexes.m	FAIL	expected identifier < line 1
+@spinop3/getDimension.m	FAIL	expected identifier < line 1
+@spinop3/getGrid.m	FAIL	expected identifier < line 1
+@spinop3/getPreference.m	FAIL	expected identifier < line 1
+@spinop3/getVals2CoeffsTransform.m	FAIL	expected identifier < line 1
+@spinop3/isDiag.m	FAIL	expected identifier < line 1
+@spinop3/reshapeData.m	FAIL	expected identifier < line 1
+@spinop3/reshapeGrid.m	FAIL	expected identifier < line 1
+@spinoperator/subsref.m	FAIL	expected 'end' < line 1
+@spinopsphere/getChebfunType.m	FAIL	expected identifier < line 1
+@spinopsphere/getCoeffs2ValsTransform.m	FAIL	expected identifier < line 1
+@spinopsphere/getDealiasingIndexes.m	FAIL	expected identifier < line 1
+@spinopsphere/getDimension.m	FAIL	expected identifier < line 1
+@spinopsphere/getGrid.m	FAIL	expected identifier < line 1
+@spinopsphere/getPreference.m	FAIL	expected identifier < line 1
+@spinopsphere/getVals2CoeffsTransform.m	FAIL	expected identifier < line 1
+@spinopsphere/isDiag.m	FAIL	expected identifier < line 1
+@spinopsphere/reshapeData.m	FAIL	expected identifier < line 1
+@spinopsphere/reshapeGrid.m	FAIL	expected identifier < line 1
+@stringParser/parSimp.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@stringParser/parser.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@stringParser/pref2inf.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@trigtech/chebcoeffs.m	FAIL	MIR method-call lowering expected a non-semantic static callee < line 42
+@trigtech/minandmax.m	FAIL	MIR method-call lowering expected a non-semantic static callee < line 28
+@trigtech/qr.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@trigtech/roots.m	FAIL	MIR method-call lowering expected a non-semantic static callee < line 105
+@trigtech/simplify.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+@trigtech/techPref.m	FAIL	unexpected token: Minus < line 1
+@unbndfun/roots.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+VAeval.m	FAIL	expected 'end' < line 1
+VAorthog.m	FAIL	expected 'end' < line 1
+cheb2logo.m	FAIL	expected '(' < line 1
+chebguiWindow.m	FAIL	unexpected token: RBracket < line 1
+chebpolyplot.m	FAIL	dynamic output count is not supported for expanded static calls < line 14
+chebsnake.m	FAIL	expected identifier < line 1
+chebsnake2.m	FAIL	expected identifier < line 1
+conformal.m	FAIL	expected ']' to close matrix literal < line 1
+conformal2.m	FAIL	expected ']' to close matrix literal < line 1
+cumsummat.m	FAIL	expected ']' to close matrix literal < line 1
+diffmat.m	FAIL	expected ']' to close matrix literal < line 1
+lagpts.m	FAIL	expected ')' to close parentheses < line 1
+legpoly.m	FAIL	expected ']' to close matrix literal < line 1
+padeapprox.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+phaseplot.m	FAIL	'axis' command syntax does not support 'square' < line 1
+randnfundisk.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+ratinterp.m	FAIL	expected ']' to close matrix literal < line 1
+scribble2.m	FAIL	expected 'end' < line 1
+sing.m	FAIL	Syntax error at position 4795: expected '}' to close cell literal (found: ''-'') (expected: '}') < line 1
+tests/adchebfun/test_airy.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_bessel.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_cumprodProd.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_cumsumDiffSumMean.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_deflationFun.m	FAIL	expected identifier < line 1
+tests/adchebfun/test_ellipj.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_erf.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_expLog.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_fevalJump.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_fred.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_innerProduct.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_linearityDetection.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_norm.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_plusMinus.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_pow2Sqrt.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_power.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_rdivide.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_seed.m	FAIL	expected 'end' < line 1
+tests/adchebfun/test_times.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_trig1.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_trig2.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_trig3.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_trig4.m	FAIL	expected '(' < line 1
+tests/adchebfun/test_volt.m	FAIL	expected '(' < line 1
+tests/cheb/test_bernoulli.m	FAIL	expected identifier < line 1
+tests/cheb/test_bspline.m	FAIL	expected identifier < line 1
+tests/cheb/test_gallery.m	FAIL	expected identifier < line 1
+tests/cheb/test_gallery2.m	FAIL	expected identifier < line 1
+tests/cheb/test_gallerytrig.m	FAIL	expected 'catch' after try < line 1
+tests/cheb/test_normal2.m	FAIL	expected identifier < line 1
+tests/cheb/test_revolution.m	FAIL	expected identifier < line 1
+tests/chebfun/test_aaa.m	FAIL	unexpected token: Minus < line 1
+tests/chebfun/test_aaatrig.m	FAIL	unexpected token: Minus < line 1
+tests/chebfun/test_arclength.m	FAIL	expected '}' to close cell literal < line 1
+tests/chebfun/test_atan2.m	FAIL	expected ']' to close matrix literal < line 1
+tests/chebfun/test_besselyk.m	FAIL	expected identifier < line 1
+tests/chebfun/test_constructor_singfun.m	FAIL	expected '}' to close cell literal < line 1
+tests/chebfun/test_cummax.m	FAIL	expected 'end' < line 1
+tests/chebfun/test_cumsum.m	FAIL	expected '}' to close cell literal < line 1
+tests/chebfun/test_deriv.m	FAIL	expected identifier < line 1
+tests/chebfun/test_exp.m	FAIL	expected identifier < line 1
+tests/chebfun/test_log.m	FAIL	expected identifier < line 1
+tests/chebfun/test_logical.m	FAIL	expected '}' to close cell literal < line 1
+tests/chebfun/test_mean.m	FAIL	expected '}' to close cell literal < line 1
+tests/chebfun/test_not.m	FAIL	expected '}' to close cell literal < line 1
+tests/chebfun/test_or.m	FAIL	expected '}' to close cell literal < line 1
+tests/chebfun/test_plot_xylim.m	FAIL	expected 'end' < line 1
+tests/chebfun/test_points.m	FAIL	expected 'end' < line 1
+tests/chebfun/test_power.m	FAIL	expected ']' to close matrix literal < line 1
+tests/chebfun/test_rdivide.m	FAIL	unexpected token: Minus < line 1
+tests/chebfun/test_restrict.m	FAIL	expected '}' to close cell literal < line 1
+tests/chebfun/test_simplify.m	FAIL	expected 'end' < line 1
+tests/chebfun/test_sum.m	FAIL	expected '}' to close cell literal < line 1
+tests/chebfun/test_ultracoeffs.m	FAIL	expected identifier < line 1
+tests/chebfun2/test_battery.m	FAIL	unexpected token: RBrace < line 1
+tests/chebfun2/test_guide.m	FAIL	expected 'end' < line 1
+tests/chebfun2/test_integralEqns.m	FAIL	expected 'end' < line 1
+tests/chebfun2/test_max.m	FAIL	expected 'end' < line 1
+tests/chebfun2/test_min.m	FAIL	expected 'end' < line 1
+tests/chebfun2/test_optimization.m	FAIL	unexpected token: Minus < line 1
+tests/chebfun2/test_poldec.m	FAIL	expected 'end' < line 1
+tests/chebfun2/test_restriction.m	FAIL	expected '}' to close cell literal < line 1
+tests/chebfun3/test_battery.m	FAIL	unexpected token: RBrace < line 1
+tests/chebfun3/test_chebfun3f.m	FAIL	unexpected token: RBrace < line 1
+tests/chebfun3t/test_battery.m	FAIL	unexpected token: RBrace < line 1
+tests/chebgui/test_multipleOutputs.m	FAIL	expected '}' to close cell literal < line 1
+tests/chebgui/test_parSimp.m	FAIL	expected '(' < line 1
+tests/chebgui/test_stringParser.m	FAIL	expected '}' to close cell literal < line 1
+tests/chebmatrix/test_isNotMultOrDiff.m	FAIL	expected identifier < line 1
+tests/chebmatrix/test_matrixOutput.m	FAIL	expected identifier < line 1
+tests/chebop/test_LorenzIVP.m	FAIL	expected identifier < line 1
+tests/chebop/test_autoVectorize.m	FAIL	expected '(' < line 1
+tests/chebop/test_bcVectorInput.m	FAIL	expected identifier < line 1
+tests/chebop/test_bcsyntax.m	FAIL	expected '(' < line 1
+tests/chebop/test_cellOperator.m	FAIL	expected '(' < line 1
+tests/chebop/test_chap21.m	FAIL	expected ']' to close matrix literal < line 1
+tests/chebop/test_deflate_bratu.m	FAIL	expected identifier < line 1
+tests/chebop/test_deflate_herceg.m	FAIL	expected identifier < line 1
+tests/chebop/test_deflate_painleve.m	FAIL	expected identifier < line 1
+tests/chebop/test_domain.m	FAIL	expected identifier < line 1
+tests/chebop/test_firstOrderIntegralEqn.m	FAIL	expected identifier < line 1
+tests/chebop/test_followpath.m	FAIL	expected identifier < line 1
+tests/chebop/test_ivp_chebmatrix_syntax.m	FAIL	expected '(' < line 1
+tests/chebop/test_jump_scaled.m	FAIL	expected '(' < line 1
+tests/chebop/test_linearInit.m	FAIL	expected 'end' < line 1
+tests/chebop/test_linearizationDimensions.m	FAIL	expected '(' < line 1
+tests/chebop/test_linearize_init_fails.m	FAIL	expected identifier < line 1
+tests/chebop/test_maxnorm.m	FAIL	expected identifier < line 1
+tests/chebop/test_multOutputs_simplify.m	FAIL	expected identifier < line 1
+tests/chebop/test_multipleOutputs.m	FAIL	expected identifier < line 1
+tests/chebop/test_pantograph.m	FAIL	expected 'end' < line 1
+tests/chebop/test_paramODE_linearization.m	FAIL	expected '(' < line 1
+tests/chebop/test_promote_functional.m	FAIL	expected identifier < line 1
+tests/chebop/test_quiver.m	FAIL	expected identifier < line 1
+tests/chebop/test_shortPulses.m	FAIL	expected identifier < line 1
+tests/chebop/test_stringConstructor.m	FAIL	expected identifier < line 1
+tests/chebop/test_uminusOp.m	FAIL	expected identifier < line 1
+tests/chebop/test_undampedNewton.m	FAIL	expected 'end' < line 1
+tests/chebop/test_vdpIVP.m	FAIL	expected identifier < line 1
+tests/chebop/test_zerothOrder.m	FAIL	expected identifier < line 1
+tests/chebop2/test_helmholtz.m	FAIL	expected 'end' < line 1
+tests/chebop2/test_linearKDV.m	FAIL	expected 'end' < line 1
+tests/chebop2/test_neumann.m	FAIL	expected 'end' < line 1
+tests/chebop2/test_rhs.m	FAIL	expected 'end' < line 1
+tests/chebop2/test_squarewaveequation.m	FAIL	expected 'end' < line 1
+tests/chebop2/test_transport.m	FAIL	expected 'end' < line 1
+tests/chebop2/test_univariate.m	FAIL	expected 'end' < line 1
+tests/chebop2/test_withoutAD.m	FAIL	expected '}' to close cell literal < line 1
+tests/chebtech/test_abs.m	FAIL	expected 'end' < line 1
+tests/chebtech/test_legcoeffs.m	FAIL	expected 'end' < line 1
+tests/chebtech/test_quadpts.m	FAIL	expected 'end' < line 1
+tests/chebtech/test_sign.m	FAIL	expected 'end' < line 1
+tests/classicfun/test_rdivide.m	FAIL	unexpected token: Minus < line 1
+tests/deltafun/test_conv.m	FAIL	expected 'end' < line 1
+tests/diskfun/test_diag.m	FAIL	expected 'end' < line 1
+tests/diskfunv/test_jacobian.m	FAIL	unexpected token: Assign < line 1
+tests/domain/test_polyfit.m	FAIL	expected 'end' < line 1
+tests/functionalBlock/test_isNotMultOrDiff.m	FAIL	expected identifier < line 1
+tests/linop/test_chebmatrix.m	FAIL	expected '(' < line 1
+tests/linop/test_coeffs.m	FAIL	expected '(' < line 1
+tests/linop/test_concatenation.m	FAIL	expected '(' < line 1
+tests/linop/test_discretization.m	FAIL	expected '(' < line 1
+tests/linop/test_expm.m	FAIL	expected '(' < line 1
+tests/linop/test_feval_lr.m	FAIL	expected '(' < line 1
+tests/linop/test_functionForm.m	FAIL	expected '(' < line 1
+tests/linop/test_functionals.m	FAIL	expected '(' < line 1
+tests/linop/test_integralops.m	FAIL	expected '(' < line 1
+tests/linop/test_iszero.m	FAIL	expected '(' < line 1
+tests/linop/test_linearsystems.m	FAIL	expected '(' < line 1
+tests/linop/test_linjump.m	FAIL	expected '(' < line 1
+tests/linop/test_linop.m	FAIL	expected '(' < line 1
+tests/linop/test_mult_op.m	FAIL	expected '(' < line 1
+tests/linop/test_oldschool.m	FAIL	expected '(' < line 1
+tests/linop/test_operarith.m	FAIL	expected '(' < line 1
+tests/linop/test_periodicbvp.m	FAIL	expected '(' < line 1
+tests/linop/test_systemapply.m	FAIL	expected '(' < line 1
+tests/misc/test_chebvar.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+tests/misc/test_diffmat.m	FAIL	expected '}' to close cell literal < line 1
+tests/misc/test_hermpoly.m	FAIL	expected 'end' < line 1
+tests/misc/test_lagpoly.m	FAIL	expected 'end' < line 1
+tests/misc/test_randnfun2.m	FAIL	expected 'end' < line 1
+tests/misc/test_randnfundisk.m	FAIL	expected 'end' < line 1
+tests/misc/test_randnfunsphere.m	FAIL	expected 'end' < line 1
+tests/operatorBlock/test_isNotMultOrDiff.m	FAIL	expected identifier < line 1
+tests/singfun/test_isempty.m	FAIL	expected 'end' < line 1
+tests/singfun/test_isequal.m	FAIL	expected 'end' < line 1
+tests/singfun/test_make.m	FAIL	expected 'end' < line 1
+tests/singfun/test_rdivide.m	FAIL	unexpected token: Minus < line 1
+tests/treeVar/test_bivariate.m	FAIL	expected identifier < line 1
+tests/treeVar/test_diffArguments.m	FAIL	expected identifier < line 1
+tests/treeVar/test_plotTree.m	FAIL	expected identifier < line 1
+tests/treeVar/test_printTree.m	FAIL	expected identifier < line 1
+tests/treeVar/test_sortConditions.m	FAIL	expected identifier < line 1
+tests/treeVar/test_toFirstOrder.m	FAIL	expected ')' to close parentheses < line 1
+tests/treeVar/test_univariate.m	FAIL	expected identifier < line 1

@@ -1,0 +1,141 @@
+{
+ "cosmomvpa": {
+  "counts": {
+   "ERROR": 152
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "cosmomvpa": "fe5acaf3034dbaac6f1a05cc00e969cae8db760b",
+   "moxunit": "51536d60d0b3aea7b8819650b101668e8fff9973"
+  },
+  "files left out (MathWorks notice)": 0
+ },
+ "easyspin": {
+  "counts": {
+   "ERROR": 1280
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "easyspin": "7a4c97889d17ba7e7be18094f8f963be53371b8c"
+  },
+  "files left out (MathWorks notice)": 0,
+  "note": "MEX files: 7 compiled, 0 failed"
+ },
+ "jsonlab": {
+  "counts": {
+   "ERROR": 62
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "jsonlab": "57c0c31e028e4e57b08dc62e40ef46c7f07a3236"
+  },
+  "files left out (MathWorks notice)": 0
+ },
+ "ltfat": {
+  "counts": {
+   "ERROR": 136
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "ltfat": "d0ee87778a1cbda9fdd401ade1c022b0c9607023",
+   "unlocbox": "df22b021536c0f4e0411cd07c23fa916bd9dbb6d"
+  },
+  "files left out (MathWorks notice)": 1
+ },
+ "matpower": {
+  "counts": {
+   "ERROR": 102,
+   "SKIP": 6
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "matpower": "a3a6d8241ef594244c93c14ea49e825c171c2e1b"
+  },
+  "files left out (MathWorks notice)": 0
+ },
+ "parse-spinach": {
+  "counts": {
+   "PASS": 1954,
+   "FAIL": 117,
+   "TIMEOUT": 3
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "spinach": "d56ab3b3c4aa893e13aec603ca0ddf5450b3c048"
+  },
+  "files left out (MathWorks notice)": 0
+ },
+ "pulseq": {
+  "counts": {
+   "ERROR": 420
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "pulseq": "a7dca975d9a0183f0e11d933b915948c7bf38835"
+  },
+  "files left out (MathWorks notice)": 0
+ }
+}

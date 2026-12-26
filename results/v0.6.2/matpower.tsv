@@ -1,0 +1,108 @@
+t_apply_changes	ERROR	Could not parse function source 'matpower/lib/t/t_apply_changes.m': Syntax error at position 0: expected 'end'
+t_auction_mips	ERROR	Could not parse function source 'matpower/lib/t/t_auction_mips.m': Syntax error at position 0: expected 'end'
+t_convert_1p_to_3p	ERROR	Could not parse function source 'matpower/lib/t/t_convert_1p_to_3p.m': Syntax error at position 0: expected 'end'
+t_cpf	ERROR	Could not parse function source 'matpower/lib/t/t_cpf.m': Syntax error at position 0: expected member name after '.'
+t_dcline	ERROR	Could not parse function source 'matpower/lib/t/t_dcline.m': Syntax error at position 0: expected 'end'
+t_debug_assert	ERROR	Could not parse function source 'matpower/mptest/lib/t/t_debug_assert.m': Syntax error at position 0: expected 'end'
+t_dmc_element	ERROR	Could not parse function source 'matpower/lib/t/t_dmc_element.m': Syntax error at position 0: expected member name after '.'
+t_ext2int2ext	ERROR	Could not parse function source 'matpower/lib/t/t_ext2int2ext.m': Syntax error at position 0: expected 'end'
+t_feval_w_path	ERROR	Could not parse function source 'matpower/lib/t/t_feval_w_path.m': Syntax error at position 0: expected 'end'
+t_get_losses	ERROR	Could not parse function source 'matpower/lib/t/t_get_losses.m': Syntax error at position 0: expected 'end'
+t_hasPQcap	ERROR	Could not parse function source 'matpower/lib/t/t_hasPQcap.m': Syntax error at position 0: expected 'end'
+t_have_fcn	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_have_fcn.m': Syntax error at position 0: expected 'end'
+t_have_feature	ERROR	Could not parse function source 'matpower/mptest/lib/t/t_have_feature.m': Syntax error at position 0: expected 'end'
+t_hessian	ERROR	Could not parse function source 'matpower/lib/t/t_hessian.m': Syntax error at position 0: expected 'end'
+t_islands	ERROR	Could not parse function source 'matpower/lib/t/t_islands.m': Syntax error at position 0: expected multi-assignment target
+t_jacobian	ERROR	Could not parse function source 'matpower/lib/t/t_jacobian.m': Syntax error at position 0: expected 'end'
+t_load2disp	ERROR	Could not parse function source 'matpower/lib/t/t_load2disp.m': Syntax error at position 0: expected 'end'
+t_loadcase	ERROR	Could not parse function source 'matpower/lib/t/t_loadcase.m': Syntax error at position 0: expected 'end'
+t_makeLODF	ERROR	Could not parse function source 'matpower/lib/t/t_makeLODF.m': Syntax error at position 0: expected 'end'
+t_makePTDF	ERROR	Could not parse function source 'matpower/lib/t/t_makePTDF.m': Syntax error at position 0: expected 'end'
+t_margcost	ERROR	Could not parse function source 'matpower/lib/t/t_margcost.m': Syntax error at position 0: expected 'end'
+t_mips	ERROR	Could not parse function source 'matpower/mips/lib/t/t_mips.m': Syntax error at position 0: expected 'end'
+t_miqcqps_master	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_miqcqps_master.m': Syntax error at position 0: expected 'end'
+t_miqps_master	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_miqps_master.m': Syntax error at position 0: expected 'end'
+t_miqps_matpower	ERROR	Could not parse function source 'matpower/lib/t/t_miqps_matpower.m': Syntax error at position 0: expected 'end'
+t_mm_solve_leqs	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_mm_solve_leqs.m': Syntax error at position 0: unexpected token: RBracket
+t_mm_solve_miqcqps	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_mm_solve_miqcqps.m': Syntax error at position 0: expected 'end'
+t_mm_solve_miqps	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_mm_solve_miqps.m': Syntax error at position 0: expected 'end'
+t_mm_solve_nleqs	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_mm_solve_nleqs.m': Syntax error at position 0: unexpected token: RBracket
+t_mm_solve_nlps	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_mm_solve_nlps.m': Syntax error at position 0: unexpected token: Newline
+t_mm_solve_pne	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_mm_solve_pne.m': Syntax error at position 0: unexpected token: RBracket
+t_mm_solve_qcqps	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_mm_solve_qcqps.m': Syntax error at position 0: expected 'end'
+t_mm_solve_qps	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_mm_solve_qps.m': Syntax error at position 0: expected 'end'
+t_modcost	ERROR	Could not parse function source 'matpower/lib/t/t_modcost.m': Syntax error at position 0: expected 'end'
+t_most_30b_1_1_0	ERROR	Could not parse function source 'matpower/most/lib/t/t_most_30b_1_1_0.m': Syntax error at position 0: unexpected token: RBrace
+t_most_30b_1_1_0_uc	ERROR	Could not parse function source 'matpower/most/lib/t/t_most_30b_1_1_0_uc.m': Syntax error at position 0: unexpected token: RBrace
+t_most_30b_1_1_17	SKIP	needs the solver c3sopf, which is not part of MATPOWER
+t_most_30b_3_1_0	ERROR	Could not parse function source 'matpower/most/lib/t/t_most_30b_3_1_0.m': Syntax error at position 0: unexpected token: RBrace
+t_most_30b_3_1_17	SKIP	needs the solver c3sopf, which is not part of MATPOWER
+t_most_3b_1_1_0	ERROR	Could not parse function source 'matpower/most/lib/t/t_most_3b_1_1_0.m': Syntax error at position 0: unexpected token: RBrace
+t_most_3b_1_1_2	SKIP	needs the solver c3sopf, which is not part of MATPOWER
+t_most_3b_3_1_0	ERROR	Could not parse function source 'matpower/most/lib/t/t_most_3b_3_1_0.m': Syntax error at position 0: unexpected token: RBrace
+t_most_3b_3_1_2	SKIP	needs the solver c3sopf, which is not part of MATPOWER
+t_most_fixed_res	ERROR	Could not parse function source 'matpower/most/lib/t/t_most_fixed_res.m': Syntax error at position 0: unexpected token: RBrace
+t_most_mpopf	ERROR	Could not parse function source 'matpower/most/lib/t/t_most_mpopf.m': Syntax error at position 0: expected 'end'
+t_most_sp	SKIP	needs the solver c3sopf, which is not part of MATPOWER
+t_most_spuc	SKIP	needs the solver c3sopf, which is not part of MATPOWER
+t_most_suc	ERROR	Could not parse function source 'matpower/most/lib/t/t_most_suc.m': Syntax error at position 0: expected 'end'
+t_most_tlmp	ERROR	Could not parse function source 'matpower/most/lib/t/t_most_tlmp.m': Syntax error at position 0: unexpected token: RBrace
+t_most_uc	ERROR	Could not parse function source 'matpower/most/lib/t/t_most_uc.m': Syntax error at position 0: expected 'end'
+t_most_w_ds	ERROR	Could not parse function source 'matpower/most/lib/t/t_most_w_ds.m': Syntax error at position 0: expected 'end'
+t_mp_data_model	ERROR	Could not parse function source 'matpower/lib/t/t_mp_data_model.m': Syntax error at position 0: unexpected token: Newline
+t_mp_dm_converter_mpc2	ERROR	Could not parse function source 'matpower/lib/t/t_mp_dm_converter_mpc2.m': Syntax error at position 0: expected 'end'
+t_mp_mapped_array	ERROR	Could not parse function source 'matpower/lib/t/t_mp_mapped_array.m': Syntax error at position 0: expected 'end'
+t_mp_opt_model	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_mp_opt_model.m': Syntax error at position 0: expected ']'
+t_mp_table	ERROR	Could not parse function source 'matpower/lib/t/t_mp_table.m': Syntax error at position 0: expected 'end'
+t_mplinsolve	ERROR	Could not parse function source 'matpower/mips/lib/t/t_mplinsolve.m': Syntax error at position 0: expected 'end'
+t_mpoption	ERROR	Could not parse function source 'matpower/lib/t/t_mpoption.m': Syntax error at position 0: unexpected token: RBrace
+t_mpxt_legacy_dcline	ERROR	Could not parse function source 'matpower/lib/t/t_mpxt_legacy_dcline.m': Syntax error at position 0: expected 'end'
+t_mpxt_reserves	ERROR	Could not parse function source 'matpower/lib/t/t_mpxt_reserves.m': Syntax error at position 0: expected 'end'
+t_nested_struct_copy	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_nested_struct_copy.m': Syntax error at position 0: expected 'end'
+t_nleqs_master	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_nleqs_master.m': Syntax error at position 0: unexpected token: RBracket
+t_nlps_master	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_nlps_master.m': Syntax error at position 0: unexpected token: Newline
+t_nm_element	ERROR	Could not parse function source 'matpower/lib/t/t_nm_element.m': Syntax error at position 0: expected 'end'
+t_node_test	ERROR	Could not parse function source 'matpower/lib/t/t_node_test.m': Syntax error at position 0: expected 'end'
+t_off2case	ERROR	Could not parse function source 'matpower/lib/t/t_off2case.m': Syntax error at position 0: expected 'end'
+t_om_solve_leqs	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_om_solve_leqs.m': Syntax error at position 0: unexpected token: RBracket
+t_om_solve_miqcqps	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_om_solve_miqcqps.m': Syntax error at position 0: expected 'end'
+t_om_solve_miqps	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_om_solve_miqps.m': Syntax error at position 0: expected 'end'
+t_om_solve_nleqs	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_om_solve_nleqs.m': Syntax error at position 0: unexpected token: RBracket
+t_om_solve_nlps	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_om_solve_nlps.m': Syntax error at position 0: unexpected token: Newline
+t_om_solve_pne	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_om_solve_pne.m': Syntax error at position 0: unexpected token: RBracket
+t_om_solve_qcqps	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_om_solve_qcqps.m': Syntax error at position 0: expected 'end'
+t_om_solve_qps	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_om_solve_qps.m': Syntax error at position 0: expected 'end'
+t_opf_dc_default	ERROR	Could not parse function source 'matpower/lib/t/t_opf_dc_default.m': Syntax error at position 0: expected 'end'
+t_opf_dc_mips	ERROR	Could not parse function source 'matpower/lib/t/t_opf_dc_mips.m': Syntax error at position 0: expected 'end'
+t_opf_dc_mips_sc	ERROR	Could not parse function source 'matpower/lib/t/t_opf_dc_mips_sc.m': Syntax error at position 0: expected 'end'
+t_opf_default	ERROR	Could not parse function source 'matpower/lib/t/t_opf_default.m': Syntax error at position 0: expected 'end'
+t_opf_mips	ERROR	Could not parse function source 'matpower/lib/t/t_opf_mips.m': Syntax error at position 0: unexpected token: Newline
+t_opf_model	ERROR	Could not parse function source 'matpower/lib/t/t_opf_model.m': Syntax error at position 0: expected ']'
+t_opf_softlims	ERROR	Could not parse function source 'matpower/lib/t/t_opf_softlims.m': Syntax error at position 0: expected 'end'
+t_opf_userfcns	ERROR	Could not parse function source 'matpower/lib/t/t_opf_userfcns.m': Syntax error at position 0: expected member name after '.'
+t_opt_model	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_opt_model.m': Syntax error at position 0: expected ']'
+t_pf_ac	ERROR	Could not parse function source 'matpower/lib/t/t_pf_ac.m': Syntax error at position 0: unexpected token: RBracket
+t_pf_dc	ERROR	Could not parse function source 'matpower/lib/t/t_pf_dc.m': Syntax error at position 0: expected 'end'
+t_pf_radial	ERROR	Could not parse function source 'matpower/lib/t/t_pf_radial.m': Syntax error at position 0: expected '}' to close cell literal
+t_pnes_master	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_pnes_master.m': Syntax error at position 0: unexpected token: RBracket
+t_port_inj_current_acc	ERROR	Could not parse function source 'matpower/lib/t/t_port_inj_current_acc.m': Syntax error at position 0: expected 'end'
+t_port_inj_current_acp	ERROR	Could not parse function source 'matpower/lib/t/t_port_inj_current_acp.m': Syntax error at position 0: expected 'end'
+t_port_inj_power_acc	ERROR	Could not parse function source 'matpower/lib/t/t_port_inj_power_acc.m': Syntax error at position 0: expected 'end'
+t_port_inj_power_acp	ERROR	Could not parse function source 'matpower/lib/t/t_port_inj_power_acp.m': Syntax error at position 0: expected 'end'
+t_pretty_print	ERROR	Could not parse function source 'matpower/lib/t/t_pretty_print.m': Syntax error at position 0: expected 'end'
+t_printpf	ERROR	Could not parse function source 'matpower/lib/t/t_printpf.m': Syntax error at position 0: expected 'end'
+t_psse	ERROR	Could not parse function source 'matpower/lib/t/t_psse.m': Syntax error at position 0: unexpected token: RBrace
+t_qcqps_master	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_qcqps_master.m': Syntax error at position 0: expected 'end'
+t_qps_master	ERROR	Could not parse function source 'matpower/mp-opt-model/lib/t/t_qps_master.m': Syntax error at position 0: expected 'end'
+t_qps_matpower	ERROR	Could not parse function source 'matpower/lib/t/t_qps_matpower.m': Syntax error at position 0: expected 'end'
+t_qps_mips	ERROR	Could not parse function source 'matpower/mips/lib/t/t_qps_mips.m': Syntax error at position 0: expected 'end'
+t_run_mp	ERROR	Could not parse function source 'matpower/lib/t/t_run_mp.m': Syntax error at position 0: unexpected token: Newline
+t_run_mp_3p	ERROR	Could not parse function source 'matpower/lib/t/t_run_mp_3p.m': Syntax error at position 0: unexpected token: Newline
+t_run_opf_default	ERROR	Could not parse function source 'matpower/lib/t/t_run_opf_default.m': Syntax error at position 0: expected 'end'
+t_runmarket	ERROR	Could not parse function source 'matpower/lib/t/t_runmarket.m': Syntax error at position 0: expected 'end'
+t_runopf_w_res	ERROR	Could not parse function source 'matpower/lib/t/t_runopf_w_res.m': Syntax error at position 0: expected 'end'
+t_scale_load	ERROR	Could not parse function source 'matpower/lib/t/t_scale_load.m': Syntax error at position 0: expected 'end'
+t_test_fcns	ERROR	Could not parse function source 'matpower/mptest/lib/t/t_test_fcns.m': Syntax error at position 0: expected 'end'
+t_total_load	ERROR	Could not parse function source 'matpower/lib/t/t_total_load.m': Syntax error at position 0: expected 'end'
+t_totcost	ERROR	Could not parse function source 'matpower/lib/t/t_totcost.m': Syntax error at position 0: expected 'end'
+t_vdep_load	ERROR	Could not parse function source 'matpower/lib/t/t_vdep_load.m': Syntax error at position 0: expected 'end'

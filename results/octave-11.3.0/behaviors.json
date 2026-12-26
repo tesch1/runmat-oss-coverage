@@ -1,0 +1,218 @@
+{
+ "abstract-methods": [
+  "ERROR",
+  "external methods are only allowed in @-folders near line 4, column 19 in file shape.m"
+ ],
+ "anonymous-varargin": [
+  "PASS",
+  ""
+ ],
+ "assign-to-all-elements": [
+  "PASS",
+  ""
+ ],
+ "axis-command-words": [
+  "PASS",
+  ""
+ ],
+ "bessel-functions": [
+  "PASS",
+  ""
+ ],
+ "call-without-parentheses": [
+  "PASS",
+  ""
+ ],
+ "char-results": [
+  "PASS",
+  ""
+ ],
+ "class-folder-on-path": [
+  "PASS",
+  ""
+ ],
+ "class-folder-static-method": [
+  "PASS",
+  ""
+ ],
+ "class-tests-of-numbers": [
+  "PASS",
+  ""
+ ],
+ "command-syntax-words": [
+  "PASS",
+  ""
+ ],
+ "complex-prod": [
+  "PASS",
+  ""
+ ],
+ "coordinate-transforms": [
+  "PASS",
+  ""
+ ],
+ "empty-output-list": [
+  "PASS",
+  ""
+ ],
+ "end-in-nested-brackets": [
+  "PASS",
+  ""
+ ],
+ "eval-with-second-text": [
+  "PASS",
+  ""
+ ],
+ "forward-all-outputs": [
+  "PASS",
+  ""
+ ],
+ "forward-to-java-optional": [
+  "PASS",
+  ""
+ ],
+ "fullfile-empty-part": [
+  "PASS",
+  ""
+ ],
+ "function-as-statement": [
+  "PASS",
+  ""
+ ],
+ "function-name-from-file": [
+  "PASS",
+  ""
+ ],
+ "function-without-end": [
+  "PASS",
+  ""
+ ],
+ "grow-from-nothing": [
+  "PASS",
+  ""
+ ],
+ "import-package": [
+  "ERROR",
+  "the import function is not yet implemented in Octave"
+ ],
+ "index-with-colon-text": [
+  "PASS",
+  ""
+ ],
+ "input-parser": [
+  "PASS",
+  ""
+ ],
+ "java-calls-can-fail": [
+  "PASS",
+  ""
+ ],
+ "keyword-field-names": [
+  "PASS",
+  ""
+ ],
+ "last-error": [
+  "PASS",
+  ""
+ ],
+ "load-nested-values": [
+  "PASS",
+  ""
+ ],
+ "matrix-exponential": [
+  "PASS",
+  ""
+ ],
+ "names-of-the-system": [
+  "PASS",
+  ""
+ ],
+ "nargin-of-function": [
+  "PASS",
+  ""
+ ],
+ "nested-functions": [
+  "PASS",
+  ""
+ ],
+ "old-style-class": [
+  "PASS",
+  ""
+ ],
+ "output-into-cell-element": [
+  "PASS",
+  ""
+ ],
+ "outputs-without-comma": [
+  "PASS",
+  ""
+ ],
+ "path-before-builtin": [
+  "PASS",
+  ""
+ ],
+ "rand-state": [
+  "PASS",
+  ""
+ ],
+ "regexp-names": [
+  "PASS",
+  ""
+ ],
+ "row-separator-in-literal": [
+  "PASS",
+  ""
+ ],
+ "scalar-constant-times-array": [
+  "PASS",
+  ""
+ ],
+ "script-from-function": [
+  "PASS",
+  ""
+ ],
+ "source-latin1-neighbor": [
+  "PASS",
+  ""
+ ],
+ "source-latin1": [
+  "PASS",
+  ""
+ ],
+ "sparse-power": [
+  "PASS",
+  ""
+ ],
+ "sparse-reductions": [
+  "PASS",
+  ""
+ ],
+ "strsplit-options": [
+  "PASS",
+  ""
+ ],
+ "superclass-method-in-own-file": [
+  "PASS",
+  ""
+ ],
+ "try-without-catch": [
+  "PASS",
+  ""
+ ],
+ "unused-file-with-java-or-library-call": [
+  "PASS",
+  ""
+ ],
+ "unused-file-with-other-gap": [
+  "PASS",
+  ""
+ ],
+ "varargin-through-path": [
+  "PASS",
+  ""
+ ],
+ "which-program": [
+  "PASS",
+  ""
+ ]
+}

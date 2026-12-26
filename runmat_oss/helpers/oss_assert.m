@@ -37,7 +37,7 @@ function why = oss_difference(a, b, tol)
   why = '';
   if ischar(b)
     if ~ischar(a)
-      why = ['class ' class(a) ', expected char'];
+      why = ['class ' char(class(a)) ', expected char'];
     elseif ~isequal(size(a), size(b))
       why = 'the texts have different sizes';
     elseif ~isequal(a, b)
@@ -47,7 +47,7 @@ function why = oss_difference(a, b, tol)
   end
   if iscell(b)
     if ~iscell(a)
-      why = ['class ' class(a) ', expected cell'];
+      why = ['class ' char(class(a)) ', expected cell'];
     elseif ~isequal(size(a), size(b))
       why = 'the cell arrays have different sizes';
     else
@@ -62,7 +62,7 @@ function why = oss_difference(a, b, tol)
   end
   if isa(b, 'struct')
     if ~isa(a, 'struct')
-      why = ['class ' class(a) ', expected struct'];
+      why = ['class ' char(class(a)) ', expected struct'];
     elseif ~isequal(size(a), size(b))
       why = 'the structures have different sizes';
     else
@@ -98,12 +98,12 @@ function why = oss_difference(a, b, tol)
   end
   if ~(isnumeric(b) || islogical(b))
     if ~isequal(a, b)
-      why = ['the values of class ' class(b) ' differ'];
+      why = ['the values of class ' char(class(b)) ' differ'];
     end
     return
   end
   if ~(isnumeric(a) || islogical(a) || ischar(a))
-    why = ['class ' class(a) ', expected ' class(b)];
+    why = ['class ' char(class(a)) ', expected ' char(class(b))];
     return
   end
   if ~isequal(size(a), size(b))
@@ -111,7 +111,7 @@ function why = oss_difference(a, b, tol)
     return
   end
   if isequal(tol, 0) && ~strcmp(class(a), class(b))
-    why = ['class ' class(a) ', expected ' class(b)];
+    why = ['class ' char(class(a)) ', expected ' char(class(b))];
     return
   end
   if isempty(b)

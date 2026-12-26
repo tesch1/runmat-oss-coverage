@@ -1,0 +1,21 @@
+# A class can be made with `class(s, 'name')` in an `@` folder
+# The form before `classdef`. MOxUnit, LTFAT, MTEX and SPM use it or used it.
+--- run.m
+addpath(fullfile(pwd, 'lib'))
+q = pair(4);
+disp(first(q))
+disp(class(q))
+disp(isa(q, 'pair'))
+--- lib/@pair/pair.m
+function o = pair(v)
+s.v = v;
+o = class(s, 'pair');
+end
+--- lib/@pair/first.m
+function r = first(o)
+r = o.v;
+end
+--- expect
+4
+pair
+1

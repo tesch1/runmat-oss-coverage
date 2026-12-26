@@ -1,0 +1,33 @@
+# The constructor of a class in an `@` folder is found through `addpath`
+# The class folder is in a folder on the path, and each method can have its own file.
+--- run.m
+addpath(fullfile(pwd, 'lib'))
+p = pt(3);
+disp(twice(p))
+disp(p.twice())
+q = p + p;
+disp(q.v)
+--- lib/@pt/pt.m
+classdef pt
+  properties
+    v = 0;
+  end
+  methods
+    function p = pt(v)
+      p.v = v;
+    end
+    r = twice(p)
+  end
+end
+--- lib/@pt/twice.m
+function r = twice(p)
+r = 2 * p.v;
+end
+--- lib/@pt/plus.m
+function r = plus(a, b)
+r = pt(a.v + b.v);
+end
+--- expect
+6
+6
+6

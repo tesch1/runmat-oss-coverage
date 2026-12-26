@@ -1,0 +1,218 @@
+{
+ "abstract-methods": [
+  "ERROR",
+  "Invalid abstract method declaration in class shape"
+ ],
+ "anonymous-varargin": [
+  "ERROR",
+  "semantic function anonymous#2 expected 1 inputs, got 2"
+ ],
+ "assign-to-all-elements": [
+  "ERROR",
+  "Undefined variable: t"
+ ],
+ "axis-command-words": [
+  "ERROR",
+  "'axis' command syntax does not support 'square' (found '"
+ ],
+ "bessel-functions": [
+  "ERROR",
+  "Undefined function: besselj"
+ ],
+ "call-without-parentheses": [
+  "ERROR",
+  "Could not lower function source 'lib/use_it.m': undefined variable 'constants'"
+ ],
+ "char-results": [
+  "FAIL",
+  "output: 0 0 0 \"<\" \"text\" \">\""
+ ],
+ "class-folder-on-path": [
+  "ERROR",
+  "Undefined function: pt"
+ ],
+ "class-folder-static-method": [
+  "ERROR",
+  "Undefined function: calc.double_it"
+ ],
+ "class-tests-of-numbers": [
+  "ERROR",
+  "Undefined function: isinteger"
+ ],
+ "command-syntax-words": [
+  "ERROR",
+  "Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). (found 'words')"
+ ],
+ "complex-prod": [
+  "ERROR",
+  "prod: complex inputs are not yet supported"
+ ],
+ "coordinate-transforms": [
+  "ERROR",
+  "Undefined function: cart2pol"
+ ],
+ "empty-output-list": [
+  "ERROR",
+  "Could not parse function source 'show_it.m': Syntax error at position 0: expected identifier or '~'"
+ ],
+ "end-in-nested-brackets": [
+  "ERROR",
+  "expected ']' to close matrix literal (expected ']') (found 'end')"
+ ],
+ "eval-with-second-text": [
+  "ERROR",
+  "undefined variable 'q'"
+ ],
+ "forward-all-outputs": [
+  "ERROR",
+  "dynamic output count is not supported for expanded builtin calls"
+ ],
+ "forward-to-java-optional": [
+  "PASS",
+  ""
+ ],
+ "fullfile-empty-part": [
+  "ERROR",
+  "undefined variable 'filesep'"
+ ],
+ "function-as-statement": [
+  "ERROR",
+  "undefined variable 'setup'"
+ ],
+ "function-name-from-file": [
+  "ERROR",
+  "Function source 'real_name.m' does not define 'real_name'."
+ ],
+ "function-without-end": [
+  "ERROR",
+  "Could not parse function source 'first.m': Syntax error at position 0: expected 'end'"
+ ],
+ "grow-from-nothing": [
+  "ERROR",
+  "Undefined variable: s"
+ ],
+ "import-package": [
+  "ERROR",
+  "Undefined function: add_one"
+ ],
+ "index-with-colon-text": [
+  "ERROR",
+  "feval: unsupported function value: Tensor(Tensor { storage: F64([16.0, 5.0, 9.0, 4.0, 2.0, 11.0, 7.0, 14.0, 3.0, 10.0, 6.0, 15.0, 13.0, 8.0, 12.0, 1.0]), shape: [4, 4], rows: 4, cols: 4 })"
+ ],
+ "input-parser": [
+  "ERROR",
+  "getfield: getfield with an end or numeric text index is a RunMat extension; enable runmat compatibility mode to use it"
+ ],
+ "java-calls-can-fail": [
+  "ERROR",
+  "Undefined function: usejava"
+ ],
+ "keyword-field-names": [
+  "ERROR",
+  "expected identifier"
+ ],
+ "last-error": [
+  "ERROR",
+  "undefined variable 'lasterr'"
+ ],
+ "load-nested-values": [
+  "ERROR",
+  "Undefined variable: s"
+ ],
+ "matrix-exponential": [
+  "ERROR",
+  "Undefined function: expm"
+ ],
+ "names-of-the-system": [
+  "ERROR",
+  "Could not lower function source 'lib/sys_names.m': undefined variable 'filesep'"
+ ],
+ "nargin-of-function": [
+  "ERROR",
+  "nargin takes 0 arguments"
+ ],
+ "nested-functions": [
+  "ERROR",
+  "Could not parse function source 'total.m': Syntax error at position 0: expected '('"
+ ],
+ "old-style-class": [
+  "ERROR",
+  "Undefined function: pair"
+ ],
+ "output-into-cell-element": [
+  "PASS",
+  ""
+ ],
+ "outputs-without-comma": [
+  "ERROR",
+  "expected ']' (found 'c')"
+ ],
+ "path-before-builtin": [
+  "ERROR",
+  "bar: invalid argument: cannot convert Num(3.0) to Tensor"
+ ],
+ "rand-state": [
+  "ERROR",
+  "rand: unrecognised option 'state'"
+ ],
+ "regexp-names": [
+  "ERROR",
+  "cannot convert to string array: Cell(CellArray { data: [String(\"a\"), String(\"b\")], shape: [1, 2], rows: 1, cols: 2 })"
+ ],
+ "row-separator-in-literal": [
+  "ERROR",
+  "horzcat: dimension 1 mismatch between input 1 (size 2) and input 3 (size 1)"
+ ],
+ "scalar-constant-times-array": [
+  "PASS",
+  ""
+ ],
+ "script-from-function": [
+  "ERROR",
+  "undefined variable 'set_z'"
+ ],
+ "source-latin1-neighbor": [
+  "PASS",
+  ""
+ ],
+ "source-latin1": [
+  "ERROR",
+  "Could not read function source 'older.m': invalid utf-8 sequence of 1 bytes from index 36"
+ ],
+ "sparse-power": [
+  "ERROR",
+  "power: invalid input: unsupported operand type SparseTensor(SparseTensor { rows: 2, cols: 2, col_ptrs: [0, 1, 2], row_indices: [0, 1], storage: F64([3.0, 4.0]) }); expected numeric, logical, or char data"
+ ],
+ "sparse-reductions": [
+  "ERROR",
+  "sum: invalid input: sum: unsupported input type SparseTensor(SparseTensor { rows: 2, cols: 3, col_ptrs: [0, 2, 2, 3], row_indices: [0, 1, 1], storage: F64([4.0, 5.0, -6.0]) }); expected numeric or logical values"
+ ],
+ "strsplit-options": [
+  "PASS",
+  ""
+ ],
+ "superclass-method-in-own-file": [
+  "ERROR",
+  "Undefined function: derived"
+ ],
+ "try-without-catch": [
+  "ERROR",
+  "expected 'catch' after try"
+ ],
+ "unused-file-with-java-or-library-call": [
+  "PASS",
+  ""
+ ],
+ "unused-file-with-other-gap": [
+  "PASS",
+  ""
+ ],
+ "varargin-through-path": [
+  "ERROR",
+  "Could not compile function source 'lib/opt.m': local may be read before it is assigned"
+ ],
+ "which-program": [
+  "ERROR",
+  "undefined variable 'ver'"
+ ]
+}
