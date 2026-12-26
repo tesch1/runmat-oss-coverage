@@ -166,14 +166,15 @@ class Run:
         shutil.rmtree(root, ignore_errors=True)
         root.mkdir()
         packages.fetch(names)
-        return root, {n: packages.copy(n, root / n, self.options.skip_mathworks) for n in names}
+        removed = {n: packages.copy(n, root / n, self.options.skip_mathworks) for n in names}
+        for w in self.options.workaround:
+            print(f"  {names[0]}: {w} changes {workarounds.apply(w, root)} files", flush=True)
+        return root, removed
 
     def package(self, name):
         """The own tests of a package."""
         suite = suites.load(name)
         root, removed = self.copy(suite.PACKAGES)
-        for w in self.options.workaround:
-            print(f"  {name}: {w} changes {workarounds.apply(w, root)} files", flush=True)
         note = suite.prepare(root, lambda n, text: self.execute(text.replace("<<root>>", str(root)))) \
             if hasattr(suite, "prepare") else None
         tests = [t for t in suite.find_tests(root) if re.search(self.options.pattern, t)]

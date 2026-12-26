@@ -1,0 +1,4 @@
+append_pdfs.m	FAIL	expected '}' to close cell literal < line 1
+ghostscript.m	FAIL	expected '(' < line 1
+pdftops.m	FAIL	expected '(' < line 1
+print2eps.m	CRASH	exit 1, no result: Error: Failed to read script file: print2eps.m: invalid utf-8 sequence of 1 bytes from index 5667

@@ -1,0 +1,58 @@
+3rdparty/difc.m	FAIL	expected multi-assignment target < line 1
+close_unlocbox.m	FAIL	expected 'end' < line 1
+demos/demo_dequantization.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+deprecated/proj_xlim.m	FAIL	expected identifier < line 1
+grad/check_gradients.m	FAIL	expected 'end' < line 1
+init_unlocbox.m	FAIL	expected 'end' < line 1
+misc/imagesc_gray.m	FAIL	expected identifier or '~' < line 1
+misc/imagescgray.m	FAIL	expected identifier or '~' < line 1
+misc/setfig.m	FAIL	expected identifier or '~' < line 1
+prox/check_prox.m	FAIL	expected 'end' < line 1
+prox/misc/test_multigroup.m	FAIL	expected identifier or '~' < line 1
+prox/proj_b1.m	FAIL	expected identifier < line 1
+prox/proj_b2.m	FAIL	expected identifier < line 1
+prox/proj_box.m	FAIL	expected identifier < line 1
+prox/proj_linear_eq.m	FAIL	expected identifier < line 1
+prox/proj_linear_ineq.m	FAIL	expected identifier < line 1
+prox/proj_nuclearnorm.m	FAIL	expected identifier < line 1
+prox/proj_simplex.m	FAIL	expected identifier < line 1
+prox/proj_spsd.m	FAIL	expected identifier < line 1
+prox/prox_tv1d.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+signals/barbara.m	FAIL	expected 'end' < line 1
+signals/cameraman.m	FAIL	expected 'end' < line 1
+signals/checkerboard.m	FAIL	expected 'end' < line 1
+signals/mandrill.m	FAIL	expected 'end' < line 1
+signals/peppers.m	FAIL	expected 'end' < line 1
+solver/misc/convergence_test.m	FAIL	expected 'catch' after try < line 1
+solver/misc/summary_print.m	FAIL	expected identifier or '~' < line 1
+solver/misc/test_eval.m	FAIL	expected 'end' < line 1
+test_bench/convergence_test_old.m	FAIL	expected 'catch' after try < line 1
+test_bench/create_cs_problem.m	FAIL	expected ']' < line 1
+test_bench/fast_proj_b2.m	FAIL	expected identifier < line 1
+test_bench/private/XonOmega.m	FAIL	expected 'end' < line 1
+test_bench/private/bdsqr.m	FAIL	expected 'end' < line 1
+test_bench/private/compute_int.m	FAIL	expected 'end' < line 1
+test_bench/private/findBestMultiply.m	FAIL	expected 'end' < line 1
+test_bench/private/install_mex.m	FAIL	expected 'end' < line 1
+test_bench/private/lanbpro.m	FAIL	expected ']' < line 1
+test_bench/private/lansvd.m	FAIL	expected ']' < line 1
+test_bench/private/mexHelper.m	FAIL	expected 'end' < line 1
+test_bench/private/refinebounds.m	FAIL	expected 'end' < line 1
+test_bench/private/reorth.m	FAIL	expected ']' < line 1
+test_bench/private/reorth_complex.m	FAIL	expected ']' < line 1
+test_bench/private/reorth_m.m	FAIL	expected ']' < line 1
+test_bench/private/test_PROPACK.m	FAIL	expected 'end' < line 1
+test_bench/private/thresh.m	FAIL	expected 'end' < line 1
+test_bench/private/updateSparse_slow.m	FAIL	expected 'end' < line 1
+test_bench/proj_b2_test.m	FAIL	unexpected token: Assign < line 1
+test_bench/spgl_borrow/oneProjector.m	FAIL	expected 'end' < line 1
+test_bench/svst.m	FAIL	expected 'end' < line 1
+test_bench/test_squareform.m	FAIL	expected '(' < line 1
+utils/kbstop.m	FAIL	expected 'catch' after try < line 1
+utils/lin_map.m	FAIL	expected 'end' < line 1
+utils/norm_op_est.m	FAIL	expected 'end' < line 1
+utils/plot_some_images.m	FAIL	expected 'end' < line 1
+utils/soft_threshold.m	FAIL	expected 'end' < line 1
+utils/stopstruct.m	FAIL	expected 'catch' after try < line 1
+utils/vec.m	FAIL	expected 'end' < line 1
+utils/zero_diag.m	FAIL	expected 'end' < line 1

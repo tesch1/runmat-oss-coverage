@@ -1,0 +1,453 @@
++cheb/revolution.m	FAIL	expected 'end' < line 43
+@adchebfun/domain.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 12
+@ballfun/coeffs3.m	FAIL	expected 'end' < line 43
+@ballfun/get.m	FAIL	expected 'end' < line 21
+@ballfun/lap.m	FAIL	dynamic output count is not supported for expanded static calls < line 12
+@ballfun/plot.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 89
+@ballfun/subsref.m	FAIL	expected 'end' < line 103
+@ballfunv/get.m	FAIL	expected 'end' < line 20
+@ballfunv/quiver.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 150
+@blockFunction/blockFunction.m	FAIL	dynamic output count is not supported for expanded static calls < line 192
+@blockFunction/fred.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 37
+@blockFunction/volt.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 43
+@bndfun/poly.m	FAIL	expected 'end' < line 80
+@bndfun/qr.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 36
+@chebdouble/chebdouble.m	FAIL	dynamic output count is not supported for expanded static calls < line 206
+@chebfun/assignColumns.m	FAIL	expected 'end' < line 118
+@chebfun/chebellipseplot.m	FAIL	MIR cell index lowering expects expression selectors < line 16
+@chebfun/chebfun.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 868
+@chebfun/chebpade.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 122
+@chebfun/constructODEsol.m	FAIL	dynamic output count is not supported for expanded static calls < line 65
+@chebfun/cumsum.m	FAIL	dynamic output count is not supported for expanded static calls < line 155
+@chebfun/domain.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 14
+@chebfun/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+@chebfun/get.m	FAIL	expected identifier; expected identifier; found `(` < line 362
+@chebfun/horzcat.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 77
+@chebfun/mean.m	FAIL	expected 'end' < line 71
+@chebfun/mldivide.m	FAIL	expected 'end' < line 44
+@chebfun/ode113.m	FAIL	dynamic output count is not supported for expanded static calls < line 29
+@chebfun/ode15s.m	FAIL	dynamic output count is not supported for expanded static calls < line 29
+@chebfun/ode45.m	FAIL	dynamic output count is not supported for expanded static calls < line 29
+@chebfun/ode78.m	FAIL	dynamic output count is not supported for expanded static calls < line 29
+@chebfun/ode89.m	FAIL	dynamic output count is not supported for expanded static calls < line 29
+@chebfun/pde15s.m	FAIL	dynamic output count is not supported for expanded static calls < line 112
+@chebfun/pde23t.m	FAIL	dynamic output count is not supported for expanded static calls < line 31
+@chebfun/pdeSolve.m	FAIL	expected identifier; expected identifier; found ` ` < line 721
+@chebfun/pinv.m	FAIL	expected 'end' < line 38
+@chebfun/qr.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 66
+@chebfun/repmat.m	FAIL	expected 'end' < line 42
+@chebfun/sample.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 37
+@chebfun/spy.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 34
+@chebfun/surf.m	FAIL	dynamic output count is not supported for expanded static calls < line 40
+@chebfun/surfc.m	FAIL	dynamic output count is not supported for expanded static calls < line 40
+@chebfun/why.m	FAIL	expected 'end' < line 121
+@chebfun2/abs.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@chebfun2/biharm.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@chebfun2/biharmonic.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 12
+@chebfun2/cdr.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@chebfun2/chebpolyplot.m	FAIL	dynamic output count is not supported for expanded static calls < line 14
+@chebfun2/chebpolyplot2.m	FAIL	dynamic output count is not supported for expanded static calls < line 14
+@chebfun2/chol.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 32
+@chebfun2/complex.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@chebfun2/conj.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@chebfun2/contour.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 31
+@chebfun2/contour3.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 33
+@chebfun2/contourf.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 26
+@chebfun2/cos.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@chebfun2/cosh.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@chebfun2/ctranspose.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@chebfun2/cumprod.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 12
+@chebfun2/cumsum.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@chebfun2/cumsum2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+@chebfun2/dblquad.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@chebfun2/diag.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 12
+@chebfun2/diff.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 20
+@chebfun2/domainCheck.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 12
+@chebfun2/domainarea.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@chebfun2/exp.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+@chebfun2/explain.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 390
+@chebfun2/feval.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@chebfun2/fevalm.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@chebfun2/flipdim.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@chebfun2/fliplr.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@chebfun2/flipud.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@chebfun2/get.m	FAIL	expected 'end' < line 39
+@chebfun2/grad.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 18
+@chebfun2/gradient.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 16
+@chebfun2/horzcat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@chebfun2/imag.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+@chebfun2/integral.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@chebfun2/integral2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 18
+@chebfun2/isempty.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+@chebfun2/isequal.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@chebfun2/isreal.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 12
+@chebfun2/iszero.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@chebfun2/lap.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@chebfun2/laplacian.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@chebfun2/ldivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@chebfun2/length.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@chebfun2/log.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@chebfun2/lu.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 27
+@chebfun2/max.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+@chebfun2/max2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@chebfun2/mean.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@chebfun2/mean2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@chebfun2/median.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@chebfun2/mesh.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@chebfun2/min.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+@chebfun2/min2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@chebfun2/minandmax2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+@chebfun2/minandmax2est.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 16
+@chebfun2/minus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@chebfun2/mldivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@chebfun2/mrdivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@chebfun2/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@chebfun2/norm.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+@chebfun2/normalizePivots.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@chebfun2/normalizeRowsAndCols.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 7
+@chebfun2/pivotplot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@chebfun2/pivots.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@chebfun2/plot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 43
+@chebfun2/plotcoeffs.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+@chebfun2/plotcoeffs2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@chebfun2/plus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@chebfun2/power.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@chebfun2/prod.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 12
+@chebfun2/qr.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 22
+@chebfun2/quad2d.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@chebfun2/quiver.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 29
+@chebfun2/quiver3.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 26
+@chebfun2/rank.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@chebfun2/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+@chebfun2/real.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@chebfun2/restrict.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@chebfun2/roots.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 31
+@chebfun2/sampleTest.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@chebfun2/simplify.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 22
+@chebfun2/sin.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 7
+@chebfun2/singleSignTest.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+@chebfun2/sinh.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 7
+@chebfun2/size.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@chebfun2/sqrt.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+@chebfun2/squeeze.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@chebfun2/std.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 21
+@chebfun2/std2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@chebfun2/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 33
+@chebfun2/sum.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@chebfun2/sum2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@chebfun2/surf.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 23
+@chebfun2/surface.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@chebfun2/surfacearea.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@chebfun2/svd.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 21
+@chebfun2/tan.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 7
+@chebfun2/tand.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 7
+@chebfun2/tanh.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@chebfun2/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@chebfun2/trace.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@chebfun2/transpose.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@chebfun2/uminus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 7
+@chebfun2/uplus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 7
+@chebfun2/vertcat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 16
+@chebfun2/vscale.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@chebfun2/waterfall.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 25
+@chebfun2v/ode45.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 88
+@chebfun2v/roots.m	FAIL	expected ']'; found `m` < line 715
+@chebfun3/get.m	FAIL	expected 'end' < line 38
+@chebfun3/isosurface.m	FAIL	expected identifier; expected identifier; found `(` < line 264
+@chebfun3/permute.m	FAIL	expected 'end' < line 61
+@chebfun3/slice.m	FAIL	expected identifier; expected identifier; found `(` < line 184
+@chebfun3/times.m	FAIL	expected 'end' < line 39
+@chebfun3t/get.m	FAIL	expected 'end' < line 32
+@chebgui/displayBVPinfo.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 33
+@chebgui/setupFields.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 135
+@chebgui/solveGUIbvp.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 119
+@chebgui/solveGUIivp.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 133
+@chebgui/solveGUIpde.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 55
+@chebguiController/callbackBCs.m	FAIL	expected 'end' < line 77
+@chebguiExporterBVP/printSetup.m	FAIL	expected 'end' < line 119
+@chebguiExporterIVP/printSetup.m	FAIL	expected 'end' < line 125
+@chebmatrix/chebmatrix.m	FAIL	expected identifier; expected identifier; found `end` < line 180
+@chebmatrix/deal.m	FAIL	expected 'end' < line 50
+@chebmatrix/pde15s.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 21
+@chebmatrix/pde23t.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 21
+@chebmatrix/plot.m	FAIL	dynamic output count is not supported for expanded static calls < line 33
+@chebmatrix/plotcoeffs.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 35
+@chebmatrix/size.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 12
+@chebmatrix/subsref.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 23
+@chebop/displayInfoIter.m	FAIL	expected 'end' < line 89
+@chebop/eigs.m	FAIL	dynamic output count is not supported for expanded static calls < line 73
+@chebop/mldivide.m	FAIL	dynamic output count is not supported for expanded static calls < line 49
+@chebop/numVars.m	FAIL	expected 'end' < line 101
+@chebop/quiver.m	FAIL	expected 'end' < line 200
+@chebop/solveivp.m	FAIL	dynamic output count is not supported for expanded static calls < line 117
+@chebop/subsref.m	FAIL	expected 'end' < line 54
+@chebop/svds.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 89
+@chebop2/get.m	FAIL	expected 'end' < line 39
+@chebop2/mldivide.m	FAIL	dynamic output count is not supported for expanded static calls < line 20
+@chebop2/subsref.m	FAIL	expected 'end' < line 69
+@chebop2/uplus.m	FAIL	expected 'end' < line 6
+@chebtech/polyfit.m	FAIL	expected 'end' < line 37
+@chebtech/techPref.m	FAIL	expected identifier; expected identifier; found `(` < line 71
+@chebtech/times.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 62
+@chebtech1/compose.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 64
+@chebtech2/chebtech2.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 131
+@chebtech2/compose.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 70
+@classicfun/plotcoeffs.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 21
+@classicfun/sample.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 15
+@coeffsDiscretization/expm.m	FAIL	expected 'end' < line 50
+@coeffsDiscretization/extractBlock.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@coeffsDiscretization/merge.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+@deltafun/plotcoeffs.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 21
+@deltafun/sample.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 15
+@deltafun/transferDeltas.m	FAIL	expected 'end' < line 50
+@diskfun/abs.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@diskfun/cdr.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@diskfun/chebcoeffs2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+@diskfun/chol.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 36
+@diskfun/conj.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@diskfun/contour.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 156
+@diskfun/contour3.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 157
+@diskfun/contourf.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 144
+@diskfun/cos.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@diskfun/cosh.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@diskfun/exp.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+@diskfun/feval.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 51
+@diskfun/fevalm.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@diskfun/get.m	FAIL	expected 'end' < line 49
+@diskfun/horzcat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@diskfun/imag.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@diskfun/integral2.m	FAIL	dynamic output count is not supported for expanded static calls < line 17
+@diskfun/isempty.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+@diskfun/isequal.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@diskfun/isreal.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@diskfun/iszero.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@diskfun/lap.m	FAIL	dynamic output count is not supported for expanded static calls < line 12
+@diskfun/ldivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@diskfun/length.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@diskfun/log.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@diskfun/max.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+@diskfun/max2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 25
+@diskfun/mean2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@diskfun/median.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 21
+@diskfun/mesh.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@diskfun/min.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+@diskfun/min2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 24
+@diskfun/minandmax2est.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 16
+@diskfun/minus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@diskfun/mldivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@diskfun/mrdivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+@diskfun/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@diskfun/normalizePivots.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@diskfun/normalizeRowsAndCols.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 7
+@diskfun/pivotplot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@diskfun/pivots.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@diskfun/plot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 194
+@diskfun/plotcoeffs.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+@diskfun/plus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 61
+@diskfun/power.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@diskfun/prod.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@diskfun/qr.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 21
+@diskfun/quad2d.m	FAIL	expected 'end' < line 57
+@diskfun/rank.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@diskfun/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@diskfun/real.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@diskfun/roots.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 41
+@diskfun/simplify.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@diskfun/sin.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@diskfun/singleSignTest.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 18
+@diskfun/sinh.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@diskfun/size.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@diskfun/sqrt.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+@diskfun/squeeze.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@diskfun/std.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 22
+@diskfun/std2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@diskfun/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 56
+@diskfun/surf.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 74
+@diskfun/surface.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 20
+@diskfun/surfacearea.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@diskfun/tan.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@diskfun/tand.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@diskfun/tanh.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@diskfun/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 34
+@diskfun/transpose.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@diskfun/uminus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 7
+@diskfun/uplus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 7
+@diskfun/vscale.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@diskfun/waterfall.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 29
+@diskfunv/roots.m	FAIL	expected 'end' < line 20
+@domain/merge.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 42
+@fun/extractBoundaryRoots.m	FAIL	expected 'end' < line 41
+@functionalBlock/functionalBlock.m	FAIL	dynamic output count is not supported for expanded nested semantic calls < line 131
+@linop/cat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `)` < line 8
+@linop/gmres.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 20
+@linop/horzcat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `)` < line 8
+@linop/mpower.m	FAIL	superclass method syntax is only valid inside classdef methods; found `)` < line 9
+@linop/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 23
+@linop/svds.m	FAIL	expected 'end' < line 208
+@linop/vertcat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `)` < line 8
+@operatorBlock/operatorBlock.m	FAIL	dynamic output count is not supported for expanded static calls < line 393
+@separableApprox/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+@separableApprox/plot.m	FAIL	'colormap' command syntax does not support 'default'; found ` ` < line 127
+@singfun/extractBoundaryRoots.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 26
+@singfun/plotcoeffs.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 21
+@singfun/sample.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 15
+@spherefun/abs.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@spherefun/cdr.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@spherefun/chebcoeffs2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+@spherefun/chol.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 32
+@spherefun/contourf.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 27
+@spherefun/cos.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@spherefun/cosh.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@spherefun/ctranspose.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@spherefun/dblquad.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@spherefun/diag.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 12
+@spherefun/domainCheck.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 12
+@spherefun/exp.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+@spherefun/feval.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 18
+@spherefun/fevalm.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@spherefun/flipdim.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@spherefun/fliplr.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@spherefun/flipud.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@spherefun/get.m	FAIL	expected 'end' < line 52
+@spherefun/horzcat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@spherefun/imag.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@spherefun/integral.m	FAIL	dynamic output count is not supported for expanded static calls < line 12
+@spherefun/integral2.m	FAIL	dynamic output count is not supported for expanded static calls < line 11
+@spherefun/isempty.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+@spherefun/isequal.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@spherefun/isreal.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@spherefun/iszero.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@spherefun/lap.m	FAIL	dynamic output count is not supported for expanded static calls < line 12
+@spherefun/ldivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@spherefun/length.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@spherefun/log.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@spherefun/max.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+@spherefun/max2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@spherefun/mean2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@spherefun/median.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@spherefun/mesh.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@spherefun/min.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+@spherefun/min2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@spherefun/minandmax2est.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 16
+@spherefun/minus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@spherefun/mldivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@spherefun/mrdivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@spherefun/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@spherefun/normalizePivots.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@spherefun/normalizeRowsAndCols.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 7
+@spherefun/pivotplot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+@spherefun/pivots.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@spherefun/plot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 203
+@spherefun/plotcoeffs.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+@spherefun/plus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 60
+@spherefun/power.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@spherefun/prod.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 12
+@spherefun/qr.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 22
+@spherefun/quad2d.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@spherefun/rank.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@spherefun/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+@spherefun/real.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@spherefun/roots.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 24
+@spherefun/simplify.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@spherefun/sin.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@spherefun/singleSignTest.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+@spherefun/sinh.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@spherefun/size.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+@spherefun/sqrt.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+@spherefun/squeeze.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@spherefun/std.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 23
+@spherefun/std2.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+@spherefun/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 46
+@spherefun/surface.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@spherefun/surfacearea.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@spherefun/tan.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@spherefun/tand.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+@spherefun/tanh.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@spherefun/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 35
+@spherefun/trace.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+@spherefun/transpose.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@spherefun/uminus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 7
+@spherefun/uplus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 7
+@spherefun/vscale.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+@spherefun/waterfall.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 25
+@spinoperator/subsref.m	FAIL	expected 'end' < line 38
+@trigtech/techPref.m	FAIL	expected identifier; expected identifier; found `(` < line 75
+@unbndfun/roots.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+VAeval.m	FAIL	expected 'end' < line 34
+VAorthog.m	FAIL	expected 'end' < line 33
+chebguiEdit.m	FAIL	dynamic output count is not supported for expanded static calls < line 27
+chebguiWindow.m	FAIL	dynamic output count is not supported for expanded static calls < line 46
+chebpolyplot.m	FAIL	dynamic output count is not supported for expanded static calls < line 14
+chebpts2.m	FAIL	dynamic output count is not supported for expanded static calls < line 21
+chebsnake.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 89
+chebsnake2.m	FAIL	'colormap' command syntax does not support 'hsv'; found `,` < line 101
+conformal.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 77
+conformal2.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 63
+cumsummat.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 40
+diffmat.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 592
+lagpts.m	TIMEOUT	stopped at the limit of 60 s
+legpoly.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 74
+phaseplot.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 101
+ratinterp.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 178
+scribble2.m	FAIL	expected 'end' < line 354
+tests/adchebfun/test_seed.m	FAIL	expected 'end' < line 48
+tests/cheb/test_gallery.m	FAIL	dynamic output count is not supported for expanded static calls < line 18
+tests/cheb/test_gallery2.m	FAIL	dynamic output count is not supported for expanded static calls < line 15
+tests/cheb/test_gallerytrig.m	FAIL	dynamic output count is not supported for expanded static calls < line 16
+tests/chebfun/test_atan2.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 24
+tests/chebfun/test_besselyk.m	FAIL	expected identifier; expected identifier; found `(` < line 16
+tests/chebfun/test_cummax.m	FAIL	expected 'end' < line 30
+tests/chebfun/test_exp.m	FAIL	expected identifier; expected identifier; found `(` < line 24
+tests/chebfun/test_log.m	FAIL	expected identifier; expected identifier; found `(` < line 24
+tests/chebfun/test_plot_xylim.m	FAIL	expected 'end' < line 135
+tests/chebfun/test_points.m	FAIL	expected 'end' < line 16
+tests/chebfun/test_simplify.m	FAIL	expected 'end' < line 30
+tests/chebfun2/test_guide.m	FAIL	expected 'end' < line 99
+tests/chebfun2/test_integralEqns.m	FAIL	expected 'end' < line 50
+tests/chebfun2/test_max.m	FAIL	expected 'end' < line 33
+tests/chebfun2/test_min.m	FAIL	expected 'end' < line 34
+tests/chebfun2/test_poldec.m	FAIL	expected 'end' < line 16
+tests/chebgui/test_multipleOutputs.m	FAIL	dynamic output count is not supported for expanded static calls < line 23
+tests/chebgui/test_parSimp.m	FAIL	expected 'end' < line 125
+tests/chebop/test_autoVectorize.m	FAIL	expected 'end' < line 93
+tests/chebop/test_chap21.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 26
+tests/chebop/test_firstOrderIntegralEqn.m	FAIL	expected 'end' < line 24
+tests/chebop/test_linearInit.m	FAIL	expected 'end' < line 47
+tests/chebop/test_linearize_init_fails.m	FAIL	expected 'end' < line 72
+tests/chebop/test_maxnorm.m	FAIL	expected 'end' < line 46
+tests/chebop/test_pantograph.m	FAIL	expected 'end' < line 34
+tests/chebop/test_stringConstructor.m	FAIL	expected 'end' < line 69
+tests/chebop/test_uminusOp.m	FAIL	expected 'end' < line 20
+tests/chebop/test_undampedNewton.m	FAIL	expected 'end' < line 26
+tests/chebop/test_vdpIVP.m	FAIL	expected 'end' < line 30
+tests/chebop2/test_helmholtz.m	FAIL	expected 'end' < line 95
+tests/chebop2/test_linearKDV.m	FAIL	expected 'end' < line 59
+tests/chebop2/test_neumann.m	FAIL	expected 'end' < line 56
+tests/chebop2/test_rhs.m	FAIL	expected 'end' < line 57
+tests/chebop2/test_squarewaveequation.m	FAIL	expected 'end' < line 57
+tests/chebop2/test_transport.m	FAIL	expected 'end' < line 71
+tests/chebop2/test_univariate.m	FAIL	expected 'end' < line 35
+tests/chebtech/test_abs.m	FAIL	expected 'end' < line 40
+tests/chebtech/test_legcoeffs.m	FAIL	expected 'end' < line 30
+tests/chebtech/test_quadpts.m	FAIL	expected 'end' < line 34
+tests/chebtech/test_sign.m	FAIL	expected 'end' < line 43
+tests/deltafun/test_conv.m	FAIL	expected 'end' < line 28
+tests/diskfun/test_diag.m	FAIL	expected 'end' < line 25
+tests/diskfunv/test_jacobian.m	FAIL	unexpected token: Assign; found `=` < line 18
+tests/domain/test_polyfit.m	FAIL	expected 'end' < line 79
+tests/linop/test_linearsystems.m	FAIL	expected 'end' < line 83
+tests/linop/test_linop.m	FAIL	expected 'end' < line 53
+tests/linop/test_oldschool.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 14
+tests/misc/test_hermpoly.m	FAIL	expected 'end' < line 75
+tests/misc/test_lagpoly.m	FAIL	expected 'end' < line 48
+tests/misc/test_randnfun2.m	FAIL	expected 'end' < line 48
+tests/misc/test_randnfundisk.m	FAIL	expected 'end' < line 18
+tests/misc/test_randnfunsphere.m	FAIL	expected 'end' < line 20
+tests/singfun/test_isempty.m	FAIL	expected 'end' < line 21
+tests/singfun/test_isequal.m	FAIL	expected 'end' < line 57
+tests/singfun/test_make.m	FAIL	expected 'end' < line 82
+tests/treeVar/test_bivariate.m	FAIL	expected 'end' < line 66
+tests/treeVar/test_diffArguments.m	FAIL	expected 'end' < line 38
+tests/treeVar/test_plotTree.m	FAIL	dynamic output count is not supported for expanded static calls < line 13
+tests/treeVar/test_printTree.m	FAIL	dynamic output count is not supported for expanded static calls < line 11
+tests/treeVar/test_univariate.m	FAIL	expected 'end' < line 49

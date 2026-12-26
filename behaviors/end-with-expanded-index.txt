@@ -1,0 +1,15 @@
+# `end` can share an index with `idx{:}`
+# `x(2:end, idx{:})`, in an index and as the target of an assignment.
+--- run.m
+x = reshape(1:12, 3, 4);
+idx = {2};
+disp(x(2:end, idx{:}).')
+x(2:end, idx{:}) = 0;
+disp(sum(x(:, 2)))
+k = {':', 1};
+y = cat(3, x, x + 1);
+disp(size(y(2:end, k{:})))
+--- expect
+5 6
+4
+2 4

@@ -1,0 +1,94 @@
+base64decode.m	FAIL	expected 'end' < line 1
+base64encode.m	FAIL	expected 'end' < line 1
+blosc2decode.m	FAIL	expected 'end' < line 1
+blosc2encode.m	FAIL	expected 'end' < line 1
+decodevarname.m	FAIL	expected 'end' < line 1
+encodevarname.m	FAIL	expected 'end' < line 1
+examples/random_json_joke.m	FAIL	expected 'end' < line 1
+fast_match_bracket.m	FAIL	expected 'end' < line 1
+filterjsonmmap.m	FAIL	expected 'end' < line 1
+getvarfrom.m	FAIL	expected 'end' < line 1
+gzipdecode.m	FAIL	expected 'end' < line 1
+gzipencode.m	FAIL	expected 'end' < line 1
+identitydecode.m	FAIL	expected 'end' < line 1
+identityencode.m	FAIL	expected 'end' < line 1
+isoctavemesh.m	FAIL	expected '(' < line 1
+jdatadecode.m	FAIL	expected identifier < line 1
+jdataencode.m	FAIL	unexpected token: Properties < line 1
+jdatahash.m	FAIL	expected 'end' < line 1
+jdhasjava.m	FAIL	expected '(' < line 1
+jdjavaread.m	FAIL	expected 'end' < line 1
+jdjavawrite.m	FAIL	expected '(' < line 1
+jdlink.m	FAIL	expected 'end' < line 1
+jdreplace.m	FAIL	expected 'end' < line 1
+jload.m	FAIL	expected 'end' < line 1
+jnifticreate.m	FAIL	expected 'end' < line 1
+jnii2nii.m	FAIL	expected 'end' < line 1
+jsave.m	FAIL	expected 'end' < line 1
+json2couch.m	FAIL	expected 'end' < line 1
+jsoncache.m	FAIL	expected 'end' < line 1
+jsonget.m	FAIL	expected 'end' < line 1
+jsonopt.m	FAIL	expected 'end' < line 1
+jsonpath.m	FAIL	Syntax error at position 3259: expected member name after '.' (found: 'end') (expected: identifier) < line 1
+jsonschema.m	FAIL	expected member name after '.' < line 1
+jsonset.m	FAIL	expected 'end' < line 1
+labelacdecode.m	FAIL	expected 'end' < line 1
+labelacencode.m	FAIL	expected 'end' < line 1
+loadbidstsv.m	FAIL	expected 'end' < line 1
+loadbj.m	FAIL	unexpected token: Minus < line 1
+loadh5.m	FAIL	expected identifier < line 1
+loadjd.m	FAIL	expected 'end' < line 1
+loadjnifti.m	FAIL	expected 'end' < line 1
+loadjson.m	FAIL	Syntax error at position 32331: expected '}' to close cell literal (found: ''\'') (expected: '}') < line 1
+loadmsgpack.m	FAIL	expected 'end' < line 1
+loadnifti.m	FAIL	expected 'end' < line 1
+loadubjson.m	FAIL	expected 'end' < line 1
+loadyaml.m	FAIL	expected 'end' < line 1
+lz4decode.m	FAIL	expected 'end' < line 1
+lz4encode.m	FAIL	expected 'end' < line 1
+lz4hcdecode.m	FAIL	expected 'end' < line 1
+lz4hcencode.m	FAIL	expected 'end' < line 1
+lzipdecode.m	FAIL	expected 'end' < line 1
+lzipencode.m	FAIL	expected 'end' < line 1
+lzmadecode.m	FAIL	expected 'end' < line 1
+lzmaencode.m	FAIL	expected 'end' < line 1
+match_bracket.m	FAIL	expected 'end' < line 1
+memmapstream.m	FAIL	expected 'end' < line 1
+mergestruct.m	FAIL	expected 'end' < line 1
+nestbracket2dim.m	FAIL	expected 'end' < line 1
+neuroj.m	FAIL	expected identifier < line 1
+nifticreate.m	FAIL	expected 'end' < line 1
+nii2jnii.m	FAIL	expected '}' to close cell literal < line 1
+niiaffine.m	FAIL	expected 'end' < line 1
+niicodemap.m	FAIL	expected 'end' < line 1
+niiformat.m	FAIL	expected ']' < line 1
+niiheader2jnii.m	FAIL	expected 'end' < line 1
+octavezmat.m	FAIL	expected 'end' < line 1
+regrouph5.m	FAIL	expected 'end' < line 1
+savebj.m	FAIL	unexpected token: Properties < line 1
+savebnii.m	FAIL	expected 'end' < line 1
+saveh5.m	FAIL	expected '(' < line 1
+savejd.m	FAIL	expected 'end' < line 1
+savejnifti.m	FAIL	expected 'end' < line 1
+savejnii.m	FAIL	expected 'end' < line 1
+savejson.m	FAIL	unexpected token: Properties < line 1
+savemsgpack.m	FAIL	expected 'end' < line 1
+savenifti.m	FAIL	expected 'end' < line 1
+saveubjson.m	FAIL	expected 'end' < line 1
+saveyaml.m	FAIL	unexpected token: Properties < line 1
+slabelacdecode.m	FAIL	expected 'end' < line 1
+slabelacencode.m	FAIL	expected 'end' < line 1
+test/benchmark_json.m	FAIL	expected 'end' < line 1
+test/run_jnifty_test.m	FAIL	expected 'end' < line 1
+test/run_jsonlab_test.m	FAIL	expected member name after '.' < line 1
+test/run_jsonlab_unit_test.m	FAIL	expected '}' to close cell literal < line 1
+test/test_jsonlab.m	FAIL	expected member name after '.' < line 1
+test/test_jsonlab_fuzz.m	FAIL	expected '}' to close cell literal < line 1
+test/test_jsonlab_zip.m	FAIL	expected member name after '.' < line 1
+transposemat.m	FAIL	expected 'end' < line 1
+varargin2struct.m	FAIL	expected 'end' < line 1
+yaml2json.m	FAIL	expected 'end' < line 1
+zlibdecode.m	FAIL	expected 'end' < line 1
+zlibencode.m	FAIL	expected 'end' < line 1
+zstddecode.m	FAIL	expected 'end' < line 1
+zstdencode.m	FAIL	expected 'end' < line 1

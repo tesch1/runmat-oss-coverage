@@ -1,0 +1,16 @@
+# A file that does not compile yet stops only its own functions
+# The unused file has a form that RunMat can parse but not compile. RunMat analyzes all files of a folder together and gives the error for the called function.
+--- run.m
+addpath(fullfile(pwd, 'lib'))
+disp(good(1))
+--- lib/good.m
+function r = good(x)
+r = x;
+end
+--- lib/unused.m
+function r = unused(x, varargin)
+idx = varargin;
+r = x(2:end, idx{:});
+end
+--- expect
+1

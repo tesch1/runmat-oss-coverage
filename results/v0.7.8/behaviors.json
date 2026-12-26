@@ -59,6 +59,10 @@
   "ERROR",
   "expected ']' to close matrix literal (expected ']') (found 'end')"
  ],
+ "end-with-expanded-index": [
+  "ERROR",
+  "contextual end cannot share an index list with variable-width argument expansion"
+ ],
  "eval-with-second-text": [
   "ERROR",
   "eval takes 1 arguments"
@@ -143,6 +147,10 @@
   "PASS",
   ""
  ],
+ "outputs-into-cell-list": [
+  "PASS",
+  ""
+ ],
  "outputs-without-comma": [
   "ERROR",
   "expected ']' (found 'c')"
@@ -198,6 +206,10 @@
  "try-without-catch": [
   "PASS",
   ""
+ ],
+ "unused-file-with-compile-gap": [
+  "ERROR",
+  "invalid MIR subscript chain: subscript chain index step does not have a read result context"
  ],
  "unused-file-with-java-or-library-call": [
   "ERROR",

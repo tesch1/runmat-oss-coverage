@@ -1,0 +1,234 @@
+@CodeGenerator/CodeGenerator.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genccodecoriolis.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genccodefdyn.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genccodefkine.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genccodefriction.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genccodegravload.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genccodeinertia.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genccodeinvdyn.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genccodejacobian.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genfkine.m	FAIL	expected 'end' < line 1
+@CodeGenerator/genmexcoriolis.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmexfdyn.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmexfkine.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmexfriction.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmexgravload.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmexinertia.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmexinvdyn.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmexjacobian.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmfuncoriolis.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmfunfdyn.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmfunfkine.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmfungravload.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmfuninertia.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmfuninvdyn.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genmfunjacobian.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genslblockcoriolis.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genslblockfdyn.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/genslblockinvdyn.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/logmsg.m	FAIL	expected 'end' < line 1
+@CodeGenerator/private/constructheaderstring.m	FAIL	expected 'end' < line 1
+@CodeGenerator/private/constructheaderstringc.m	FAIL	expected 'end' < line 1
+@CodeGenerator/private/createmconstructor.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/private/createnewblocklibrary.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/private/ffindreplace.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/private/finsertfront.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/private/gendotprodc.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/private/gengaussjordanc.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/private/genmatvecprodc.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/private/genmexgatewaystring.m	FAIL	expected 'end' < line 1
+@CodeGenerator/private/getpibugfixstring.m	FAIL	expected 'end' < line 1
+@CodeGenerator/private/mexfunction.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/private/mexfunctionrowwise.m	FAIL	expected identifier or '~' < line 1
+@CodeGenerator/private/replaceheader.m	FAIL	expected identifier or '~' < line 1
+@SerialLink/SerialLink.m	FAIL	unexpected token: And; found `&` < line 149
+@SerialLink/animate.m	FAIL	expected 'end' < line 1
+@SerialLink/cinertia.m	FAIL	expected 'end' < line 1
+@SerialLink/coriolis.m	FAIL	expected 'end' < line 1
+@SerialLink/fkine.m	FAIL	expected 'end' < line 1
+@SerialLink/friction.m	FAIL	expected 'end' < line 1
+@SerialLink/gencoords.m	FAIL	expected 'end' < line 1
+@SerialLink/genforces.m	FAIL	expected 'end' < line 1
+@SerialLink/gravload.m	FAIL	expected 'end' < line 1
+@SerialLink/ikine3.m	FAIL	expected 'end' < line 1
+@SerialLink/inertia.m	FAIL	expected 'end' < line 1
+@SerialLink/itorque.m	FAIL	expected 'end' < line 1
+@SerialLink/jacob0.m	FAIL	expected 'end' < line 1
+@SerialLink/jacob_dot.m	FAIL	expected 'end' < line 1
+@SerialLink/jacobe.m	FAIL	expected 'end' < line 1
+@SerialLink/maniplty.m	FAIL	expected 'end' < line 1
+@SerialLink/nofriction.m	FAIL	expected 'end' < line 1
+@SerialLink/perturb.m	FAIL	expected 'end' < line 1
+@SerialLink/rne.m	FAIL	expected 'end' < line 1
+@SerialLink/rne_dh.m	FAIL	expected 'end' < line 1
+@SerialLink/rne_mdh.m	FAIL	expected 'end' < line 1
+Apps/tripleangle.m	FAIL	expected 'end' < line 1
+Astar.m	FAIL	expected ']' < line 1
+AstarMOO.m	FAIL	expected ']' < line 1
+AstarPO.m	FAIL	expected ']' < line 1
+Bug2.m	FAIL	expected ']' < line 1
+Dstar.m	FAIL	expected ']' < line 1
+DstarMOO.m	FAIL	expected ']' < line 1
+DstarPO.m	FAIL	expected ']' < line 1
+EKF.m	FAIL	expected ']' < line 1
+ETS.m	FAIL	expected 'catch' after try < line 1
+Link.m	FAIL	unexpected token: Properties < line 1
+OccGrid.m	FAIL	expected 'catch' after try < line 1
+Octave/@Link/Link.m	FAIL	expected 'end' < line 1
+Octave/@Link/friction.m	FAIL	expected 'end' < line 1
+Octave/@Link/show.m	FAIL	expected 'end' < line 1
+Octave/@Link/subsasgn.m	FAIL	expected 'end' < line 1
+Octave/@Link/subsref.m	FAIL	expected 'end' < line 1
+Octave/@Quaternion/Quaternion.m	FAIL	Invalid token: '#'; found `#` < line 45
+Octave/@Quaternion/char.m	FAIL	expected 'end' < line 1
+Octave/@Quaternion/display.m	FAIL	expected 'end' < line 1
+Octave/@Quaternion/double.m	FAIL	expected 'end' < line 1
+Octave/@Quaternion/inv.m	FAIL	expected 'end' < line 1
+Octave/@Quaternion/plot.m	FAIL	expected 'end' < line 1
+Octave/@Quaternion/q2tr.m	FAIL	expected 'end' < line 1
+Octave/@Quaternion/qinterp.m	FAIL	expected 'end' < line 1
+Octave/@Quaternion/subsref.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/SerialLink.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/accel.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/char.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/cinertia.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/coriolis.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/display.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/fdyn.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/fkine.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/friction.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/gravload.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/ikine6s.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/inertia.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/itorque.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/jacob0.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/jacob_dot.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/jacobn.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/maniplty.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/nofriction.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/perturb.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/plot.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/rne.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/rne_dh.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/rne_mdh.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/showlink.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/subsasgn.m	FAIL	expected 'end' < line 1
+Octave/@SerialLink/subsref.m	FAIL	unexpected token: Assign < line 1
+Octave/@SerialLink/teach.m	FAIL	expected '}' to close cell literal < line 1
+PoseGraph.m	FAIL	expected identifier < line 1
+RST/rplot.m	FAIL	expected 'end' < line 1
+RST/rxcallback.m	FAIL	expected 'end' < line 1
+URDF.m	FAIL	unexpected token: Properties < line 1
+ccodefunctionstring.m	FAIL	expected ']' < line 1
+chi2inv_rtb.m	FAIL	expected 'end' < line 1
+delta2tr.m	FAIL	expected 'end' < line 1
+demos/codegen.m	FAIL	unexpected token: Methods; found `methods` < line 233
+demos/dxdemo.m	FAIL	expected 'end' < line 1
+demos/puma_path.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `virtual` < line 22
+demos/rtbcodegen.m	FAIL	unexpected token: Methods; found `methods` < line 234
+distrib/make.m	FAIL	Invalid token: '!'; found `!` < line 3
+distributeblocks.m	FAIL	expected identifier or '~' < line 1
+doesblockexist.m	FAIL	expected 'end' < line 1
+eulplot.m	FAIL	expected 'end' < line 1
+examples/gait.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+examples/sensorfield.m	FAIL	expected 'end' < line 1
+interfaces/@Create/AllSensorsReadRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/AngleSensorRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/BumpsWheelDropsSensorsRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/ButtonsSensorRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/CliffFrontLeftSensorRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/CliffFrontLeftSignalStrengthRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/CliffFrontRightSensorRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/CliffFrontRightSignalStrengthRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/CliffLeftSensorRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/CliffLeftSignalStrengthRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/CliffRightSensorRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/CliffRightSignalStrengthRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/CurrentTesterRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/DistanceSensorRoomba.m	FAIL	expected 'end' < line 1
+interfaces/@Create/Num_Keypad_backnovibe.m	FAIL	expected 'end' < line 1
+interfaces/@Create/RobotHardKeyBoard.m	FAIL	expected 'end' < line 1
+interfaces/@Create/SetDriveWheelsCreate.m	FAIL	expected identifier or '~' < line 1
+interfaces/@Create/SetFwdVelAngVelCreate.m	FAIL	expected identifier or '~' < line 1
+interfaces/@Create/SetFwdVelRadiusRoomba.m	FAIL	expected identifier or '~' < line 1
+interfaces/@Create/SetLEDsRoomba.m	FAIL	expected identifier or '~' < line 1
+interfaces/@Create/battery.m	FAIL	expected 'end' < line 1
+interfaces/@Create/beep.m	FAIL	expected identifier or '~' < line 1
+interfaces/@Create/current.m	FAIL	expected 'end' < line 1
+interfaces/@Create/demo.m	FAIL	expected identifier or '~' < line 1
+interfaces/@Create/leds.m	FAIL	expected identifier or '~' < line 1
+interfaces/@Create/mode.m	FAIL	expected 'end' < line 1
+interfaces/@Create/move.m	FAIL	expected identifier or '~' < line 1
+interfaces/@Create/odom.m	FAIL	expected 'end' < line 1
+interfaces/@Create/stop.m	FAIL	expected 'end' < line 1
+interfaces/@Create/teach.m	FAIL	expected 'end' < line 1
+interfaces/@Create/turnAngle.m	FAIL	expected 'end' < line 1
+interfaces/@Create/voltage.m	FAIL	expected 'end' < line 1
+interfaces/EV3/ByteCodes.m	FAIL	expected 'end' after enumeration < line 1
+interfaces/EV3/COMGetSubCodes.m	FAIL	expected 'end' after enumeration < line 1
+interfaces/EV3/COMSetSubCodes.m	FAIL	expected 'end' after enumeration < line 1
+interfaces/EV3/Command.m	CRASH	exit 1, no result: Error: Failed to read script file: Command.m: invalid utf-8 sequence of 1 bytes from index 9253
+interfaces/EV3/Device.m	FAIL	expected 'end' after enumeration < line 1
+interfaces/EV3/InputDeviceSubCodes.m	FAIL	expected 'end' after enumeration < line 1
+interfaces/EV3/Primitives.m	FAIL	expected 'end' after enumeration < line 1
+interfaces/EV3/SoundSubCodes.m	FAIL	expected 'end' after enumeration < line 1
+interfaces/EV3/SystemCommands.m	FAIL	expected 'end' after enumeration < line 1
+interfaces/EV3/UIDrawSubCodes.m	FAIL	expected 'end' after enumeration < line 1
+interfaces/EV3/UIReadSubCodes.m	FAIL	expected 'end' after enumeration < line 1
+interfaces/EV3/UIWriteSubCodes.m	FAIL	expected 'end' after enumeration < line 1
+interfaces/EV3/hidapi32_proto.m	FAIL	expected '(' < line 1
+interfaces/EV3/hidapi64_proto.m	FAIL	expected '(' < line 1
+interfaces/EV3/hidapi64mac_proto.m	FAIL	expected '(' < line 1
+interfaces/EV3/vmCodes.m	FAIL	expected 'end' after enumeration < line 1
+interfaces/EV3/wfBrickIO.m	FAIL	expected identifier < line 1
+interfaces/VREP/VREP.m	FAIL	expected '}' to close cell literal < line 1
+joy2tr.m	FAIL	expected 'end' < line 1
+jsingu.m	FAIL	expected 'end' < line 1
+jtraj.m	FAIL	expected 'end' < line 1
+lspb.m	FAIL	expected 'end' < line 1
+makemap.m	FAIL	expected 'end' < line 1
+mex/check.m	FAIL	expected '(' < line 1
+mex/make.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `mex` < line 4
+models/mdl_coil.m	FAIL	expected 'end' < line 1
+mstraj.m	FAIL	expected 'end' < line 1
+mtraj.m	FAIL	expected 'end' < line 1
+multidfprintf.m	FAIL	expected 'end' < line 1
+plotbotopt.m	FAIL	expected '(' < line 1
+private/Ellipse_plot.m	FAIL	expected ']' < line 1
+private/arrow.m	FAIL	expected '(' < line 1
+qplot.m	FAIL	expected 'end' < line 1
+rtbdemo.m	FAIL	expected '}' to close cell literal < line 1
+simulink/quadrotor_plot.m	FAIL	expected 'end' < line 1
+simulink/sensorfield.m	FAIL	expected 'end' < line 1
+simulink/slaccel.m	FAIL	expected 'end' < line 1
+simulink/slplotbot.m	FAIL	expected 'end' < line 1
+simulinkext.m	FAIL	expected 'end' < line 1
+symexpr2slblock.m	FAIL	expected identifier or '~' < line 1
+test/arange.m	FAIL	expected 'end' < line 1
+test/mat.m	FAIL	expected 'end' < line 1
+tpoly.m	FAIL	expected 'end' < line 1
+unit_test/CodeGeneratorTest.m	FAIL	expected '(' < line 1
+unit_test/DHFactorTest.m	FAIL	expected '(' < line 1
+unit_test/DifferentialMotionTest.m	FAIL	expected '(' < line 1
+unit_test/ETS2Test.m	FAIL	expected '(' < line 1
+unit_test/ETS3Test.m	FAIL	expected '(' < line 1
+unit_test/LinkTest.m	FAIL	expected '(' < line 1
+unit_test/LocnTest.m	FAIL	expected '(' < line 1
+unit_test/NavigationTest.m	FAIL	expected '(' < line 1
+unit_test/PlanTest.m	FAIL	expected '(' < line 1
+unit_test/RunAllTests.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `javaaddpath` < line 49
+unit_test/SerialLinkModelsTest.m	FAIL	expected '(' < line 1
+unit_test/SerialLinkTest.m	FAIL	expected '(' < line 1
+unit_test/SimulinkTest.m	FAIL	expected '(' < line 1
+unit_test/TrajectoryTest.m	FAIL	expected '(' < line 1
+unit_test/VehicleTest.m	FAIL	expected '(' < line 1
+unit_test/old/arange.m	FAIL	expected 'end' < line 1
+unit_test/old/mat.m	FAIL	expected 'end' < line 1
+unit_test/old/nav_bug2.m	FAIL	expected '(' < line 1
+unit_test/old/nav_dstar.m	FAIL	expected '(' < line 1
+unit_test/old/nav_dxform.m	FAIL	expected '(' < line 1
+unit_test/old/nav_prm.m	FAIL	expected '(' < line 1
+unit_test/old/quaternion.m	FAIL	expected 'end' < line 1
+unit_test/sl_tripleangleTest.m	FAIL	expected '(' < line 1
+urdfparse.m	FAIL	expected 'catch' after try < line 1
+wtrans.m	FAIL	expected 'end' < line 1

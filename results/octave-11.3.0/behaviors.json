@@ -59,6 +59,10 @@
   "PASS",
   ""
  ],
+ "end-with-expanded-index": [
+  "PASS",
+  ""
+ ],
  "eval-with-second-text": [
   "PASS",
   ""
@@ -143,6 +147,10 @@
   "PASS",
   ""
  ],
+ "outputs-into-cell-list": [
+  "PASS",
+  ""
+ ],
  "outputs-without-comma": [
   "PASS",
   ""
@@ -196,6 +204,10 @@
   ""
  ],
  "try-without-catch": [
+  "PASS",
+  ""
+ ],
+ "unused-file-with-compile-gap": [
   "PASS",
   ""
  ],

@@ -28,6 +28,7 @@ not a result of RunMat alone: see [Look behind a gap](#look-behind-a-gap).
 | [`fullfile` accepts an empty part](BEHAVIORS.md#fullfile-empty-part) | 17 | 1609 | **no** | **no** | yes |
 | [A function file is called by its file name, not by the name in its first line](BEHAVIORS.md#function-name-from-file) | 15 | 1544 | **no** | **no** | yes |
 | [`isinteger`, `isfloat`, `isstruct` and `cast` exist](BEHAVIORS.md#class-tests-of-numbers) | 18 | 1383 | **no** | **no** | yes |
+| [All elements of a cell array can be the outputs of a call](BEHAVIORS.md#outputs-into-cell-list) | 13 | 885 | **no** | yes | yes |
 | [A wrapper can forward all inputs and outputs](BEHAVIORS.md#forward-all-outputs) | 9 | 718 | **no** | yes | yes |
 | [A method in its own file can call the method of the superclass](BEHAVIORS.md#superclass-method-in-own-file) | 7 | 545 | **no** | **no** | yes |
 | [Command syntax of `axis` accepts all its words, also several](BEHAVIORS.md#axis-command-words) | 11 | 520 | **no** | **no** | yes |
@@ -41,8 +42,7 @@ not a result of RunMat alone: see [Look behind a gap](#look-behind-a-gap).
 | [`expm`, `logm` and `orth` exist](BEHAVIORS.md#matrix-exponential) | 8 | 205 | **no** | **no** | yes |
 | [A file that is not used does not stop the other functions of its folder](BEHAVIORS.md#unused-file-with-java-or-library-call) | 11 | 177 | yes | **no** | yes |
 | [An anonymous function can pass `varargin{:}` to another function](BEHAVIORS.md#anonymous-varargin) | 12 | 174 | **no** | **no** | yes |
-| [A `:` in a cell array can be an index](BEHAVIORS.md#index-with-colon-text) | 14 | 164 | **no** | **no** | yes |
-| **All examples that are correct** | | | **7 of 54** | **15 of 54** | **52 of 54** |
+| **All examples that are correct** | | | **8 of 57** | **16 of 57** | **55 of 57** |
 
 All behaviors, each with an example: [BEHAVIORS.md](BEHAVIORS.md).
 
@@ -58,7 +58,7 @@ All behaviors, each with an example: [BEHAVIORS.md](BEHAVIORS.md).
 | easyspin | 0 / 1280 (0.0%) | 0 / 1280 (0.0%) |
 | jsonlab | 0 / 62 (0.0%) | 0 / 62 (0.0%) |
 | pulseq | 0 / 420 (0.0%) | 0 / 420 (0.0%) |
-| **Total** | **0 / 3542 (0.0%)** | **0 / 2152 (0.0%)** |
+| **Total** | **0 / 3542 (0.0%)** | not complete |
 
 All outcomes of these tests:
 
@@ -67,16 +67,66 @@ All outcomes of these tests:
 | v0.6.2 | 0 | 0 | 3542 | 0 | 0 | 0 | 6 |
 | v0.7.8 | 0 | 0 | 2152 | 0 | 0 | 0 | 6 |
 
+### Test blocks of GNU Octave
+
+| Octave source folder | v0.6.2 | v0.7.8 |
+|---|---:|---:|
+| liboctinterp/corefcn | 1946 / 3996 (48.7%) | not run |
+| liboctinterp/dldfcn | 8 / 18 (44.4%) | not run |
+| liboctinterp/graphics | 0 / 7 (0.0%) | not run |
+| liboctinterp/interp | 20 / 118 (16.9%) | not run |
+| liboctinterp/octave-value | 98 / 196 (50.0%) | not run |
+| liboctinterp/parse-tree | 16 / 218 (7.3%) | not run |
+| scripts/+containers | 21 / 44 (47.7%) | not run |
+| scripts/+matlab | 0 / 47 (0.0%) | not run |
+| scripts/@ftp | 14 / 14 (100.0%) | not run |
+| scripts/audio | 13 / 63 (20.6%) | not run |
+| scripts/elfun | 22 / 83 (26.5%) | not run |
+| scripts/general | 603 / 1320 (45.7%) | not run |
+| scripts/geometry | 0 / 125 (0.0%) | not run |
+| scripts/image | 159 / 461 (34.5%) | not run |
+| scripts/io | 13 / 14 (92.9%) | not run |
+| scripts/linear-algebra | 148 / 466 (31.8%) | not run |
+| scripts/miscellaneous | 198 / 426 (46.5%) | not run |
+| scripts/ode | 25 / 157 (15.9%) | not run |
+| scripts/optimization | 29 / 95 (30.5%) | not run |
+| scripts/path | 0 / 3 (0.0%) | not run |
+| scripts/plot | 191 / 655 (29.2%) | not run |
+| scripts/polynomial | 98 / 254 (38.6%) | not run |
+| scripts/profiler | 0 / 11 (0.0%) | not run |
+| scripts/set | 131 / 306 (42.8%) | not run |
+| scripts/signal | 82 / 348 (23.6%) | not run |
+| scripts/sparse | 51 / 251 (20.3%) | not run |
+| scripts/specfun | 70 / 434 (16.1%) | not run |
+| scripts/special-matrix | 13 / 186 (7.0%) | not run |
+| scripts/statistics | 702 / 1564 (44.9%) | not run |
+| scripts/strings | 230 / 399 (57.6%) | not run |
+| scripts/time | 56 / 160 (35.0%) | not run |
+| test | 948 / 3797 (25.0%) | not run |
+| **Total** | 5905 / 16236 (36.4%) | not run |
+
 ### Files that parse and compile
 
 | Package | v0.6.2 | v0.7.8 |
 |---|---:|---:|
 | spinach | 1567 / 2074 (75.6%) | 1954 / 2074 (94.2%) |
-| chebfun | 2789 / 3435 (81.2%) | not run |
-| matpower | 180 / 990 (18.2%) | not run |
-| cosmomvpa | 47 / 341 (13.8%) | not run |
-| moxunit | 2 / 137 (1.5%) | not run |
-| **Total** | **4585 / 6977 (65.7%)** | **1954 / 2074 (94.2%)** |
+| chebfun | 2789 / 3435 (81.2%) | 2982 / 3435 (86.8%) |
+| matpower | 180 / 990 (18.2%) | 279 / 990 (28.2%) |
+| cosmomvpa | 47 / 341 (13.8%) | 48 / 341 (14.1%) |
+| moxunit | 2 / 137 (1.5%) | 2 / 137 (1.5%) |
+| ltfat | 122 / 1072 (11.4%) | 132 / 1072 (12.3%) |
+| unlocbox | 169 / 227 (74.4%) | 178 / 227 (78.4%) |
+| easyspin | 523 / 1733 (30.2%) | 613 / 1733 (35.4%) |
+| jsonlab | 7 / 101 (6.9%) | 7 / 101 (6.9%) |
+| pulseq | 144 / 231 (62.3%) | 204 / 231 (88.3%) |
+| yalmip | 34 / 1710 (2.0%) | 45 / 1710 (2.6%) |
+| cvx | 41 / 554 (7.4%) | 106 / 554 (19.1%) |
+| export_fig | 14 / 18 (77.8%) | not run |
+| robotics | 232 / 466 (49.8%) | not run |
+| fieldtrip | 365 / 5333 (6.8%) | not run |
+| eeglab | 28 / 656 (4.3%) | not run |
+| spm12 | 270 / 4147 (6.5%) | not run |
+| **Total** | **6534 / 23225 (28.1%)** | not complete |
 
 The most frequent causes: [v0.6.2](results/v0.6.2/GAPS.md), [v0.7.8](results/v0.7.8/GAPS.md).
 

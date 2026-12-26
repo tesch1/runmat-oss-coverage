@@ -120,16 +120,17 @@ def order(label):
 def table(names, labels, title):
     head = f"| {title} | " + " | ".join(labels) + " |"
     rows = [head, "|---|" + "---:|" * len(labels)]
-    totals = [collections.Counter() for _ in labels]
+    totals, complete = [collections.Counter() for _ in labels], [True] * len(labels)
     for name in names:
         cells = []
         for k, label in enumerate(labels):
             counts = summary(label).get(name, {}).get("counts")
             totals[k].update(counts or {})
+            complete[k] &= bool(counts)
             cells.append(rate(counts) if counts else "not run")
         rows.append(f"| {name.removeprefix('parse-')} | " + " | ".join(cells) + " |")
     if len(names) > 1:
-        rows.append("| **Total** | " + " | ".join(f"**{rate(t)}**" for t in totals) + " |")
+        rows.append("| **Total** | " + " | ".join(f"**{rate(t)}**" if c else "not complete" for t, c in zip(totals, complete)) + " |")
     return rows
 
 

@@ -1,0 +1,448 @@
+builtins/@cvx/abs.m	FAIL	expected 'end' < line 100
+builtins/@cvx/blkdiag.m	FAIL	expected 'end' < line 41
+builtins/@cvx/cat.m	FAIL	expected 'end' < line 113
+builtins/@cvx/conj.m	FAIL	expected 'end' < line 13
+builtins/@cvx/conv.m	FAIL	expected 'end' < line 65
+builtins/@cvx/ctranspose.m	FAIL	expected 'end' < line 36
+builtins/@cvx/cumprod.m	FAIL	expected 'end' < line 109
+builtins/@cvx/cumsum.m	FAIL	expected 'end' < line 58
+builtins/@cvx/diag.m	FAIL	expected 'end' < line 47
+builtins/@cvx/disp.m	FAIL	expected 'end' < line 14
+builtins/@cvx/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+builtins/@cvx/eq.m	FAIL	expected 'end' < line 18
+builtins/@cvx/exp.m	FAIL	expected 'end' < line 116
+builtins/@cvx/find.m	FAIL	expected 'end' < line 41
+builtins/@cvx/full.m	FAIL	expected 'end' < line 12
+builtins/@cvx/ge.m	FAIL	expected 'end' < line 27
+builtins/@cvx/gt.m	FAIL	expected 'end' < line 28
+builtins/@cvx/hankel.m	FAIL	expected 'end' < line 48
+builtins/@cvx/horzcat.m	FAIL	expected 'end' < line 7
+builtins/@cvx/imag.m	FAIL	expected 'end' < line 14
+builtins/@cvx/ipermute.m	FAIL	expected 'end' < line 33
+builtins/@cvx/isreal.m	FAIL	expected 'end' < line 19
+builtins/@cvx/kron.m	FAIL	expected 'end' < line 50
+builtins/@cvx/ldivide.m	FAIL	expected 'end' < line 23
+builtins/@cvx/le.m	FAIL	expected 'end' < line 27
+builtins/@cvx/log.m	FAIL	expected 'end' < line 137
+builtins/@cvx/lt.m	FAIL	expected 'end' < line 28
+builtins/@cvx/max.m	FAIL	unexpected token: RParen; found `)` < line 215
+builtins/@cvx/min.m	FAIL	unexpected token: RParen; found `)` < line 214
+builtins/@cvx/minus.m	FAIL	expected 'end' < line 27
+builtins/@cvx/mldivide.m	FAIL	expected 'end' < line 19
+builtins/@cvx/mpower.m	FAIL	expected 'end' < line 17
+builtins/@cvx/mrdivide.m	FAIL	expected 'end' < line 20
+builtins/@cvx/mtimes.m	FAIL	expected 'end' < line 312
+builtins/@cvx/ne.m	FAIL	expected 'end' < line 14
+builtins/@cvx/nnz.m	FAIL	expected 'end' < line 22
+builtins/@cvx/norm.m	FAIL	expected 'end' < line 119
+builtins/@cvx/permute.m	FAIL	expected 'end' < line 33
+builtins/@cvx/plus.m	FAIL	expected 'end' < line 129
+builtins/@cvx/polyval.m	FAIL	expected 'end' < line 130
+builtins/@cvx/power.m	FAIL	expected 'end' < line 141
+builtins/@cvx/prod.m	FAIL	expected 'end' < line 113
+builtins/@cvx/rdivide.m	FAIL	expected 'end' < line 24
+builtins/@cvx/real.m	FAIL	expected 'end' < line 14
+builtins/@cvx/reshape.m	FAIL	expected 'end' < line 62
+builtins/@cvx/size.m	FAIL	expected 'end' < line 36
+builtins/@cvx/sparse.m	FAIL	expected 'end' < line 66
+builtins/@cvx/spy.m	FAIL	expected 'end' < line 37
+builtins/@cvx/sqrt.m	FAIL	expected 'end' < line 95
+builtins/@cvx/std.m	FAIL	unexpected token: RParen; found `)` < line 28
+builtins/@cvx/subsasgn.m	FAIL	expected 'end' < line 91
+builtins/@cvx/subsref.m	FAIL	expected 'end' < line 21
+builtins/@cvx/sum.m	FAIL	expected 'end' < line 64
+builtins/@cvx/times.m	FAIL	expected 'end' < line 295
+builtins/@cvx/toeplitz.m	FAIL	expected 'end' < line 45
+builtins/@cvx/transpose.m	FAIL	expected 'end' < line 36
+builtins/@cvx/tril.m	FAIL	expected 'end' < line 29
+builtins/@cvx/triu.m	FAIL	expected 'end' < line 29
+builtins/@cvx/uminus.m	FAIL	expected 'end' < line 28
+builtins/@cvx/uplus.m	FAIL	expected 'end' < line 11
+builtins/@cvx/var.m	FAIL	expected 'end' < line 10
+builtins/@cvx/vertcat.m	FAIL	expected 'end' < line 11
+builtins/@cvxcnst/eq.m	FAIL	expected 'end' < line 18
+builtins/@cvxcnst/ge.m	FAIL	expected 'end' < line 27
+builtins/@cvxcnst/gt.m	FAIL	expected 'end' < line 27
+builtins/@cvxcnst/le.m	FAIL	expected 'end' < line 27
+builtins/@cvxcnst/lt.m	FAIL	expected 'end' < line 27
+builtins/@cvxcnst/ne.m	FAIL	expected 'end' < line 14
+commands/cvx_begin.m	FAIL	expected 'end' < line 46
+commands/cvx_end.m	FAIL	expected 'end' < line 276
+commands/cvx_expert.m	FAIL	expected 'end' < line 42
+commands/cvx_pause.m	FAIL	expected 'end' < line 37
+commands/cvx_power_warning.m	FAIL	expected 'end' < line 46
+commands/cvx_precision.m	FAIL	expected 'end' < line 152
+commands/cvx_profile.m	FAIL	expected 'end' < line 46
+commands/cvx_quiet.m	FAIL	expected 'end' < line 73
+commands/cvx_save_prefs.m	FAIL	expected 'end' < line 33
+commands/cvx_solver.m	FAIL	expected 'end' < line 115
+commands/cvx_solver_settings.m	FAIL	expected 'end' < line 205
+commands/cvx_tic.m	FAIL	expected 'end' < line 26
+commands/cvx_toc.m	FAIL	expected 'end' < line 54
+commands/cvx_where.m	FAIL	expected 'end' < line 35
+cvx_error.m	FAIL	expected 'end' < line 76
+cvx_setup.m	FAIL	expected 'end' < line 377
+cvx_startup.m	FAIL	expected 'end' < line 125
+cvx_version.m	FAIL	expected 'end' < line 438
+examples/antenna_array_design/line_array_spec_fact.m	FAIL	unexpected token: RParen; found `)` < line 75
+examples/antenna_array_design/polar_plot_ant.m	FAIL	expected 'end' < line 38
+examples/antenna_array_design/spectral_fact.m	FAIL	expected 'end' < line 49
+examples/circuit_design/clock_mesh.m	FAIL	unexpected token: RParen; found `)` < line 101
+examples/circuit_design/plot_four_tapers.m	FAIL	expected 'end' < line 70
+examples/circuit_design/simple_step.m	FAIL	expected 'end' < line 14
+examples/circuit_design/tristate_bus_sizing.m	FAIL	unexpected token: RParen; found `)` < line 100
+examples/circuit_design/wire_driver_sizing.m	FAIL	unexpected token: RParen; found `)` < line 95
+examples/circuit_design/wire_sizing.m	FAIL	unexpected token: RParen; found `)` < line 87
+examples/circuit_design/wire_sizing_spacing.m	FAIL	unexpected token: RParen; found `)` < line 100
+examples/circuit_design/wire_sizing_topology.m	FAIL	unexpected token: RParen; found `)` < line 114
+examples/closest_toeplitz_psd.m	FAIL	unexpected token: RParen; found `)` < line 20
+examples/cvxbook/Ch04_cvx_opt_probs/cantilever_beam_plot.m	FAIL	expected ']'; found `Y` < line 14
+examples/cvxbook/Ch04_cvx_opt_probs/chebyshev_center.m	CRASH	exit 1, no result: Error: Failed to read script file: chebyshev_center.m: invalid utf-8 sequence of 1 bytes from index 110
+examples/cvxbook/Ch04_cvx_opt_probs/chebyshev_center_2D.m	CRASH	exit 1, no result: Error: Failed to read script file: chebyshev_center_2D.m: invalid utf-8 sequence of 1 bytes from index 126
+examples/cvxbook/Ch04_cvx_opt_probs/ex_4_27.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_4_27.m: invalid utf-8 sequence of 1 bytes from index 138
+examples/cvxbook/Ch04_cvx_opt_probs/ex_4_3.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_4_3.m: invalid utf-8 sequence of 1 bytes from index 116
+examples/cvxbook/Ch04_cvx_opt_probs/ex_4_38.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_4_38.m: invalid utf-8 sequence of 1 bytes from index 119
+examples/cvxbook/Ch04_cvx_opt_probs/ex_4_5.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_4_5.m: invalid utf-8 sequence of 1 bytes from index 122
+examples/cvxbook/Ch04_cvx_opt_probs/fastest_mixing_MC.m	CRASH	exit 1, no result: Error: Failed to read script file: fastest_mixing_MC.m: invalid utf-8 sequence of 1 bytes from index 113
+examples/cvxbook/Ch04_cvx_opt_probs/max_det_psd_completion.m	FAIL	unexpected token: RParen; found `)` < line 18
+examples/cvxbook/Ch05_duality/ex_5_1.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_5_1.m: invalid utf-8 sequence of 1 bytes from index 105
+examples/cvxbook/Ch05_duality/ex_5_19.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_5_19.m: invalid utf-8 sequence of 1 bytes from index 130
+examples/cvxbook/Ch05_duality/ex_5_33.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_5_33.m: invalid utf-8 sequence of 1 bytes from index 100
+examples/cvxbook/Ch05_duality/ex_5_39.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_5_39.m: invalid utf-8 sequence of 1 bytes from index 118
+examples/cvxbook/Ch05_duality/matrix_games.m	CRASH	exit 1, no result: Error: Failed to read script file: matrix_games.m: invalid utf-8 sequence of 1 bytes from index 99
+examples/cvxbook/Ch05_duality/matrix_games_LP.m	CRASH	exit 1, no result: Error: Failed to read script file: matrix_games_LP.m: invalid utf-8 sequence of 1 bytes from index 117
+examples/cvxbook/Ch05_duality/norm_approx.m	CRASH	exit 1, no result: Error: Failed to read script file: norm_approx.m: invalid utf-8 sequence of 1 bytes from index 102
+examples/cvxbook/Ch05_duality/qcqp.m	CRASH	exit 1, no result: Error: Failed to read script file: qcqp.m: invalid utf-8 sequence of 1 bytes from index 87
+examples/cvxbook/Ch06_approx_fitting/penalty_comp_cvx.m	FAIL	unexpected token: RParen; found `)` < line 56
+examples/cvxbook/Ch07_statistical_estim/ML_covariance_est.m	FAIL	unexpected token: RParen; found `)` < line 33
+examples/cvxbook/Ch07_statistical_estim/cheb.m	FAIL	unexpected token: RParen; found `)` < line 31
+examples/cvxbook/Ch07_statistical_estim/cher.m	FAIL	expected 'end' < line 17
+examples/cvxbook/Ch07_statistical_estim/detector2.m	FAIL	unexpected token: RParen; found `)` < line 49
+examples/cvxbook/Ch07_statistical_estim/expdesign.m	FAIL	expected ']'; found `*` < line 81
+examples/cvxbook/Ch07_statistical_estim/montecarlo.m	FAIL	expected 'end' < line 21
+examples/cvxbook/Ch08_geometric_probs/eucl_dist_poly_2D.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 45
+examples/cvxbook/Ch08_geometric_probs/eucl_proj_cone2.m	FAIL	unexpected token: RParen; found `)` < line 28
+examples/cvxbook/Ch08_geometric_probs/ex_8_3.m	FAIL	unexpected token: RParen; found `)` < line 21
+examples/cvxbook/Ch08_geometric_probs/floorplan.m	FAIL	expected 'end' < line 164
+examples/cvxbook/Ch08_geometric_probs/max_vol_ellip_in_polyhedra.m	FAIL	unexpected token: RParen; found `)` < line 40
+examples/cvxbook/Ch08_geometric_probs/min_vol_elp_finite_set.m	FAIL	unexpected token: RParen; found `)` < line 33
+examples/cvxbook/Ch08_geometric_probs/min_vol_union_ellip.m	FAIL	unexpected token: RParen; found `)` < line 39
+examples/cvxbook/Ch08_geometric_probs/placement_lin.m	FAIL	unexpected token: RParen; found `)` < line 57
+examples/cvxbook/Ch08_geometric_probs/placement_quad.m	FAIL	unexpected token: RParen; found `)` < line 57
+examples/cvxbook/Ch08_geometric_probs/placement_quar.m	FAIL	unexpected token: RParen; found `)` < line 56
+examples/cvxbook/Ch08_geometric_probs/quad_discr.m	FAIL	unexpected token: RParen; found `)` < line 28
+examples/cvxbook/Ch08_geometric_probs/separate_ell_2D.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 49
+examples/cvxbook/Ch08_geometric_probs/separate_poly_2D.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 52
+examples/filter_design/equalizer_design.m	FAIL	unexpected token: RParen; found `)` < line 55
+examples/filter_design/fir_chebychev_design.m	FAIL	unexpected token: RParen; found `)` < line 47
+examples/filter_design/fir_lin_phase_lowpass_max_atten.m	FAIL	unexpected token: RParen; found `)` < line 52
+examples/filter_design/fir_lin_phase_lowpass_min_order.m	FAIL	unexpected token: RParen; found `)` < line 82
+examples/filter_design/fir_lin_phase_lowpass_min_ripple.m	FAIL	unexpected token: RParen; found `)` < line 54
+examples/filter_design/fir_lin_phase_lowpass_min_trans.m	FAIL	unexpected token: RParen; found `)` < line 67
+examples/filter_design/fir_mag_design_lowpass_max_atten.m	FAIL	unexpected token: RParen; found `)` < line 64
+examples/filter_design/fir_mag_design_lowpass_min_order.m	FAIL	unexpected token: RParen; found `)` < line 87
+examples/filter_design/iir_mag_design_bandpass_max_atten.m	FAIL	unexpected token: RParen; found `)` < line 95
+examples/filter_design/iir_mag_design_lowpass_max_atten.m	FAIL	unexpected token: RParen; found `)` < line 85
+examples/filter_design/one_over_f_filter.m	FAIL	unexpected token: RParen; found `)` < line 43
+examples/filter_design/spectral_fact.m	FAIL	expected 'end' < line 46
+examples/graph_laplacian/best_const.m	FAIL	expected 'end' < line 36
+examples/graph_laplacian/cut_grid_data.m	FAIL	expected 'end' < line 47
+examples/graph_laplacian/fdla.m	FAIL	unexpected token: RParen; found `)` < line 29
+examples/graph_laplacian/fmmc.m	FAIL	unexpected token: RParen; found `)` < line 30
+examples/graph_laplacian/max_deg.m	FAIL	expected 'end' < line 37
+examples/graph_laplacian/mh.m	FAIL	expected 'end' < line 34
+examples/graph_laplacian/plotgraph.m	FAIL	expected 'end' < line 93
+examples/log_exp/max_entropy.m	CRASH	exit 1, no result: Error: Failed to read script file: max_entropy.m: invalid utf-8 sequence of 1 bytes from index 28
+examples/log_exp/sparse_covariance_est.m	FAIL	unexpected token: RParen; found `)` < line 31
+examples/log_exp/sparse_covariance_est_tradeoff.m	FAIL	unexpected token: RParen; found `)` < line 36
+examples/make.m	FAIL	expected 'end' < line 692
+examples/min_phase_spectral_fact.m	FAIL	unexpected token: RParen; found `)` < line 18
+examples/nonneg_matrix_fact.m	FAIL	unexpected token: RParen; found `)` < line 30
+examples/sparse_heuristics/sparse_solution.m	CRASH	exit 1, no result: Error: Failed to read script file: sparse_solution.m: invalid utf-8 sequence of 2 bytes from index 1474
+functions/@cvx/avg_abs_dev.m	FAIL	unexpected token: RParen; found `)` < line 20
+functions/@cvx/avg_abs_dev_med.m	FAIL	unexpected token: RParen; found `)` < line 18
+functions/@cvx/berhu.m	FAIL	expected 'end' < line 50
+functions/@cvx/cvx_recip.m	FAIL	expected 'end' < line 74
+functions/@cvx/det_inv.m	FAIL	unexpected token: RParen; found `)` < line 35
+functions/@cvx/det_rootn.m	FAIL	unexpected token: RParen; found `)` < line 27
+functions/@cvx/geo_mean.m	FAIL	unexpected token: RParen; found `)` < line 86
+functions/@cvx/huber_pos.m	FAIL	expected 'end' < line 50
+functions/@cvx/inv_pos.m	FAIL	expected 'end' < line 11
+functions/@cvx/lambda_max.m	FAIL	expected 'end' < line 32
+functions/@cvx/lambda_sum_largest.m	FAIL	unexpected token: RParen; found `)` < line 35
+functions/@cvx/log_normcdf.m	FAIL	expected 'end' < line 38
+functions/@cvx/log_sum_exp.m	FAIL	expected 'end' < line 125
+functions/@cvx/matrix_frac.m	FAIL	expected ']'; found `x` < line 28
+functions/@cvx/norm_nuc.m	FAIL	unexpected token: RParen; found `)` < line 20
+functions/@cvx/norms.m	FAIL	unexpected token: RParen; found `)` < line 80
+functions/@cvx/pow_abs.m	FAIL	expected 'end' < line 18
+functions/@cvx/pow_cvx.m	FAIL	expected 'end' < line 235
+functions/@cvx/pow_p.m	FAIL	expected 'end' < line 11
+functions/@cvx/pow_pos.m	FAIL	expected 'end' < line 21
+functions/@cvx/prod_inv.m	FAIL	expected 'end' < line 45
+functions/@cvx/quad_form.m	FAIL	expected 'end' < line 238
+functions/@cvx/quad_over_lin.m	FAIL	expected 'end' < line 84
+functions/@cvx/quad_pos_over_lin.m	FAIL	unexpected token: RParen; found `)` < line 12
+functions/@cvx/rel_entr.m	FAIL	expected 'end' < line 101
+functions/@cvx/sigma_max.m	FAIL	expected 'end' < line 22
+functions/@cvx/square.m	FAIL	expected 'end' < line 80
+functions/@cvx/square_abs.m	FAIL	expected 'end' < line 11
+functions/@cvx/square_pos.m	FAIL	expected 'end' < line 11
+functions/@cvx/sum_largest.m	FAIL	expected 'end' < line 52
+functions/@cvx/sum_log.m	FAIL	expected 'end' < line 16
+functions/@cvx/sum_square.m	FAIL	expected 'end' < line 14
+functions/@cvx/sum_square_abs.m	FAIL	expected 'end' < line 11
+functions/@cvx/sum_square_pos.m	FAIL	expected 'end' < line 16
+functions/@cvx/trace_inv.m	FAIL	unexpected token: RParen; found `)` < line 23
+functions/@cvx/trace_sqrtm.m	FAIL	unexpected token: RParen; found `)` < line 23
+functions/@cvx/vec.m	FAIL	expected 'end' < line 10
+functions/avg_abs_dev.m	FAIL	expected 'end' < line 41
+functions/avg_abs_dev_med.m	FAIL	expected 'end' < line 39
+functions/berhu.m	FAIL	expected 'end' < line 71
+functions/det_inv.m	FAIL	expected 'end' < line 56
+functions/det_root2n.m	FAIL	expected 'end' < line 23
+functions/det_rootn.m	FAIL	expected 'end' < line 38
+functions/entr.m	FAIL	expected 'end' < line 25
+functions/geo_mean.m	FAIL	expected 'end' < line 74
+functions/geomean.m	FAIL	expected 'end' < line 17
+functions/huber.m	FAIL	expected 'end' < line 40
+functions/huber_circ.m	FAIL	expected 'end' < line 45
+functions/huber_pos.m	FAIL	expected 'end' < line 72
+functions/inv_pos.m	FAIL	expected 'end' < line 22
+functions/kl_div.m	FAIL	expected 'end' < line 27
+functions/lambda_max.m	FAIL	expected 'end' < line 29
+functions/lambda_min.m	FAIL	expected 'end' < line 20
+functions/lambda_sum_largest.m	FAIL	expected 'end' < line 31
+functions/lambda_sum_smallest.m	FAIL	expected 'end' < line 18
+functions/log_det.m	FAIL	expected 'end' < line 33
+functions/log_normcdf.m	FAIL	expected 'end' < line 40
+functions/log_prod.m	FAIL	expected 'end' < line 30
+functions/log_sum_exp.m	FAIL	expected 'end' < line 36
+functions/logsumexp.m	FAIL	expected 'end' < line 17
+functions/logsumexp_sdp.m	FAIL	unexpected token: RParen; found `)` < line 191
+functions/matrix_frac.m	FAIL	expected 'end' < line 43
+functions/norm_largest.m	FAIL	expected 'end' < line 25
+functions/norm_nuc.m	FAIL	expected 'end' < line 15
+functions/norms.m	FAIL	expected 'end' < line 72
+functions/norms_largest.m	FAIL	expected 'end' < line 46
+functions/poly_env.m	FAIL	unexpected token: RParen; found `)` < line 108
+functions/polyenv.m	FAIL	expected 'end' < line 16
+functions/polyval_trig.m	FAIL	expected 'end' < line 53
+functions/pos.m	FAIL	expected 'end' < line 24
+functions/pow_abs.m	FAIL	expected 'end' < line 25
+functions/pow_p.m	FAIL	expected 'end' < line 29
+functions/pow_pos.m	FAIL	expected 'end' < line 23
+functions/prod_inv.m	FAIL	expected 'end' < line 41
+functions/quad_form.m	FAIL	expected 'end' < line 69
+functions/quad_over_lin.m	FAIL	expected 'end' < line 60
+functions/quad_pos_over_lin.m	FAIL	expected 'end' < line 49
+functions/rel_entr.m	FAIL	expected 'end' < line 38
+functions/sigma_max.m	FAIL	expected 'end' < line 16
+functions/square_/square.m	FAIL	expected 'end' < line 18
+functions/square_abs.m	FAIL	expected 'end' < line 19
+functions/square_pos.m	FAIL	expected 'end' < line 21
+functions/sum_largest.m	FAIL	expected 'end' < line 90
+functions/sum_log.m	FAIL	expected 'end' < line 33
+functions/sum_smallest.m	FAIL	expected 'end' < line 36
+functions/sum_square.m	FAIL	expected 'end' < line 30
+functions/sum_square_abs.m	FAIL	expected 'end' < line 25
+functions/sum_square_pos.m	FAIL	expected 'end' < line 29
+functions/sym.m	FAIL	expected 'end' < line 24
+functions/trace_inv.m	FAIL	expected 'end' < line 34
+functions/trace_sqrtm.m	FAIL	expected 'end' < line 34
+functions/vec_/vec.m	FAIL	expected 'end' < line 12
+keywords/In.m	FAIL	expected 'end' < line 7
+keywords/binary.m	FAIL	expected 'end' < line 47
+keywords/dual.m	FAIL	expected 'end' < line 110
+keywords/epigraph.m	FAIL	expected 'end' < line 46
+keywords/expression.m	FAIL	expected 'end' < line 83
+keywords/expressions.m	FAIL	expected 'end' < line 32
+keywords/hypograph.m	FAIL	expected 'end' < line 46
+keywords/integer.m	FAIL	expected 'end' < line 45
+keywords/maximise.m	FAIL	expected 'end' < line 29
+keywords/maximize.m	FAIL	expected 'end' < line 29
+keywords/minimise.m	FAIL	expected 'end' < line 29
+keywords/minimize.m	FAIL	expected 'end' < line 29
+keywords/subject.m	FAIL	expected 'end' < line 21
+keywords/variable.m	FAIL	expected 'end' < line 202
+keywords/variables.m	FAIL	expected 'end' < line 32
+lib/@cell/cvx_id.m	FAIL	expected 'end' < line 12
+lib/@cell/cvx_setdual.m	FAIL	expected 'end' < line 7
+lib/@cell/cvx_value.m	FAIL	expected 'end' < line 8
+lib/@cvx/bcompress.m	FAIL	expected 'end' < line 28
+lib/@cvx/buncompress.m	FAIL	expected 'end' < line 25
+lib/@cvx/cvx.m	FAIL	expected 'end' < line 74
+lib/@cvx/cvx_basis.m	FAIL	expected 'end' < line 7
+lib/@cvx/cvx_classify.m	FAIL	expected 'end' < line 69
+lib/@cvx/cvx_constant.m	FAIL	expected 'end' < line 7
+lib/@cvx/cvx_getdual.m	FAIL	expected 'end' < line 7
+lib/@cvx/cvx_isaffine.m	FAIL	expected 'end' < line 13
+lib/@cvx/cvx_isconcave.m	FAIL	expected 'end' < line 13
+lib/@cvx/cvx_isconstant.m	FAIL	expected 'end' < line 20
+lib/@cvx/cvx_isconvex.m	FAIL	expected 'end' < line 13
+lib/@cvx/cvx_isnonzero.m	FAIL	expected 'end' < line 13
+lib/@cvx/cvx_readlevel.m	FAIL	expected 'end' < line 12
+lib/@cvx/cvx_setdual.m	FAIL	expected 'end' < line 7
+lib/@cvx/cvx_value.m	FAIL	expected 'end' < line 7
+lib/@cvx/cvx_vexity.m	FAIL	expected 'end' < line 46
+lib/@cvx/in.m	FAIL	expected 'end' < line 9
+lib/@cvx/sparsify.m	FAIL	expected 'end' < line 163
+lib/@cvx/svec.m	FAIL	expected 'end' < line 24
+lib/@cvx/type.m	FAIL	expected 'end' < line 50
+lib/@cvx/value.m	FAIL	expected 'end' < line 19
+lib/@cvxcnst/cvxcnst.m	FAIL	expected 'end' < line 7
+lib/@cvxcnst/disp.m	FAIL	expected 'end' < line 7
+lib/@cvxcnst/display.m	FAIL	expected 'end' < line 10
+lib/@cvxcnst/double.m	FAIL	expected 'end' < line 7
+lib/@cvxcnst/logical.m	FAIL	expected 'end' < line 7
+lib/@cvxcnst/rhs.m	FAIL	expected 'end' < line 7
+lib/@cvxdual/colon.m	FAIL	expected 'end' < line 28
+lib/@cvxdual/cvx_basis.m	FAIL	expected 'end' < line 7
+lib/@cvxdual/cvx_value.m	FAIL	expected 'end' < line 7
+lib/@cvxdual/cvxaff.m	FAIL	expected 'end' < line 8
+lib/@cvxdual/cvxdual.m	FAIL	expected 'end' < line 8
+lib/@cvxdual/disp.m	FAIL	expected 'end' < line 15
+lib/@cvxdual/display.m	FAIL	expected 'end' < line 13
+lib/@cvxdual/dof.m	FAIL	expected 'end' < line 7
+lib/@cvxdual/inuse.m	FAIL	expected 'end' < line 7
+lib/@cvxdual/isreal.m	FAIL	expected 'end' < line 7
+lib/@cvxdual/name.m	FAIL	expected 'end' < line 7
+lib/@cvxdual/problem.m	FAIL	expected 'end' < line 7
+lib/@cvxdual/size.m	FAIL	expected 'end' < line 7
+lib/@cvxdual/subsref.m	FAIL	expected 'end' < line 7
+lib/@cvxdual/type.m	FAIL	expected 'end' < line 49
+lib/@cvxdual/value.m	FAIL	expected 'end' < line 16
+lib/@cvxin/cvxin.m	FAIL	expected 'end' < line 8
+lib/@cvxin/cvxtuple.m	FAIL	expected 'end' < line 24
+lib/@cvxin/gt.m	FAIL	expected 'end' < line 12
+lib/@cvxin/lt.m	FAIL	expected 'end' < line 12
+lib/@cvxobj/cvx_id.m	FAIL	expected 'end' < line 7
+lib/@cvxobj/cvxobj.m	FAIL	expected 'end' < line 12
+lib/@cvxobj/disp.m	FAIL	expected 'end' < line 8
+lib/@cvxobj/display.m	FAIL	expected 'end' < line 12
+lib/@cvxobj/isempty.m	FAIL	expected 'end' < line 7
+lib/@cvxobj/isequal.m	FAIL	expected 'end' < line 7
+lib/@cvxobj/length.m	FAIL	expected 'end' < line 12
+lib/@cvxobj/ndims.m	FAIL	expected 'end' < line 7
+lib/@cvxobj/numel.m	FAIL	expected 'end' < line 7
+lib/@cvxobj/subsasgn.m	FAIL	expected 'end' < line 7
+lib/@cvxobj/subsref.m	FAIL	expected 'end' < line 7
+lib/@cvxprob/cvx_value.m	FAIL	expected 'end' < line 9
+lib/@cvxprob/cvxprob.m	FAIL	expected 'end' < line 144
+lib/@cvxprob/disp.m	FAIL	expected 'end' < line 161
+lib/@cvxprob/eliminate.m	FAIL	expected 'end' < line 293
+lib/@cvxprob/eq.m	FAIL	expected 'end' < line 11
+lib/@cvxprob/extract.m	FAIL	expected 'end' < line 268
+lib/@cvxprob/index.m	FAIL	expected 'end' < line 7
+lib/@cvxprob/ne.m	FAIL	expected 'end' < line 7
+lib/@cvxprob/newcnstr.m	FAIL	expected 'end' < line 281
+lib/@cvxprob/newdual.m	FAIL	expected 'end' < line 83
+lib/@cvxprob/newnonl.m	FAIL	expected 'end' < line 41
+lib/@cvxprob/newobj.m	FAIL	expected 'end' < line 84
+lib/@cvxprob/newtemp.m	FAIL	expected 'end' < line 18
+lib/@cvxprob/newvar.m	FAIL	expected 'end' < line 186
+lib/@cvxprob/pop.m	FAIL	expected 'end' < line 154
+lib/@cvxprob/solve.m	FAIL	expected 'end' < line 639
+lib/@cvxprob/spy.m	FAIL	expected 'end' < line 12
+lib/@cvxprob/subsasgn.m	FAIL	expected 'end' < line 7
+lib/@cvxprob/subsref.m	FAIL	expected 'end' < line 8
+lib/@cvxprob/touch.m	FAIL	expected 'end' < line 26
+lib/@cvxtuple/apply.m	FAIL	expected 'end' < line 17
+lib/@cvxtuple/cvx_collapse.m	FAIL	expected 'end' < line 7
+lib/@cvxtuple/cvx_constant.m	FAIL	expected 'end' < line 7
+lib/@cvxtuple/cvx_getdual.m	FAIL	expected 'end' < line 7
+lib/@cvxtuple/cvx_id.m	FAIL	expected 'end' < line 16
+lib/@cvxtuple/cvx_isaffine.m	FAIL	expected 'end' < line 7
+lib/@cvxtuple/cvx_isconcave.m	FAIL	expected 'end' < line 7
+lib/@cvxtuple/cvx_isconstant.m	FAIL	expected 'end' < line 7
+lib/@cvxtuple/cvx_isconvex.m	FAIL	expected 'end' < line 7
+lib/@cvxtuple/cvx_setdual.m	FAIL	expected 'end' < line 35
+lib/@cvxtuple/cvx_value.m	FAIL	expected 'end' < line 7
+lib/@cvxtuple/cvxtuple.m	FAIL	expected 'end' < line 24
+lib/@cvxtuple/disp.m	FAIL	expected 'end' < line 43
+lib/@cvxtuple/eq.m	FAIL	expected 'end' < line 9
+lib/@cvxtuple/ge.m	FAIL	expected 'end' < line 9
+lib/@cvxtuple/gt.m	FAIL	expected 'end' < line 9
+lib/@cvxtuple/in.m	FAIL	expected 'end' < line 10
+lib/@cvxtuple/le.m	FAIL	expected 'end' < line 9
+lib/@cvxtuple/lt.m	FAIL	expected 'end' < line 9
+lib/@cvxtuple/ne.m	FAIL	expected 'end' < line 9
+lib/@cvxtuple/numel.m	FAIL	expected 'end' < line 7
+lib/@cvxtuple/subsasgn.m	FAIL	expected 'end' < line 7
+lib/@cvxtuple/subsref.m	FAIL	expected 'end' < line 8
+lib/@cvxtuple/testall.m	FAIL	expected 'end' < line 17
+lib/cvx_accept_concave.m	FAIL	expected 'end' < line 23
+lib/cvx_accept_convex.m	FAIL	expected 'end' < line 23
+lib/cvx_basis.m	FAIL	expected 'end' < line 12
+lib/cvx_bcompress.m	FAIL	expected 'end' < line 45
+lib/cvx_blkdiag.m	FAIL	expected 'end' < line 33
+lib/cvx_c2r.m	FAIL	expected 'end' < line 88
+lib/cvx_check_dimension.m	FAIL	expected 'end' < line 21
+lib/cvx_check_dimlist.m	FAIL	expected 'end' < line 41
+lib/cvx_class.m	FAIL	expected 'end' < line 64
+lib/cvx_classify.m	FAIL	expected 'end' < line 28
+lib/cvx_clearpath.m	FAIL	expected 'end' < line 27
+lib/cvx_clearspath.m	FAIL	expected 'end' < line 22
+lib/cvx_collapse.m	FAIL	expected 'end' < line 46
+lib/cvx_constant.m	FAIL	expected 'end' < line 8
+lib/cvx_default_dimension.m	FAIL	expected 'end' < line 25
+lib/cvx_expand_dim.m	FAIL	expected 'end' < line 20
+lib/cvx_expert_check.m	FAIL	expected 'end' < line 25
+lib/cvx_getdual.m	FAIL	expected 'end' < line 7
+lib/cvx_global.m	FAIL	expected 'end' < line 153
+lib/cvx_id.m	FAIL	expected 'end' < line 7
+lib/cvx_ids.m	FAIL	expected 'end' < line 7
+lib/cvx_isaffine.m	FAIL	expected 'end' < line 12
+lib/cvx_isconcave.m	FAIL	expected 'end' < line 14
+lib/cvx_isconstant.m	FAIL	expected 'end' < line 12
+lib/cvx_isconvex.m	FAIL	expected 'end' < line 14
+lib/cvx_isnonzero.m	FAIL	expected 'end' < line 12
+lib/cvx_r2c.m	FAIL	expected 'end' < line 46
+lib/cvx_readlevel.m	FAIL	expected 'end' < line 11
+lib/cvx_reduce_size.m	FAIL	expected 'end' < line 52
+lib/cvx_remap.m	FAIL	expected 'end' < line 67
+lib/cvx_reshape.m	FAIL	expected 'end' < line 66
+lib/cvx_run_solver.m	FAIL	expected 'end' < line 78
+lib/cvx_setdual.m	FAIL	expected 'end' < line 7
+lib/cvx_setpath.m	FAIL	expected 'end' < line 29
+lib/cvx_setspath.m	FAIL	expected 'end' < line 48
+lib/cvx_size_check.m	FAIL	expected 'end' < line 28
+lib/cvx_subs2str.m	FAIL	expected 'end' < line 65
+lib/cvx_subsasgn.m	FAIL	expected 'end' < line 9
+lib/cvx_subsref.m	FAIL	expected 'end' < line 9
+lib/cvx_subsref_check.m	FAIL	expected 'end' < line 27
+lib/cvx_use_sparse.m	FAIL	expected 'end' < line 37
+lib/cvx_value.m	FAIL	expected 'end' < line 7
+lib/cvx_values.m	FAIL	expected 'end' < line 7
+lib/cvx_vexity.m	FAIL	expected 'end' < line 12
+lib/cvx_zeros.m	FAIL	expected 'end' < line 11
+lib/narginchk_/narginchk.m	FAIL	expected 'end' < line 12
+sets/complex_lorentz.m	FAIL	expected 'end' < line 50
+sets/convex_poly_coeffs.m	FAIL	expected 'end' < line 74
+sets/exponential.m	FAIL	expected 'end' < line 56
+sets/geo_mean_cone.m	FAIL	unexpected token: RParen; found `)` < line 303
+sets/hermitian_semidefinite.m	FAIL	expected 'end' < line 37
+sets/lorentz.m	FAIL	unexpected token: RParen; found `)` < line 91
+sets/nonneg_poly_coeffs.m	FAIL	expected multi-assignment target; found `0` < line 150
+sets/nonnegative.m	FAIL	expected 'end' < line 37
+sets/norm_ball.m	FAIL	expected 'end' < line 32
+sets/rotated_complex_lorentz.m	FAIL	expected 'end' < line 47
+sets/rotated_lorentz.m	FAIL	expected 'end' < line 119
+sets/semidefinite.m	FAIL	expected 'end' < line 94
+sets/simplex.m	FAIL	expected 'end' < line 69
+shims/cvx_glpk.m	FAIL	expected 'end' < line 182
+shims/cvx_gurobi.m	FAIL	expected 'end' < line 287
+shims/cvx_mosek.m	FAIL	expected 'end' < line 471
+shims/cvx_sdpt3.m	FAIL	expected 'end' < line 455
+shims/cvx_sedumi.m	FAIL	expected 'end' < line 301
+structures/cvx_create_structure.m	FAIL	expected 'end' < line 315
+structures/cvx_invert_structure.m	FAIL	expected 'end' < line 43
+structures/cvx_orthog_structure.m	FAIL	expected 'end' < line 82
+structures/cvx_replicate_structure.m	FAIL	expected 'end' < line 24
+structures/cvx_s_banded.m	FAIL	expected 'end' < line 65
+structures/cvx_s_hankel.m	FAIL	expected 'end' < line 16
+structures/cvx_s_hermitian.m	FAIL	expected 'end' < line 35
+structures/cvx_s_sparse.m	FAIL	expected 'end' < line 47
+structures/cvx_s_symmetric.m	FAIL	expected 'end' < line 20
+structures/cvx_s_symmetric_ut.m	FAIL	expected 'end' < line 20
+structures/cvx_s_upper_hankel.m	FAIL	expected 'end' < line 17

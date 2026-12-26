@@ -1,0 +1,940 @@
+auditory/audfiltbw.m	FAIL	expected 'end' < line 77
+auditory/audspace.m	FAIL	expected identifier; expected identifier; found `import` < line 44
+auditory/audspacebw.m	FAIL	expected identifier; expected identifier; found `import` < line 45
+auditory/audtofreq.m	FAIL	expected identifier; expected identifier; found `import` < line 27
+auditory/erbspace.m	FAIL	expected 'end' < line 14
+auditory/erbspacebw.m	FAIL	expected 'end' < line 15
+auditory/erbtofreq.m	FAIL	expected 'end' < line 22
+auditory/freqtoaud.m	FAIL	expected identifier; expected identifier; found `import` < line 54
+auditory/freqtoerb.m	FAIL	expected 'end' < line 16
+auditory/gammatonefir.m	FAIL	expected identifier; expected identifier; found `import` < line 74
+auditory/rangecompress.m	FAIL	expected 'end' < line 57
+auditory/rangeexpand.m	FAIL	expected 'end' < line 43
+auditory/semiaudplot.m	FAIL	expected identifier; expected identifier; found `import` < line 28
+blockproc/block.m	FAIL	expected 'end' < line 712
+blockproc/blockdevices.m	FAIL	expected 'end' < line 47
+blockproc/blockdone.m	FAIL	expected 'end' < line 36
+blockproc/blockfigure.m	FAIL	expected 'end' < line 77
+blockproc/blockframeaccel.m	FAIL	expected 'end' < line 123
+blockproc/blockframepairaccel.m	FAIL	expected 'end' < line 64
+blockproc/blockpanel.m	FAIL	expected 'end' < line 99
+blockproc/blockpanelget.m	FAIL	expected 'end' < line 63
+blockproc/blockplay.m	FAIL	expected 'end' < line 30
+blockproc/blockplot.m	FAIL	expected 'end' < line 87
+blockproc/blockread.m	FAIL	expected 'end' < line 331
+blockproc/blockwrite.m	FAIL	expected 'end' < line 111
+blockproc/ltfatplay.m	FAIL	expected 'end' < line 59
+blockproc/private/block_fwt.m	FAIL	expected 'end' < line 97
+blockproc/private/block_ifwt.m	FAIL	expected 'end' < line 66
+comp/arg_filterbankdual.m	FAIL	expected 'end' < line 5
+comp/arg_firwin.m	FAIL	expected 'end' < line 12
+comp/arg_freqtoaud.m	FAIL	expected 'end' < line 6
+comp/arg_freqwavelet.m	FAIL	expected 'end' < line 6
+comp/arg_freqwin.m	FAIL	expected 'end' < line 6
+comp/arg_fusionframe.m	FAIL	expected 'end' < line 7
+comp/arg_fwt.m	FAIL	expected 'end' < line 5
+comp/arg_fwt2.m	FAIL	expected 'end' < line 4
+comp/arg_fwtcommon.m	FAIL	expected 'end' < line 6
+comp/arg_fwtext.m	FAIL	expected 'end' < line 5
+comp/arg_gabphasederivconv.m	FAIL	expected 'end' < line 5
+comp/arg_groupthresh.m	FAIL	expected 'end' < line 6
+comp/arg_ltfattranslate.m	FAIL	expected 'end' < line 10
+comp/arg_pfilt.m	FAIL	expected 'end' < line 6
+comp/arg_plotfilterbank.m	FAIL	expected 'end' < line 9
+comp/arg_plotfwt.m	FAIL	expected 'end' < line 12
+comp/arg_setnorm.m	FAIL	expected 'end' < line 13
+comp/arg_tfplot.m	FAIL	expected 'end' < line 14
+comp/arg_thresh.m	FAIL	expected 'end' < line 7
+comp/arg_uwfbtcommon.m	FAIL	expected 'end' < line 5
+comp/arg_wfbtcommon.m	FAIL	expected 'end' < line 7
+comp/arghelper_filterswinparser.m	FAIL	expected 'end' < line 14
+comp/assert_L.m	FAIL	expected 'end' < line 71
+comp/assert_classname.m	FAIL	expected 'end' < line 33
+comp/assert_groworder.m	FAIL	expected 'end' < line 23
+comp/assert_sigreshape_post.m	FAIL	expected 'end' < line 23
+comp/assert_sigreshape_pre.m	FAIL	expected 'end' < line 86
+comp/assert_squarelat.m	FAIL	expected 'end' < line 45
+comp/block_interface.m	FAIL	expected 'end' < line 176
+comp/comp_atrousfilterbank_td.m	FAIL	expected 'end' < line 51
+comp/comp_cellcoef2tf.m	FAIL	expected 'end' < line 36
+comp/comp_checkfudim.m	FAIL	expected 'end' < line 56
+comp/comp_chirpzt.m	FAIL	expected 'end' < line 66
+comp/comp_col2diag.m	FAIL	expected 'end' < line 27
+comp/comp_constructphasereal.m	FAIL	expected 'end' < line 42
+comp/comp_dct.m	FAIL	expected 'end' < line 69
+comp/comp_dgt.m	FAIL	expected 'end' < line 69
+comp/comp_dgt_fb.m	FAIL	expected 'end' < line 93
+comp/comp_dgt_long.m	FAIL	expected 'end' < line 35
+comp/comp_dgt_ola.m	FAIL	expected ']'; found `W` < line 6
+comp/comp_dgt_walnut.m	FAIL	expected 'end' < line 154
+comp/comp_dgtreal.m	FAIL	expected 'end' < line 28
+comp/comp_dgtreal_fb.m	FAIL	expected 'end' < line 99
+comp/comp_dgtreal_long.m	FAIL	expected 'end' < line 39
+comp/comp_dgtreal_ola.m	FAIL	expected ']'; found `W` < line 6
+comp/comp_downs.m	FAIL	expected 'end' < line 81
+comp/comp_dst.m	FAIL	expected 'end' < line 81
+comp/comp_dtwfb.m	FAIL	expected 'end' < line 18
+comp/comp_dwilt.m	FAIL	expected 'end' < line 68
+comp/comp_dwiltii.m	FAIL	expected 'end' < line 36
+comp/comp_dwiltiii.m	FAIL	expected 'end' < line 35
+comp/comp_dwiltiv.m	FAIL	expected 'end' < line 22
+comp/comp_edgt6.m	FAIL	expected 'end' < line 15
+comp/comp_extBoundary.m	FAIL	expected 'end' < line 104
+comp/comp_fftanalytic.m	FAIL	expected 'end' < line 22
+comp/comp_fftreal.m	FAIL	expected 'end' < line 13
+comp/comp_filterbank.m	FAIL	expected 'end' < line 60
+comp/comp_filterbank_a.m	FAIL	expected 'end' < line 101
+comp/comp_filterbank_fft.m	FAIL	expected 'end' < line 18
+comp/comp_filterbank_fftbl.m	FAIL	expected 'end' < line 55
+comp/comp_filterbank_pre.m	FAIL	expected 'end' < line 152
+comp/comp_filterbank_td.m	FAIL	expected 'end' < line 66
+comp/comp_filterbankconstphase.m	FAIL	expected 'end' < line 47
+comp/comp_filterbankneighbors.m	FAIL	expected 'end' < line 74
+comp/comp_filterbankphasegrad.m	FAIL	expected 'end' < line 19
+comp/comp_filterbankphasegradfrommag.m	FAIL	expected 'end' < line 120
+comp/comp_filterbankreassign.m	FAIL	expected 'end' < line 173
+comp/comp_filterbankresponse.m	FAIL	expected 'end' < line 31
+comp/comp_filterbankscale.m	FAIL	expected 'end' < line 18
+comp/comp_fourierwindow.m	FAIL	expected 'end' < line 156
+comp/comp_framelength_fusion.m	FAIL	expected 'end' < line 19
+comp/comp_framelength_tensor.m	FAIL	expected 'end' < line 6
+comp/comp_frana_fusion.m	FAIL	expected 'end' < line 13
+comp/comp_frsyn_fusion.m	FAIL	expected 'end' < line 14
+comp/comp_frsyn_tensor.m	FAIL	expected 'end' < line 10
+comp/comp_fuana.m	FAIL	expected 'end' < line 66
+comp/comp_fudual.m	FAIL	expected 'end' < line 49
+comp/comp_fusyn.m	FAIL	expected 'end' < line 121
+comp/comp_fwt.m	FAIL	expected 'end' < line 65
+comp/comp_fwtpack2cell.m	FAIL	expected 'end' < line 55
+comp/comp_gabdual_long.m	FAIL	expected 'end' < line 43
+comp/comp_gabmixdual_fac.m	FAIL	expected 'end' < line 53
+comp/comp_gabreassign.m	FAIL	expected 'end' < line 49
+comp/comp_gabreassignreal.m	FAIL	expected 'end' < line 55
+comp/comp_gabtight_long.m	FAIL	expected 'end' < line 53
+comp/comp_gfeigs.m	FAIL	expected 'end' < line 59
+comp/comp_gga.m	FAIL	expected 'end' < line 46
+comp/comp_heapint.m	FAIL	expected 'end' < line 9
+comp/comp_heapintreal.m	FAIL	expected 'end' < line 9
+comp/comp_hermite.m	FAIL	expected 'end' < line 46
+comp/comp_hermite_all.m	FAIL	expected 'end' < line 44
+comp/comp_iatrousfilterbank_td.m	FAIL	expected 'end' < line 48
+comp/comp_idgt.m	FAIL	expected 'end' < line 74
+comp/comp_idgt_fac.m	FAIL	expected 'end' < line 138
+comp/comp_idgt_fb.m	FAIL	expected 'end' < line 130
+comp/comp_idgt_long.m	FAIL	expected 'end' < line 31
+comp/comp_idgtreal.m	FAIL	expected 'end' < line 29
+comp/comp_idgtreal_fac.m	FAIL	expected 'end' < line 140
+comp/comp_idgtreal_fb.m	FAIL	expected 'end' < line 133
+comp/comp_idgtreal_long.m	FAIL	expected 'end' < line 36
+comp/comp_idtwfb.m	FAIL	expected 'end' < line 23
+comp/comp_idwilt.m	FAIL	expected 'end' < line 59
+comp/comp_idwiltii.m	FAIL	expected 'end' < line 46
+comp/comp_idwiltiii.m	FAIL	expected 'end' < line 45
+comp/comp_idwiltiv.m	FAIL	expected 'end' < line 30
+comp/comp_iedgt6.m	FAIL	expected 'end' < line 22
+comp/comp_ifftreal.m	FAIL	expected 'end' < line 17
+comp/comp_ifilterbank.m	FAIL	expected 'end' < line 119
+comp/comp_ifilterbank_fft.m	FAIL	expected 'end' < line 17
+comp/comp_ifilterbank_fftbl.m	FAIL	expected 'end' < line 59
+comp/comp_ifilterbank_td.m	FAIL	expected 'end' < line 50
+comp/comp_ifwt.m	FAIL	expected 'end' < line 79
+comp/comp_igdgt.m	FAIL	expected 'end' < line 53
+comp/comp_inonsepdgt.m	FAIL	expected 'end' < line 116
+comp/comp_inonsepdgt_shear.m	FAIL	expected 'end' < line 110
+comp/comp_inonsepdgtreal_quinqux.m	FAIL	expected 'end' < line 62
+comp/comp_insdgfb.m	FAIL	expected 'end' < line 89
+comp/comp_instcorrmat.m	FAIL	expected 'end' < line 35
+comp/comp_irdgt.m	FAIL	expected 'end' < line 30
+comp/comp_irdgtii.m	FAIL	expected 'end' < line 29
+comp/comp_irdgtiii.m	FAIL	expected 'end' < line 32
+comp/comp_isepdgt.m	FAIL	expected 'end' < line 38
+comp/comp_isepdgtreal.m	FAIL	expected 'end' < line 48
+comp/comp_iufilterbank_td.m	FAIL	expected 'end' < line 52
+comp/comp_iufwt.m	FAIL	expected 'end' < line 46
+comp/comp_iuwfbt.m	FAIL	expected 'end' < line 63
+comp/comp_iuwpfbt.m	FAIL	expected 'end' < line 54
+comp/comp_iwfac.m	FAIL	expected 'end' < line 55
+comp/comp_iwfbt.m	FAIL	expected 'end' < line 55
+comp/comp_iwpfbt.m	FAIL	expected 'end' < line 58
+comp/comp_maskedheapint.m	FAIL	expected 'end' < line 9
+comp/comp_maskedheapintreal.m	FAIL	expected 'end' < line 9
+comp/comp_multidgtrealmp.m	FAIL	expected 'end' < line 10
+comp/comp_nonsepdgt_multi.m	FAIL	expected 'end' < line 38
+comp/comp_nonsepdgt_shear.m	FAIL	expected 'end' < line 132
+comp/comp_nonsepdgtreal_quinqux.m	FAIL	expected 'end' < line 39
+comp/comp_nonsepwin2multi.m	FAIL	expected 'end' < line 15
+comp/comp_nyquistfilt.m	FAIL	expected 'end' < line 20
+comp/comp_painlessfilterbank.m	FAIL	expected 'end' < line 45
+comp/comp_pchirp.m	FAIL	expected 'end' < line 19
+comp/comp_pgauss.m	FAIL	expected 'end' < line 51
+comp/comp_phasegradfilters.m	FAIL	expected 'end' < line 88
+comp/comp_quadtfdist.m	FAIL	expected 'end' < line 28
+comp/comp_sepdgt.m	FAIL	expected 'end' < line 27
+comp/comp_sepdgtreal.m	FAIL	expected 'end' < line 40
+comp/comp_sigreshape_post.m	FAIL	expected 'end' < line 21
+comp/comp_sigreshape_pre.m	FAIL	expected 'end' < line 55
+comp/comp_tfrfromwin.m	FAIL	expected 'end' < line 59
+comp/comp_transferfunction.m	FAIL	expected 'end' < line 20
+comp/comp_ufilterbank_fft.m	FAIL	expected 'end' < line 30
+comp/comp_ufilterbank_td.m	FAIL	expected 'end' < line 62
+comp/comp_ufilterbankconstphase.m	FAIL	expected 'end' < line 45
+comp/comp_ufilterbankphasegradfrommag.m	FAIL	expected 'end' < line 72
+comp/comp_ufwt.m	FAIL	expected 'end' < line 52
+comp/comp_ups.m	FAIL	expected 'end' < line 104
+comp/comp_uwfbt.m	FAIL	expected 'end' < line 57
+comp/comp_uwpfbt.m	FAIL	expected 'end' < line 72
+comp/comp_warpedfoff.m	FAIL	expected 'end' < line 14
+comp/comp_warpedfreqresponse.m	FAIL	expected identifier; expected identifier; found `import` < line 17
+comp/comp_wfac.m	FAIL	expected 'end' < line 72
+comp/comp_wfbt.m	FAIL	expected 'end' < line 56
+comp/comp_window.m	FAIL	expected 'end' < line 200
+comp/comp_wpfbt.m	FAIL	expected 'end' < line 82
+comp/comp_wpfbtscale.m	FAIL	expected 'end' < line 35
+comp/comp_zerofilt.m	FAIL	expected 'end' < line 24
+comp/complainif_argnonotinrange.m	FAIL	expected 'end' < line 12
+comp/complainif_isjavaheadless.m	FAIL	expected 'end' < line 24
+comp/complainif_notenoughargs.m	FAIL	expected 'end' < line 10
+comp/complainif_notnonnegint.m	FAIL	expected 'end' < line 10
+comp/complainif_notposint.m	FAIL	expected 'end' < line 11
+comp/complainif_notposscalar.m	FAIL	expected 'end' < line 11
+comp/complainif_notvalidframeobj.m	FAIL	expected 'end' < line 12
+comp/complainif_toomanyargs.m	FAIL	expected 'end' < line 10
+comp/demo_blockproc_header.m	FAIL	expected 'end' < line 24
+comp/determine_freqatheight.m	FAIL	expected 'end' < line 70
+comp/gabpars_from_window.m	FAIL	expected 'end' < line 68
+comp/gabpars_from_windowsignal.m	FAIL	expected 'end' < line 60
+comp/helper_filtergeneratorfunc.m	FAIL	expected 'end' < line 77
+comp/nonsepgabpars_from_window.m	FAIL	expected 'end' < line 37
+comp/vect2cell.m	FAIL	expected 'end' < line 14
+demos/demo_blockproc_basicloop.m	FAIL	expected 'end' < line 50
+demos/demo_blockproc_denoising.m	FAIL	expected 'end' < line 75
+demos/demo_blockproc_dgtequalizer.m	FAIL	expected 'end' < line 89
+demos/demo_blockproc_effects.m	FAIL	expected 'end' < line 296
+demos/demo_blockproc_paramequalizer.m	FAIL	expected 'end' < line 247
+demos/demo_blockproc_slidingcqt.m	FAIL	expected 'end' < line 86
+demos/demo_blockproc_slidingerblets.m	FAIL	expected 'end' < line 66
+demos/demo_blockproc_slidingsgram.m	FAIL	expected 'end' < line 67
+demos/demo_bpframemul.m	FAIL	expected 'end' < line 221
+demos/demo_tfjigsawsep.m	FAIL	expected 'end' < line 180
+deprecated/arg_normalize.m	FAIL	expected 'end' < line 16
+deprecated/comp_gdgt.m	FAIL	expected 'end' < line 54
+deprecated/convolve.m	FAIL	expected 'end' < line 51
+deprecated/cqt.m	FAIL	expected 'end' < line 300
+deprecated/erblett.m	FAIL	expected 'end' < line 187
+deprecated/framematrix.m	FAIL	expected 'end' < line 74
+deprecated/gabelitistlasso.m	FAIL	expected 'end' < line 149
+deprecated/gabgrouplasso.m	FAIL	expected 'end' < line 22
+deprecated/gablasso.m	FAIL	expected 'end' < line 22
+deprecated/gabmul.m	FAIL	expected 'end' < line 98
+deprecated/gabmuleigs.m	FAIL	expected 'end' < line 200
+deprecated/icqt.m	FAIL	expected 'end' < line 42
+deprecated/ierblett.m	FAIL	expected 'end' < line 41
+deprecated/iufilterbank.m	FAIL	expected 'end' < line 16
+deprecated/iunsdgt.m	FAIL	expected 'end' < line 39
+deprecated/iunsdgtreal.m	FAIL	expected 'end' < line 38
+deprecated/normalize.m	FAIL	expected identifier; expected identifier; found `import` < line 59
+deprecated/test_gdgt.m	FAIL	expected 'end' < line 90
+deprecated/tfmat.m	FAIL	expected 'end' < line 213
+deprecated/uwfbtbounds.m	FAIL	expected identifier; expected identifier; found `import` < line 36
+deprecated/uwpfbtbounds.m	FAIL	expected 'end' < line 45
+filterbank/audfilters.m	FAIL	expected 'end' < line 602
+filterbank/cent_freqs.m	FAIL	expected 'end' < line 56
+filterbank/cqtfilters.m	FAIL	expected 'end' < line 375
+filterbank/economize_filters.m	FAIL	expected 'end' < line 45
+filterbank/erbfilters.m	FAIL	expected 'end' < line 74
+filterbank/filterbank.m	FAIL	expected identifier; expected identifier; found `import` < line 39
+filterbank/filterbankbounds.m	FAIL	expected 'end' < line 112
+filterbank/filterbankconstphase.m	FAIL	expected 'end' < line 333
+filterbank/filterbankdual.m	FAIL	expected identifier; expected identifier; found `import` < line 35
+filterbank/filterbankfreqz.m	FAIL	expected 'end' < line 50
+filterbank/filterbanklength.m	FAIL	expected 'end' < line 34
+filterbank/filterbanklengthcoef.m	FAIL	expected 'end' < line 45
+filterbank/filterbankphasegrad.m	FAIL	expected 'end' < line 96
+filterbank/filterbankrealbounds.m	FAIL	expected 'end' < line 121
+filterbank/filterbankrealdual.m	FAIL	expected identifier; expected identifier; found `import` < line 34
+filterbank/filterbankrealtight.m	FAIL	expected identifier; expected identifier; found `import` < line 31
+filterbank/filterbankreassign.m	FAIL	expected 'end' < line 144
+filterbank/filterbankresponse.m	FAIL	expected 'end' < line 75
+filterbank/filterbankscale.m	FAIL	expected identifier; expected identifier; found `import` < line 35
+filterbank/filterbanksynchrosqueeze.m	FAIL	expected 'end' < line 140
+filterbank/filterbanktight.m	FAIL	expected identifier; expected identifier; found `import` < line 30
+filterbank/filterbankwin.m	FAIL	expected 'end' < line 197
+filterbank/gabfilters.m	FAIL	expected 'end' < line 92
+filterbank/ifilterbank.m	FAIL	expected identifier; expected identifier; found `import` < line 32
+filterbank/ifilterbankiter.m	FAIL	expected 'end' < line 108
+filterbank/nonu2ucfmt.m	FAIL	expected 'end' < line 93
+filterbank/nonu2ufilterbank.m	FAIL	expected 'end' < line 95
+filterbank/plotfilterbank.m	FAIL	expected identifier; expected identifier; found `import` < line 55
+filterbank/u2nonucfmt.m	FAIL	expected 'end' < line 84
+filterbank/ufilterbank.m	FAIL	expected identifier; expected identifier; found `import` < line 42
+filterbank/warpedfilters.m	FAIL	expected identifier; expected identifier; found `import` < line 218
+filterbank/waveletfilters.m	FAIL	expected identifier; expected identifier; found `import` < line 203
+fourier/ceil23.m	FAIL	expected 'end' < line 87
+fourier/ceil235.m	FAIL	expected 'end' < line 90
+fourier/chirpzt.m	FAIL	expected 'end' < line 138
+fourier/dcti.m	FAIL	expected 'end' < line 111
+fourier/dctii.m	FAIL	expected 'end' < line 105
+fourier/dctiii.m	FAIL	expected 'end' < line 106
+fourier/dctiv.m	FAIL	expected 'end' < line 92
+fourier/dctresample.m	FAIL	expected 'end' < line 43
+fourier/dfracft.m	FAIL	expected 'end' < line 59
+fourier/dft.m	FAIL	expected 'end' < line 45
+fourier/dsti.m	FAIL	expected 'end' < line 84
+fourier/dstii.m	FAIL	expected 'end' < line 87
+fourier/dstiii.m	FAIL	expected 'end' < line 89
+fourier/dstiv.m	FAIL	expected 'end' < line 78
+fourier/expwave.m	FAIL	expected 'end' < line 31
+fourier/ffracft.m	FAIL	expected 'end' < line 118
+fourier/fftanalytic.m	FAIL	expected 'end' < line 59
+fourier/fftgram.m	FAIL	expected identifier; expected identifier; found `import` < line 33
+fourier/fftindex.m	FAIL	expected 'end' < line 32
+fourier/fftreal.m	FAIL	expected 'end' < line 48
+fourier/fftresample.m	FAIL	expected 'end' < line 42
+fourier/floor23.m	FAIL	expected 'end' < line 96
+fourier/floor235.m	FAIL	expected 'end' < line 99
+fourier/gga.m	FAIL	expected 'end' < line 119
+fourier/hermbasis.m	FAIL	expected 'end' < line 134
+fourier/idft.m	FAIL	expected 'end' < line 45
+fourier/ifftreal.m	FAIL	expected 'end' < line 36
+fourier/involute.m	FAIL	expected 'end' < line 54
+fourier/isevenfunction.m	FAIL	expected 'end' < line 63
+fourier/lconv.m	FAIL	expected 'end' < line 97
+fourier/lxcorr.m	FAIL	expected 'end' < line 33
+fourier/middlepad.m	FAIL	expected 'end' < line 167
+fourier/modcent.m	FAIL	expected 'end' < line 15
+fourier/nextfastfft.m	FAIL	expected 'end' < line 99
+fourier/pbspline.m	FAIL	expected identifier; expected identifier; found `import` < line 101
+fourier/pchirp.m	FAIL	expected 'end' < line 66
+fourier/pconv.m	FAIL	expected 'end' < line 95
+fourier/pderiv.m	FAIL	expected 'end' < line 59
+fourier/pebfundual.m	FAIL	expected 'end' < line 285
+fourier/peven.m	FAIL	expected 'end' < line 18
+fourier/pgauss.m	FAIL	expected identifier; expected identifier; found `import` < line 121
+fourier/pheaviside.m	FAIL	expected 'end' < line 40
+fourier/pherm.m	FAIL	expected 'end' < line 207
+fourier/plotfft.m	FAIL	expected identifier; expected identifier; found `import` < line 66
+fourier/plotfftreal.m	FAIL	expected identifier; expected identifier; found `import` < line 61
+fourier/podd.m	FAIL	expected 'end' < line 17
+fourier/prect.m	FAIL	expected 'end' < line 45
+fourier/psech.m	FAIL	expected 'end' < line 131
+fourier/psinc.m	FAIL	expected 'end' < line 40
+fourier/pxcorr.m	FAIL	expected 'end' < line 34
+fourier/shah.m	FAIL	expected 'end' < line 50
+frames/frame.m	FAIL	expected 'end' < line 611
+frames/frameaccel.m	FAIL	expected 'end' < line 134
+frames/framebounds.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 179
+frames/frameclength.m	FAIL	expected 'end' < line 43
+frames/framecoef2native.m	FAIL	expected 'end' < line 21
+frames/framecoef2tf.m	FAIL	expected 'end' < line 51
+frames/framecoef2tfplot.m	FAIL	expected 'end' < line 35
+frames/framediag.m	FAIL	expected 'end' < line 46
+frames/framedual.m	FAIL	expected 'end' < line 133
+frames/framegram.m	FAIL	expected 'end' < line 17
+frames/framelength.m	FAIL	expected 'end' < line 22
+frames/framelengthcoef.m	FAIL	expected 'end' < line 31
+frames/framenative2coef.m	FAIL	expected 'end' < line 17
+frames/frameoperator.m	FAIL	expected 'end' < line 28
+frames/framepair.m	FAIL	expected 'end' < line 52
+frames/framered.m	FAIL	expected 'end' < line 32
+frames/frametf2coef.m	FAIL	expected 'end' < line 36
+frames/frametight.m	FAIL	expected 'end' < line 130
+frames/framevectornorms.m	FAIL	expected 'end' < line 130
+frames/frana.m	FAIL	expected 'end' < line 64
+frames/franabp.m	FAIL	expected 'end' < line 298
+frames/franagrouplasso.m	FAIL	expected identifier; expected identifier; found `import` < line 97
+frames/franaiter.m	FAIL	expected 'end' < line 117
+frames/franalasso.m	FAIL	expected 'end' < line 287
+frames/franamp.m	FAIL	expected 'end' < line 183
+frames/frgramian.m	FAIL	expected 'end' < line 42
+frames/frsyn.m	FAIL	expected 'end' < line 38
+frames/frsynabs.m	FAIL	expected 'end' < line 348
+frames/frsyniter.m	FAIL	expected 'end' < line 203
+frames/frsynmatrix.m	FAIL	expected 'end' < line 120
+frames/fusionframe.m	FAIL	expected identifier; expected identifier; found `import` < line 50
+frames/plotframe.m	FAIL	expected 'end' < line 115
+gabor/col2diag.m	FAIL	expected 'end' < line 33
+gabor/constructphase.m	FAIL	expected 'end' < line 168
+gabor/constructphasereal.m	FAIL	expected 'end' < line 185
+gabor/dgt.m	FAIL	expected 'end' < line 199
+gabor/dgt2.m	FAIL	expected 'end' < line 101
+gabor/dgtlength.m	FAIL	expected 'end' < line 103
+gabor/dgtreal.m	FAIL	expected 'end' < line 120
+gabor/dsft.m	FAIL	expected 'end' < line 52
+gabor/dwilt.m	FAIL	expected 'end' < line 174
+gabor/dwilt2.m	FAIL	expected 'end' < line 109
+gabor/dwiltlength.m	FAIL	expected 'end' < line 48
+gabor/gabdual.m	FAIL	expected 'end' < line 201
+gabor/gabdualnorm.m	FAIL	expected 'end' < line 135
+gabor/gabfirdual.m	FAIL	expected 'end' < line 128
+gabor/gabfirtight.m	FAIL	expected 'end' < line 123
+gabor/gabframebounds.m	FAIL	expected 'end' < line 129
+gabor/gabframediag.m	FAIL	expected 'end' < line 62
+gabor/gabimagepars.m	FAIL	expected 'end' < line 75
+gabor/gabmixdual.m	FAIL	expected 'end' < line 82
+gabor/gaboptdual.m	FAIL	expected 'end' < line 118
+gabor/gabphasederiv.m	FAIL	expected identifier; expected identifier; found `import` < line 151
+gabor/gabphasederivreal.m	FAIL	expected identifier; expected identifier; found `import` < line 158
+gabor/gabphasegrad.m	FAIL	expected 'end' < line 113
+gabor/gabprojdual.m	FAIL	expected 'end' < line 97
+gabor/gabreassign.m	FAIL	expected 'end' < line 107
+gabor/gabreassignadjust.m	FAIL	expected 'end' < line 155
+gabor/gabreassignreal.m	FAIL	expected 'end' < line 66
+gabor/gabrieszbounds.m	FAIL	expected 'end' < line 60
+gabor/gabtight.m	FAIL	expected 'end' < line 231
+gabor/gabwin.m	FAIL	expected 'end' < line 119
+gabor/idgt.m	FAIL	expected 'end' < line 174
+gabor/idgt2.m	FAIL	expected 'end' < line 164
+gabor/idgtreal.m	FAIL	expected 'end' < line 169
+gabor/idwilt.m	FAIL	expected 'end' < line 63
+gabor/idwilt2.m	FAIL	expected 'end' < line 108
+gabor/instfreqplot.m	FAIL	expected 'end' < line 189
+gabor/isgram.m	FAIL	expected 'end' < line 262
+gabor/isgramreal.m	FAIL	expected 'end' < line 233
+gabor/iwmdct.m	FAIL	expected 'end' < line 76
+gabor/iwmdct2.m	FAIL	expected 'end' < line 107
+gabor/izak.m	FAIL	expected 'end' < line 33
+gabor/latticetype2matrix.m	FAIL	expected 'end' < line 32
+gabor/longpar.m	FAIL	expected 'end' < line 74
+gabor/matrix2latticetype.m	FAIL	expected 'end' < line 123
+gabor/multidgtrealmp.m	FAIL	expected 'end' < line 348
+gabor/noshearlength.m	FAIL	expected 'end' < line 40
+gabor/phaselock.m	FAIL	expected 'end' < line 79
+gabor/phaselockreal.m	FAIL	expected 'end' < line 68
+gabor/phaseplot.m	FAIL	expected identifier; expected identifier; found `import` < line 89
+gabor/phaseunlock.m	FAIL	expected 'end' < line 62
+gabor/phaseunlockreal.m	FAIL	expected 'end' < line 64
+gabor/plotdgt.m	FAIL	expected identifier; expected identifier; found `import` < line 36
+gabor/plotdgtreal.m	FAIL	expected identifier; expected identifier; found `import` < line 34
+gabor/plotdwilt.m	FAIL	expected identifier; expected identifier; found `import` < line 36
+gabor/plotwmdct.m	FAIL	expected identifier; expected identifier; found `import` < line 33
+gabor/projkern.m	FAIL	expected 'end' < line 67
+gabor/rect2wil.m	FAIL	expected 'end' < line 36
+gabor/resgram.m	FAIL	expected identifier; expected identifier; found `import` < line 116
+gabor/s0norm.m	FAIL	expected 'end' < line 65
+gabor/sgram.m	FAIL	expected identifier; expected identifier; found `import` < line 119
+gabor/symphase.m	FAIL	expected 'end' < line 76
+gabor/tconv.m	FAIL	expected 'end' < line 110
+gabor/tfplot.m	FAIL	expected identifier; expected identifier; found `import` < line 87
+gabor/wil2rect.m	FAIL	expected 'end' < line 36
+gabor/wilbounds.m	FAIL	expected 'end' < line 81
+gabor/wildual.m	FAIL	expected 'end' < line 89
+gabor/wilframediag.m	FAIL	expected 'end' < line 28
+gabor/wilorth.m	FAIL	expected 'end' < line 124
+gabor/wilwin.m	FAIL	expected 'end' < line 243
+gabor/wmdct.m	FAIL	expected 'end' < line 153
+gabor/wmdct2.m	FAIL	expected 'end' < line 93
+gabor/zak.m	FAIL	expected 'end' < line 88
+isoctave.m	FAIL	expected 'end' < line 17
+libltfat/modules/libltfat/testing/mUnit/complex2interleaved.m	FAIL	expected 'end' < line 16
+libltfat/modules/libltfat/testing/mUnit/interleaved2complex.m	FAIL	expected 'end' < line 17
+libltfat/modules/libltfat/testing/mUnit/loadlibltfat.m	FAIL	expected 'end' < line 69
+libltfat/modules/libltfat/testing/mUnit/ltfatdiditfail.m	FAIL	expected 'end' < line 20
+libltfat/modules/libltfat/testing/mUnit/ltfatstatusstring.m	FAIL	expected 'end' < line 11
+libltfat/modules/libltfat/testing/mUnit/makelibraryname.m	FAIL	expected 'end' < line 15
+libltfat/modules/libltfat/testing/mUnit/oldtest_libltfat_maxtree.m	FAIL	expected 'end' < line 67
+libltfat/modules/libltfat/testing/mUnit/test_all_libltfat.m	FAIL	expected 'end' < line 89
+libltfat/modules/libltfat/testing/mUnit/test_fifo.m	FAIL	expected 'end' < line 52
+libltfat/modules/libltfat/testing/mUnit/test_gabframediag.m	FAIL	expected 'end' < line 24
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_circshift.m	FAIL	expected 'end' < line 65
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_circshift2.m	FAIL	expected 'end' < line 70
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_dgt_fb.m	FAIL	expected 'end' < line 110
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_dgt_long.m	FAIL	expected 'end' < line 150
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_dgtreal2dgt.m	FAIL	expected 'end' < line 90
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_dgtreal_fb.m	FAIL	expected 'end' < line 99
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_dgtreal_long.m	FAIL	expected 'end' < line 138
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_dgtrealmp.m	FAIL	expected 'end' < line 305
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_dgtrealwrapper.m	FAIL	expected 'end' < line 154
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_dgtwrapper.m	FAIL	expected 'end' < line 168
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_fft.m	FAIL	expected 'end' < line 105
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_fftcircshift.m	FAIL	expected 'end' < line 73
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_fftfftshift.m	FAIL	expected 'end' < line 65
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_fftifftshift.m	FAIL	expected 'end' < line 65
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_fftreal.m	FAIL	expected 'end' < line 105
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_fftshift.m	FAIL	expected 'end' < line 62
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_fir2long.m	FAIL	expected 'end' < line 67
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_firwin.m	FAIL	expected 'end' < line 77
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_fold.m	FAIL	expected 'end' < line 76
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_gabdual.m	FAIL	expected 'end' < line 109
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_gabtight.m	FAIL	expected 'end' < line 109
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_heap.m	FAIL	expected 'end' < line 39
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_idgt_fb.m	FAIL	expected 'end' < line 112
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_idgt_long.m	FAIL	expected 'end' < line 165
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_idgtreal_fb.m	FAIL	expected 'end' < line 99
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_idgtreal_long.m	FAIL	expected 'end' < line 154
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_ifft.m	FAIL	expected 'end' < line 107
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_ifftreal.m	FAIL	expected 'end' < line 103
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_ifftshift.m	FAIL	expected 'end' < line 62
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_long2fir.m	FAIL	expected 'end' < line 64
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_middlepad.m	FAIL	expected 'end' < line 82
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_normalize.m	FAIL	expected 'end' < line 72
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_pgauss.m	FAIL	expected 'end' < line 55
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_phaselock.m	FAIL	expected 'end' < line 79
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_phaseunlock.m	FAIL	expected 'end' < line 79
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_rtdgtreal.m	FAIL	expected 'end' < line 114
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_rtdgtrealprocessor.m	FAIL	expected 'end' < line 132
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_slicingprocessor.m	FAIL	expected 'end' < line 120
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_slidgtrealmp.m	FAIL	expected 'end' < line 96
+libltfat/modules/libltfat/testing/mUnit/test_libltfat_solvehermitiansystem.m	FAIL	expected 'end' < line 62
+libltfat/modules/libphaseret/testing/mUnit/complex2interleaved.m	FAIL	expected 'end' < line 16
+libltfat/modules/libphaseret/testing/mUnit/interleaved2complex.m	FAIL	expected 'end' < line 17
+libltfat/modules/libphaseret/testing/mUnit/loadlibphaseret.m	FAIL	expected 'end' < line 68
+libltfat/modules/libphaseret/testing/mUnit/test_all_libphaseret.m	FAIL	expected 'end' < line 89
+libltfat/modules/libphaseret/testing/mUnit/test_libphaseret_overlaynthframe.m	FAIL	expected 'end' < line 51
+ltfatarghelper.m	FAIL	expected member name after '.'; expected identifier; found `import` < line 141
+ltfatbasepath.m	FAIL	expected 'end' < line 14
+ltfatgetdefaults.m	FAIL	expected 'end' < line 21
+ltfathelp.m	FAIL	expected 'end' < line 93
+ltfatmex.m	FAIL	expected 'end' < line 590
+ltfatsetdefaults.m	FAIL	expected 'end' < line 20
+ltfatstart.m	FAIL	expected 'end' < line 289
+ltfatstop.m	FAIL	expected 'end' < line 87
+mulaclab.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 1
+nonstatgab/insdgt.m	FAIL	expected 'end' < line 88
+nonstatgab/insdgtreal.m	FAIL	expected 'end' < line 94
+nonstatgab/nsdgt.m	FAIL	expected 'end' < line 142
+nonstatgab/nsdgtlength.m	FAIL	expected 'end' < line 37
+nonstatgab/nsdgtreal.m	FAIL	expected 'end' < line 163
+nonstatgab/nsgabdual.m	FAIL	expected 'end' < line 102
+nonstatgab/nsgabframebounds.m	FAIL	expected 'end' < line 49
+nonstatgab/nsgabframediag.m	FAIL	expected 'end' < line 45
+nonstatgab/nsgabtight.m	FAIL	expected 'end' < line 103
+nonstatgab/nsgabwin.m	FAIL	expected 'end' < line 116
+nonstatgab/plotnsdgt.m	FAIL	expected identifier; expected identifier; found `import` < line 45
+nonstatgab/plotnsdgtreal.m	FAIL	expected identifier; expected identifier; found `import` < line 45
+nonstatgab/unsdgt.m	FAIL	expected 'end' < line 121
+nonstatgab/unsdgtreal.m	FAIL	expected 'end' < line 141
+operators/framemul.m	FAIL	expected 'end' < line 70
+operators/framemuladj.m	FAIL	expected 'end' < line 36
+operators/framemulappr.m	FAIL	expected ']'; found `M` < line 45
+operators/framemuleigs.m	FAIL	expected 'end' < line 144
+operators/gabmulappr.m	FAIL	expected 'end' < line 124
+operators/iframemul.m	FAIL	expected 'end' < line 79
+operators/ioperator.m	FAIL	expected 'end' < line 31
+operators/operator.m	FAIL	expected 'end' < line 30
+operators/operatoradj.m	FAIL	expected 'end' < line 31
+operators/operatorappr.m	FAIL	expected 'end' < line 33
+operators/operatoreigs.m	FAIL	expected 'end' < line 55
+operators/operatormatrix.m	FAIL	expected 'end' < line 20
+operators/operatornew.m	FAIL	expected 'end' < line 50
+operators/spreadadj.m	FAIL	expected 'end' < line 91
+operators/spreadeigs.m	FAIL	expected 'end' < line 40
+operators/spreadfun.m	FAIL	expected 'end' < line 25
+operators/spreadinv.m	FAIL	expected 'end' < line 46
+operators/spreadop.m	FAIL	expected 'end' < line 98
+quadratic/ambiguityfunction.m	FAIL	expected 'end' < line 71
+quadratic/drihaczekdist.m	FAIL	expected 'end' < line 30
+quadratic/plotquadtfdist.m	FAIL	expected 'end' < line 66
+quadratic/quadtfdist.m	FAIL	expected 'end' < line 31
+quadratic/wignervilledist.m	FAIL	expected 'end' < line 86
+reference/ref_adaptlasso.m	FAIL	expected 'end' < line 68
+reference/ref_ambiguityfunction.m	FAIL	expected 'end' < line 68
+reference/ref_bincoeff.m	FAIL	expected 'end' < line 13
+reference/ref_col2diag.m	FAIL	expected 'end' < line 16
+reference/ref_col2diag_1.m	FAIL	expected 'end' < line 32
+reference/ref_dcti.m	FAIL	expected 'end' < line 36
+reference/ref_dcti_1.m	FAIL	expected 'end' < line 25
+reference/ref_dctii.m	FAIL	expected 'end' < line 28
+reference/ref_dctii_1.m	FAIL	expected 'end' < line 28
+reference/ref_dctiii.m	FAIL	expected 'end' < line 28
+reference/ref_dctiii_1.m	FAIL	expected 'end' < line 34
+reference/ref_dctiii_2.m	FAIL	expected 'end' < line 27
+reference/ref_dctiv.m	FAIL	expected 'end' < line 25
+reference/ref_dfft.m	FAIL	expected 'end' < line 14
+reference/ref_dft.m	FAIL	expected 'end' < line 24
+reference/ref_dft_1.m	FAIL	expected 'end' < line 22
+reference/ref_dftiv.m	FAIL	expected 'end' < line 26
+reference/ref_dftiv_1.m	FAIL	expected 'end' < line 19
+reference/ref_dgt.m	FAIL	expected 'end' < line 35
+reference/ref_dgt2.m	FAIL	expected 'end' < line 26
+reference/ref_dgt_1.m	FAIL	expected 'end' < line 55
+reference/ref_dgt_2.m	FAIL	expected 'end' < line 68
+reference/ref_dgt_3.m	FAIL	expected 'end' < line 103
+reference/ref_dgt_4.m	FAIL	expected 'end' < line 84
+reference/ref_dgt_5.m	FAIL	expected 'end' < line 71
+reference/ref_dgt_6.m	FAIL	expected 'end' < line 67
+reference/ref_dgt_fb.m	FAIL	expected 'end' < line 103
+reference/ref_dgt_fw_time.m	FAIL	expected 'end' < line 178
+reference/ref_dgt_pconv.m	FAIL	expected 'end' < line 19
+reference/ref_dgtns.m	FAIL	expected 'end' < line 19
+reference/ref_dgtns_1.m	FAIL	expected 'end' < line 107
+reference/ref_dgtns_2.m	FAIL	expected 'end' < line 164
+reference/ref_drihaczekdist.m	FAIL	expected 'end' < line 18
+reference/ref_dsft.m	FAIL	expected 'end' < line 23
+reference/ref_dsti.m	FAIL	expected 'end' < line 24
+reference/ref_dsti_1.m	FAIL	expected 'end' < line 24
+reference/ref_dstii.m	FAIL	expected 'end' < line 29
+reference/ref_dstii_1.m	FAIL	expected 'end' < line 27
+reference/ref_dstiii.m	FAIL	expected 'end' < line 28
+reference/ref_dstiii_1.m	FAIL	expected 'end' < line 33
+reference/ref_dstiv.m	FAIL	expected 'end' < line 26
+reference/ref_dwilt.m	FAIL	expected 'end' < line 46
+reference/ref_dwilt2.m	FAIL	expected 'end' < line 20
+reference/ref_dwilt_1.m	FAIL	expected 'end' < line 80
+reference/ref_dwiltii.m	FAIL	expected 'end' < line 42
+reference/ref_dwiltii_1.m	FAIL	expected 'end' < line 77
+reference/ref_dwiltiii.m	FAIL	expected 'end' < line 52
+reference/ref_dwiltiii_1.m	FAIL	expected 'end' < line 50
+reference/ref_dwiltiv.m	FAIL	expected 'end' < line 30
+reference/ref_dwiltiv_1.m	FAIL	expected 'end' < line 50
+reference/ref_edgt.m	FAIL	expected 'end' < line 25
+reference/ref_edgt_1.m	FAIL	expected 'end' < line 32
+reference/ref_edgtii.m	FAIL	expected 'end' < line 44
+reference/ref_edgtii_1.m	FAIL	expected 'end' < line 20
+reference/ref_fac.m	FAIL	expected 'end' < line 49
+reference/ref_fcdgt.m	FAIL	expected 'end' < line 46
+reference/ref_fftreal.m	FAIL	expected 'end' < line 14
+reference/ref_gabdual.m	FAIL	expected 'end' < line 12
+reference/ref_gabdual_fac_time.m	FAIL	expected 'end' < line 32
+reference/ref_gabdualns_2.m	FAIL	expected 'end' < line 155
+reference/ref_gabdualns_3.m	FAIL	expected 'end' < line 13
+reference/ref_gabglasso_onb.m	FAIL	expected 'end' < line 76
+reference/ref_gabmulappr.m	FAIL	expected 'end' < line 125
+reference/ref_gabmulappr_1.m	FAIL	expected 'end' < line 115
+reference/ref_gaboratoms.m	FAIL	expected 'end' < line 29
+reference/ref_gabtight.m	FAIL	expected 'end' < line 12
+reference/ref_gdgt.m	FAIL	expected 'end' < line 28
+reference/ref_hermbasis.m	FAIL	expected 'end' < line 54
+reference/ref_idft.m	FAIL	expected 'end' < line 20
+reference/ref_idgt.m	FAIL	expected 'end' < line 27
+reference/ref_idgt_fb.m	FAIL	unexpected token: Assign; found `=` < line 66
+reference/ref_idwilt.m	FAIL	expected 'end' < line 88
+reference/ref_idwilt_1.m	FAIL	expected 'end' < line 90
+reference/ref_idwiltii.m	FAIL	expected 'end' < line 43
+reference/ref_idwiltii_1.m	FAIL	expected 'end' < line 86
+reference/ref_idwiltiii.m	FAIL	expected 'end' < line 62
+reference/ref_idwiltiii_1.m	FAIL	expected 'end' < line 51
+reference/ref_idwiltiv.m	FAIL	expected 'end' < line 37
+reference/ref_idwiltiv_1.m	FAIL	expected 'end' < line 51
+reference/ref_iedgt.m	FAIL	expected 'end' < line 52
+reference/ref_iedgt_1.m	FAIL	expected 'end' < line 46
+reference/ref_iedgtii.m	FAIL	expected 'end' < line 37
+reference/ref_iedgtii_1.m	FAIL	expected 'end' < line 33
+reference/ref_ifac.m	FAIL	expected 'end' < line 36
+reference/ref_igdgt.m	FAIL	expected 'end' < line 29
+reference/ref_insdgt.m	FAIL	expected 'end' < line 32
+reference/ref_irdft.m	FAIL	expected 'end' < line 36
+reference/ref_irdft_1.m	FAIL	expected 'end' < line 41
+reference/ref_irdftii.m	FAIL	expected 'end' < line 36
+reference/ref_irdftiii.m	FAIL	expected 'end' < line 34
+reference/ref_irdftiii_1.m	FAIL	expected 'end' < line 35
+reference/ref_irdgt.m	FAIL	expected 'end' < line 43
+reference/ref_irdgt3.m	FAIL	expected 'end' < line 38
+reference/ref_irdgt3_1.m	FAIL	expected 'end' < line 36
+reference/ref_irdgt_1.m	FAIL	expected 'end' < line 21
+reference/ref_irdgtii.m	FAIL	expected 'end' < line 42
+reference/ref_isfac.m	FAIL	expected 'end' < line 38
+reference/ref_iwfac.m	FAIL	expected 'end' < line 51
+reference/ref_lattice.m	FAIL	expected 'end' < line 33
+reference/ref_lconv.m	FAIL	expected 'end' < line 40
+reference/ref_nonsepdgt.m	FAIL	expected 'end' < line 33
+reference/ref_nsdgt.m	FAIL	expected 'end' < line 32
+reference/ref_pbspline.m	FAIL	expected 'end' < line 160
+reference/ref_pcg.m	FAIL	expected 'end' < line 34
+reference/ref_pchirp.m	FAIL	expected 'end' < line 59
+reference/ref_pconv.m	FAIL	expected 'end' < line 36
+reference/ref_pconv_ola_fir2long.m	FAIL	unexpected token: Assign; found `=` < line 20
+reference/ref_pconv_ola_postpad.m	FAIL	unexpected token: Assign; found `=` < line 20
+reference/ref_pfilt.m	FAIL	expected 'end' < line 129
+reference/ref_pfilt_1.m	FAIL	expected ']'; found `W` < line 7
+reference/ref_phaselock.m	FAIL	expected 'end' < line 23
+reference/ref_rdft.m	FAIL	expected 'end' < line 35
+reference/ref_rdft_1.m	FAIL	expected 'end' < line 41
+reference/ref_rdftii.m	FAIL	expected 'end' < line 35
+reference/ref_rdftiii.m	FAIL	expected 'end' < line 34
+reference/ref_rdftiii_1.m	FAIL	expected 'end' < line 32
+reference/ref_rdgt.m	FAIL	expected 'end' < line 43
+reference/ref_rdgt3.m	FAIL	expected 'end' < line 38
+reference/ref_rdgt3_1.m	FAIL	expected 'end' < line 32
+reference/ref_rdgt_1.m	FAIL	expected 'end' < line 20
+reference/ref_rdgtii.m	FAIL	expected 'end' < line 43
+reference/ref_sfac.m	FAIL	expected 'end' < line 116
+reference/ref_spreadadj.m	FAIL	expected 'end' < line 19
+reference/ref_spreadadj_1.m	FAIL	expected 'end' < line 24
+reference/ref_spreadfun.m	FAIL	expected 'end' < line 25
+reference/ref_spreadop.m	FAIL	expected 'end' < line 22
+reference/ref_spreadop_1.m	FAIL	expected 'end' < line 33
+reference/ref_tconv.m	FAIL	expected 'end' < line 28
+reference/ref_tgabdual.m	FAIL	expected 'end' < line 14
+reference/ref_ufilterbank.m	FAIL	expected 'end' < line 21
+reference/ref_wfac.m	FAIL	expected 'end' < line 49
+reference/ref_wignervilledist.m	FAIL	expected 'end' < line 61
+reference/ref_wilbounds.m	FAIL	expected 'end' < line 16
+reference/ref_wmdct.m	FAIL	expected 'end' < line 8
+reference/ref_wmdct2.m	FAIL	expected 'end' < line 20
+reference/ref_zak.m	FAIL	expected 'end' < line 31
+scalardistribute.m	FAIL	expected 'end' < line 77
+signals/bat.m	FAIL	expected 'end' < line 51
+signals/batmask.m	FAIL	expected 'end' < line 28
+signals/cameraman.m	FAIL	expected 'end' < line 28
+signals/cocktailparty.m	FAIL	expected 'end' < line 27
+signals/ctestfun.m	FAIL	expected 'end' < line 18
+signals/expchirp.m	FAIL	expected 'end' < line 72
+signals/greasy.m	FAIL	expected 'end' < line 53
+signals/gspi.m	FAIL	expected 'end' < line 28
+signals/lichtenstein.m	FAIL	expected 'end' < line 33
+signals/linus.m	FAIL	expected 'end' < line 27
+signals/ltfatlogo.m	FAIL	expected 'end' < line 35
+signals/ltfattext.m	FAIL	expected 'end' < line 34
+signals/noise.m	FAIL	expected identifier; expected identifier; found `import` < line 62
+signals/otoclick.m	FAIL	expected 'end' < line 30
+signals/pinknoise.m	FAIL	expected 'end' < line 22
+signals/traindoppler.m	FAIL	expected 'end' < line 29
+sigproc/blfilter.m	FAIL	expected identifier; expected identifier; found `import` < line 86
+sigproc/crestfactor.m	FAIL	expected 'end' < line 12
+sigproc/determine_freqatheight.m	FAIL	expected 'end' < line 70
+sigproc/dynlimit.m	FAIL	expected 'end' < line 14
+sigproc/elitistthresh.m	FAIL	expected 'end' < line 69
+sigproc/fir2long.m	FAIL	expected 'end' < line 42
+sigproc/firfilter.m	FAIL	expected identifier; expected identifier; found `import` < line 48
+sigproc/firkaiser.m	FAIL	expected identifier; expected identifier; found `import` < line 43
+sigproc/firwin.m	FAIL	expected identifier; expected identifier; found `import` < line 189
+sigproc/freqfilter.m	FAIL	expected identifier; expected identifier; found `import` < line 52
+sigproc/freqwavelet.m	FAIL	expected identifier; expected identifier; found `import` < line 225
+sigproc/freqwin.m	FAIL	expected identifier; expected identifier; found `import` < line 73
+sigproc/gaindb.m	FAIL	expected 'end' < line 64
+sigproc/groupthresh.m	FAIL	expected identifier; expected identifier; found `import` < line 48
+sigproc/iqam4.m	FAIL	expected 'end' < line 43
+sigproc/jpeg2rgb.m	FAIL	expected 'end' < line 39
+sigproc/largestn.m	FAIL	expected identifier; expected identifier; found `import` < line 42
+sigproc/largestr.m	FAIL	expected identifier; expected identifier; found `import` < line 50
+sigproc/long2fir.m	FAIL	expected 'end' < line 69
+sigproc/magresp.m	FAIL	expected identifier; expected identifier; found `import` < line 78
+sigproc/pfilt.m	FAIL	expected identifier; expected identifier; found `import` < line 51
+sigproc/pgrpdelay.m	FAIL	expected 'end' < line 48
+sigproc/plottfjigsawsep.m	FAIL	expected identifier; expected identifier; found `import` < line 35
+sigproc/postpad.m	FAIL	expected 'end' < line 40
+sigproc/qam4.m	FAIL	expected 'end' < line 46
+sigproc/rampdown.m	FAIL	expected 'end' < line 26
+sigproc/rampsignal.m	FAIL	expected identifier; expected identifier; found `import` < line 31
+sigproc/rampup.m	FAIL	expected 'end' < line 25
+sigproc/rgb2jpeg.m	FAIL	expected 'end' < line 74
+sigproc/rms.m	FAIL	expected 'end' < line 72
+sigproc/setnorm.m	FAIL	expected identifier; expected identifier; found `import` < line 59
+sigproc/tfjigsawsep.m	FAIL	expected 'end' < line 601
+sigproc/thresh.m	FAIL	expected identifier; expected identifier; found `import` < line 69
+sigproc/transferfunction.m	FAIL	expected 'end' < line 15
+sigproc/uquant.m	FAIL	expected 'end' < line 85
+sigproc/warpedblfilter.m	FAIL	expected identifier; expected identifier; found `import` < line 82
+test_all_ltfat.m	FAIL	unexpected token: Global; found `global` < line 102
+testing/crand.m	FAIL	expected 'end' < line 8
+testing/ltfatchecktest.m	FAIL	expected 'end' < line 30
+testing/ltfatdiditfail.m	FAIL	expected 'end' < line 21
+testing/rand_hpe.m	FAIL	expected 'end' < line 33
+testing/rand_rhpe.m	FAIL	expected 'end' < line 33
+testing/rand_wpe.m	FAIL	expected 'end' < line 38
+testing/spcrand.m	FAIL	expected 'end' < line 16
+testing/test_all_ltfat.m	FAIL	unexpected token: Global; found `global` < line 119
+testing/test_ambiguityfunction.m	FAIL	expected 'end' < line 44
+testing/test_argfirwin.m	FAIL	expected 'end' < line 34
+testing/test_audfilters.m	FAIL	expected 'end' < line 83
+testing/test_blockfwt.m	FAIL	expected 'end' < line 76
+testing/test_blocprocoffline.m	FAIL	expected 'end' < line 44
+testing/test_chirpzt.m	FAIL	expected 'end' < line 42
+testing/test_constructphase.m	FAIL	expected 'end' < line 125
+testing/test_demos.m	FAIL	expected 'end' < line 25
+testing/test_dft.m	FAIL	expected 'end' < line 33
+testing/test_dgt.m	FAIL	expected 'end' < line 181
+testing/test_dgt2.m	FAIL	expected 'end' < line 96
+testing/test_dgt_alg.m	FAIL	expected 'end' < line 53
+testing/test_dgt_fb.m	FAIL	expected 'end' < line 137
+testing/test_dgt_fb_alg.m	FAIL	expected 'end' < line 70
+testing/test_dgt_ola.m	FAIL	expected 'end' < line 73
+testing/test_drihaczekdist.m	FAIL	expected 'end' < line 28
+testing/test_dsft.m	FAIL	expected 'end' < line 40
+testing/test_dtwfb.m	FAIL	expected 'end' < line 121
+testing/test_dtwfb2filterbank.m	FAIL	expected 'end' < line 178
+testing/test_dwilt.m	FAIL	expected 'end' < line 101
+testing/test_dwilt2.m	FAIL	expected 'end' < line 88
+testing/test_erbfilters.m	FAIL	expected 'end' < line 135
+testing/test_extended_ltfat.m	FAIL	expected 'end' < line 38
+testing/test_fbreassign.m	FAIL	expected 'end' < line 118
+testing/test_fbwarped_framebounds.m	FAIL	expected 'end' < line 63
+testing/test_filterbank.m	FAIL	expected 'end' < line 179
+testing/test_filterbankconstphase.m	FAIL	expected 'end' < line 86
+testing/test_filterbankscale.m	FAIL	expected 'end' < line 77
+testing/test_firwin.m	FAIL	expected 'end' < line 73
+testing/test_frames.m	FAIL	expected 'end' < line 248
+testing/test_frametf.m	FAIL	expected 'end' < line 49
+testing/test_freqorder.m	FAIL	expected 'end' < line 52
+testing/test_frft.m	FAIL	expected 'end' < line 48
+testing/test_fwt.m	FAIL	unexpected end of input < line 185
+testing/test_fwt2.m	FAIL	expected 'end' < line 29
+testing/test_gabfilters.m	FAIL	expected 'end' < line 79
+testing/test_gabfirdual.m	FAIL	expected 'end' < line 122
+testing/test_gabfirtight.m	FAIL	expected 'end' < line 98
+testing/test_gabmulappr.m	FAIL	expected 'end' < line 120
+testing/test_gabmuleigs.m	FAIL	expected 'end' < line 36
+testing/test_gaboptdual.m	FAIL	expected 'end' < line 127
+testing/test_gabphasederiv.m	FAIL	expected 'end' < line 98
+testing/test_gabphasederivinterface.m	FAIL	expected 'end' < line 75
+testing/test_gabphasederivreal.m	FAIL	expected 'end' < line 98
+testing/test_gabwintight.m	FAIL	expected 'end' < line 52
+testing/test_gga.m	FAIL	expected 'end' < line 32
+testing/test_hermbasis.m	FAIL	expected 'end' < line 81
+testing/test_idft.m	FAIL	expected 'end' < line 33
+testing/test_involute.m	FAIL	expected 'end' < line 24
+testing/test_lconv.m	FAIL	expected 'end' < line 54
+testing/test_multidgtrealmp.m	FAIL	expected 'end' < line 50
+testing/test_multiwin.m	FAIL	expected 'end' < line 87
+testing/test_nonsepdgt.m	FAIL	expected 'end' < line 243
+testing/test_nonsepdgt_mesh.m	FAIL	expected ']'; found `==` < line 87
+testing/test_nonsepdgt_shearola.m	FAIL	expected 'end' < line 86
+testing/test_nonu2ufilterbank.m	FAIL	expected 'end' < line 79
+testing/test_nsdgt.m	FAIL	expected 'end' < line 214
+testing/test_pbspline.m	FAIL	expected 'end' < line 60
+testing/test_pconv.m	FAIL	expected 'end' < line 54
+testing/test_pebfun.m	FAIL	expected 'end' < line 168
+testing/test_pfilt.m	FAIL	expected 'end' < line 152
+testing/test_pfilt_1.m	FAIL	expected 'end' < line 49
+testing/test_pgauss.m	FAIL	expected 'end' < line 37
+testing/test_phaselock.m	FAIL	expected 'end' < line 68
+testing/test_ptpfun.m	FAIL	expected 'end' < line 185
+testing/test_purefreq.m	FAIL	expected 'end' < line 241
+testing/test_rangecompress.m	FAIL	expected 'end' < line 27
+testing/test_realout.m	FAIL	expected 'end' < line 74
+testing/test_signals.m	FAIL	expected 'end' < line 41
+testing/test_spread.m	FAIL	expected 'end' < line 152
+testing/test_thresh.m	FAIL	expected 'end' < line 113
+testing/test_ufwt.m	FAIL	unexpected end of input < line 156
+testing/test_undeceq.m	FAIL	expected 'end' < line 61
+testing/test_uwfbt.m	FAIL	unexpected end of input < line 127
+testing/test_uwpfbt.m	FAIL	unexpected end of input < line 142
+testing/test_waveletfilters.m	FAIL	expected 'end' < line 100
+testing/test_wfbt.m	FAIL	unexpected end of input < line 143
+testing/test_wfilt.m	FAIL	expected 'end' < line 190
+testing/test_windrivers.m	FAIL	expected 'end' < line 23
+testing/test_wmdct.m	FAIL	expected 'end' < line 91
+testing/test_wmdct2.m	FAIL	expected 'end' < line 90
+testing/test_wpfbt.m	FAIL	unexpected end of input < line 144
+testing/test_zak.m	FAIL	expected 'end' < line 51
+testing/tester_crand.m	FAIL	expected 'end' < line 18
+testing/tester_rand.m	FAIL	expected 'end' < line 18
+testing/tester_sprand.m	FAIL	expected 'end' < line 18
+thirdparty/Playrec/genfiltcoefs.m	FAIL	expected 'end' < line 418
+thirdparty/misc/im2double.m	FAIL	expected 'end' < line 93
+thirdparty/misc/ltfat_inferno.m	FAIL	expected 'end' < line 269
+thirdparty/misc/ltfat_magma.m	FAIL	expected 'end' < line 269
+thirdparty/misc/ltfat_nicecolormap.m	FAIL	expected 'end' < line 76
+thirdparty/misc/ltfat_plasma.m	FAIL	expected 'end' < line 269
+thirdparty/misc/ltfat_viridis.m	FAIL	expected 'end' < line 269
+thirdparty/sparsify/greed_gp.m	FAIL	expected ']'; found `n2` < line 100
+thirdparty/sparsify/greed_mp.m	FAIL	expected ']'; found `n2` < line 97
+thirdparty/sparsify/greed_nomp.m	FAIL	expected ']'; found `n2` < line 114
+thirdparty/sparsify/greed_ols.m	FAIL	expected ']'; found `n2` < line 100
+thirdparty/sparsify/greed_omp.m	FAIL	expected ']'; found `n2` < line 128
+thirdparty/sparsify/greed_pcgp.m	FAIL	expected ']'; found `n2` < line 102
+thirdparty/sparsify/nonlin_gg.m	FAIL	expected ']'; found `n2` < line 92
+thirdparty/sparsify/private/SubsetCG.m	FAIL	expected ']'; found `Residual` < line 1
+thirdparty/sparsify/private/UpdateCholesky.m	FAIL	expected ']'; found `n` < line 21
+thirdparty/sparsify/private/greed_omp_cg.m	FAIL	expected ']'; found `n2` < line 99
+thirdparty/sparsify/private/greed_omp_chol.m	FAIL	expected ']'; found `n2` < line 94
+thirdparty/sparsify/private/greed_omp_linsolve.m	FAIL	expected ']'; found `n2` < line 94
+thirdparty/sparsify/private/greed_omp_pinv.m	FAIL	expected ']'; found `n2` < line 95
+thirdparty/sparsify/private/greed_omp_qr.m	FAIL	expected ']'; found `n2` < line 93
+thirdparty/voicebox/voicebox_ditherq.m	FAIL	expected 'end' < line 58
+thirdparty/voicebox/voicebox_pcma2lin.m	FAIL	expected 'end' < line 62
+thirdparty/voicebox/voicebox_pcmu2lin.m	FAIL	expected 'end' < line 56
+thirdparty/voicebox/wavload.m	FAIL	expected 'end' < line 435
+thirdparty/voicebox/wavsave.m	FAIL	expected 'end' < line 365
+timing/flopcounts.m	FAIL	expected 'end' < line 23
+timing/flopcounts_ola.m	FAIL	expected 'end' < line 21
+timing/profiling/saveargsfor.m	FAIL	expected 'end' < line 31
+timing/ref_spreadadj_1.m	FAIL	expected 'end' < line 28
+timing/ref_spreadadj_2.m	FAIL	expected 'end' < line 28
+timing/ref_spreadadj_3.m	FAIL	expected 'end' < line 54
+timing/ref_spreadadj_4.m	FAIL	expected 'end' < line 58
+timing/ref_spreadadj_5.m	FAIL	expected 'end' < line 34
+timing/ref_spreadadj_6.m	FAIL	expected 'end' < line 24
+timing/ref_tconv_1.m	FAIL	expected 'end' < line 38
+timing/ref_tconv_2.m	FAIL	expected 'end' < line 48
+timing/time_3.m	FAIL	expected '='; found ` ` < line 21
+timing/time_4.m	FAIL	expected '='; found ` ` < line 19
+timing/time_5.m	FAIL	expected '='; found ` ` < line 18
+timing/time_6.m	FAIL	expected '='; found ` ` < line 21
+timing/time_7.m	FAIL	expected '='; found ` ` < line 29
+timing/time_8.m	FAIL	expected '='; found ` ` < line 21
+timing/time_intoversamp.m	FAIL	expected '='; found ` ` < line 19
+wavelets/dtwfb.m	FAIL	expected identifier; expected identifier; found `import` < line 151
+wavelets/dtwfb2filterbank.m	FAIL	expected 'end' < line 132
+wavelets/dtwfbbounds.m	FAIL	expected 'end' < line 56
+wavelets/dtwfbinit.m	FAIL	expected identifier; expected identifier; found `import` < line 64
+wavelets/dtwfbreal.m	FAIL	expected identifier; expected identifier; found `import` < line 157
+wavelets/fwt.m	FAIL	expected identifier; expected identifier; found `import` < line 129
+wavelets/fwt2.m	FAIL	expected identifier; expected identifier; found `import` < line 90
+wavelets/fwtclength.m	FAIL	expected identifier; expected identifier; found `import` < line 25
+wavelets/fwtlength.m	FAIL	expected identifier; expected identifier; found `import` < line 26
+wavelets/idtwfb.m	FAIL	expected identifier; expected identifier; found `import` < line 69
+wavelets/idtwfbreal.m	FAIL	expected identifier; expected identifier; found `import` < line 69
+wavelets/ifwt.m	FAIL	expected identifier; expected identifier; found `import` < line 80
+wavelets/ifwt2.m	FAIL	expected identifier; expected identifier; found `import` < line 49
+wavelets/iufwt.m	FAIL	expected identifier; expected identifier; found `import` < line 89
+wavelets/iuwfbt.m	FAIL	expected identifier; expected identifier; found `import` < line 75
+wavelets/iuwpfbt.m	FAIL	expected identifier; expected identifier; found `import` < line 117
+wavelets/iwfbt.m	FAIL	expected identifier; expected identifier; found `import` < line 69
+wavelets/iwpfbt.m	FAIL	expected identifier; expected identifier; found `import` < line 97
+wavelets/plotwavelets.m	FAIL	expected identifier; expected identifier; found `import` < line 36
+wavelets/ufwt.m	FAIL	expected identifier; expected identifier; found `import` < line 94
+wavelets/uwfbt.m	FAIL	expected identifier; expected identifier; found `import` < line 70
+wavelets/uwpfbt.m	FAIL	expected identifier; expected identifier; found `import` < line 93
+wavelets/wavcell2pack.m	FAIL	expected 'end' < line 51
+wavelets/wavfun.m	FAIL	expected 'end' < line 137
+wavelets/wavpack2cell.m	FAIL	expected 'end' < line 69
+wavelets/wfbt.m	FAIL	expected identifier; expected identifier; found `import` < line 90
+wavelets/wfbt2filterbank.m	FAIL	expected identifier; expected identifier; found `import` < line 58
+wavelets/wfbtbounds.m	FAIL	expected identifier; expected identifier; found `import` < line 42
+wavelets/wfbtclength.m	FAIL	expected identifier; expected identifier; found `import` < line 22
+wavelets/wfbtinit.m	FAIL	expected identifier; expected identifier; found `import` < line 96
+wavelets/wfbtlength.m	FAIL	expected identifier; expected identifier; found `import` < line 22
+wavelets/wfbtmanip/depthIndex2NodeNo.m	FAIL	expected 'end' < line 58
+wavelets/wfbtmanip/nat2freqOrder.m	FAIL	expected 'end' < line 123
+wavelets/wfbtmanip/nodeBForder.m	FAIL	expected 'end' < line 61
+wavelets/wfbtmanip/nodeSubtreeDelete.m	FAIL	expected 'end' < line 86
+wavelets/wfbtmanip/nodesFiltUps.m	FAIL	expected 'end' < line 33
+wavelets/wfbtmanip/nodesInLen.m	FAIL	expected 'end' < line 49
+wavelets/wfbtmanip/nodesLocOutRange.m	FAIL	expected 'end' < line 40
+wavelets/wfbtmanip/nodesMultid.m	FAIL	expected 'end' < line 129
+wavelets/wfbtmanip/nodesOutLen.m	FAIL	expected 'end' < line 48
+wavelets/wfbtmanip/nodesOutputsNo.m	FAIL	expected 'end' < line 29
+wavelets/wfbtmanip/nodesSub.m	FAIL	expected 'end' < line 17
+wavelets/wfbtmanip/treeBFranges.m	FAIL	expected 'end' < line 40
+wavelets/wfbtmanip/treeOutLen.m	FAIL	expected 'end' < line 39
+wavelets/wfbtmanip/treeOutRange.m	FAIL	expected 'end' < line 64
+wavelets/wfbtmanip/treeSub.m	FAIL	expected 'end' < line 40
+wavelets/wfbtmanip/treeWpBFrange.m	FAIL	expected 'end' < line 39
+wavelets/wfbtput.m	FAIL	expected 'end' < line 170
+wavelets/wfbtremove.m	FAIL	expected 'end' < line 91
+wavelets/wfilt_algmband.m	FAIL	expected 'end' < line 66
+wavelets/wfilt_cmband.m	FAIL	expected 'end' < line 81
+wavelets/wfilt_coif.m	FAIL	expected 'end' < line 1016
+wavelets/wfilt_db.m	FAIL	expected 'end' < line 1734
+wavelets/wfilt_dden.m	FAIL	expected 'end' < line 125
+wavelets/wfilt_ddena.m	FAIL	expected 'end' < line 75
+wavelets/wfilt_ddenb.m	FAIL	expected 'end' < line 74
+wavelets/wfilt_dgrid.m	FAIL	expected 'end' < line 71
+wavelets/wfilt_hden.m	FAIL	expected 'end' < line 122
+wavelets/wfilt_lemarie.m	FAIL	expected 'end' < line 92
+wavelets/wfilt_matlabwrapper.m	FAIL	expected 'end' < line 36
+wavelets/wfilt_mband.m	FAIL	expected 'end' < line 111
+wavelets/wfilt_oddevena.m	FAIL	expected 'end' < line 87
+wavelets/wfilt_oddevenb.m	FAIL	expected 'end' < line 87
+wavelets/wfilt_optsyma.m	FAIL	expected 'end' < line 110
+wavelets/wfilt_optsymb.m	FAIL	expected 'end' < line 43
+wavelets/wfilt_qshifta.m	FAIL	expected 'end' < line 179
+wavelets/wfilt_qshiftb.m	FAIL	expected 'end' < line 44
+wavelets/wfilt_spline.m	FAIL	expected 'end' < line 269
+wavelets/wfilt_sym.m	FAIL	expected 'end' < line 414
+wavelets/wfilt_symdden.m	FAIL	expected 'end' < line 66
+wavelets/wfilt_symds.m	FAIL	expected 'end' < line 222
+wavelets/wfilt_symorth.m	FAIL	expected 'end' < line 149
+wavelets/wfilt_symtight.m	FAIL	expected 'end' < line 87
+wavelets/wfiltdt_dden.m	FAIL	expected 'end' < line 32
+wavelets/wfiltdt_oddeven.m	FAIL	expected 'end' < line 29
+wavelets/wfiltdt_optsym.m	FAIL	expected 'end' < line 32
+wavelets/wfiltdt_qshift.m	FAIL	expected 'end' < line 36
+wavelets/wfiltdtinfo.m	FAIL	expected 'end' < line 168
+wavelets/wfiltinfo.m	FAIL	expected 'end' < line 135
+wavelets/wpbest.m	FAIL	expected identifier; expected identifier; found `import` < line 174
+wavelets/wpfbt.m	FAIL	expected identifier; expected identifier; found `import` < line 76
+wavelets/wpfbt2filterbank.m	FAIL	expected identifier; expected identifier; found `import` < line 59
+wavelets/wpfbtbounds.m	FAIL	expected identifier; expected identifier; found `import` < line 40
+wavelets/wpfbtclength.m	FAIL	expected identifier; expected identifier; found `import` < line 21

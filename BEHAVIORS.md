@@ -12,6 +12,7 @@ Each entry is a small program with its expected output. *Packages* and *files* s
 | [`fullfile` accepts an empty part](#fullfile-empty-part) | 17 | 1609 | error | error | yes |
 | [A function file is called by its file name, not by the name in its first line](#function-name-from-file) | 15 | 1544 | error | error | yes |
 | [`isinteger`, `isfloat`, `isstruct` and `cast` exist](#class-tests-of-numbers) | 18 | 1383 | error | error | yes |
+| [All elements of a cell array can be the outputs of a call](#outputs-into-cell-list) | 13 | 885 | error | yes | yes |
 | [A wrapper can forward all inputs and outputs](#forward-all-outputs) | 9 | 718 | error | yes | yes |
 | [A method in its own file can call the method of the superclass](#superclass-method-in-own-file) | 7 | 545 | error | error | yes |
 | [Command syntax of `axis` accepts all its words, also several](#axis-command-words) | 11 | 520 | error | error | yes |
@@ -44,6 +45,7 @@ Each entry is a small program with its expected output. *Packages* and *files* s
 | [`inputParser` with calls through a dot and through a function](#input-parser) | 6 | 38 | error | error | yes |
 | [`regexp` with the option `names` gives a structure](#regexp-names) | 8 | 26 | error | error | yes |
 | [`strsplit` accepts the options `CollapseDelimiters` and `DelimiterType` in any case](#strsplit-options) | 9 | 23 | yes | yes | yes |
+| [`end` can share an index with `idx{:}`](#end-with-expanded-index) | 6 | 6 | error | error | yes |
 | [A method block with `Abstract` accepts all forms of a signature](#abstract-methods) | - | - | error | error | error |
 | [A function without arguments is called by its name alone, also with several outputs](#call-without-parentheses) | - | - | error | yes | yes |
 | [A static method in its own file of an `@` folder is called through the class name](#class-folder-static-method) | - | - | error | error | yes |
@@ -59,8 +61,9 @@ Each entry is a small program with its expected output. *Packages* and *files* s
 | [Element-wise power accepts a sparse operand](#sparse-power) | - | - | error | error | yes |
 | [`sum`, `any`, `all`, `prod` and `max` accept sparse input](#sparse-reductions) | - | - | error | error | yes |
 | [A `try` block can have no `catch`](#try-without-catch) | - | - | error | yes | yes |
+| [A file that does not compile yet stops only its own functions](#unused-file-with-compile-gap) | - | - | yes | error | yes |
 | [A file with a form that is not supported yet stops only its own functions](#unused-file-with-other-gap) | - | - | yes | yes | yes |
-| **Correct** | | | **7 of 54** | **15 of 54** | **52 of 54** |
+| **Correct** | | | **8 of 57** | **16 of 57** | **55 of 57** |
 
 <a id="function-without-end"></a>
 
@@ -294,6 +297,36 @@ uint8
 - octave-11.3.0: yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^class-tests-of-numbers$' --keep`
+
+<a id="outputs-into-cell-list"></a>
+
+## All elements of a cell array can be the outputs of a call
+
+`[c{:}] = f(c{:})` and `[c{1:2}] = f(x)`.
+
+`run.m`
+
+```matlab
+c = {1:2, 1:3};
+[c{:}] = ndgrid(c{:});
+disp(size(c{2}))
+d = cell(1, 2);
+[d{1:2}] = max([3 9 4]);
+disp([d{:}])
+```
+
+Expected output:
+
+```text
+2 3
+9 2
+```
+
+- v0.6.2: error: `MIR cell index lowering expects expression selectors or end-relative selectors`
+- v0.7.8: yes
+- octave-11.3.0: yes
+
+Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^outputs-into-cell-list$' --keep`
 
 <a id="forward-all-outputs"></a>
 
@@ -1361,6 +1394,39 @@ Expected output:
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^strsplit-options$' --keep`
 
+<a id="end-with-expanded-index"></a>
+
+## `end` can share an index with `idx{:}`
+
+`x(2:end, idx{:})`, in an index and as the target of an assignment.
+
+`run.m`
+
+```matlab
+x = reshape(1:12, 3, 4);
+idx = {2};
+disp(x(2:end, idx{:}).')
+x(2:end, idx{:}) = 0;
+disp(sum(x(:, 2)))
+k = {':', 1};
+y = cat(3, x, x + 1);
+disp(size(y(2:end, k{:})))
+```
+
+Expected output:
+
+```text
+5 6
+4
+2 4
+```
+
+- v0.6.2: error: `feval: unsupported function value: Tensor(Tensor { storage: F64([1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0]), shape: [3, 4], rows: 3, cols: 4 })`
+- v0.7.8: error: `contextual end cannot share an index list with variable-width argument expansion`
+- octave-11.3.0: yes
+
+Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^end-with-expanded-index$' --keep`
+
 <a id="abstract-methods"></a>
 
 ## A method block with `Abstract` accepts all forms of a signature
@@ -1905,6 +1971,48 @@ Expected output:
 - octave-11.3.0: yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^try-without-catch$' --keep`
+
+<a id="unused-file-with-compile-gap"></a>
+
+## A file that does not compile yet stops only its own functions
+
+The unused file has a form that RunMat can parse but not compile. RunMat analyzes all files of a folder together and gives the error for the called function.
+
+`run.m`
+
+```matlab
+addpath(fullfile(pwd, 'lib'))
+disp(good(1))
+```
+
+`lib/good.m`
+
+```matlab
+function r = good(x)
+r = x;
+end
+```
+
+`lib/unused.m`
+
+```matlab
+function r = unused(x, varargin)
+idx = varargin;
+r = x(2:end, idx{:});
+end
+```
+
+Expected output:
+
+```text
+1
+```
+
+- v0.6.2: yes
+- v0.7.8: error: `invalid MIR subscript chain: subscript chain index step does not have a read result context`
+- octave-11.3.0: yes
+
+Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^unused-file-with-compile-gap$' --keep`
 
 <a id="unused-file-with-other-gap"></a>
 

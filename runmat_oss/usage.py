@@ -26,6 +26,8 @@ CODE = {  # behavior: pattern in a line of code without comment
     "which-program": r"\b(?:ver|version|computer)\b\s*(?:\(|;|\))",
     "java-calls-can-fail": r"\b(?:usejava|javachk|javaaddpath|java\.\w+)",
     "unused-file-with-java-or-library-call": r"\b(?:usejava|java(?:add|rm|class)path|javaMethod|javaObject|calllib|loadlibrary)\b",
+    "end-with-expanded-index": r"\w\((?:[^()=]*\bend\b[^()=]*,[^()=]*\{:\}|[^()=]*\{:\}[^()=]*,[^()=]*\bend\b)[^()=]*\)",
+    "outputs-into-cell-list": r"^\s*\[[^\]=]*\{[^}\]=]*:[^}\]=]*\}[^\]=]*\]\s*=[^=]",
     "import-package": r"^\s*import\s+\w+\.",
     "eval-with-second-text": r"\beval\(\s*'(?:[^']|'')*'\s*,|\beval\(\s*\w+\s*,",
     "input-parser": r"\binputParser\b", "assign-to-all-elements": r"^\s*\[\s*\w+(?:\([^)]*\))?\.\w+\s*\]\s*=[^=]",

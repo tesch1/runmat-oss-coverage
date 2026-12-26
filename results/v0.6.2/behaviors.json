@@ -59,6 +59,10 @@
   "ERROR",
   "expected ']' to close matrix literal (expected ']') (found 'end')"
  ],
+ "end-with-expanded-index": [
+  "ERROR",
+  "feval: unsupported function value: Tensor(Tensor { storage: F64([1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0]), shape: [3, 4], rows: 3, cols: 4 })"
+ ],
  "eval-with-second-text": [
   "ERROR",
   "undefined variable 'q'"
@@ -143,6 +147,10 @@
   "PASS",
   ""
  ],
+ "outputs-into-cell-list": [
+  "ERROR",
+  "MIR cell index lowering expects expression selectors or end-relative selectors"
+ ],
  "outputs-without-comma": [
   "ERROR",
   "expected ']' (found 'c')"
@@ -198,6 +206,10 @@
  "try-without-catch": [
   "ERROR",
   "expected 'catch' after try"
+ ],
+ "unused-file-with-compile-gap": [
+  "PASS",
+  ""
  ],
  "unused-file-with-java-or-library-call": [
   "PASS",

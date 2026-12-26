@@ -1,0 +1,513 @@
+builtins/@cvx/abs.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+builtins/@cvx/blkdiag.m	FAIL	expected 'end' < line 1
+builtins/@cvx/cat.m	FAIL	expected 'end' < line 1
+builtins/@cvx/conj.m	FAIL	expected 'end' < line 1
+builtins/@cvx/conv.m	FAIL	expected 'end' < line 1
+builtins/@cvx/ctranspose.m	FAIL	expected 'end' < line 1
+builtins/@cvx/cumprod.m	FAIL	expected 'end' < line 1
+builtins/@cvx/cumsum.m	FAIL	expected 'end' < line 1
+builtins/@cvx/diag.m	FAIL	expected 'end' < line 1
+builtins/@cvx/disp.m	FAIL	expected 'end' < line 1
+builtins/@cvx/end.m	FAIL	expected identifier < line 1
+builtins/@cvx/eq.m	FAIL	expected 'end' < line 1
+builtins/@cvx/exp.m	FAIL	expected 'end' < line 1
+builtins/@cvx/find.m	FAIL	expected 'end' < line 1
+builtins/@cvx/full.m	FAIL	expected 'end' < line 1
+builtins/@cvx/ge.m	FAIL	expected 'end' < line 1
+builtins/@cvx/gt.m	FAIL	expected 'end' < line 1
+builtins/@cvx/hankel.m	FAIL	expected 'end' < line 1
+builtins/@cvx/horzcat.m	FAIL	expected 'end' < line 1
+builtins/@cvx/imag.m	FAIL	expected 'end' < line 1
+builtins/@cvx/ipermute.m	FAIL	expected 'end' < line 1
+builtins/@cvx/isreal.m	FAIL	expected 'end' < line 1
+builtins/@cvx/kron.m	FAIL	expected 'end' < line 1
+builtins/@cvx/ldivide.m	FAIL	expected 'end' < line 1
+builtins/@cvx/le.m	FAIL	expected 'end' < line 1
+builtins/@cvx/log.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+builtins/@cvx/lt.m	FAIL	expected 'end' < line 1
+builtins/@cvx/max.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+builtins/@cvx/min.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+builtins/@cvx/minus.m	FAIL	expected 'end' < line 1
+builtins/@cvx/mldivide.m	FAIL	expected 'end' < line 1
+builtins/@cvx/mpower.m	FAIL	expected 'end' < line 1
+builtins/@cvx/mrdivide.m	FAIL	expected 'end' < line 1
+builtins/@cvx/mtimes.m	FAIL	expected 'end' < line 1
+builtins/@cvx/ne.m	FAIL	expected 'end' < line 1
+builtins/@cvx/nnz.m	FAIL	expected 'end' < line 1
+builtins/@cvx/norm.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+builtins/@cvx/permute.m	FAIL	expected 'end' < line 1
+builtins/@cvx/plus.m	FAIL	expected 'end' < line 1
+builtins/@cvx/polyval.m	FAIL	expected 'end' < line 1
+builtins/@cvx/power.m	FAIL	expected 'end' < line 1
+builtins/@cvx/prod.m	FAIL	expected 'end' < line 1
+builtins/@cvx/rdivide.m	FAIL	expected 'end' < line 1
+builtins/@cvx/real.m	FAIL	expected 'end' < line 1
+builtins/@cvx/reshape.m	FAIL	expected 'end' < line 1
+builtins/@cvx/size.m	FAIL	expected 'end' < line 1
+builtins/@cvx/sparse.m	FAIL	expected 'end' < line 1
+builtins/@cvx/spy.m	FAIL	expected 'end' < line 1
+builtins/@cvx/sqrt.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+builtins/@cvx/std.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+builtins/@cvx/subsasgn.m	FAIL	expected 'end' < line 1
+builtins/@cvx/subsref.m	FAIL	expected 'end' < line 1
+builtins/@cvx/sum.m	FAIL	expected 'end' < line 1
+builtins/@cvx/times.m	FAIL	expected 'end' < line 1
+builtins/@cvx/toeplitz.m	FAIL	expected 'end' < line 1
+builtins/@cvx/transpose.m	FAIL	expected 'end' < line 1
+builtins/@cvx/tril.m	FAIL	expected 'end' < line 1
+builtins/@cvx/triu.m	FAIL	expected 'end' < line 1
+builtins/@cvx/uminus.m	FAIL	expected 'end' < line 1
+builtins/@cvx/uplus.m	FAIL	expected 'end' < line 1
+builtins/@cvx/var.m	FAIL	expected 'end' < line 1
+builtins/@cvx/vertcat.m	FAIL	expected 'end' < line 1
+builtins/@cvxcnst/eq.m	FAIL	expected 'end' < line 1
+builtins/@cvxcnst/ge.m	FAIL	expected 'end' < line 1
+builtins/@cvxcnst/gt.m	FAIL	expected 'end' < line 1
+builtins/@cvxcnst/le.m	FAIL	expected 'end' < line 1
+builtins/@cvxcnst/lt.m	FAIL	expected 'end' < line 1
+builtins/@cvxcnst/ne.m	FAIL	expected 'end' < line 1
+commands/cvx_begin.m	FAIL	expected 'end' < line 1
+commands/cvx_end.m	FAIL	expected '(' < line 1
+commands/cvx_expert.m	FAIL	expected 'end' < line 1
+commands/cvx_pause.m	FAIL	expected 'end' < line 1
+commands/cvx_power_warning.m	FAIL	expected 'end' < line 1
+commands/cvx_precision.m	FAIL	expected 'end' < line 1
+commands/cvx_profile.m	FAIL	expected 'end' < line 1
+commands/cvx_quiet.m	FAIL	expected 'end' < line 1
+commands/cvx_save_prefs.m	FAIL	expected 'end' < line 1
+commands/cvx_solver.m	FAIL	expected 'end' < line 1
+commands/cvx_solver_settings.m	FAIL	expected 'end' < line 1
+commands/cvx_tic.m	FAIL	expected '(' < line 1
+commands/cvx_toc.m	FAIL	expected '(' < line 1
+commands/cvx_where.m	FAIL	expected '(' < line 1
+cvx_error.m	FAIL	expected 'end' < line 1
+cvx_setup.m	FAIL	expected 'end' < line 1
+cvx_startup.m	FAIL	expected 'end' < line 1
+cvx_version.m	FAIL	expected 'end' < line 1
+examples/antenna_array_design/ant_array_min_beamwidth.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/antenna_array_design/ant_array_min_sidelobe.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 120
+examples/antenna_array_design/ant_array_min_therm_noise.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 99
+examples/antenna_array_design/broadband_array_min_sidelobe.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 118
+examples/antenna_array_design/line_array_spec_fact.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 75
+examples/antenna_array_design/polar_plot_ant.m	FAIL	expected 'end' < line 1
+examples/antenna_array_design/spectral_fact.m	FAIL	expected 'end' < line 1
+examples/circuit_design/clock_mesh.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/circuit_design/dig_ckt_sizing.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/circuit_design/elmore_straight_wire.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/circuit_design/inverter_chain_sizing.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 79
+examples/circuit_design/plot_four_tapers.m	FAIL	expected 'end' < line 1
+examples/circuit_design/simple_NAND2_gate_design.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/circuit_design/simple_step.m	FAIL	expected 'end' < line 1
+examples/circuit_design/tristate_bus_sizing.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/circuit_design/wire_driver_sizing.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/circuit_design/wire_sizing.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/circuit_design/wire_sizing_spacing.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/circuit_design/wire_sizing_topology.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/closest_toeplitz_psd.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 20
+examples/cvxbook/Ch04_cvx_opt_probs/cantilever_beam.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 41
+examples/cvxbook/Ch04_cvx_opt_probs/cantilever_beam_plot.m	FAIL	expected ']' < line 1
+examples/cvxbook/Ch04_cvx_opt_probs/cantilever_beam_rec.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 37
+examples/cvxbook/Ch04_cvx_opt_probs/channel_capacity.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 26
+examples/cvxbook/Ch04_cvx_opt_probs/chebyshev_center.m	CRASH	exit 1, no result: Error: Failed to read script file: chebyshev_center.m: invalid utf-8 sequence of 1 bytes from index 110
+examples/cvxbook/Ch04_cvx_opt_probs/chebyshev_center_2D.m	CRASH	exit 1, no result: Error: Failed to read script file: chebyshev_center_2D.m: invalid utf-8 sequence of 1 bytes from index 126
+examples/cvxbook/Ch04_cvx_opt_probs/ex_4_27.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_4_27.m: invalid utf-8 sequence of 1 bytes from index 138
+examples/cvxbook/Ch04_cvx_opt_probs/ex_4_3.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_4_3.m: invalid utf-8 sequence of 1 bytes from index 116
+examples/cvxbook/Ch04_cvx_opt_probs/ex_4_38.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_4_38.m: invalid utf-8 sequence of 1 bytes from index 119
+examples/cvxbook/Ch04_cvx_opt_probs/ex_4_5.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_4_5.m: invalid utf-8 sequence of 1 bytes from index 122
+examples/cvxbook/Ch04_cvx_opt_probs/fastest_mixing_MC.m	CRASH	exit 1, no result: Error: Failed to read script file: fastest_mixing_MC.m: invalid utf-8 sequence of 1 bytes from index 113
+examples/cvxbook/Ch04_cvx_opt_probs/frob_norm_diag_scaling.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 21
+examples/cvxbook/Ch04_cvx_opt_probs/logopt_investment.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 40
+examples/cvxbook/Ch04_cvx_opt_probs/max_det_psd_completion.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 18
+examples/cvxbook/Ch04_cvx_opt_probs/min_spec_rad_ppl_dynamics.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `lambda` < line 44
+examples/cvxbook/Ch05_duality/ex_5_1.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_5_1.m: invalid utf-8 sequence of 1 bytes from index 105
+examples/cvxbook/Ch05_duality/ex_5_19.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_5_19.m: invalid utf-8 sequence of 1 bytes from index 130
+examples/cvxbook/Ch05_duality/ex_5_33.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_5_33.m: invalid utf-8 sequence of 1 bytes from index 100
+examples/cvxbook/Ch05_duality/ex_5_39.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_5_39.m: invalid utf-8 sequence of 1 bytes from index 118
+examples/cvxbook/Ch05_duality/matrix_games.m	CRASH	exit 1, no result: Error: Failed to read script file: matrix_games.m: invalid utf-8 sequence of 1 bytes from index 99
+examples/cvxbook/Ch05_duality/matrix_games_LP.m	CRASH	exit 1, no result: Error: Failed to read script file: matrix_games_LP.m: invalid utf-8 sequence of 1 bytes from index 117
+examples/cvxbook/Ch05_duality/norm_approx.m	CRASH	exit 1, no result: Error: Failed to read script file: norm_approx.m: invalid utf-8 sequence of 1 bytes from index 102
+examples/cvxbook/Ch05_duality/qcqp.m	CRASH	exit 1, no result: Error: Failed to read script file: qcqp.m: invalid utf-8 sequence of 1 bytes from index 87
+examples/cvxbook/Ch06_approx_fitting/basispursuit.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 59
+examples/cvxbook/Ch06_approx_fitting/convex_interpolation.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 38
+examples/cvxbook/Ch06_approx_fitting/deadzone.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 21
+examples/cvxbook/Ch06_approx_fitting/fig6_15.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 39
+examples/cvxbook/Ch06_approx_fitting/fig6_19.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 38
+examples/cvxbook/Ch06_approx_fitting/fig6_20.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 40
+examples/cvxbook/Ch06_approx_fitting/fig6_5.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 40
+examples/cvxbook/Ch06_approx_fitting/fig6_6.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/cvxbook/Ch06_approx_fitting/fig6_9.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/cvxbook/Ch06_approx_fitting/penalty_comp_cvx.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 24
+examples/cvxbook/Ch06_approx_fitting/preference_regions.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/cvxbook/Ch06_approx_fitting/regressor_cvx.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/cvxbook/Ch06_approx_fitting/smoothrec_cvx.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/cvxbook/Ch06_approx_fitting/tv_cvx.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/cvxbook/Ch06_approx_fitting/wcrobls.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `lambda` < line 49
+examples/cvxbook/Ch07_statistical_estim/ML_covariance_est.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 33
+examples/cvxbook/Ch07_statistical_estim/cheb.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/cvxbook/Ch07_statistical_estim/cher.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/cvxbook/Ch07_statistical_estim/counting_problem_poisson.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 33
+examples/cvxbook/Ch07_statistical_estim/detector2.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 49
+examples/cvxbook/Ch07_statistical_estim/expdesign.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 30
+examples/cvxbook/Ch07_statistical_estim/logistics.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 43
+examples/cvxbook/Ch07_statistical_estim/logistics_gp.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 43
+examples/cvxbook/Ch07_statistical_estim/maxent.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 43
+examples/cvxbook/Ch07_statistical_estim/montecarlo.m	FAIL	expected 'end' < line 1
+examples/cvxbook/Ch08_geometric_probs/analytic_center.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 25
+examples/cvxbook/Ch08_geometric_probs/eucl_dist_poly.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 25
+examples/cvxbook/Ch08_geometric_probs/eucl_dist_poly_2D.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 25
+examples/cvxbook/Ch08_geometric_probs/eucl_proj_cone1.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 26
+examples/cvxbook/Ch08_geometric_probs/eucl_proj_cone2.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 28
+examples/cvxbook/Ch08_geometric_probs/eucl_proj_hlf.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 30
+examples/cvxbook/Ch08_geometric_probs/eucl_proj_hyp.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 26
+examples/cvxbook/Ch08_geometric_probs/eucl_proj_rect.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 29
+examples/cvxbook/Ch08_geometric_probs/ex_8_3.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 21
+examples/cvxbook/Ch08_geometric_probs/ex_8_4.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 24
+examples/cvxbook/Ch08_geometric_probs/ex_8_5.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 21
+examples/cvxbook/Ch08_geometric_probs/floor_plan.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/cvxbook/Ch08_geometric_probs/floorplan.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/cvxbook/Ch08_geometric_probs/linear_discr.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 26
+examples/cvxbook/Ch08_geometric_probs/max_vol_ellip_in_polyhedra.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 40
+examples/cvxbook/Ch08_geometric_probs/min_vol_elp_finite_set.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 33
+examples/cvxbook/Ch08_geometric_probs/min_vol_union_ellip.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 39
+examples/cvxbook/Ch08_geometric_probs/placement_lin.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 57
+examples/cvxbook/Ch08_geometric_probs/placement_quad.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 57
+examples/cvxbook/Ch08_geometric_probs/placement_quar.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 56
+examples/cvxbook/Ch08_geometric_probs/poly3_discr.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 45
+examples/cvxbook/Ch08_geometric_probs/poly4_discr.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 45
+examples/cvxbook/Ch08_geometric_probs/quad_discr.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 28
+examples/cvxbook/Ch08_geometric_probs/robust_lin_discr.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 26
+examples/cvxbook/Ch08_geometric_probs/separate_ell_2D.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 24
+examples/cvxbook/Ch08_geometric_probs/separate_poly_2D.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 30
+examples/cvxbook/Ch08_geometric_probs/separate_pt_poly.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 24
+examples/cvxbook/Ch08_geometric_probs/svm_1.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 29
+examples/cvxbook/Ch08_geometric_probs/svm_2.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 32
+examples/cvxbook/Ch11_intpt_methods/log_utility_flow.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 32
+examples/equality_constr_norm_min.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 21
+examples/filter_design/equalizer_design.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 55
+examples/filter_design/fir_chebychev_design.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 47
+examples/filter_design/fir_lin_phase_lowpass_max_atten.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 52
+examples/filter_design/fir_lin_phase_lowpass_min_order.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/filter_design/fir_lin_phase_lowpass_min_ripple.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 54
+examples/filter_design/fir_lin_phase_lowpass_min_trans.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/filter_design/fir_mag_design_lowpass_max_atten.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 64
+examples/filter_design/fir_mag_design_lowpass_min_order.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/filter_design/iir_mag_design_bandpass_max_atten.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/filter_design/iir_mag_design_lowpass_max_atten.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/filter_design/one_over_f_filter.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 43
+examples/filter_design/spectral_fact.m	FAIL	expected 'end' < line 1
+examples/gp_tutorial/basic_odp.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 39
+examples/gp_tutorial/beta_min_odp.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/gp_tutorial/elmore_interconnect.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/gp_tutorial/power_control.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 34
+examples/gp_tutorial/simple_dig_ckt_sizing.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/gp_tutorial/simple_dig_ckt_sizing_vect.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/graph_laplacian/best_const.m	FAIL	expected 'end' < line 1
+examples/graph_laplacian/cut_grid_data.m	FAIL	expected '(' < line 1
+examples/graph_laplacian/fdla.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/graph_laplacian/fmmc.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/graph_laplacian/max_deg.m	FAIL	expected 'end' < line 1
+examples/graph_laplacian/mh.m	FAIL	expected 'end' < line 1
+examples/graph_laplacian/plotgraph.m	FAIL	expected 'end' < line 1
+examples/log_exp/max_entropy.m	CRASH	exit 1, no result: Error: Failed to read script file: max_entropy.m: invalid utf-8 sequence of 1 bytes from index 28
+examples/log_exp/sparse_covariance_est.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 31
+examples/log_exp/sparse_covariance_est_tradeoff.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/log_exp/weighted_analytic_center.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 22
+examples/make.m	FAIL	expected 'end' < line 1
+examples/min_phase_spectral_fact.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 18
+examples/nonneg_matrix_fact.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/quickstart.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 26
+examples/regularized_norm_tradeoff.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+examples/simple_LP.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 11
+examples/simple_LP2.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 11
+examples/simple_LS.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 9
+examples/sparse_heuristics/sparse_infeas.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 39
+examples/sparse_heuristics/sparse_infeas_dual.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variables` < line 49
+examples/sparse_heuristics/sparse_solution.m	CRASH	exit 1, no result: Error: Failed to read script file: sparse_solution.m: invalid utf-8 sequence of 2 bytes from index 1474
+examples/time_series_analysis/l1_trend_filter_snp500.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `variable` < line 31
+functions/@cvx/avg_abs_dev.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/avg_abs_dev_med.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/berhu.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/cvx_recip.m	FAIL	expected 'end' < line 1
+functions/@cvx/det_inv.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/det_rootn.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/geo_mean.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/huber_pos.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/inv_pos.m	FAIL	expected 'end' < line 1
+functions/@cvx/lambda_max.m	FAIL	expected 'end' < line 1
+functions/@cvx/lambda_sum_largest.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/log_normcdf.m	FAIL	expected 'end' < line 1
+functions/@cvx/log_sum_exp.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/matrix_frac.m	FAIL	expected ']' < line 1
+functions/@cvx/norm_nuc.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/norms.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/pow_abs.m	FAIL	expected 'end' < line 1
+functions/@cvx/pow_cvx.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/pow_p.m	FAIL	expected 'end' < line 1
+functions/@cvx/pow_pos.m	FAIL	expected 'end' < line 1
+functions/@cvx/prod_inv.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/quad_form.m	FAIL	expected 'end' < line 1
+functions/@cvx/quad_over_lin.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/quad_pos_over_lin.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/rel_entr.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/sigma_max.m	FAIL	expected 'end' < line 1
+functions/@cvx/square.m	FAIL	expected 'end' < line 1
+functions/@cvx/square_abs.m	FAIL	expected 'end' < line 1
+functions/@cvx/square_pos.m	FAIL	expected 'end' < line 1
+functions/@cvx/sum_largest.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/sum_log.m	FAIL	expected 'end' < line 1
+functions/@cvx/sum_square.m	FAIL	expected 'end' < line 1
+functions/@cvx/sum_square_abs.m	FAIL	expected 'end' < line 1
+functions/@cvx/sum_square_pos.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/trace_inv.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/trace_sqrtm.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/@cvx/vec.m	FAIL	expected 'end' < line 1
+functions/avg_abs_dev.m	FAIL	expected 'end' < line 1
+functions/avg_abs_dev_med.m	FAIL	expected 'end' < line 1
+functions/berhu.m	FAIL	expected 'end' < line 1
+functions/det_inv.m	FAIL	expected 'end' < line 1
+functions/det_root2n.m	FAIL	expected 'end' < line 1
+functions/det_rootn.m	FAIL	expected 'end' < line 1
+functions/entr.m	FAIL	expected 'end' < line 1
+functions/geo_mean.m	FAIL	expected 'end' < line 1
+functions/geomean.m	FAIL	expected 'end' < line 1
+functions/huber.m	FAIL	expected 'end' < line 1
+functions/huber_circ.m	FAIL	expected 'end' < line 1
+functions/huber_pos.m	FAIL	expected 'end' < line 1
+functions/inv_pos.m	FAIL	expected 'end' < line 1
+functions/kl_div.m	FAIL	expected 'end' < line 1
+functions/lambda_max.m	FAIL	expected 'end' < line 1
+functions/lambda_min.m	FAIL	expected 'end' < line 1
+functions/lambda_sum_largest.m	FAIL	expected 'end' < line 1
+functions/lambda_sum_smallest.m	FAIL	expected 'end' < line 1
+functions/log_det.m	FAIL	expected 'end' < line 1
+functions/log_normcdf.m	FAIL	expected 'end' < line 1
+functions/log_prod.m	FAIL	expected 'end' < line 1
+functions/log_sum_exp.m	FAIL	expected 'end' < line 1
+functions/logsumexp.m	FAIL	expected 'end' < line 1
+functions/logsumexp_sdp.m	FAIL	unexpected token: RBrace < line 1
+functions/matrix_frac.m	FAIL	expected 'end' < line 1
+functions/norm_largest.m	FAIL	expected 'end' < line 1
+functions/norm_nuc.m	FAIL	expected 'end' < line 1
+functions/norms.m	FAIL	expected 'end' < line 1
+functions/norms_largest.m	FAIL	expected 'end' < line 1
+functions/poly_env.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+functions/polyenv.m	FAIL	expected 'end' < line 1
+functions/polyval_trig.m	FAIL	expected 'end' < line 1
+functions/pos.m	FAIL	expected 'end' < line 1
+functions/pow_abs.m	FAIL	expected 'end' < line 1
+functions/pow_p.m	FAIL	expected 'end' < line 1
+functions/pow_pos.m	FAIL	expected 'end' < line 1
+functions/prod_inv.m	FAIL	expected 'end' < line 1
+functions/quad_form.m	FAIL	expected 'end' < line 1
+functions/quad_over_lin.m	FAIL	expected 'end' < line 1
+functions/quad_pos_over_lin.m	FAIL	expected 'end' < line 1
+functions/rel_entr.m	FAIL	expected 'end' < line 1
+functions/sigma_max.m	FAIL	expected 'end' < line 1
+functions/square_/square.m	FAIL	expected 'end' < line 1
+functions/square_abs.m	FAIL	expected 'end' < line 1
+functions/square_pos.m	FAIL	expected 'end' < line 1
+functions/sum_largest.m	FAIL	expected 'end' < line 1
+functions/sum_log.m	FAIL	expected 'end' < line 1
+functions/sum_smallest.m	FAIL	expected 'end' < line 1
+functions/sum_square.m	FAIL	expected 'end' < line 1
+functions/sum_square_abs.m	FAIL	expected 'end' < line 1
+functions/sum_square_pos.m	FAIL	expected 'end' < line 1
+functions/sym.m	FAIL	expected 'end' < line 1
+functions/trace_inv.m	FAIL	expected 'end' < line 1
+functions/trace_sqrtm.m	FAIL	expected 'end' < line 1
+functions/vec_/vec.m	FAIL	expected 'end' < line 1
+keywords/In.m	FAIL	expected '(' < line 1
+keywords/binary.m	FAIL	expected 'end' < line 1
+keywords/dual.m	FAIL	expected 'end' < line 1
+keywords/epigraph.m	FAIL	expected 'end' < line 1
+keywords/expression.m	FAIL	expected 'end' < line 1
+keywords/expressions.m	FAIL	expected 'end' < line 1
+keywords/hypograph.m	FAIL	expected 'end' < line 1
+keywords/integer.m	FAIL	expected 'end' < line 1
+keywords/maximise.m	FAIL	expected 'end' < line 1
+keywords/maximize.m	FAIL	expected 'end' < line 1
+keywords/minimise.m	FAIL	expected 'end' < line 1
+keywords/minimize.m	FAIL	expected 'end' < line 1
+keywords/subject.m	FAIL	expected 'end' < line 1
+keywords/variable.m	FAIL	expected 'end' < line 1
+keywords/variables.m	FAIL	expected 'end' < line 1
+lib/@cell/cvx_id.m	FAIL	expected 'end' < line 1
+lib/@cell/cvx_setdual.m	FAIL	expected 'end' < line 1
+lib/@cell/cvx_value.m	FAIL	expected 'end' < line 1
+lib/@cvx/bcompress.m	FAIL	expected 'end' < line 1
+lib/@cvx/buncompress.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx_basis.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx_classify.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx_constant.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx_getdual.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx_isaffine.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx_isconcave.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx_isconstant.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx_isconvex.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx_isnonzero.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx_readlevel.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx_setdual.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx_value.m	FAIL	expected 'end' < line 1
+lib/@cvx/cvx_vexity.m	FAIL	expected 'end' < line 1
+lib/@cvx/in.m	FAIL	expected 'end' < line 1
+lib/@cvx/sparsify.m	FAIL	expected 'end' < line 1
+lib/@cvx/svec.m	FAIL	expected 'end' < line 1
+lib/@cvx/type.m	FAIL	expected 'end' < line 1
+lib/@cvx/value.m	FAIL	expected 'end' < line 1
+lib/@cvxcnst/cvxcnst.m	FAIL	expected 'end' < line 1
+lib/@cvxcnst/disp.m	FAIL	expected 'end' < line 1
+lib/@cvxcnst/display.m	FAIL	expected 'end' < line 1
+lib/@cvxcnst/double.m	FAIL	expected 'end' < line 1
+lib/@cvxcnst/logical.m	FAIL	expected 'end' < line 1
+lib/@cvxcnst/rhs.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/colon.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/cvx_basis.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/cvx_value.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/cvxaff.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/cvxdual.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/disp.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/display.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/dof.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/inuse.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/isreal.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/name.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/problem.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/size.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/subsref.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/type.m	FAIL	expected 'end' < line 1
+lib/@cvxdual/value.m	FAIL	expected 'end' < line 1
+lib/@cvxin/cvxin.m	FAIL	expected '(' < line 1
+lib/@cvxin/cvxtuple.m	FAIL	expected 'end' < line 1
+lib/@cvxin/gt.m	FAIL	expected 'end' < line 1
+lib/@cvxin/lt.m	FAIL	expected 'end' < line 1
+lib/@cvxobj/cvx_id.m	FAIL	expected 'end' < line 1
+lib/@cvxobj/cvxobj.m	FAIL	expected 'end' < line 1
+lib/@cvxobj/disp.m	FAIL	expected 'end' < line 1
+lib/@cvxobj/display.m	FAIL	expected 'end' < line 1
+lib/@cvxobj/isempty.m	FAIL	expected 'end' < line 1
+lib/@cvxobj/isequal.m	FAIL	expected 'end' < line 1
+lib/@cvxobj/length.m	FAIL	expected 'end' < line 1
+lib/@cvxobj/ndims.m	FAIL	expected 'end' < line 1
+lib/@cvxobj/numel.m	FAIL	expected 'end' < line 1
+lib/@cvxobj/subsasgn.m	FAIL	expected 'end' < line 1
+lib/@cvxobj/subsref.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/cvx_value.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/cvxprob.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/disp.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/eliminate.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/eq.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/extract.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/index.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/ne.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/newcnstr.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/newdual.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/newnonl.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/newobj.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/newtemp.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/newvar.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/pop.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/solve.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/spy.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/subsasgn.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/subsref.m	FAIL	expected 'end' < line 1
+lib/@cvxprob/touch.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/apply.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/cvx_collapse.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/cvx_constant.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/cvx_getdual.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/cvx_id.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/cvx_isaffine.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/cvx_isconcave.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/cvx_isconstant.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/cvx_isconvex.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/cvx_setdual.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/cvx_value.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/cvxtuple.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/disp.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/eq.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/ge.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/gt.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/in.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/le.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/lt.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/ne.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/numel.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/subsasgn.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/subsref.m	FAIL	expected 'end' < line 1
+lib/@cvxtuple/testall.m	FAIL	expected 'end' < line 1
+lib/cvx_accept_concave.m	FAIL	expected 'end' < line 1
+lib/cvx_accept_convex.m	FAIL	expected 'end' < line 1
+lib/cvx_basis.m	FAIL	expected 'end' < line 1
+lib/cvx_bcompress.m	FAIL	expected 'end' < line 1
+lib/cvx_blkdiag.m	FAIL	expected 'end' < line 1
+lib/cvx_c2r.m	FAIL	expected 'end' < line 1
+lib/cvx_check_dimension.m	FAIL	expected 'end' < line 1
+lib/cvx_check_dimlist.m	FAIL	expected 'end' < line 1
+lib/cvx_class.m	FAIL	expected 'end' < line 1
+lib/cvx_classify.m	FAIL	expected 'end' < line 1
+lib/cvx_clearpath.m	FAIL	expected 'end' < line 1
+lib/cvx_clearspath.m	FAIL	expected '(' < line 1
+lib/cvx_collapse.m	FAIL	expected 'end' < line 1
+lib/cvx_constant.m	FAIL	expected 'end' < line 1
+lib/cvx_default_dimension.m	FAIL	expected 'end' < line 1
+lib/cvx_expand_dim.m	FAIL	expected 'end' < line 1
+lib/cvx_expert_check.m	FAIL	expected 'end' < line 1
+lib/cvx_getdual.m	FAIL	expected 'end' < line 1
+lib/cvx_global.m	FAIL	expected '(' < line 1
+lib/cvx_id.m	FAIL	expected 'end' < line 1
+lib/cvx_ids.m	FAIL	expected 'end' < line 1
+lib/cvx_isaffine.m	FAIL	expected 'end' < line 1
+lib/cvx_isconcave.m	FAIL	expected 'end' < line 1
+lib/cvx_isconstant.m	FAIL	expected 'end' < line 1
+lib/cvx_isconvex.m	FAIL	expected 'end' < line 1
+lib/cvx_isnonzero.m	FAIL	expected 'end' < line 1
+lib/cvx_r2c.m	FAIL	expected 'end' < line 1
+lib/cvx_readlevel.m	FAIL	expected 'end' < line 1
+lib/cvx_reduce_size.m	FAIL	expected 'end' < line 1
+lib/cvx_remap.m	FAIL	expected 'end' < line 1
+lib/cvx_reshape.m	FAIL	expected 'end' < line 1
+lib/cvx_run_solver.m	FAIL	expected 'end' < line 1
+lib/cvx_setdual.m	FAIL	expected 'end' < line 1
+lib/cvx_setpath.m	FAIL	expected 'end' < line 1
+lib/cvx_setspath.m	FAIL	expected '(' < line 1
+lib/cvx_size_check.m	FAIL	expected 'end' < line 1
+lib/cvx_subs2str.m	FAIL	expected 'end' < line 1
+lib/cvx_subsasgn.m	FAIL	expected 'end' < line 1
+lib/cvx_subsref.m	FAIL	expected 'end' < line 1
+lib/cvx_subsref_check.m	FAIL	expected 'end' < line 1
+lib/cvx_use_sparse.m	FAIL	expected 'end' < line 1
+lib/cvx_value.m	FAIL	expected 'end' < line 1
+lib/cvx_values.m	FAIL	expected 'end' < line 1
+lib/cvx_vexity.m	FAIL	expected 'end' < line 1
+lib/cvx_zeros.m	FAIL	expected 'end' < line 1
+lib/narginchk_/narginchk.m	FAIL	expected 'end' < line 1
+sets/complex_lorentz.m	FAIL	expected 'end' < line 1
+sets/convex_poly_coeffs.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+sets/exponential.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+sets/geo_mean_cone.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+sets/hermitian_semidefinite.m	FAIL	expected 'end' < line 1
+sets/lorentz.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+sets/nonneg_poly_coeffs.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+sets/nonnegative.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+sets/norm_ball.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+sets/rotated_complex_lorentz.m	FAIL	expected 'end' < line 1
+sets/rotated_lorentz.m	FAIL	expected 'end' < line 1
+sets/semidefinite.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+sets/simplex.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). < line 1
+shims/cvx_glpk.m	FAIL	expected 'end' < line 1
+shims/cvx_gurobi.m	FAIL	expected 'end' < line 1
+shims/cvx_mosek.m	FAIL	expected 'end' < line 1
+shims/cvx_sdpt3.m	FAIL	expected 'end' < line 1
+shims/cvx_sedumi.m	FAIL	expected 'end' < line 1
+structures/cvx_create_structure.m	FAIL	Syntax error at position 2342: unexpected token: RBrace (found: '}') < line 1
+structures/cvx_invert_structure.m	FAIL	expected 'end' < line 1
+structures/cvx_orthog_structure.m	FAIL	expected 'end' < line 1
+structures/cvx_replicate_structure.m	FAIL	expected 'end' < line 1
+structures/cvx_s_banded.m	FAIL	expected 'end' < line 1
+structures/cvx_s_hankel.m	FAIL	expected 'end' < line 1
+structures/cvx_s_hermitian.m	FAIL	expected 'end' < line 1
+structures/cvx_s_sparse.m	FAIL	expected 'end' < line 1
+structures/cvx_s_symmetric.m	FAIL	expected 'end' < line 1
+structures/cvx_s_symmetric_ut.m	FAIL	expected 'end' < line 1
+structures/cvx_s_upper_hankel.m	FAIL	expected 'end' < line 1
