@@ -195,7 +195,7 @@ python3 -m runmat_oss report
 A test stops at its first error, so a frequent gap hides the ones behind it. These options change the
 temporary copy of the packages, and the results go to a separate folder. They are never on by default.
 
-- `--workaround function-end` adds the missing `end` of functions. The results go to `<version>-noend`.
+- `--workaround function-end` adds the missing `end` of functions.
 - `--workaround utf8` converts ISO 8859-1 files to UTF-8.
 - `--workaround file-name` gives the first function of a file the name of the file.
 
