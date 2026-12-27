@@ -1,0 +1,80 @@
+builtins/@cvx/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+builtins/@cvx/max.m	FAIL	unexpected token: RParen; found `)` < line 215
+builtins/@cvx/min.m	FAIL	unexpected token: RParen; found `)` < line 214
+builtins/@cvx/std.m	FAIL	unexpected token: RParen; found `)` < line 28
+examples/antenna_array_design/line_array_spec_fact.m	FAIL	unexpected token: RParen; found `)` < line 75
+examples/circuit_design/clock_mesh.m	FAIL	unexpected token: RParen; found `)` < line 101
+examples/circuit_design/tristate_bus_sizing.m	FAIL	unexpected token: RParen; found `)` < line 100
+examples/circuit_design/wire_driver_sizing.m	FAIL	unexpected token: RParen; found `)` < line 95
+examples/circuit_design/wire_sizing.m	FAIL	unexpected token: RParen; found `)` < line 87
+examples/circuit_design/wire_sizing_spacing.m	FAIL	unexpected token: RParen; found `)` < line 100
+examples/circuit_design/wire_sizing_topology.m	FAIL	unexpected token: RParen; found `)` < line 114
+examples/closest_toeplitz_psd.m	FAIL	unexpected token: RParen; found `)` < line 20
+examples/cvxbook/Ch04_cvx_opt_probs/cantilever_beam_plot.m	FAIL	expected ']'; found `Y` < line 14
+examples/cvxbook/Ch04_cvx_opt_probs/chebyshev_center.m	CRASH	exit 1, no result: Error: Failed to read script file: chebyshev_center.m: invalid utf-8 sequence of 1 bytes from index 110
+examples/cvxbook/Ch04_cvx_opt_probs/chebyshev_center_2D.m	CRASH	exit 1, no result: Error: Failed to read script file: chebyshev_center_2D.m: invalid utf-8 sequence of 1 bytes from index 126
+examples/cvxbook/Ch04_cvx_opt_probs/ex_4_27.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_4_27.m: invalid utf-8 sequence of 1 bytes from index 138
+examples/cvxbook/Ch04_cvx_opt_probs/ex_4_3.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_4_3.m: invalid utf-8 sequence of 1 bytes from index 116
+examples/cvxbook/Ch04_cvx_opt_probs/ex_4_38.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_4_38.m: invalid utf-8 sequence of 1 bytes from index 119
+examples/cvxbook/Ch04_cvx_opt_probs/ex_4_5.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_4_5.m: invalid utf-8 sequence of 1 bytes from index 122
+examples/cvxbook/Ch04_cvx_opt_probs/fastest_mixing_MC.m	CRASH	exit 1, no result: Error: Failed to read script file: fastest_mixing_MC.m: invalid utf-8 sequence of 1 bytes from index 113
+examples/cvxbook/Ch04_cvx_opt_probs/max_det_psd_completion.m	FAIL	unexpected token: RParen; found `)` < line 18
+examples/cvxbook/Ch05_duality/ex_5_1.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_5_1.m: invalid utf-8 sequence of 1 bytes from index 105
+examples/cvxbook/Ch05_duality/ex_5_19.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_5_19.m: invalid utf-8 sequence of 1 bytes from index 130
+examples/cvxbook/Ch05_duality/ex_5_33.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_5_33.m: invalid utf-8 sequence of 1 bytes from index 100
+examples/cvxbook/Ch05_duality/ex_5_39.m	CRASH	exit 1, no result: Error: Failed to read script file: ex_5_39.m: invalid utf-8 sequence of 1 bytes from index 118
+examples/cvxbook/Ch05_duality/matrix_games.m	CRASH	exit 1, no result: Error: Failed to read script file: matrix_games.m: invalid utf-8 sequence of 1 bytes from index 99
+examples/cvxbook/Ch05_duality/matrix_games_LP.m	CRASH	exit 1, no result: Error: Failed to read script file: matrix_games_LP.m: invalid utf-8 sequence of 1 bytes from index 117
+examples/cvxbook/Ch05_duality/norm_approx.m	CRASH	exit 1, no result: Error: Failed to read script file: norm_approx.m: invalid utf-8 sequence of 1 bytes from index 102
+examples/cvxbook/Ch05_duality/qcqp.m	CRASH	exit 1, no result: Error: Failed to read script file: qcqp.m: invalid utf-8 sequence of 1 bytes from index 87
+examples/cvxbook/Ch06_approx_fitting/penalty_comp_cvx.m	FAIL	unexpected token: RParen; found `)` < line 56
+examples/cvxbook/Ch07_statistical_estim/ML_covariance_est.m	FAIL	unexpected token: RParen; found `)` < line 33
+examples/cvxbook/Ch07_statistical_estim/cheb.m	FAIL	unexpected token: RParen; found `)` < line 31
+examples/cvxbook/Ch07_statistical_estim/detector2.m	FAIL	unexpected token: RParen; found `)` < line 49
+examples/cvxbook/Ch08_geometric_probs/eucl_dist_poly_2D.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 45
+examples/cvxbook/Ch08_geometric_probs/eucl_proj_cone2.m	FAIL	unexpected token: RParen; found `)` < line 28
+examples/cvxbook/Ch08_geometric_probs/ex_8_3.m	FAIL	unexpected token: RParen; found `)` < line 21
+examples/cvxbook/Ch08_geometric_probs/max_vol_ellip_in_polyhedra.m	FAIL	unexpected token: RParen; found `)` < line 40
+examples/cvxbook/Ch08_geometric_probs/min_vol_elp_finite_set.m	FAIL	unexpected token: RParen; found `)` < line 33
+examples/cvxbook/Ch08_geometric_probs/min_vol_union_ellip.m	FAIL	unexpected token: RParen; found `)` < line 39
+examples/cvxbook/Ch08_geometric_probs/placement_lin.m	FAIL	unexpected token: RParen; found `)` < line 57
+examples/cvxbook/Ch08_geometric_probs/placement_quad.m	FAIL	unexpected token: RParen; found `)` < line 57
+examples/cvxbook/Ch08_geometric_probs/placement_quar.m	FAIL	unexpected token: RParen; found `)` < line 56
+examples/cvxbook/Ch08_geometric_probs/quad_discr.m	FAIL	unexpected token: RParen; found `)` < line 28
+examples/cvxbook/Ch08_geometric_probs/separate_ell_2D.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 49
+examples/cvxbook/Ch08_geometric_probs/separate_poly_2D.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 52
+examples/filter_design/equalizer_design.m	FAIL	unexpected token: RParen; found `)` < line 55
+examples/filter_design/fir_chebychev_design.m	FAIL	unexpected token: RParen; found `)` < line 47
+examples/filter_design/fir_lin_phase_lowpass_max_atten.m	FAIL	unexpected token: RParen; found `)` < line 52
+examples/filter_design/fir_lin_phase_lowpass_min_order.m	FAIL	unexpected token: RParen; found `)` < line 82
+examples/filter_design/fir_lin_phase_lowpass_min_ripple.m	FAIL	unexpected token: RParen; found `)` < line 54
+examples/filter_design/fir_lin_phase_lowpass_min_trans.m	FAIL	unexpected token: RParen; found `)` < line 67
+examples/filter_design/fir_mag_design_lowpass_max_atten.m	FAIL	unexpected token: RParen; found `)` < line 64
+examples/filter_design/fir_mag_design_lowpass_min_order.m	FAIL	unexpected token: RParen; found `)` < line 87
+examples/filter_design/iir_mag_design_bandpass_max_atten.m	FAIL	unexpected token: RParen; found `)` < line 95
+examples/filter_design/iir_mag_design_lowpass_max_atten.m	FAIL	unexpected token: RParen; found `)` < line 85
+examples/filter_design/one_over_f_filter.m	FAIL	unexpected token: RParen; found `)` < line 43
+examples/graph_laplacian/fdla.m	FAIL	unexpected token: RParen; found `)` < line 29
+examples/graph_laplacian/fmmc.m	FAIL	unexpected token: RParen; found `)` < line 30
+examples/log_exp/max_entropy.m	CRASH	exit 1, no result: Error: Failed to read script file: max_entropy.m: invalid utf-8 sequence of 1 bytes from index 28
+examples/log_exp/sparse_covariance_est.m	FAIL	unexpected token: RParen; found `)` < line 31
+examples/log_exp/sparse_covariance_est_tradeoff.m	FAIL	unexpected token: RParen; found `)` < line 36
+examples/min_phase_spectral_fact.m	FAIL	unexpected token: RParen; found `)` < line 18
+examples/nonneg_matrix_fact.m	FAIL	unexpected token: RParen; found `)` < line 30
+examples/sparse_heuristics/sparse_solution.m	CRASH	exit 1, no result: Error: Failed to read script file: sparse_solution.m: invalid utf-8 sequence of 2 bytes from index 1474
+functions/@cvx/avg_abs_dev.m	FAIL	unexpected token: RParen; found `)` < line 20
+functions/@cvx/avg_abs_dev_med.m	FAIL	unexpected token: RParen; found `)` < line 18
+functions/@cvx/det_inv.m	FAIL	unexpected token: RParen; found `)` < line 35
+functions/@cvx/det_rootn.m	FAIL	unexpected token: RParen; found `)` < line 27
+functions/@cvx/geo_mean.m	FAIL	unexpected token: RParen; found `)` < line 86
+functions/@cvx/lambda_sum_largest.m	FAIL	unexpected token: RParen; found `)` < line 35
+functions/@cvx/norm_nuc.m	FAIL	unexpected token: RParen; found `)` < line 20
+functions/@cvx/norms.m	FAIL	unexpected token: RParen; found `)` < line 80
+functions/@cvx/quad_pos_over_lin.m	FAIL	unexpected token: RParen; found `)` < line 12
+functions/@cvx/trace_inv.m	FAIL	unexpected token: RParen; found `)` < line 23
+functions/@cvx/trace_sqrtm.m	FAIL	unexpected token: RParen; found `)` < line 23
+functions/logsumexp_sdp.m	FAIL	unexpected token: RParen; found `)` < line 191
+functions/poly_env.m	FAIL	unexpected token: RParen; found `)` < line 108
+sets/convex_poly_coeffs.m	FAIL	invalid MIR expression region: MIR end expression is not enclosed by a contextual index component < line 1
+sets/geo_mean_cone.m	FAIL	unexpected token: RParen; found `)` < line 303
+sets/lorentz.m	FAIL	unexpected token: RParen; found `)` < line 91

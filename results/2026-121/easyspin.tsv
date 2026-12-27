@@ -1,0 +1,1280 @@
+addnoise_2d	PASS	
+addnoise_colrow	PASS	
+addnoise_complexsnr	PASS	
+addnoise_snr	PASS	
+addnoise_syntax	PASS	
+amu_value	PASS	
+ang2vec_erotconsistency	PASS	
+ang2vec_scalarexpansion	PASS	
+ang2vec_xyz	PASS	
+ang2vec_xyzreturn	PASS	
+angstrom_value	PASS	
+apowin_hamming	PASS	
+apowin_outputdims	PASS	
+apowin_syntax	PASS	
+apowin_syntax2	ERROR	Undefined function: besseli < apowin.m:66 < apowin_syntax2.m:9
+avogadro_value	PASS	
+barn_value	PASS	
+basecorr_const	PASS	
+basecorr_linear	PASS	
+basecorr_quadratic	PASS	
+basecorr_region	PASS	
+basecorr_rowscols	FAIL	subtests 1 2
+basecorr_sumconserved	PASS	
+basecorr_twodim	PASS	
+basecorr_twodim_mask	PASS	
+blochsteady_evenpoints	ERROR	spdiags: unsupported matrix input 1217x5 double < blochsteady.m:170 < blochsteady_evenpoints.m:21
+blochsteady_simple	ERROR	spdiags: unsupported matrix input 1219x5 double < blochsteady.m:170 < blochsteady_simple.m:12
+blochsteady_syntax	ERROR	spdiags: unsupported matrix input 731x5 double < blochsteady.m:170 < blochsteady_syntax.m:14
+blochsteady_tdfd	ERROR	spdiags: unsupported matrix input 731x5 double < blochsteady.m:170 < blochsteady_tdfd.m:15
+bmagn_value	PASS	
+bohrrad_value	PASS	
+boltzm_value	PASS	
+cardamom_detection	ERROR	Could not lower function source 'easyspin/easyspin/cardamom.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_detection.m:32 < run_test.m:6
+cardamom_fast_md_direct	ERROR	Could not compose function source 'easyspin/tests/cardamom_fast_md_direct.m': failed to read companion source 'easyspin/tests/./resfields_nonequipop_SCRPprecursors.m': invalid utf-8 sequence of 1 bytes from index 356 < run_test.m:6
+cardamom_fast_md_hbd	ERROR	Could not compose function source 'easyspin/tests/cardamom_fast_md_hbd.m': failed to read companion source 'easyspin/tests/./resfields_nonequipop_SCRPprecursors.m': invalid utf-8 sequence of 1 bytes from index 356 < run_test.m:6
+cardamom_fast_md_hmm	ERROR	Could not compose function source 'easyspin/tests/cardamom_fast_md_hmm.m': failed to read companion source 'easyspin/tests/./resfields_nonequipop_SCRPprecursors.m': invalid utf-8 sequence of 1 bytes from index 356 < run_test.m:6
+cardamom_fast_nitrogen15	ERROR	Could not lower function source 'easyspin/easyspin/cardamom.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_fast_nitrogen15.m:23 < run_test.m:6
+cardamom_fast_spinmatrices	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_fast_spinmatrices.m:41 < run_test.m:6
+cardamom_fast_stoch_diffusion	ERROR	Could not lower function source 'easyspin/easyspin/cardamom.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_fast_stoch_diffusion.m:27 < run_test.m:6
+cardamom_fast_stoch_jump	ERROR	Could not lower function source 'easyspin/easyspin/cardamom.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_fast_stoch_jump.m:29 < run_test.m:6
+cardamom_fast_tensorframes	ERROR	Could not lower function source 'easyspin/easyspin/cardamom.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_fast_tensorframes.m:29 < run_test.m:6
+cardamom_fast_zerohyperfine	ERROR	Could not lower function source 'easyspin/easyspin/cardamom.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_fast_zerohyperfine.m:22 < run_test.m:6
+cardamom_freqsweep	ERROR	Could not lower function source 'easyspin/easyspin/cardamom.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_freqsweep.m:30 < run_test.m:6
+cardamom_freqzerofield	FAIL	subtests 1
+cardamom_istos_md_direct	ERROR	Could not compose function source 'easyspin/tests/cardamom_istos_md_direct.m': failed to read companion source 'easyspin/tests/./resfields_nonequipop_SCRPprecursors.m': invalid utf-8 sequence of 1 bytes from index 356 < run_test.m:6
+cardamom_istos_md_hmm	ERROR	Could not lower function source 'easyspin/easyspin/cardamom.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_istos_md_hmm.m:51 < run_test.m:6
+cardamom_istos_stoch_diffusion	ERROR	Could not lower function source 'easyspin/easyspin/cardamom.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_istos_stoch_diffusion.m:28 < run_test.m:6
+cardamom_istos_stoch_jump	ERROR	Could not lower function source 'easyspin/easyspin/cardamom.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_istos_stoch_jump.m:29 < run_test.m:6
+cardamom_negfield	FAIL	subtests 1
+cardamom_orients	ERROR	Could not lower function source 'easyspin/easyspin/cardamom.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_orients.m:25 < run_test.m:6
+cardamom_speccon	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_speccon.m:24 < run_test.m:6
+cardamom_spinzeronucleus	ERROR	Could not lower function source 'easyspin/easyspin/cardamom.m': contextual end cannot share an index list with variable-width argument expansion < cardamom_spinzeronucleus.m:26 < run_test.m:6
+cardamom_unsupportedexp	FAIL	subtests 1 2 3 4 5 6 7
+cardamom_unsupportedsys	FAIL	subtests 1 2
+cgmatrix_quantumnumbers	PASS	
+cgmatrix_singletvector	PASS	
+cgmatrix_syntax	TIMEOUT	stopped at the limit of 60 s
+cgmatrix_tripletquartet	PASS	
+cgmatrix_twodoublets	PASS	
+cgmatrix_twotriplets	PASS	
+chili_allocation	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_allocation.m:12 < run_test.m:6
+chili_arnoldi_direct	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < chili_arnoldi_direct.m:16 < run_test.m:6
+chili_autorange_fullg	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_autorange_fullg.m:11 < run_test.m:6
+chili_fast_appfield	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_fast_appfield.m:17 < run_test.m:6
+chili_fast_expfield	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_fast_expfield.m:17 < run_test.m:6
+chili_fast_fieldsweeps	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_fast_fieldsweeps.m:16 < run_test.m:6
+chili_fast_freq	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_fast_freq.m:15 < run_test.m:6
+chili_fieldrange	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_fieldrange.m:14 < run_test.m:6
+chili_fieldvector	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_fieldvector.m:9 < run_test.m:6
+chili_freqderiv	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_freqderiv.m:12 < run_test.m:6
+chili_freqdispersion	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_freqdispersion.m:17 < run_test.m:6
+chili_freqsweep	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_freqsweep.m:10 < run_test.m:6
+chili_freqzerofield	FAIL	subtests 1
+chili_frqdep	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_frqdep.m:14 < run_test.m:6
+chili_fullA	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_fullA.m:14 < run_test.m:6
+chili_fullA_twonuclei	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_fullA_twonuclei.m:17 < run_test.m:6
+chili_fullg	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_fullg.m:10 < run_test.m:6
+chili_general_appfield	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_general_appfield.m:16 < run_test.m:6
+chili_general_expfield	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_general_expfield.m:19 < run_test.m:6
+chili_general_fieldsweeps	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_general_fieldsweeps.m:17 < run_test.m:6
+chili_general_freq	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_general_freq.m:14 < run_test.m:6
+chili_harmonic_paths	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_harmonic_paths.m:18 < run_test.m:6
+chili_jkmin_psmin	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_jkmin_psmin.m:35 < run_test.m:6
+chili_lanczos_breakdown	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < chili_lanczos_breakdown.m:15 < run_test.m:6
+chili_lanczosfallback	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_lanczosfallback.m:18 < run_test.m:6
+chili_largebasis_nan	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_largebasis_nan.m:15 < run_test.m:6
+chili_lentz	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_lentz.m:16 < run_test.m:6
+chili_magnetictilt	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_magnetictilt.m:14 < run_test.m:6
+chili_momdsimple	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_momdsimple.m:19 < run_test.m:6
+chili_mwphase	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_mwphase.m:12 < run_test.m:6
+chili_nucspins	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_nucspins.m:20 < run_test.m:6
+chili_pepper_fast_appfield	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < chili_pepper_fast_appfield.m:13 < run_test.m:6
+chili_pepper_fast_expfield	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < chili_pepper_fast_expfield.m:14 < run_test.m:6
+chili_pepper_fast_freq	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < chili_pepper_fast_freq.m:13 < run_test.m:6
+chili_pepper_general_appfield	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < chili_pepper_general_appfield.m:14 < run_test.m:6
+chili_pepper_general_expfield	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < chili_pepper_general_expfield.m:14 < run_test.m:6
+chili_pepper_general_freq	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < chili_pepper_general_freq.m:13 < run_test.m:6
+chili_pepper_potential	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < chili_pepper_potential.m:19 < run_test.m:6
+chili_pepper_rigid_highspin	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < chili_pepper_rigid_highspin.m:29 < run_test.m:6
+chili_postconvolution	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_postconvolution.m:17 < run_test.m:6
+chili_potential_comparison	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_potential_comparison.m:22 < run_test.m:6
+chili_potential_general	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_potential_general.m:23 < run_test.m:6
+chili_quadrupole	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < chili_quadrupole.m:11 < run_test.m:6
+chili_rescale	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_rescale.m:14 < run_test.m:6
+chili_rhombicdiff	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_rhombicdiff.m:9 < run_test.m:6
+chili_rhombicg	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_rhombicg.m:20 < run_test.m:6
+chili_separate_components	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_separate_components.m:19 < run_test.m:6
+chili_simple	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_simple.m:15 < run_test.m:6
+chili_simplepotential	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_simplepotential.m:20 < run_test.m:6
+chili_solvers	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_solvers.m:17 < run_test.m:6
+chili_syntax	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_syntax.m:10 < run_test.m:6
+chili_temperature	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_temperature.m:14 < run_test.m:6
+chili_twocomponents	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_twocomponents.m:17 < run_test.m:6
+chili_twomethods	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_twomethods.m:14 < run_test.m:6
+chili_twomethods_potential	ERROR	Could not lower function source 'easyspin/easyspin/chili.m': contextual end cannot share an index list with variable-width argument expansion < chili_twomethods_potential.m:12 < run_test.m:6
+chili_unsupportedexp	FAIL	subtests 1 2 3 4 5
+clebschgordan_300	PASS	
+clebschgordan_allzeros	PASS	
+clebschgordan_matrix	TIMEOUT	stopped at the limit of 60 s
+clebschgordan_syntax	PASS	
+clebschgordan_values	PASS	
+clebschgordan_verylarge	PASS	
+clight_value	PASS	
+commute_randomresult	PASS	
+convspec_data1d_col	PASS	
+convspec_data1d_row	PASS	
+convspec_data2d_conv2d	PASS	
+convspec_data2d_convcols	PASS	
+convspec_data2d_convrows	PASS	
+convspec_syntax	PASS	
+ctafft_columns	PASS	
+ctafft_nonnegative	PASS	
+ctafft_syntax	PASS	
+ctafft_twodims	PASS	
+curry_analytic	TIMEOUT	stopped at the limit of 60 s
+curry_crystal	TIMEOUT	stopped at the limit of 60 s
+curry_curie	TIMEOUT	stopped at the limit of 60 s
+curry_defaultspin	TIMEOUT	stopped at the limit of 60 s
+curry_derivatives	TIMEOUT	stopped at the limit of 60 s
+curry_gridsymmetry_spins	TIMEOUT	stopped at the limit of 60 s
+curry_mueff	TIMEOUT	stopped at the limit of 60 s
+curry_mueffGdCu	TIMEOUT	stopped at the limit of 60 s
+curry_muvec	TIMEOUT	stopped at the limit of 60 s
+curry_oam	TIMEOUT	stopped at the limit of 60 s
+curry_simplechi	TIMEOUT	stopped at the limit of 60 s
+curry_simplemag	TIMEOUT	stopped at the limit of 60 s
+curry_spinselective	TIMEOUT	stopped at the limit of 60 s
+curry_syntax	TIMEOUT	stopped at the limit of 60 s
+curry_varOutput	TIMEOUT	stopped at the limit of 60 s
+curry_zerotemp	TIMEOUT	stopped at the limit of 60 s
+datasmooth_syntax	ERROR	Undefined function: pascal < datasmooth.m:62 < datasmooth_syntax.m:8
+degree_value	ERROR	expected 1 args, got 0 < degree_value.m:3 < run_test.m:6
+deriv_matrix	PASS	
+deriv_output	PASS	
+deriv_phase	PASS	
+deriv_result	PASS	
+deriv_syntax	PASS	
+dipbackground_concscaling	PASS	
+dipbackground_explicit	PASS	
+dipbackground_lambdascaling	PASS	
+dipbackground_size	PASS	
+dipbackground_symmetric	PASS	
+dipbackground_t0	PASS	
+dipbackground_tscaling	PASS	
+dipkernel_bruteforcepowderavg	ERROR	integral: invalid input: exceeded maximum function evaluations < dipkernel_bruteforcepowderavg.m:21 < run_test.m:6
+dipkernel_descendingr	PASS	
+dipkernel_drscaling	PASS	
+dipkernel_gscaling	PASS	
+dipkernel_negativeg	PASS	
+dipkernel_nonequidistantr	PASS	
+dipkernel_nonmonotonicr	PASS	
+dipkernel_r0	ERROR	Cannot vertically concatenate matrices with different column counts: 1 vs 0 < dipkernel.m:84 < dipkernel_r0.m:13
+dipkernel_size	PASS	
+dipkernel_symmetric	PASS	
+dipkernel_t0	PASS	
+diptensor_direction	PASS	
+diptensor_ee	PASS	
+diptensor_en	ERROR	Could not determine gn value of nuclear isotope '14N'. < diptensor.m:92 < diptensor_en.m:11
+diptensor_frames	PASS	
+diptensor_fulltensors	PASS	
+diptensor_mixed	PASS	
+diptensor_nn	ERROR	Could not determine gn value of nuclear isotope '13C'. < diptensor.m:92 < diptensor_nn.m:10
+diptensor_sign	ERROR	Could not determine gn value of nuclear isotope '1H'. < diptensor.m:92 < diptensor_sign.m:12
+diptensor_value	ERROR	Could not determine gn value of nuclear isotope '1H'. < diptensor.m:92 < diptensor_value.m:11
+easyspin_mexfiles	ERROR	2 mex files are missing: chili_lm.mexmaci64 cubicsolve.mexmaci64 < easyspin_mexfiles.m:33 < run_test.m:6
+easyspindoc_syntax	PASS	
+easyspininfo_syntax	ERROR	warning: expected scalar char array < easyspin_info.m:9 < easyspin.m:35
+easyspinversioncheck_tests	ERROR	get: invalid argument: get: unsupported root property `stable` < easyspinversioncheck.m:145 < easyspinversioncheck_tests.m:25
+echarge_value	PASS	
+elapsedtime_format	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < elapsedtime_format.m:9 < run_test.m:6
+emass_value	PASS	
+endorfrq_enhancement	TIMEOUT	stopped at the limit of 60 s
+endorfrq_excitewidth_fwhm	TIMEOUT	stopped at the limit of 60 s
+endorfrq_initstate_bases	TIMEOUT	stopped at the limit of 60 s
+endorfrq_nitrogen	TIMEOUT	stopped at the limit of 60 s
+endorfrq_nuclei	TIMEOUT	stopped at the limit of 60 s
+endorfrq_proton	TIMEOUT	stopped at the limit of 60 s
+endorfrq_pt_enhancement	TIMEOUT	stopped at the limit of 60 s
+endorfrq_pt_fullD	TIMEOUT	stopped at the limit of 60 s
+endorfrq_pt_intensities	TIMEOUT	stopped at the limit of 60 s
+endorfrq_pt_nonsymtensors	TIMEOUT	stopped at the limit of 60 s
+endorfrq_pt_onehalf_one	TIMEOUT	stopped at the limit of 60 s
+endorfrq_pt_onehalf_onehalf	TIMEOUT	stopped at the limit of 60 s
+endorfrq_pt_orders	TIMEOUT	stopped at the limit of 60 s
+endorfrq_pt_samplerotation	TIMEOUT	stopped at the limit of 60 s
+endorfrq_samplerotation	TIMEOUT	stopped at the limit of 60 s
+endorfrq_syntax	TIMEOUT	stopped at the limit of 60 s
+eprconvert_dummy	PASS	
+eprload_1dvectordata	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_1dvectordata.m:17 < run_test.m:6
+eprload_activespectrum_files	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_activespectrum_files.m:17 < run_test.m:6
+eprload_adani	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_adani.m:18 < run_test.m:6
+eprload_adani_json	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_adani_json.m:19 < run_test.m:6
+eprload_bes3t_descriptor	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_bes3t_descriptor.m:16 < run_test.m:6
+eprload_bruker_awg	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_bruker_awg.m:19 < run_test.m:6
+eprload_ciqek_1d	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_ciqek_1d.m:20 < run_test.m:6
+eprload_ciqek_2d	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_ciqek_2d.m:19 < run_test.m:6
+eprload_emx_2d	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_emx_2d.m:22 < run_test.m:6
+eprload_esp_hyscore	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_esp_hyscore.m:10 < run_test.m:6
+eprload_esp_parameters	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_esp_parameters.m:5 < run_test.m:6
+eprload_esp_xaxis	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_esp_xaxis.m:49 < run_test.m:6
+eprload_files	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_files.m:22 < run_test.m:6
+eprload_jeol_files	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_jeol_files.m:17 < run_test.m:6
+eprload_magnettech_spe	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_magnettech_spe.m:19 < run_test.m:6
+eprload_magnettech_speoldnew	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_magnettech_speoldnew.m:7 < run_test.m:6
+eprload_magnettech_xml	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_magnettech_xml.m:17 < run_test.m:6
+eprload_magnettech_xml_2d	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_magnettech_xml_2d.m:13 < run_test.m:6
+eprload_magnettech_xml_dipsweep	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_magnettech_xml_dipsweep.m:6 < run_test.m:6
+eprload_magnettech_xml_nans	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_magnettech_xml_nans.m:11 < run_test.m:6
+eprload_magnettech_xml_sincos	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_magnettech_xml_sincos.m:10 < run_test.m:6
+eprload_magnettech_xml_transient	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_magnettech_xml_transient.m:10 < run_test.m:6
+eprload_parse	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_parse.m:8 < run_test.m:6
+eprload_scaling_bes3t	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_scaling_bes3t.m:8 < run_test.m:6
+eprload_scaling_esp	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_scaling_esp.m:6 < run_test.m:6
+eprload_scaling_esp_powersweep	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_scaling_esp_powersweep.m:12 < run_test.m:6
+eprload_specman_axes	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_specman_axes.m:19 < run_test.m:6
+eprload_specman_expfile	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_specman_expfile.m:18 < run_test.m:6
+eprload_specman_files	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_specman_files.m:17 < run_test.m:6
+eprload_strings_and_characters	FAIL	subtests 1
+eprload_syntax	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprload_syntax.m:8 < run_test.m:6
+eprsave_mwfreq	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprsave_mwfreq.m:12 < run_test.m:6
+eprsave_nonlin1d	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprsave_nonlin1d.m:17 < run_test.m:6
+eprsave_nonlin2d	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprsave_nonlin2d.m:29 < run_test.m:6
+eprsave_simple1d	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprsave_simple1d.m:11 < run_test.m:6
+eprsave_simple2d	ERROR	Could not lower function source 'easyspin/easyspin/eprload.m': contextual end cannot share an index list with variable-width argument expansion < eprsave_simple2d.m:15 < run_test.m:6
+eps0_value	PASS	
+equivcouple_edgecases	PASS	
+equivcouple_errors	PASS	
+equivcouple_spinone	PASS	
+equivcouple_spinonehalve	PASS	
+equivcouple_spinthreehalves	PASS	
+equivsplit_spinone	PASS	
+equivsplit_spinonehalve	PASS	
+equivsplit_spinthreehalves	PASS	
+equivsplit_spintwo	PASS	
+erot_colsoutput	PASS	
+erot_degeneracy	PASS	
+erot_errors	PASS	
+erot_rowsoutput	PASS	
+erot_specialcases	PASS	
+erot_syntax	PASS	
+erot_value	PASS	
+esfit_alg_genetic	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_alg_genetic.m:16 < run_test.m:6
+esfit_alg_grid	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_alg_grid.m:12 < run_test.m:6
+esfit_alg_levmar	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_alg_levmar.m:15 < run_test.m:6
+esfit_alg_lsqnonlin	PASS	
+esfit_alg_montecarlo	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_alg_montecarlo.m:16 < run_test.m:6
+esfit_alg_simplex	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_alg_simplex.m:15 < run_test.m:6
+esfit_alg_swarm	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_alg_swarm.m:17 < run_test.m:6
+esfit_alg_targets	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_alg_targets.m:18 < run_test.m:6
+esfit_autoscale	ERROR	Could not lower function source 'easyspin/easyspin/esfit.m': contextual end cannot share an index list with variable-width argument expansion < esfit_autoscale.m:20 < run_test.m:6
+esfit_baseline	ERROR	Could not lower function source 'easyspin/easyspin/esfit.m': contextual end cannot share an index list with variable-width argument expansion < esfit_baseline.m:43 < run_test.m:6
+esfit_basic	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_basic.m:11 < run_test.m:6
+esfit_fieldvector	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_fieldvector.m:10 < run_test.m:6
+esfit_global_basic	ERROR	Could not lower function source 'easyspin/easyspin/esfit.m': contextual end cannot share an index list with variable-width argument expansion < esfit_global_basic.m:13 < run_test.m:6
+esfit_global_blinescale	ERROR	Could not lower function source 'easyspin/easyspin/esfit.m': contextual end cannot share an index list with variable-width argument expansion < esfit_global_blinescale.m:46 < run_test.m:6
+esfit_global_weights	ERROR	Could not lower function source 'easyspin/easyspin/esfit.m': contextual end cannot share an index list with variable-width argument expansion < esfit_global_weights.m:22 < run_test.m:6
+esfit_hstrainalias	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_hstrainalias.m:12 < run_test.m:6
+esfit_input_initState	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_input_initState.m:17 < run_test.m:6
+esfit_multisys	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_multisys.m:13 < run_test.m:6
+esfit_obsoleterange	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_obsoleterange.m:7 < run_test.m:6
+esfit_randomstart	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_randomstart.m:9 < run_test.m:6
+esfit_std	ERROR	expected at least 2 args, got 1 < esfit_std.m:7 < run_test.m:6
+esfit_std_binned	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < esfit_std_binned.m:13 < run_test.m:6
+esfit_std_widerange	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < esfit_std_widerange.m:13 < run_test.m:6
+esfit_strain	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < esfit_strain.m:14 < run_test.m:6
+esspline1d_endconditions	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < esspline1d_endconditions.m:22 < run_test.m:6
+esspline1d_periodic	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < esspline1d_periodic.m:15 < run_test.m:6
+esspline1d_syntax	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < esspline1d_syntax.m:18 < run_test.m:6
+esspline2d_endconditions	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < esspline2d_endconditions.m:30 < run_test.m:6
+eulang_composedsmallbeta	PASS	
+eulang_degenerate	PASS	
+eulang_erotconsistency	PASS	
+eulang_errors	PASS	
+eulang_exactgamma	PASS	
+eulang_nearidentity	PASS	
+eulang_nearorthogonal	PASS	
+eulang_nocheck	PASS	
+eulang_noisydegenerate	PASS	
+eulang_range	PASS	
+eulang_roundeddegenerate	PASS	
+eulang_smallbeta	PASS	
+eulang_syntax	PASS	
+evolt_value	PASS	
+evolve_multidetectors	TIMEOUT	stopped at the limit of 60 s
+evolve_syntax	ERROR	Undefined function: expm < evolve_syntax.m:9 < run_test.m:6
+evolve_twopulse	TIMEOUT	stopped at the limit of 60 s
+ewrls_flip	PASS	
+ewrls_syntax	PASS	
+exciteprofile_IQ	TIMEOUT	stopped at the limit of 60 s
+exciteprofile_pulseshapes	TIMEOUT	stopped at the limit of 60 s
+exponfit_noconst	PASS	
+exponfit_noisefree	PASS	
+exponfit_noisy	PASS	
+exponfit_syntax	PASS	
+exponfit_xscaling	ERROR	Could not compose function source 'easyspin/tests/exponfit_xscaling.m': failed to read companion source 'easyspin/tests/./resfields_nonequipop_SCRPprecursors.m': invalid utf-8 sequence of 1 bytes from index 356 < run_test.m:6
+faraday_value	PASS	
+fastmotion_fullmatrix	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucspin.m:19
+fastmotion_multinuc	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucspin.m:19
+fastmotion_nitroxide	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucspin.m:19
+fastmotion_nonucleus	PASS	
+fastmotion_quadrupole	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucspin.m:19
+fastmotion_syntax	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucspin.m:19
+fastmotion_units	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucspin.m:19
+fdaxis_evenn	PASS	
+fdaxis_oddn	PASS	
+fdaxis_syntax	PASS	
+fieldmod_amplitudes	PASS	
+fieldmod_harmonics	PASS	
+fieldmod_methods	PASS	
+fieldmod_rowcolumn	PASS	
+function_signatures_completeness	PASS	
+function_signatures_validate	ERROR	validateFunctionSignaturesJSON: too many output arguments < function_signatures_validate.m:2 < run_test.m:6
+gammae_value	PASS	
+gamman_list	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+gamman_value_1H	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+garlic_accummethod	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_accummethod.m:15 < run_test.m:6
+garlic_crosszero	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_crosszero.m:13 < run_test.m:6
+garlic_dispersion0	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_dispersion0.m:11 < run_test.m:6
+garlic_dispersion1	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_dispersion1.m:11 < run_test.m:6
+garlic_dispersion2	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_dispersion2.m:11 < run_test.m:6
+garlic_dispersion_fieldsweep	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_dispersion_fieldsweep.m:31 < run_test.m:6
+garlic_dispersion_freqsweep	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_dispersion_freqsweep.m:30 < run_test.m:6
+garlic_dispersion_paths	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_dispersion_paths.m:20 < run_test.m:6
+garlic_dispersion_template	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_dispersion_template.m:19 < run_test.m:6
+garlic_doubleintegral	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_doubleintegral.m:13 < run_test.m:6
+garlic_equivnuclei	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_equivnuclei.m:22 < run_test.m:6
+garlic_fastmotion_diff	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_fastmotion_diff.m:20 < run_test.m:6
+garlic_fastmotion_hfsign	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_fastmotion_hfsign.m:13 < run_test.m:6
+garlic_fastmotion_intensity	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_fastmotion_intensity.m:19 < run_test.m:6
+garlic_fastmotion_multinuc	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_fastmotion_multinuc.m:15 < run_test.m:6
+garlic_fastmotion_tcorr	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_fastmotion_tcorr.m:15 < run_test.m:6
+garlic_fastmotion_zeronuc	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_fastmotion_zeronuc.m:11 < run_test.m:6
+garlic_fieldrange	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_fieldrange.m:11 < run_test.m:6
+garlic_fieldvector	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_fieldvector.m:9 < run_test.m:6
+garlic_freqnegfield	FAIL	subtests 1
+garlic_freqsweep_autorange	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_freqsweep_autorange.m:12 < run_test.m:6
+garlic_freqsweep_exact	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_freqsweep_exact.m:12 < run_test.m:6
+garlic_freqsweep_lorentzian	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_freqsweep_lorentzian.m:14 < run_test.m:6
+garlic_freqsweep_pt2	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_freqsweep_pt2.m:13 < run_test.m:6
+garlic_freqzerofield	FAIL	subtests 1
+garlic_fullA	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_fullA.m:14 < run_test.m:6
+garlic_fullg	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_fullg.m:7 < run_test.m:6
+garlic_harmonic_narrowlw	FAIL	subtests 1
+garlic_harmonic_paths	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_harmonic_paths.m:37 < run_test.m:6
+garlic_hfsign	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_hfsign.m:18 < run_test.m:6
+garlic_intensitypepper	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < garlic_intensitypepper.m:17 < run_test.m:6
+garlic_isotopemix	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_isotopemix.m:11 < run_test.m:6
+garlic_lwpplw	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_lwpplw.m:11 < run_test.m:6
+garlic_manynuclei	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_manynuclei.m:9 < run_test.m:6
+garlic_modamp	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_modamp.m:8 < run_test.m:6
+garlic_multicomponents	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_multicomponents.m:12 < run_test.m:6
+garlic_negfield	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_negfield.m:13 < run_test.m:6
+garlic_orientationfields	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_orientationfields.m:13 < run_test.m:6
+garlic_outofrange	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_outofrange.m:26 < run_test.m:6
+garlic_perturb	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_perturb.m:8 < run_test.m:6
+garlic_separate_components	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_separate_components.m:23 < run_test.m:6
+garlic_simplest	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_simplest.m:6 < run_test.m:6
+garlic_syntax	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_syntax.m:7 < run_test.m:6
+garlic_temperature	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_temperature.m:13 < run_test.m:6
+garlic_template_modamp	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_template_modamp.m:17 < run_test.m:6
+garlic_twocomponents	ERROR	Could not lower function source 'easyspin/easyspin/garlic.m': contextual end cannot share an index list with variable-width argument expansion < garlic_twocomponents.m:11 < run_test.m:6
+gaussian_abs_01	PASS	
+gaussian_abs_i0	PASS	
+gaussian_disp_01	PASS	
+gaussian_disp_02	PASS	
+gaussian_dispersion	PASS	
+gaussian_firstderiv	PASS	
+gaussian_integral_abs	PASS	
+gaussian_integral_disp	PASS	
+gaussian_integral_disp_large	PASS	
+gaussian_noderiv	PASS	
+gaussian_normalization	PASS	
+gaussian_phaserot	PASS	
+gaussian_regression	PASS	
+gaussian_secondderiv	PASS	
+gaussian_thirdderiv	PASS	
+gaussian_width	PASS	
+gfree_value	PASS	
+gridinterp_periodic	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < gridinterp_periodic.m:37 < run_test.m:6
+ham_cf_zero_angmom	TIMEOUT	stopped at the limit of 60 s
+ham_cf_zerofield	TIMEOUT	stopped at the limit of 60 s
+ham_cf_zfield	TIMEOUT	stopped at the limit of 60 s
+ham_ee_JdD	TIMEOUT	stopped at the limit of 60 s
+ham_ee_biquadratic	TIMEOUT	stopped at the limit of 60 s
+ham_ee_dipolar	TIMEOUT	stopped at the limit of 60 s
+ham_ee_full	TIMEOUT	stopped at the limit of 60 s
+ham_ee_full_single	TIMEOUT	stopped at the limit of 60 s
+ham_ee_isotropic	TIMEOUT	stopped at the limit of 60 s
+ham_ee_manyspins	TIMEOUT	stopped at the limit of 60 s
+ham_ee_syntaxthree	TIMEOUT	stopped at the limit of 60 s
+ham_ee_syntaxtwo	TIMEOUT	stopped at the limit of 60 s
+ham_ee_threespins	TIMEOUT	stopped at the limit of 60 s
+ham_ee_tilt	TIMEOUT	stopped at the limit of 60 s
+ham_ee_twoSys	TIMEOUT	stopped at the limit of 60 s
+ham_ee_twospins	TIMEOUT	stopped at the limit of 60 s
+ham_ez_fieldgiven	TIMEOUT	stopped at the limit of 60 s
+ham_ez_fullg_angles	TIMEOUT	stopped at the limit of 60 s
+ham_ez_simple	TIMEOUT	stopped at the limit of 60 s
+ham_ez_twoelectrons	TIMEOUT	stopped at the limit of 60 s
+ham_ezho_B0	TIMEOUT	stopped at the limit of 60 s
+ham_ezho_B1	TIMEOUT	stopped at the limit of 60 s
+ham_ezho_Bnorm	TIMEOUT	stopped at the limit of 60 s
+ham_ezho_emptyfield	TIMEOUT	stopped at the limit of 60 s
+ham_ezho_lS0	TIMEOUT	stopped at the limit of 60 s
+ham_ezho_nargout	TIMEOUT	stopped at the limit of 60 s
+ham_ezho_sparse	TIMEOUT	stopped at the limit of 60 s
+ham_ezho_sparse_tensors	TIMEOUT	stopped at the limit of 60 s
+ham_ezho_tensors	TIMEOUT	stopped at the limit of 60 s
+ham_full_higherorder_sparse	TIMEOUT	stopped at the limit of 60 s
+ham_full_oam	TIMEOUT	stopped at the limit of 60 s
+ham_full_sparseout	TIMEOUT	stopped at the limit of 60 s
+ham_full_stevensVShigherorder	ERROR	num2str: unsupported format string; expected variants like '%0.3f' or '%.5g' < ham_full_stevensVShigherorder.m:29 < run_test.m:6
+ham_full_syntax	TIMEOUT	stopped at the limit of 60 s
+ham_full_zeemanVSzeemanho	TIMEOUT	stopped at the limit of 60 s
+ham_full_zeemanhfine	TIMEOUT	stopped at the limit of 60 s
+ham_hf_fullA	TIMEOUT	stopped at the limit of 60 s
+ham_hf_fullA_angles	TIMEOUT	stopped at the limit of 60 s
+ham_hf_isotropic	TIMEOUT	stopped at the limit of 60 s
+ham_hf_isotropic2	TIMEOUT	stopped at the limit of 60 s
+ham_hf_selected	TIMEOUT	stopped at the limit of 60 s
+ham_hf_simplevalues	TIMEOUT	stopped at the limit of 60 s
+ham_hf_tiltedvalues	TIMEOUT	stopped at the limit of 60 s
+ham_higherorder_moment	TIMEOUT	stopped at the limit of 60 s
+ham_nn_basic	TIMEOUT	stopped at the limit of 60 s
+ham_nn_syntaxthree	TIMEOUT	stopped at the limit of 60 s
+ham_nn_syntaxtwo	TIMEOUT	stopped at the limit of 60 s
+ham_nq_nonqi	TIMEOUT	stopped at the limit of 60 s
+ham_nq_nqisyntax	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucspin.m:19
+ham_nq_onenucleus	TIMEOUT	stopped at the limit of 60 s
+ham_nq_tiltedtensor	TIMEOUT	stopped at the limit of 60 s
+ham_nq_twonuclei	TIMEOUT	stopped at the limit of 60 s
+ham_nz_electronnucleus	TIMEOUT	stopped at the limit of 60 s
+ham_nz_explicit	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+ham_nz_fieldsign	TIMEOUT	stopped at the limit of 60 s
+ham_nz_fullsigma	TIMEOUT	stopped at the limit of 60 s
+ham_nz_shielding	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+ham_nz_sigmaframe	TIMEOUT	stopped at the limit of 60 s
+ham_nz_twonuclei	TIMEOUT	stopped at the limit of 60 s
+ham_oz_explicit	TIMEOUT	stopped at the limit of 60 s
+ham_oz_zeromomentum	TIMEOUT	stopped at the limit of 60 s
+ham_so_eeint	TIMEOUT	stopped at the limit of 60 s
+ham_so_simple	TIMEOUT	stopped at the limit of 60 s
+ham_zf_bframe	TIMEOUT	stopped at the limit of 60 s
+ham_zf_bkq	TIMEOUT	stopped at the limit of 60 s
+ham_zf_bkq_twoelectrons	TIMEOUT	stopped at the limit of 60 s
+ham_zf_d_expansion	TIMEOUT	stopped at the limit of 60 s
+ham_zf_d_expansion_two	TIMEOUT	stopped at the limit of 60 s
+ham_zf_de	TIMEOUT	stopped at the limit of 60 s
+ham_zf_fullmatrix_angles	TIMEOUT	stopped at the limit of 60 s
+ham_zf_rhombic	TIMEOUT	stopped at the limit of 60 s
+ham_zf_simple	TIMEOUT	stopped at the limit of 60 s
+hamsymm_combinations	TIMEOUT	stopped at the limit of 60 s
+hamsymm_equivalentnuclei	TIMEOUT	stopped at the limit of 60 s
+hamsymm_fullee	TIMEOUT	stopped at the limit of 60 s
+hamsymm_pointgroups	TIMEOUT	stopped at the limit of 60 s
+hamsymm_smalltilt	TIMEOUT	stopped at the limit of 60 s
+hamsymm_specialterms	TIMEOUT	stopped at the limit of 60 s
+hamsymm_stevensops	TIMEOUT	stopped at the limit of 60 s
+hamsymm_tdm	TIMEOUT	stopped at the limit of 60 s
+hamsymm_tensortypes	TIMEOUT	stopped at the limit of 60 s
+hamsymm_uniqueaxis	TIMEOUT	stopped at the limit of 60 s
+hamsymm_unusedfields	TIMEOUT	stopped at the limit of 60 s
+hartree_value	PASS	
+hbar_value	PASS	
+hilberttrans_gaussian	PASS	
+hsdim_equivnucs	TIMEOUT	stopped at the limit of 60 s
+hsdim_orbitals	TIMEOUT	stopped at the limit of 60 s
+hsdim_simplesys	TIMEOUT	stopped at the limit of 60 s
+hsdim_spinvec	TIMEOUT	stopped at the limit of 60 s
+hsdim_syswithnucs	TIMEOUT	stopped at the limit of 60 s
+initstate_bases	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < initstate_bases.m:13 < run_test.m:6
+isotopes_dummy	PASS	
+isotopologues_abund_cu	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucabund.m:22
+isotopologues_c60	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isotopologues_equiv	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isotopologues_equiv12	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isotopologues_multinuc	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isotopologues_nonatural	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isotopologues_strain	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isotopologues_stringinput	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isotopologues_sys_aframe	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isotopologues_sys_hfformat	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+isotopologues_sys_hfscale	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+isotopologues_sys_hfsphericalformat	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+isotopologues_sys_nn	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isotopologues_sys_nonmagnetic	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isotopologues_sys_nonuc	PASS	
+isotopologues_sys_qformat	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucqmom.m:20
+isotopologues_sys_qframe	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isotopologues_sys_sigma	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isotopologues_sys_twoel	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isotopologues_sys_weight	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < isotopologues.m:124
+isto2stev_inverse	TIMEOUT	stopped at the limit of 60 s
+isto2stev_simple	TIMEOUT	stopped at the limit of 60 s
+isto_kk	TIMEOUT	stopped at the limit of 60 s
+isto_multifull	TIMEOUT	stopped at the limit of 60 s
+isto_multisingle	TIMEOUT	stopped at the limit of 60 s
+isto_racah	TIMEOUT	stopped at the limit of 60 s
+isto_spin1	TIMEOUT	stopped at the limit of 60 s
+isto_spinhalf	TIMEOUT	stopped at the limit of 60 s
+isto_spinsys	TIMEOUT	stopped at the limit of 60 s
+isto_stev	TIMEOUT	stopped at the limit of 60 s
+isto_zcommute	TIMEOUT	stopped at the limit of 60 s
+larmorfrq_cellarray	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+larmorfrq_emptyparams	PASS	
+larmorfrq_onevalue	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+larmorfrq_severalfields	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+larmorfrq_severalfieldsnuclei	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+levels_syntax	TIMEOUT	stopped at the limit of 60 s
+levels_threenuclei	TIMEOUT	stopped at the limit of 60 s
+levels_xyz	TIMEOUT	stopped at the limit of 60 s
+levels_zerofield	TIMEOUT	stopped at the limit of 60 s
+levelsplot_dummy	PASS	
+levelsplot_expconflict	TIMEOUT	stopped at the limit of 60 s
+levelsplot_expperp	TIMEOUT	stopped at the limit of 60 s
+levelsplot_mwfreq	TIMEOUT	stopped at the limit of 60 s
+levelsplot_parallel	TIMEOUT	stopped at the limit of 60 s
+levelsplot_populations	TIMEOUT	stopped at the limit of 60 s
+lorentzian_dispersion	PASS	
+lorentzian_dispersion_int	PASS	
+lorentzian_formula	PASS	
+lorentzian_formuladeriv	PASS	
+lorentzian_normalization	PASS	
+lorentzian_phaserot	PASS	
+lorentzian_width	PASS	
+lorentzian_zeroderivative	PASS	
+lshape_pseudovoigtian	PASS	
+lshape_syntax	PASS	
+makespec_binning	PASS	
+makespec_edges	PASS	
+makespec_manypeaks	PASS	
+makespec_split	PASS	
+makespec_syntax	PASS	
+md_readdcd_formats	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < md_readdcd_formats.m:33 < run_test.m:6
+md_readtrr_formats	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < md_readtrr_formats.m:24 < run_test.m:6
+mdhmm_R1	ERROR	Could not compose function source 'easyspin/tests/mdhmm_R1.m': failed to read companion source 'easyspin/tests/./resfields_nonequipop_SCRPprecursors.m': invalid utf-8 sequence of 1 bytes from index 356 < run_test.m:6
+mdhmm_R1_multitraj	ERROR	Could not compose function source 'easyspin/tests/mdhmm_R1_multitraj.m': failed to read companion source 'easyspin/tests/./resfields_nonequipop_SCRPprecursors.m': invalid utf-8 sequence of 1 bytes from index 356 < run_test.m:6
+mdhmm_em_2d_direct	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < mdhmm_em_2d_direct.m:53 < run_test.m:6
+mdhmm_em_2d_direct_multitraj	TIMEOUT	stopped at the limit of 60 s
+mdhmm_em_2d_regression	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < mdhmm_em_2d_regression.m:56 < run_test.m:6
+mdhmm_em_identicaltraj	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < mdhmm_em_identicaltraj.m:16 < run_test.m:6
+mdhmm_em_loglik	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < mdhmm_em_loglik.m:17 < run_test.m:6
+mdhmm_em_robust	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < mdhmm_em_robust.m:15 < run_test.m:6
+mdhmm_kmeans_1d	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < mdhmm_kmeans_1d.m:34 < run_test.m:6
+mdhmm_kmeans_2d_direct	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < mdhmm_kmeans_2d_direct.m:47 < run_test.m:6
+mdhmm_kmeans_2d_regression	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < mdhmm_kmeans_2d_regression.m:42 < run_test.m:6
+mdhmm_kmeans_emptycluster	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < mdhmm_kmeans_emptycluster.m:9 < run_test.m:6
+mdhmm_transitionmatrix_mle	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < mdhmm_transitionmatrix_mle.m:10 < run_test.m:6
+mdload_files_R1	ERROR	Could not lower function source 'easyspin/easyspin/mdload.m': contextual end cannot share an index list with variable-width argument expansion < mdload_files_R1.m:23 < run_test.m:6
+mdload_files_R1_gro	ERROR	Could not lower function source 'easyspin/easyspin/mdload.m': contextual end cannot share an index list with variable-width argument expansion < mdload_files_R1_gro.m:10 < run_test.m:6
+mdload_files_TOAC	ERROR	Could not lower function source 'easyspin/easyspin/mdload.m': contextual end cannot share an index list with variable-width argument expansion < mdload_files_TOAC.m:26 < run_test.m:6
+mdtraj2oripot_knownpotential	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < mdtraj2oripot_knownpotential.m:22 < run_test.m:6
+mhz2mt_value	PASS	
+molgas_value	PASS	
+mt2mhz_value	PASS	
+mu0_value	PASS	
+nmagn_value	PASS	
+nmass_value	PASS	
+nucabund_chlorine	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucabund.m:22
+nucabund_copper	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucabund.m:22
+nucabund_nitrogen	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucabund.m:22
+nucdata_display	ERROR	comma-separated member assignment requires a structure or object aggregate
+nucdata_errors	FAIL	subtests 1 2 3 4 5
+nucdata_inputs	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucdata_inputs.m:6
+nucdata_list	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucdata_list.m:3
+nucdata_nonucs	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucdata_nonucs.m:8
+nucdata_syntax	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucdata_syntax.m:6
+nucfrq2d_dummy	PASS	
+nucfrq2d_gridframe	TIMEOUT	stopped at the limit of 60 s
+nucgval_commonisotopes	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+nucqmom_chlorine	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucqmom.m:20
+nucqmom_nitrogen	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucqmom.m:20
+nucqmom_syntax	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucqmom.m:20
+nucspin_commonisotopes	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucspin.m:19
+nucspin_isotopelist	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucspin.m:19
+nucspin_terbium	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucspin.m:19
+nucspinadd_dimensions	PASS	
+nucspinadd_elementQ	ERROR	shape mismatch for slice assign < nucspinadd.m:157 < nucspinadd_elementQ.m:14
+nucspinadd_fullframe	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucspin.m:19
+nucspinadd_fullhfi	PASS	
+nucspinadd_fullnqi	ERROR	Could not parse function source 'easyspin/tests/nucspinadd_fullnqi.m':38:11: Syntax error at position 963: unexpected token: Newline (found: ' ') < run_test.m:6
+nucspinadd_mixed_hfi_nqi_dimensions	ERROR	shape mismatch for slice assign < nucspinadd.m:157 < nucspinadd_mixed_hfi_nqi_dimensions.m:6
+nucspinadd_multiple	ERROR	shape mismatch for slice assign < nucspinadd.m:157 < nucspinadd_multiple.m:8
+nucspinadd_q123	ERROR	shape mismatch for slice assign < nucspinadd.m:157 < nucspinadd_q123.m:14
+nucspinadd_quadrupole	TIMEOUT	stopped at the limit of 60 s
+nucspinadd_symmatrix	ERROR	shape mismatch for slice assign < nucspinadd.m:157 < nucspinadd_symmatrix.m:55
+nucspinadd_syntax	PASS	
+nucspinadd_tensorspec	ERROR	shape mismatch for slice assign < nucspinadd.m:157 < nucspinadd_tensorspec.m:25
+nucspinkeep_basic	ERROR	shape mismatch for slice assign < nucspinadd.m:157 < nucspinkeep_basic.m:5
+nucspinkeep_fullA	PASS	
+nucspinkeep_nucsidx	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucspin.m:19
+nucspinrmv_fullA	PASS	
+nucspinrmv_hyperfine	TIMEOUT	stopped at the limit of 60 s
+nucspinrmv_symA	PASS	
+nucspinrmv_syntax	ERROR	shape mismatch for slice assign < nucspinadd.m:157 < nucspinrmv_syntax.m:5
+nucstring2list_inputs	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < nucstring2list_inputs.m:6 < nucstring2list_inputs.m:9
+orca2easyspin_cutoff	ERROR	StoreMember on non-object < orca2easyspin_propbin.m:165 < orca2easyspin.m:90
+orca2easyspin_errors_invalid	PASS	
+orca2easyspin_errors_unsupported	PASS	
+orca2easyspin_geometry_dioxygen	ERROR	eq: mixing numeric and string inputs is not supported < orca2easyspin_proptxtv6.m:67 < orca2easyspin.m:92
+orca2easyspin_geometry_nitroxide	ERROR	eq: mixing numeric and string inputs is not supported < orca2easyspin_proptxtv6.m:67 < orca2easyspin.m:92
+orca2easyspin_legacyv3_aframe	ERROR	StoreMember on non-object < orca2easyspin_propbin.m:172 < orca2easyspin.m:90
+orca2easyspin_legacyv3_fields	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < referenceisotope.m:19
+orca2easyspin_legacyv3_readers	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < referenceisotope.m:19
+orca2easyspin_legacyv3_zfs	PASS	
+orca2easyspin_load_v4	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < referenceisotope.m:19
+orca2easyspin_load_v5	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < referenceisotope.m:19
+orca2easyspin_load_v6	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < referenceisotope.m:19
+orca2easyspin_readers_v4	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < referenceisotope.m:19
+orca2easyspin_readers_v6	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < referenceisotope.m:19
+orca2easyspin_refvalues_v4	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < referenceisotope.m:19
+orca2easyspin_refvalues_v5	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < referenceisotope.m:19
+orca2easyspin_refvalues_v6	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < referenceisotope.m:19
+orca2easyspin_scan_parameter	FAIL	subtests 1 2 3
+orca2easyspin_scan_relaxed	FAIL	subtests 1 2 3
+orca2easyspin_tilted_nitroxide	ERROR	eq: mixing numeric and string inputs is not supported < orca2easyspin_proptxtv6.m:67 < orca2easyspin.m:92
+orca2easyspin_tilted_tripletformaldehyde	ERROR	eq: mixing numeric and string inputs is not supported < orca2easyspin_proptxtv6.m:67 < orca2easyspin.m:92
+orca2easyspin_versions_v4v5	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < referenceisotope.m:19
+orca2easyspin_versions_v5v6	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < referenceisotope.m:19
+orifun_M2L_eulerangles	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < orifun_M2L_eulerangles.m:19 < run_test.m:6
+orisel_autogrid	TIMEOUT	stopped at the limit of 60 s
+orisel_gridframe	TIMEOUT	stopped at the limit of 60 s
+orisel_lwanisog	TIMEOUT	stopped at the limit of 60 s
+orisel_onenucleus	TIMEOUT	stopped at the limit of 60 s
+orisel_rhombic	TIMEOUT	stopped at the limit of 60 s
+orisel_saltgrid	TIMEOUT	stopped at the limit of 60 s
+orisel_symm_c1	TIMEOUT	stopped at the limit of 60 s
+orisel_symm_c2h	TIMEOUT	stopped at the limit of 60 s
+orisel_symm_ci	TIMEOUT	stopped at the limit of 60 s
+orisel_symm_d2h	TIMEOUT	stopped at the limit of 60 s
+orisel_symm_dinfh	TIMEOUT	stopped at the limit of 60 s
+orisel_syntax	TIMEOUT	stopped at the limit of 60 s
+orisel_userori	TIMEOUT	stopped at the limit of 60 s
+p_buildspectrum_antipodes	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < p_buildspectrum_antipodes.m:79 < p_buildspectrum_antipodes.m:17
+p_buildspectrum_integral	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < p_buildspectrum_integral.m:29 < run_test.m:6
+p_buildspectrum_negintensity	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < p_buildspectrum_negintensity.m:12 < run_test.m:6
+p_gridsetup_antipodes	TIMEOUT	stopped at the limit of 60 s
+p_gridsetup_initstate	TIMEOUT	stopped at the limit of 60 s
+p_gridsetup_photoselection	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < p_gridsetup_photoselection.m:21 < p_gridsetup_photoselection.m:6
+p_resfieldspan_fullmatrices	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < p_resfieldspan_fullmatrices.m:11 < run_test.m:6
+p_rotdiffusion_fields	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < p_rotdiffusion_fields.m:14 < p_rotdiffusion_fields.m:15
+p_rotdiffusion_invalid	FAIL	subtests 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+p_sampletype_orderingargs	FAIL	subtests 1 2 3 4
+p_sweepaxis_basic	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < p_sweepaxis_basic.m:9 < run_test.m:6
+p_sweepaxis_invalid	FAIL	subtests 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+p_sweepaxis_obsolete	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < p_sweepaxis_obsolete.m:24 < run_test.m:6
+p_sweepaxis_vector	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < p_sweepaxis_vector.m:13 < run_test.m:6
+p_sweepaxis_vectorinvalid	FAIL	subtests 1 2 3 4 5 6 7 8
+pepper_autogrid	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_autogrid.m:32 < run_test.m:6
+pepper_axialinvariance	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_axialinvariance.m:22 < run_test.m:6
+pepper_axiallw	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_axiallw.m:8 < run_test.m:6
+pepper_c2h	TIMEOUT	stopped at the limit of 60 s
+pepper_convharmonics	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_convharmonics.m:16 < run_test.m:6
+pepper_crosszero	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_crosszero.m:13 < run_test.m:6
+pepper_crosszero_asym	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_crosszero_asym.m:13 < run_test.m:6
+pepper_crosszero_separate	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_crosszero_separate.m:13 < run_test.m:6
+pepper_crystal_molframe	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_crystal_molframe.m:19 < run_test.m:6
+pepper_crystal_multiori	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_crystal_multiori.m:16 < run_test.m:6
+pepper_crystal_samplerot	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_crystal_samplerot.m:20 < run_test.m:6
+pepper_crystal_sites	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_crystal_sites.m:15 < run_test.m:6
+pepper_crystal_th	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_crystal_th.m:17 < run_test.m:6
+pepper_crystal_twocrystals	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_crystal_twocrystals.m:18 < run_test.m:6
+pepper_dinput	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_dinput.m:17 < run_test.m:6
+pepper_dispersion_anisogauss	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_dispersion_anisogauss.m:15 < run_test.m:6
+pepper_dispersion_fieldsweep	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_dispersion_fieldsweep.m:31 < run_test.m:6
+pepper_dispersion_freqsweep	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_dispersion_freqsweep.m:30 < run_test.m:6
+pepper_dispersion_nobroadening	FAIL	subtests 1 2
+pepper_dispersion_strainonly	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_dispersion_strainonly.m:18 < run_test.m:6
+pepper_doubleintegral	ERROR	shape mismatch for slice assign < nucspinadd.m:157 < pepper_doubleintegral.m:12
+pepper_dstrain_explicit	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_dstrain_explicit.m:20 < run_test.m:6
+pepper_dstraincorrelated	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_dstraincorrelated.m:16 < run_test.m:6
+pepper_ee_hybrid	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_ee_hybrid.m:20 < run_test.m:6
+pepper_eespins	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_eespins.m:14 < run_test.m:6
+pepper_eig_matrix	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_eig_matrix.m:19 < run_test.m:6
+pepper_eig_temperature	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_eig_temperature.m:18 < run_test.m:6
+pepper_fieldrange	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_fieldrange.m:12 < run_test.m:6
+pepper_fieldvector	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_fieldvector.m:12 < run_test.m:6
+pepper_freq2field	FAIL	subtests 1
+pepper_freqnegfield	FAIL	subtests 1
+pepper_freqsweep_autorange	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_freqsweep_autorange.m:10 < run_test.m:6
+pepper_freqsweep_basic	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_freqsweep_basic.m:11 < run_test.m:6
+pepper_freqsweep_gstrain	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_freqsweep_gstrain.m:12 < run_test.m:6
+pepper_fulld	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_fulld.m:17 < run_test.m:6
+pepper_fullsphere	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_fullsphere.m:16 < run_test.m:6
+pepper_gausslorentz	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_gausslorentz.m:15 < run_test.m:6
+pepper_gradientspikes	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_gradientspikes.m:10 < run_test.m:6
+pepper_gridsymmetry_equivalentnuclei	TIMEOUT	stopped at the limit of 60 s
+pepper_gridsymmetry_perturbtransitions	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_gridsymmetry_perturbtransitions.m:13 < run_test.m:6
+pepper_gridsymmetry_random	ERROR	Undefined function: RandStream < pepper_gridsymmetry_random.m:7 < run_test.m:6
+pepper_gstrain	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_gstrain.m:9 < run_test.m:6
+pepper_harmonic	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_harmonic.m:13 < run_test.m:6
+pepper_harmonic_invalid	FAIL	subtests 1 2 3 4
+pepper_harmonic_iso	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_harmonic_iso.m:15 < run_test.m:6
+pepper_harmonic_narrowtemplate	FAIL	subtests 1 2 3 4
+pepper_harmonic_paths	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_harmonic_paths.m:39 < run_test.m:6
+pepper_harmonic_stickstrain	FAIL	subtests 1 2
+pepper_hstrainalias	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_hstrainalias.m:8 < run_test.m:6
+pepper_hybrid_eeH	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_hybrid_eeH.m:20 < run_test.m:6
+pepper_hybrid_eeHH	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_hybrid_eeHH.m:23 < run_test.m:6
+pepper_hybrid_eeH_freq	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_hybrid_eeH_freq.m:21 < run_test.m:6
+pepper_hybrid_fullA	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_hybrid_fullA.m:33 < run_test.m:6
+pepper_hybrid_looping	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_hybrid_looping.m:21 < run_test.m:6
+pepper_hybrid_tripletH	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_hybrid_tripletH.m:16 < run_test.m:6
+pepper_immediatebinning	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_immediatebinning.m:17 < run_test.m:6
+pepper_initstate_autogrid	TIMEOUT	stopped at the limit of 60 s
+pepper_initstate_hybrid	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_initstate_hybrid.m:13 < run_test.m:6
+pepper_intensity_crystal_mx	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_intensity_crystal_mx.m:21 < run_test.m:6
+pepper_intensity_crystal_pt	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_intensity_crystal_pt.m:21 < run_test.m:6
+pepper_intensity_isopowder	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_intensity_isopowder.m:13 < run_test.m:6
+pepper_intensity_isopowder_crystal	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_intensity_isopowder_crystal.m:14 < run_test.m:6
+pepper_intensity_isopowder_pt	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_intensity_isopowder_pt.m:14 < run_test.m:6
+pepper_interpolation	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_interpolation.m:16 < run_test.m:6
+pepper_iso_12c	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_iso_12c.m:14 < run_test.m:6
+pepper_iso_cu	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_iso_cu.m:13 < run_test.m:6
+pepper_iso_customabund	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_iso_customabund.m:18 < run_test.m:6
+pepper_iso_twonucs	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_iso_twonucs.m:17 < run_test.m:6
+pepper_isopowder	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_isopowder.m:18 < run_test.m:6
+pepper_isotopes_two_Si	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_isotopes_two_Si.m:12 < run_test.m:6
+pepper_isotropicpowder	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_isotropicpowder.m:10 < run_test.m:6
+pepper_looping_separate	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_looping_separate.m:17 < run_test.m:6
+pepper_lwpplw	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_lwpplw.m:11 < run_test.m:6
+pepper_modamp	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_modamp.m:9 < run_test.m:6
+pepper_modamp_nolw	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_modamp_nolw.m:12 < run_test.m:6
+pepper_multidstrain	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_multidstrain.m:19 < run_test.m:6
+pepper_narrowlorentzian	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_narrowlorentzian.m:15 < run_test.m:6
+pepper_negfield	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_negfield.m:12 < run_test.m:6
+pepper_negfield_crystal	TIMEOUT	stopped at the limit of 60 s
+pepper_negfield_methods	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_negfield_methods.m:15 < run_test.m:6
+pepper_negfield_modamp	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_negfield_modamp.m:12 < run_test.m:6
+pepper_nobroadening	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_nobroadening.m:12 < run_test.m:6
+pepper_noneqpop_ISC_axialZFS	TIMEOUT	stopped at the limit of 60 s
+pepper_noneqpop_ISC_couplednuclearspin	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_noneqpop_ISC_couplednuclearspin.m:19 < run_test.m:6
+pepper_noneqpop_ISC_xyzpops	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_noneqpop_ISC_xyzpops.m:27 < run_test.m:6
+pepper_noneqpop_ISCtriplet	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_noneqpop_ISCtriplet.m:16 < run_test.m:6
+pepper_noneqpop_fuzzlevel	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_noneqpop_fuzzlevel.m:23 < run_test.m:6
+pepper_noneqpop_highfield	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_noneqpop_highfield.m:17 < run_test.m:6
+pepper_noneqpop_scrp_HF	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_noneqpop_scrp_HF.m:20 < run_test.m:6
+pepper_noneqpop_scrp_input	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_noneqpop_scrp_input.m:25 < run_test.m:6
+pepper_noneqpop_singletbornscrp	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_noneqpop_singletbornscrp.m:20 < run_test.m:6
+pepper_noneqpop_tripletpair	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_noneqpop_tripletpair.m:22 < run_test.m:6
+pepper_noneqpop_zerofield	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_noneqpop_zerofield.m:17 < run_test.m:6
+pepper_notemp_spinscaling	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_notemp_spinscaling.m:14 < run_test.m:6
+pepper_oam	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_oam.m:41 < run_test.m:6
+pepper_obsoleterange	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_obsoleterange.m:11 < run_test.m:6
+pepper_ordering_axial	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_ordering_axial.m:11 < run_test.m:6
+pepper_ordering_crystal	TIMEOUT	stopped at the limit of 60 s
+pepper_ordering_gridsymmetry	TIMEOUT	stopped at the limit of 60 s
+pepper_ordering_isotropic	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_ordering_isotropic.m:17 < run_test.m:6
+pepper_ordering_tiltedgrid	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_ordering_tiltedgrid.m:20 < run_test.m:6
+pepper_ordering_tilts	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_ordering_tilts.m:25 < run_test.m:6
+pepper_perturb_fullg	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_perturb_fullg.m:10 < run_test.m:6
+pepper_perturb_matrix_highspin	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_perturb_matrix_highspin.m:17 < run_test.m:6
+pepper_perturb_matrix_orthog	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_perturb_matrix_orthog.m:13 < run_test.m:6
+pepper_perturb_strain	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_perturb_strain.m:14 < run_test.m:6
+pepper_photoselection	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_photoselection.m:24 < run_test.m:6
+pepper_photoselection_regression	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_photoselection_regression.m:15 < run_test.m:6
+pepper_photoselectionsymmetry	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_photoselectionsymmetry.m:25 < run_test.m:6
+pepper_pt_broadenings	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_pt_broadenings.m:14 < run_test.m:6
+pepper_pt_donly	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_pt_donly.m:14 < run_test.m:6
+pepper_pt_dtrace	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_pt_dtrace.m:17 < run_test.m:6
+pepper_pt_ga1	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_pt_ga1.m:15 < run_test.m:6
+pepper_pt_ga2	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_pt_ga2.m:16 < run_test.m:6
+pepper_pt_gda	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_pt_gda.m:16 < run_test.m:6
+pepper_pt_gdonly	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_pt_gdonly.m:15 < run_test.m:6
+pepper_pt_gonly	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_pt_gonly.m:12 < run_test.m:6
+pepper_pt_lwanisog	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_pt_lwanisog.m:13 < run_test.m:6
+pepper_pt_temp	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_pt_temp.m:16 < run_test.m:6
+pepper_relativebroad	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_relativebroad.m:14 < run_test.m:6
+pepper_rhombicinvariance	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_rhombicinvariance.m:14 < run_test.m:6
+pepper_rhombiclw	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_rhombiclw.m:9 < run_test.m:6
+pepper_s_optional	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_s_optional.m:9 < run_test.m:6
+pepper_samplerotation	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_samplerotation.m:23 < run_test.m:6
+pepper_separate_components	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_separate_components.m:26 < run_test.m:6
+pepper_separate_orientations	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_separate_orientations.m:31 < run_test.m:6
+pepper_separate_sites	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_separate_sites.m:30 < run_test.m:6
+pepper_separate_transitions	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_separate_transitions.m:29 < run_test.m:6
+pepper_separatecomponents	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_separatecomponents.m:16 < run_test.m:6
+pepper_smallgdiff_crystal	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_smallgdiff_crystal.m:18 < run_test.m:6
+pepper_smallgdiff_isopowder	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_smallgdiff_isopowder.m:17 < run_test.m:6
+pepper_smallgdiff_lorentzian	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_smallgdiff_lorentzian.m:17 < run_test.m:6
+pepper_spherical_g	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_spherical_g.m:18 < run_test.m:6
+pepper_symmatrix	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_symmatrix.m:25 < run_test.m:6
+pepper_syntax	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_syntax.m:9 < run_test.m:6
+pepper_temperature	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_temperature.m:13 < run_test.m:6
+pepper_tiltedgrid	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_tiltedgrid.m:11 < run_test.m:6
+pepper_tiltedgrid_axial	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_tiltedgrid_axial.m:19 < run_test.m:6
+pepper_twocomponents	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_twocomponents.m:11 < run_test.m:6
+pepper_twospingstrain	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_twospingstrain.m:39 < run_test.m:6
+pepper_unpolarized	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_unpolarized.m:14 < run_test.m:6
+pepper_usertransitions	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < pepper_usertransitions.m:8 < run_test.m:6
+phasecorr_basic	PASS	
+phasecorr_bruteforceoptimum	PASS	
+phasecorr_ignoreoffset	PASS	
+phasecorr_imaginaryinput	PASS	
+phasecorr_range	PASS	
+phasecorr_realinput	PASS	
+phasecorr_reconstruction	PASS	
+phasecorr_syntax	PASS	
+phasecorr_twodim	PASS	
+phasecorr_twodim_size	PASS	
+photoselect_basic	PASS	
+photoselect_chiint_polarized	PASS	
+photoselect_chiint_unpolarized	TIMEOUT	stopped at the limit of 60 s
+photoselect_multipleorientations	PASS	
+photoselect_tdminput	PASS	
+photoselect_unpolarized	FAIL	subtests 1
+planck_value	PASS	
+plegendre_explicit	PASS	
+plegendre_lowdegrees	PASS	
+plegendre_orthogonal	PASS	
+plegendre_syntax	PASS	
+plegendre_zeroordervalues	PASS	
+pmass_value	PASS	
+propint_methods	ERROR	Could not compose function source 'easyspin/tests/propint_methods.m': failed to read companion source 'easyspin/tests/./resfields_nonequipop_SCRPprecursors.m': invalid utf-8 sequence of 1 bytes from index 356 < run_test.m:6
+propint_spinone	TIMEOUT	stopped at the limit of 60 s
+propint_syntax	ERROR	Undefined function: expm < propint.m:200 < propint_syntax.m:16
+pulse_BWcompensated	TIMEOUT	stopped at the limit of 60 s
+pulse_WURST	TIMEOUT	stopped at the limit of 60 s
+pulse_asymmetricsech	ERROR	Undefined function: sech < pulse_asymmetricsech.m:19 < run_test.m:6
+pulse_chirp	TIMEOUT	stopped at the limit of 60 s
+pulse_finiteFourierseries	TIMEOUT	stopped at the limit of 60 s
+pulse_flipangle_am	TIMEOUT	stopped at the limit of 60 s
+pulse_flipangle_amfm	TIMEOUT	stopped at the limit of 60 s
+pulse_gaussian	TIMEOUT	stopped at the limit of 60 s
+pulse_gaussiancascades	TIMEOUT	stopped at the limit of 60 s
+pulse_higherordersech	ERROR	Undefined function: sech < pulse_higherordersech.m:18 < run_test.m:6
+pulse_rectangular	TIMEOUT	stopped at the limit of 60 s
+pulse_sechtanh	TIMEOUT	stopped at the limit of 60 s
+pulse_sinc	TIMEOUT	stopped at the limit of 60 s
+pulse_tanh2amplitude	TIMEOUT	stopped at the limit of 60 s
+pulse_userdefined	TIMEOUT	stopped at the limit of 60 s
+quat_euler2quat_erotconsistency	ERROR	Could not lower function source 'easyspin/easyspin/quatvecmult.m': contextual end cannot share an index list with variable-width argument expansion < quat_euler2quat_erotconsistency.m:14 < run_test.m:6
+quat_quat2euler_euler2quatconsist	PASS	
+quat_quatinv_properties	PASS	
+quat_quatmult_identityinverse	PASS	
+quat_quatmult_manual	PASS	
+quat_quatvecmult_quat2rotmatconsist	ERROR	Could not lower function source 'easyspin/easyspin/quatvecmult.m': contextual end cannot share an index list with variable-width argument expansion < quat_quatvecmult_quat2rotmatconsist.m:25 < run_test.m:6
+quat_rotmat2quat_quat2rotmatconsist	PASS	
+rapidscan2spc_basic	ERROR	spdiags: unsupported matrix input 1217x5 double < blochsteady.m:170 < rapidscan2spc_basic.m:14
+rcfilt_simple	PASS	
+rcfilt_syntax	PASS	
+referencecisotope_hydrogen	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < referencecisotope_hydrogen.m:5 < run_test.m:6
+referencecisotope_nitrogen	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < referencecisotope_nitrogen.m:5 < run_test.m:6
+rescaledata_dint	PASS	
+rescaledata_int	PASS	
+rescaledata_lsq	PASS	
+rescaledata_lsqdifflength	PASS	
+rescaledata_maxabs	PASS	
+rescaledata_nonnegative	PASS	
+rescaledata_size	PASS	
+rescaledata_syntax	PASS	
+resfields_circularpolarization	TIMEOUT	stopped at the limit of 60 s
+resfields_crosszero	TIMEOUT	stopped at the limit of 60 s
+resfields_crosszero_asym	TIMEOUT	stopped at the limit of 60 s
+resfields_eig_negrange	TIMEOUT	stopped at the limit of 60 s
+resfields_eig_samplerotation	TIMEOUT	stopped at the limit of 60 s
+resfields_fieldvector	TIMEOUT	stopped at the limit of 60 s
+resfields_frames	TIMEOUT	stopped at the limit of 60 s
+resfields_higherorder_nucmoment	TIMEOUT	stopped at the limit of 60 s
+resfields_initstate_bases	TIMEOUT	stopped at the limit of 60 s
+resfields_largehf	TIMEOUT	stopped at the limit of 60 s
+resfields_matrix_pt_highspin	TIMEOUT	stopped at the limit of 60 s
+resfields_negcircular	TIMEOUT	stopped at the limit of 60 s
+resfields_neghigherorder	TIMEOUT	stopped at the limit of 60 s
+resfields_neghybrid	TIMEOUT	stopped at the limit of 60 s
+resfields_neginitstate	TIMEOUT	stopped at the limit of 60 s
+resfields_negrange	TIMEOUT	stopped at the limit of 60 s
+resfields_nonequipop_SCRPprecursors	ERROR	Could not read function source 'easyspin/tests/resfields_nonequipop_SCRPprecursors.m': invalid utf-8 sequence of 1 bytes from index 356 < run_test.m:6
+resfields_nonequipop_singletbornRP	TIMEOUT	stopped at the limit of 60 s
+resfields_nonequipop_zerofield	TIMEOUT	stopped at the limit of 60 s
+resfields_perturb_freq2field	TIMEOUT	stopped at the limit of 60 s
+resfields_perturb_initstate	TIMEOUT	stopped at the limit of 60 s
+resfields_perturb_negrange	TIMEOUT	stopped at the limit of 60 s
+resfields_perturb_samplerotation	TIMEOUT	stopped at the limit of 60 s
+resfields_perturb_strain_fd	TIMEOUT	stopped at the limit of 60 s
+resfields_photoselection	TIMEOUT	stopped at the limit of 60 s
+resfields_pt_circularpolarization	TIMEOUT	stopped at the limit of 60 s
+resfields_pt_photoselection	TIMEOUT	stopped at the limit of 60 s
+resfields_roadmap	TIMEOUT	stopped at the limit of 60 s
+resfields_samplerotation	TIMEOUT	stopped at the limit of 60 s
+resfields_samplerotation_simple	TIMEOUT	stopped at the limit of 60 s
+resfields_spacegroups	TIMEOUT	stopped at the limit of 60 s
+resfields_sparse_higherorder	TIMEOUT	stopped at the limit of 60 s
+resfields_sparse_higherorder_rediag	TIMEOUT	stopped at the limit of 60 s
+resfields_sparsefull	TIMEOUT	stopped at the limit of 60 s
+resfields_spin3on2	TIMEOUT	stopped at the limit of 60 s
+resfields_strain_fd	TIMEOUT	stopped at the limit of 60 s
+resfields_strain_hybrid	TIMEOUT	stopped at the limit of 60 s
+resfields_syntax	TIMEOUT	stopped at the limit of 60 s
+resfieldseig_intensitythreshold	TIMEOUT	stopped at the limit of 60 s
+resfieldseig_syntax	TIMEOUT	stopped at the limit of 60 s
+resfieldseig_temperature	TIMEOUT	stopped at the limit of 60 s
+resfieldseig_temperature_nuc	TIMEOUT	stopped at the limit of 60 s
+resfieldseig_twonuclei	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_allmodes	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_astrain	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_crystalrotation	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_fieldvalue	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_gstrain	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < resfreqs_matrix_gstrain.m:14 < run_test.m:6
+resfreqs_matrix_higherorder	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_initstate_bases	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_intensityinvariance	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_lwanisog	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < resfreqs_matrix_lwanisog.m:13 < run_test.m:6
+resfreqs_matrix_lwanisog2	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_negfield	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_nonequipop_SCRPprecursors	ERROR	Could not read function source 'easyspin/tests/resfreqs_matrix_nonequipop_SCRPprecursors.m': invalid utf-8 sequence of 1 bytes from index 346 < run_test.m:6
+resfreqs_matrix_notemp_freqdep	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_outofrange	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_photoselection	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_resfields	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_samplerotation	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_singlemwfreq	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_spacegroup	ERROR	Could not lower function source 'easyspin/easyspin/pepper.m': contextual end cannot share an index list with variable-width argument expansion < resfreqs_matrix_spacegroup.m:16 < run_test.m:6
+resfreqs_matrix_sparsefull	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_strain_fd	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_strains	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_totalintensity	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_transitions	TIMEOUT	stopped at the limit of 60 s
+resfreqs_matrix_zerotemp	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb12	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_circular	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_fullD	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_initstate	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_integerS_warning	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_lwanisog	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_negfield	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_nonsymA	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_photoselect	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_samplerotation	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_sites	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_strain_fd	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_strainerror	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_temperature	TIMEOUT	stopped at the limit of 60 s
+resfreqs_perturb_transitions	TIMEOUT	stopped at the limit of 60 s
+resfreqs_photoexcitation	TIMEOUT	stopped at the limit of 60 s
+resonator_baseband_mwFreq	TIMEOUT	stopped at the limit of 60 s
+resonator_rectangularpulse	TIMEOUT	stopped at the limit of 60 s
+resonator_selfconsistency	TIMEOUT	stopped at the limit of 60 s
+resonatorprofile_gamma	PASS	
+resonatorprofile_outputs	PASS	
+resonatorprofile_powerreflection	PASS	
+resonatorprofile_syntax	PASS	
+resonatorprofile_totalpower	PASS	
+rfmixer_IQupconv	ERROR	Could not read function source 'easyspin/tests/rfmixer_IQupconv.m': invalid utf-8 sequence of 1 bytes from index 161 < run_test.m:6
+rfmixer_digdownconv	ERROR	Could not read function source 'easyspin/tests/rfmixer_digdownconv.m': invalid utf-8 sequence of 1 bytes from index 160 < run_test.m:6
+rfmixer_upconv	ERROR	Could not read function source 'easyspin/tests/rfmixer_upconv.m': invalid utf-8 sequence of 1 bytes from index 215 < run_test.m:6
+rotateframe_axisinput	PASS	
+rotateframe_explicit	PASS	
+rotateframe_xyz	PASS	
+rotaxi2mat_mat2axi	PASS	
+rotaxi2mat_syntax	PASS	
+rotaxi2mat_xyz	PASS	
+rotaxi2mat_z111	PASS	
+rotmat2axi_simple	PASS	
+rotmat2axi_syntax	PASS	
+runprivate_basic	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < runprivate_basic.m:3 < run_test.m:6
+rydberg_value	PASS	
+s_relaxationsuperoperator_ordering	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_relaxationsuperoperator_ordering.m:16 < run_test.m:6
+s_relaxationsuperoperator_singlespinscalars	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_relaxationsuperoperator_singlespinscalars.m:21 < run_test.m:6
+s_relaxationsuperoperator_singlespinsmatrix	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_relaxationsuperoperator_singlespinsmatrix.m:22 < run_test.m:6
+s_relaxationsuperoperator_twospinsmatrix	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_relaxationsuperoperator_twospinsmatrix.m:15 < run_test.m:6
+s_relaxationsuperoperator_twospinsscalars	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_relaxationsuperoperator_twospinsscalars.m:18 < run_test.m:6
+s_reorder_events_no_overlapping_events	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_reorder_events_no_overlapping_events.m:7 < run_test.m:6
+s_reorder_events_overlap_pulse_and_delay	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_reorder_events_overlap_pulse_and_delay.m:8 < run_test.m:6
+s_sequencer_complexexcitation	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_complexexcitation.m:23 < run_test.m:6
+s_sequencer_detection	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_detection.m:25 < run_test.m:6
+s_sequencer_detectionwindowsetup	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_detectionwindowsetup.m:18 < run_test.m:6
+s_sequencer_detectionwithstrings	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_detectionwithstrings.m:16 < run_test.m:6
+s_sequencer_fastmethod_newtooldsyntax	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_fastmethod_newtooldsyntax.m:23 < run_test.m:6
+s_sequencer_fastmethod_predefexphandling	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_fastmethod_predefexphandling.m:13 < run_test.m:6
+s_sequencer_incrementfrequency	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_incrementfrequency.m:44 < run_test.m:6
+s_sequencer_ndimforfieldswithvectors	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_ndimforfieldswithvectors.m:27 < run_test.m:6
+s_sequencer_ndimwithfrequency	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_ndimwithfrequency.m:22 < run_test.m:6
+s_sequencer_nonlinearincrements	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_nonlinearincrements.m:24 < run_test.m:6
+s_sequencer_relaxation	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_relaxation.m:21 < run_test.m:6
+s_sequencer_simfreqabovemw	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_simfreqabovemw.m:16 < run_test.m:6
+s_sequencer_simulationsframes	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_simulationsframes.m:16 < run_test.m:6
+s_sequencer_singlepointdetectionsetup	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_singlepointdetectionsetup.m:16 < run_test.m:6
+s_sequencer_statetrajectories	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < s_sequencer_statetrajectories.m:19 < run_test.m:6
+s_thyme_transients_with_changing_length	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < s_thyme_transients_with_changing_length.m:32 < run_test.m:6
+saffron_2pESEEM	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_2pESEEM.m:23 < run_test.m:6
+saffron_2psimple	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+saffron_3pESEEM	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_3pESEEM.m:24 < run_test.m:6
+saffron_3peseem_relax	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_3peseem_relax.m:19 < run_test.m:6
+saffron_3psimple	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+saffron_4psimple	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_4psimple.m:13 < run_test.m:6
+saffron_A_coresys	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_A_coresys.m:20 < run_test.m:6
+saffron_HYSCORE	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_HYSCORE.m:29 < run_test.m:6
+saffron_crystal	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_crystal.m:21 < run_test.m:6
+saffron_crystalorientations	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_crystalorientations.m:27 < run_test.m:6
+saffron_customsequence	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_customsequence.m:20 < run_test.m:6
+saffron_excitewidth_fwhm	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_excitewidth_fwhm.m:32 < saffron_excitewidth_fwhm.m:19
+saffron_fast_nooffsets	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_fast_nooffsets.m:17 < run_test.m:6
+saffron_fast_relaxation	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_fast_relaxation.m:24 < run_test.m:6
+saffron_fastvsthyme_magnitude	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_fastvsthyme_magnitude.m:78 < saffron_fastvsthyme_magnitude.m:41
+saffron_fieldreversal	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_fieldreversal.m:41 < run_test.m:6
+saffron_finitepulsephases	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_finitepulsephases.m:35 < run_test.m:6
+saffron_fullA	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_fullA.m:23 < run_test.m:6
+saffron_fullA_nuclei	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_fullA_nuclei.m:26 < run_test.m:6
+saffron_gridsymmetry_nuclei	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_gridsymmetry_nuclei.m:11 < run_test.m:6
+saffron_gridsymmetry_strongnuclei	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_gridsymmetry_strongnuclei.m:19 < run_test.m:6
+saffron_hyscore14n	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_hyscore14n.m:18 < run_test.m:6
+saffron_hyscore_ganiso	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_hyscore_ganiso.m:16 < run_test.m:6
+saffron_hyscore_productrule	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_hyscore_productrule.m:18 < run_test.m:6
+saffron_mimsproduct	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_mimsproduct.m:18 < run_test.m:6
+saffron_mimssimple	ERROR	comma-separated member assignment requires a structure or object aggregate < nucdata.m:48 < nucgval.m:18
+saffron_negfield	FAIL	subtests 1
+saffron_obsoletefields	FAIL	subtests 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+saffron_orientation_selective	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_orientation_selective.m:17 < run_test.m:6
+saffron_orientation_selective_customsequence	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_orientation_selective_customsequence.m:24 < run_test.m:6
+saffron_oriweights	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_oriweights.m:25 < run_test.m:6
+saffron_phasecycle_thyme	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_phasecycle_thyme.m:24 < run_test.m:6
+saffron_predefined_detphase	FAIL	subtests 1 2
+saffron_predefinedvscustom	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_predefinedvscustom.m:30 < run_test.m:6
+saffron_relaxation_input	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_relaxation_input.m:30 < run_test.m:6
+saffron_separate_components	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_separate_components.m:19 < run_test.m:6
+saffron_shfnucorder	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_shfnucorder.m:27 < run_test.m:6
+saffron_simulationmode	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_simulationmode.m:20 < run_test.m:6
+saffron_symmetry	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_symmetry.m:15 < run_test.m:6
+saffron_thyme_crystalorientations	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_thyme_crystalorientations.m:22 < run_test.m:6
+saffron_thyme_detection	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_thyme_detection.m:23 < run_test.m:6
+saffron_thyme_framerotations	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_thyme_framerotations.m:39 < run_test.m:6
+saffron_thyme_indirectdimensions	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_thyme_indirectdimensions.m:35 < run_test.m:6
+saffron_thyme_initstate	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_thyme_initstate.m:24 < run_test.m:6
+saffron_thyme_initstate_chi	TIMEOUT	stopped at the limit of 60 s
+saffron_thyme_phasereference	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_thyme_phasereference.m:34 < run_test.m:6
+saffron_thyme_predefined	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_thyme_predefined.m:23 < run_test.m:6
+saffron_thyme_predefineddefaults	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_thyme_predefineddefaults.m:23 < run_test.m:6
+saffron_thyme_relaxation	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_thyme_relaxation.m:33 < run_test.m:6
+saffron_thyme_relaxmatrix	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_thyme_relaxmatrix.m:34 < run_test.m:6
+saffron_thyme_secular	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < saffron_thyme_secular.m:17 < run_test.m:6
+saffron_thyme_simfreq	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_thyme_simfreq.m:34 < run_test.m:6
+saffron_thyme_spinecho	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_thyme_spinecho.m:39 < run_test.m:6
+saffron_twocomponents	ERROR	Could not parse function source 'easyspin/easyspin/saffron.m':2677:24: Syntax error at position 98600: 'axis' command syntax accepts only one argument (found: ' ') < saffron_twocomponents.m:19 < run_test.m:6
+salt_asymmetrichfi	TIMEOUT	stopped at the limit of 60 s
+salt_crystal_singletransition	TIMEOUT	stopped at the limit of 60 s
+salt_enhancement	TIMEOUT	stopped at the limit of 60 s
+salt_excitewidth	TIMEOUT	stopped at the limit of 60 s
+salt_fullhyperfine	TIMEOUT	stopped at the limit of 60 s
+salt_fullq	TIMEOUT	stopped at the limit of 60 s
+salt_fullq_twonuc	TIMEOUT	stopped at the limit of 60 s
+salt_gridsymmetry	TIMEOUT	stopped at the limit of 60 s
+salt_gridsymmetry_nuclei	TIMEOUT	stopped at the limit of 60 s
+salt_harmonic_nolw	TIMEOUT	stopped at the limit of 60 s
+salt_intensity_isopowder_crystal	TIMEOUT	stopped at the limit of 60 s
+salt_invariance_axial1	TIMEOUT	stopped at the limit of 60 s
+salt_invariance_axial2	TIMEOUT	stopped at the limit of 60 s
+salt_invariance_rhombic	TIMEOUT	stopped at the limit of 60 s
+salt_iso_temp	TIMEOUT	stopped at the limit of 60 s
+salt_modamp_error	TIMEOUT	stopped at the limit of 60 s
+salt_negfield	TIMEOUT	stopped at the limit of 60 s
+salt_nonmagneticmixture	TIMEOUT	stopped at the limit of 60 s
+salt_nonmagneticnucleus	TIMEOUT	stopped at the limit of 60 s
+salt_nucnucint	TIMEOUT	stopped at the limit of 60 s
+salt_obsoleterange	TIMEOUT	stopped at the limit of 60 s
+salt_oriweights_size	TIMEOUT	stopped at the limit of 60 s
+salt_partlyoutofrange	TIMEOUT	stopped at the limit of 60 s
+salt_preselectcopper	TIMEOUT	stopped at the limit of 60 s
+salt_preselectsimple	TIMEOUT	stopped at the limit of 60 s
+salt_pt_manynuclei	TIMEOUT	stopped at the limit of 60 s
+salt_pt_threehalf_onehalf	TIMEOUT	stopped at the limit of 60 s
+salt_ranging	TIMEOUT	stopped at the limit of 60 s
+salt_rfvector	TIMEOUT	stopped at the limit of 60 s
+salt_separate_components	TIMEOUT	stopped at the limit of 60 s
+salt_separate_orientations	TIMEOUT	stopped at the limit of 60 s
+salt_separate_sites	TIMEOUT	stopped at the limit of 60 s
+salt_separate_transitions	TIMEOUT	stopped at the limit of 60 s
+salt_symmetry	TIMEOUT	stopped at the limit of 60 s
+salt_temperature	TIMEOUT	stopped at the limit of 60 s
+salt_twocomponents	TIMEOUT	stopped at the limit of 60 s
+sigeq_simple	TIMEOUT	stopped at the limit of 60 s
+sigeq_syntax	TIMEOUT	stopped at the limit of 60 s
+sitetransforms_basic	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < sitetransforms_basic.m:8 < run_test.m:6
+sitetransforms_diamond	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < sitetransforms_diamond.m:4 < run_test.m:6
+sitetransforms_monoclinic	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < sitetransforms_monoclinic.m:9 < run_test.m:6
+sop_alphabeta	TIMEOUT	stopped at the limit of 60 s
+sop_comparesyntaxes	TIMEOUT	stopped at the limit of 60 s
+sop_multipleops	TIMEOUT	stopped at the limit of 60 s
+sop_numericsyntax	TIMEOUT	stopped at the limit of 60 s
+sop_onespinselective	TIMEOUT	stopped at the limit of 60 s
+sop_rangechecks	TIMEOUT	stopped at the limit of 60 s
+sop_sparsefull	TIMEOUT	stopped at the limit of 60 s
+sop_spinindices	TIMEOUT	stopped at the limit of 60 s
+sop_spinone	TIMEOUT	stopped at the limit of 60 s
+sop_spinonehalf	TIMEOUT	stopped at the limit of 60 s
+sop_spinsys	TIMEOUT	stopped at the limit of 60 s
+sop_spinthreehalves	TIMEOUT	stopped at the limit of 60 s
+sop_spintwo	TIMEOUT	stopped at the limit of 60 s
+sop_threespins	TIMEOUT	stopped at the limit of 60 s
+sop_twospinsonehalve	TIMEOUT	stopped at the limit of 60 s
+sop_twospinsselective	TIMEOUT	stopped at the limit of 60 s
+sop_zerospin	TIMEOUT	stopped at the limit of 60 s
+spherharm_explicit	PASS	
+spherharm_normalization	ERROR	Undefined function: integral2 < spherharm_normalization.m:12 < run_test.m:6
+spherharm_realexplicit	PASS	
+spherharm_realnormalization	ERROR	Undefined function: integral2 < spherharm_realnormalization.m:12 < run_test.m:6
+spherharm_symmetry	ERROR	Slicing only supported on tensors < areequal.m:31 < spherharm_symmetry.m:15
+spherharm_syntax	PASS	
+spherharm_values	PASS	
+sphgrid_c2h	ERROR	Undefined function: delaunay < sphgrid.m:177 < sphgrid_c2h.m:13
+sphgrid_c4h	ERROR	Undefined function: delaunay < sphgrid.m:160 < sphgrid_c4h.m:10
+sphgrid_closedphi_sphere	PASS	
+sphgrid_fullsphere	ERROR	Undefined function: delaunay < sphgrid.m:196 < sphgrid_fullsphere.m:12
+sphgrid_gridsize	PASS	
+sphgrid_regression	PASS	
+sphgrid_syntax	ERROR	Undefined function: delaunay < sphgrid.m:177 < sphgrid_syntax.m:8
+sphgrid_trianglecount	ERROR	Undefined function: delaunay < sphgrid.m:196 < sphgrid_trianglecount.m:20
+sphgrid_weights	PASS	
+sphrand_fullsphere	PASS	
+sphrand_norm	PASS	
+sphrand_spherepart	PASS	
+sphrand_syntaxangles	PASS	
+sphrand_syntaxvectors	PASS	
+sphrand_syntaxxyz	PASS	
+spidyan_complexexcitation	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_complexexcitation.m:32 < run_test.m:6
+spidyan_detectionframe	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_detectionframe.m:22 < run_test.m:6
+spidyan_detectionoperators	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_detectionoperators.m:30 < run_test.m:6
+spidyan_detectionphase_multidim	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_detectionphase_multidim.m:12 < run_test.m:6
+spidyan_detectionphase_singleshot	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_detectionphase_singleshot.m:12 < run_test.m:6
+spidyan_electronelectron	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_electronelectron.m:28 < run_test.m:6
+spidyan_electronnucleus	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_electronnucleus.m:33 < run_test.m:6
+spidyan_excitationbanddefinitions	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_excitationbanddefinitions.m:34 < run_test.m:6
+spidyan_excitationoperators	TIMEOUT	stopped at the limit of 60 s
+spidyan_gtensorinputvariantsonespin	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_gtensorinputvariantsonespin.m:24 < run_test.m:6
+spidyan_gtensorinputvariantstwospins	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_gtensorinputvariantstwospins.m:26 < run_test.m:6
+spidyan_highspin	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_highspin.m:30 < run_test.m:6
+spidyan_incrementfrequency	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_incrementfrequency.m:27 < run_test.m:6
+spidyan_incrementfrequencyonesided	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_incrementfrequencyonesided.m:27 < run_test.m:6
+spidyan_incrementsinglepulseparameter	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_incrementsinglepulseparameter.m:35 < run_test.m:6
+spidyan_initandeqstate	TIMEOUT	stopped at the limit of 60 s
+spidyan_initstate_bases	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_initstate_bases.m:21 < run_test.m:6
+spidyan_liouvillespace	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_liouvillespace.m:32 < run_test.m:6
+spidyan_movingpulses	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_movingpulses.m:29 < run_test.m:6
+spidyan_multidimensionalexperiments	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_multidimensionalexperiments.m:33 < run_test.m:6
+spidyan_negfield	FAIL	subtests 1 2
+spidyan_nofield	FAIL	subtests 1
+spidyan_onedimensionalexperiment	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_onedimensionalexperiment.m:31 < run_test.m:6
+spidyan_onedimensionalexperimentliouvillespace	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_onedimensionalexperimentliouvillespace.m:34 < run_test.m:6
+spidyan_onedimensionalexperimentwithresonator	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_onedimensionalexperimentwithresonator.m:34 < run_test.m:6
+spidyan_orientationfields	FAIL	subtests 1 2 3 4
+spidyan_phasecycling	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_phasecycling.m:34 < run_test.m:6
+spidyan_phasecycling_relaxation	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_phasecycling_relaxation.m:38 < run_test.m:6
+spidyan_phasereference	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_phasereference.m:31 < run_test.m:6
+spidyan_predefined_4peseem	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_predefined_4peseem.m:21 < run_test.m:6
+spidyan_predefined_hyscore	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_predefined_hyscore.m:23 < run_test.m:6
+spidyan_relaxationcomplexexcitation	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_relaxationcomplexexcitation.m:35 < run_test.m:6
+spidyan_resonator	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_resonator.m:32 < run_test.m:6
+spidyan_simframe	TIMEOUT	stopped at the limit of 60 s
+spidyan_simfreq_zeemanfreq	TIMEOUT	stopped at the limit of 60 s
+spidyan_singledetectionoperator_shortnotation	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_singledetectionoperator_shortnotation.m:15 < run_test.m:6
+spidyan_singlepointdetection	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_singlepointdetection.m:19 < run_test.m:6
+spidyan_spinonehalf	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_spinonehalf.m:33 < run_test.m:6
+spidyan_statetrajectories	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_statetrajectories.m:27 < run_test.m:6
+spidyan_userdefinedIQ	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_userdefinedIQ.m:29 < run_test.m:6
+spidyan_userdefinedIQrotatedinput	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_userdefinedIQrotatedinput.m:33 < run_test.m:6
+spidyan_userdefinedIQwithDim	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_userdefinedIQwithDim.m:39 < run_test.m:6
+spidyan_userdefinedIQwithphasecycle	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_userdefinedIQwithphasecycle.m:37 < run_test.m:6
+spidyan_userdefinedIQwithphasecyclerotated	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_userdefinedIQwithphasecyclerotated.m:36 < run_test.m:6
+spidyan_userdefinedIQwithseveralDim	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_userdefinedIQwithseveralDim.m:39 < run_test.m:6
+spidyan_zeemanfreq_gformats	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_zeemanfreq_gformats.m:17 < run_test.m:6
+spidyan_zerorelaxation	ERROR	Could not lower function source 'easyspin/easyspin/spidyan.m': contextual end cannot share an index list with variable-width argument expansion < spidyan_zerorelaxation.m:19 < run_test.m:6
+spinladder_de	TIMEOUT	stopped at the limit of 60 s
+spinladder_energies	TIMEOUT	stopped at the limit of 60 s
+spinladder_fullee	TIMEOUT	stopped at the limit of 60 s
+spinladder_j	TIMEOUT	stopped at the limit of 60 s
+spinladder_populations	TIMEOUT	stopped at the limit of 60 s
+spinvec_simplesys	TIMEOUT	stopped at the limit of 60 s
+spinvec_syswithnucs	TIMEOUT	stopped at the limit of 60 s
+stev_axialterm4	TIMEOUT	stopped at the limit of 60 s
+stev_cubicterm4	TIMEOUT	stopped at the limit of 60 s
+stev_explicit	TIMEOUT	stopped at the limit of 60 s
+stev_multispin	TIMEOUT	stopped at the limit of 60 s
+stev_negativeq	TIMEOUT	stopped at the limit of 60 s
+stev_opsixone	TIMEOUT	stopped at the limit of 60 s
+stev_spinone	TIMEOUT	stopped at the limit of 60 s
+stev_spintwo	TIMEOUT	stopped at the limit of 60 s
+stev_threespins	TIMEOUT	stopped at the limit of 60 s
+stev_twospins	TIMEOUT	stopped at the limit of 60 s
+stochtraj_anistorque_checkanalytic	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < stochtraj_anistorque_checkanalytic.m:57 < run_test.m:6
+stochtraj_arraypothist	ERROR	Could not parse function source 'easyspin/tests/stochtraj_arraypothist.m':82:16: Syntax error at position 2177: 'colormap' command syntax does not support 'hsv' (found: ' ') < run_test.m:6
+stochtraj_arraypottauc	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < stochtraj_arraypottauc.m:26 < run_test.m:6
+stochtraj_convergence	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < stochtraj_convergence.m:20 < run_test.m:6
+stochtraj_freediffhist	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < stochtraj_freediffhist.m:20 < run_test.m:6
+stochtraj_freedifftauc	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < stochtraj_freedifftauc.m:13 < run_test.m:6
+stochtraj_jumpcycle	PASS	
+stochtraj_jumphist	ERROR	Undefined function: expm < stochtraj_jump.m:162 < stochtraj_jumphist.m:16
+stochtraj_jumprates	ERROR	Undefined function: expm < stochtraj_jump.m:162 < stochtraj_jumprates.m:27
+stochtraj_mininput	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < stochtraj_mininput.m:13 < run_test.m:6
+stochtraj_quatonly	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < stochtraj_quatonly.m:13 < run_test.m:6
+stochtraj_singletraj	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < stochtraj_singletraj.m:8 < run_test.m:6
+stochtraj_startdistribution	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < stochtraj_startdistribution.m:24 < run_test.m:6
+stochtraj_wignerdquat_checkanalytic	ERROR	shape mismatch for slice assign < stochtraj_wignerdquat_checkanalytic.m:31 < run_test.m:6
+stochtraj_wignerdquat_wignerd	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < stochtraj_wignerdquat_wignerd.m:21 < run_test.m:6
+stochtraj_wignerpothist	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < stochtraj_wignerpothist.m:38 < run_test.m:6
+stochtraj_wignerpottauc	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < stochtraj_wignerpottauc.m:22 < run_test.m:6
+syssymm_dvecframe	TIMEOUT	stopped at the limit of 60 s
+syssymm_fullmatrices	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < syssymm_fullmatrices.m:61 < syssymm_fullmatrices.m:48
+syssymm_groups	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < syssymm_groups.m:115 < run_test.m:6
+syssymm_smallterms	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < syssymm_smallterms.m:39 < syssymm_smallterms.m:10
+syssymm_spinlabels	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < syssymm_spinlabels.m:20 < syssymm_spinlabels.m:7
+syssymm_state	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < syssymm_state.m:81 < syssymm_state.m:11
+tensor_cart2sph_explicit	PASS	
+tensor_sph2cart_inverse	PASS	
+timeevenstate_basic	TIMEOUT	stopped at the limit of 60 s
+transmitter_compression	TIMEOUT	stopped at the limit of 60 s
+transmitter_selfconsistency	TIMEOUT	stopped at the limit of 60 s
+unitconvert_explicit	PASS	
+unitconvert_roundtrip	PASS	
+unitconvert_syntax	PASS	
+validatespinsys_fullframe	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < validatespinsys_fullframe.m:33 < run_test.m:6
+validatespinsys_g	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < validatespinsys_g.m:9 < run_test.m:6
+validatespinsys_lwanisog	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < validatespinsys_lwanisog.m:14 < run_test.m:6
+validatespinsys_nucscell	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < validatespinsys_nucscell.m:7 < run_test.m:6
+validatespinsys_spinzero	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < validatespinsys_spinzero.m:16 < run_test.m:6
+validatespinsys_straincov	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < validatespinsys_straincov.m:16 < run_test.m:6
+validatespinsys_strainderiv	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < validatespinsys_strainderiv.m:46 < run_test.m:6
+validatespinsys_strainobsolete	ERROR	Could not compose function source 'easyspin/tests/validatespinsys_strainobsolete.m': failed to read companion source 'easyspin/tests/./resfields_nonequipop_SCRPprecursors.m': invalid utf-8 sequence of 1 bytes from index 356 < run_test.m:6
+validatespinsys_strainpars	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < validatespinsys_strainpars.m:21 < run_test.m:6
+validatespinsys_symmatrix	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < validatespinsys_symmatrix.m:12 < run_test.m:6
+vec2ang_111	PASS	
+vec2ang_canonical	PASS	
+vec2ang_erotconsistency	PASS	
+vec2ang_letters	PASS	
+vec2ang_oneoutput	PASS	
+vec2ang_orientation	PASS	
+vec2ang_threeinputs	PASS	
+voigtian_dispersion	PASS	
+voigtian_explicit	PASS	
+voigtian_gaussian	PASS	
+voigtian_lorentzian	PASS	
+voigtian_position	PASS	
+voigtian_syntax	PASS	
+wigner3j_allzeros	PASS	
+wigner3j_explicit	PASS	
+wigner3j_largevalues	PASS	
+wigner3j_mlargerthanj	PASS	
+wigner3j_orthogonality	TIMEOUT	stopped at the limit of 60 s
+wigner3j_recursion_halfint	PASS	
+wigner3j_recursion_jmin0	PASS	
+wigner3j_specialvalues	PASS	
+wigner3j_syntax	PASS	
+wigner3j_values	PASS	
+wigner3j_verylarge	PASS	
+wigner6j_nonzerovals	PASS	
+wigner6j_syntax	PASS	
+wignerd_anglevector	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < wignerd_anglevector.m:19 < run_test.m:6
+wignerd_invalidm	TIMEOUT	stopped at the limit of 60 s
+wignerd_singlevalues	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < wignerd_singlevalues.m:18 < run_test.m:6
+wignerd_syntax	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < wignerd_syntax.m:14 < run_test.m:6
+wignerd_value1	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < wignerd_value1.m:7 < run_test.m:6
+wignerd_value12	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < wignerd_value12.m:7 < run_test.m:6
+wignerd_value2	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < wignerd_value2.m:7 < run_test.m:6
+wignerd_value32	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < wignerd_value32.m:7 < run_test.m:6
+wignerd_zerobeta	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < wignerd_zerobeta.m:8 < run_test.m:6
+xml2struct_filename	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < xml2struct_filename.m:12 < run_test.m:6
+xml2struct_mixedcontent	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < xml2struct_mixedcontent.m:9 < run_test.m:6
+xml2struct_names	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < xml2struct_names.m:11 < run_test.m:6
+xml2struct_procinstr	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < xml2struct_procinstr.m:9 < run_test.m:6
+xml2struct_textcdatacomment	ERROR	Could not lower function source 'easyspin/easyspin/runprivate.m': contextual end cannot share an index list with variable-width argument expansion < xml2struct_textcdatacomment.m:9 < run_test.m:6
+zfsframes_syntax	PASS	

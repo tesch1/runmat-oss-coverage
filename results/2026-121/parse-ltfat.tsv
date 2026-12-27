@@ -1,0 +1,30 @@
+comp/comp_dgt_ola.m	FAIL	expected ']'; found `W` < line 6
+comp/comp_dgtreal_ola.m	FAIL	expected ']'; found `W` < line 6
+filterbank/u2nonucfmt.m	FAIL	expanding selectors require ordered subscript-path lowering < line 67
+operators/framemulappr.m	FAIL	expected ']'; found `M` < line 45
+reference/ref_idgt_fb.m	FAIL	unexpected token: Assign; found `=` < line 66
+reference/ref_pconv_ola_fir2long.m	FAIL	unexpected token: Assign; found `=` < line 20
+reference/ref_pconv_ola_postpad.m	FAIL	unexpected token: Assign; found `=` < line 20
+reference/ref_pfilt_1.m	FAIL	expected ']'; found `W` < line 7
+test_all_ltfat.m	FAIL	unexpected token: Global; found `global` < line 102
+testing/test_all_ltfat.m	FAIL	unexpected token: Global; found `global` < line 119
+testing/test_fwt.m	FAIL	unexpected end of input < line 185
+testing/test_ufwt.m	FAIL	unexpected end of input < line 156
+testing/test_uwfbt.m	FAIL	unexpected end of input < line 127
+testing/test_uwpfbt.m	FAIL	unexpected end of input < line 142
+testing/test_wfbt.m	FAIL	unexpected end of input < line 143
+testing/test_wpfbt.m	FAIL	unexpected end of input < line 144
+thirdparty/sparsify/greed_gp.m	FAIL	expected ']'; found `n2` < line 100
+thirdparty/sparsify/greed_mp.m	FAIL	expected ']'; found `n2` < line 97
+thirdparty/sparsify/greed_nomp.m	FAIL	expected ']'; found `n2` < line 114
+thirdparty/sparsify/greed_ols.m	FAIL	expected ']'; found `n2` < line 100
+thirdparty/sparsify/greed_omp.m	FAIL	expected ']'; found `n2` < line 128
+thirdparty/sparsify/greed_pcgp.m	FAIL	expected ']'; found `n2` < line 102
+thirdparty/sparsify/nonlin_gg.m	FAIL	expected ']'; found `n2` < line 92
+thirdparty/sparsify/private/SubsetCG.m	FAIL	expected ']'; found `Residual` < line 1
+thirdparty/sparsify/private/UpdateCholesky.m	FAIL	expected ']'; found `n` < line 21
+thirdparty/sparsify/private/greed_omp_cg.m	FAIL	expected ']'; found `n2` < line 99
+thirdparty/sparsify/private/greed_omp_chol.m	FAIL	expected ']'; found `n2` < line 94
+thirdparty/sparsify/private/greed_omp_linsolve.m	FAIL	expected ']'; found `n2` < line 94
+thirdparty/sparsify/private/greed_omp_pinv.m	FAIL	expected ']'; found `n2` < line 95
+thirdparty/sparsify/private/greed_omp_qr.m	FAIL	expected ']'; found `n2` < line 93

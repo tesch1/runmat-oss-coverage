@@ -1,0 +1,23 @@
+easyspin/esfit.m	FAIL	expanding selectors require ordered subscript-path lowering < line 635
+easyspin/private/s_sequencer.m	TIMEOUT	stopped at the limit of 60 s
+easyspin/private/validatespinsys.m	TIMEOUT	stopped at the limit of 60 s
+easyspin/resfields.m	TIMEOUT	stopped at the limit of 60 s
+easyspin/saffron.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 2677
+examples/pulse evolve/pulsprof.m	CRASH	exit 1, no result: Error: Failed to read script file: pulsprof.m: invalid utf-8 sequence of 1 bytes from index 484
+examples/pulse evolve/threepeseem.m	CRASH	exit 1, no result: Error: Failed to read script file: threepeseem.m: invalid utf-8 sequence of 1 bytes from index 379
+examples/pulse evolve/twopecho.m	CRASH	exit 1, no result: Error: Failed to read script file: twopecho.m: invalid utf-8 sequence of 1 bytes from index 336
+examples/pulse evolve/twopeseem.m	CRASH	exit 1, no result: Error: Failed to read script file: twopeseem.m: invalid utf-8 sequence of 1 bytes from index 351
+examples/pulse shaping/Downconversion.m	CRASH	exit 1, no result: Error: Failed to read script file: Downconversion.m: invalid utf-8 sequence of 1 bytes from index 465
+examples/pulse shaping/IQupconversion.m	CRASH	exit 1, no result: Error: Failed to read script file: IQupconversion.m: invalid utf-8 sequence of 1 bytes from index 420
+examples/pulse shaping/SSBupconversion.m	CRASH	exit 1, no result: Error: Failed to read script file: SSBupconversion.m: invalid utf-8 sequence of 1 bytes from index 504
+examples/pulse shaping/chirpechopulses.m	CRASH	exit 1, no result: Error: Failed to read script file: chirpechopulses.m: invalid utf-8 sequence of 1 bytes from index 341
+examples/pulse shaping/higherordersechpulses.m	CRASH	exit 1, no result: Error: Failed to read script file: higherordersechpulses.m: invalid utf-8 sequence of 1 bytes from index 792
+examples/pulse shaping/sechtanhinversionpulse.m	CRASH	exit 1, no result: Error: Failed to read script file: sechtanhinversionpulse.m: invalid utf-8 sequence of 1 bytes from index 538
+releasing/buildsystem/esbuild.m	FAIL	invalid MIR expression region: MIR end expression is not enclosed by a contextual index component < line 1
+tests/nucspinadd_fullnqi.m	FAIL	unexpected token: Newline; found ` ` < line 38
+tests/resfields_nonequipop_SCRPprecursors.m	CRASH	exit 1, no result: Error: Failed to read script file: resfields_nonequipop_SCRPprecursors.m: invalid utf-8 sequence of 1 bytes from index 356
+tests/resfreqs_matrix_nonequipop_SCRPprecursors.m	CRASH	exit 1, no result: Error: Failed to read script file: resfreqs_matrix_nonequipop_SCRPprecursors.m: invalid utf-8 sequence of 1 bytes from index 346
+tests/rfmixer_IQupconv.m	CRASH	exit 1, no result: Error: Failed to read script file: rfmixer_IQupconv.m: invalid utf-8 sequence of 1 bytes from index 161
+tests/rfmixer_digdownconv.m	CRASH	exit 1, no result: Error: Failed to read script file: rfmixer_digdownconv.m: invalid utf-8 sequence of 1 bytes from index 160
+tests/rfmixer_upconv.m	CRASH	exit 1, no result: Error: Failed to read script file: rfmixer_upconv.m: invalid utf-8 sequence of 1 bytes from index 215
+tests/stochtraj_arraypothist.m	FAIL	'colormap' command syntax does not support 'hsv'; found ` ` < line 82

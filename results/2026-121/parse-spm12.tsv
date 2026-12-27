@@ -1,0 +1,426 @@
+@file_array/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+compat/spm_spm_ui.m	FAIL	expected ']'; found `j` < line 1232
+compat/spm_tbx_config2cfg.m	FAIL	expected ']'; found `defaults` < line 53
+config/spm_cfg_eeg_dipfit.m	FAIL	expanding selectors require ordered subscript-path lowering < line 155
+config/spm_cfg_eeg_inv_extract.m	FAIL	expanding selectors require ordered subscript-path lowering < line 102
+config/spm_cfg_eeg_inv_invert.m	FAIL	expanding selectors require ordered subscript-path lowering < line 256
+config/spm_cfg_eeg_inv_invertiter.m	FAIL	expected ']'; found `D` < line 534
+config/spm_cfg_eeg_inv_mix.m	FAIL	expanding selectors require ordered subscript-path lowering < line 131
+config/spm_cfg_eeg_inv_prepro.m	FAIL	expanding selectors require ordered subscript-path lowering < line 208
+config/spm_cfg_eeg_inv_results.m	FAIL	expanding selectors require ordered subscript-path lowering < line 100
+config/spm_cfg_eeg_inv_simulate.m	FAIL	expanding selectors require ordered subscript-path lowering < line 312
+config/spm_cfg_eeg_momentfit.m	FAIL	expanding selectors require ordered subscript-path lowering < line 166
+config/spm_run_dcm_bms.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 441
+external/bemcp/bemcp_example.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 614
+external/ctf/addCTFtrial.m	FAIL	expected ']'; found `nDim` < line 1110
+external/ctf/getCTFdata.m	FAIL	expected ']'; found `chan_index` < line 195
+external/ctf/setCTFDataBalance.m	FAIL	expected ']'; found `MEGorder` < line 371
+external/ctf/writeCTFds.m	FAIL	expected ']'; found `len_chanNames` < line 237
+external/ctf/writeRes4.m	FAIL	expected ']'; found `len_chanNames` < line 78
+external/fieldtrip/connectivity/private/ft_warning.m	FAIL	MIR cell index lowering expects expression selectors < line 58
+external/fieldtrip/external/stats/tinv.m	FAIL	expected ']'; found `p` < line 16
+external/fieldtrip/fileio/ft_filetype.m	TIMEOUT	stopped at the limit of 60 s
+external/fieldtrip/fileio/ft_read_header.m	TIMEOUT	stopped at the limit of 60 s
+external/fieldtrip/fileio/private/ft_checkdata.m	FAIL	expected ']'; found `y` < line 1399
+external/fieldtrip/fileio/private/ft_headcoordinates.m	FAIL	unexpected token: Newline; found ` ` < line 160
+external/fieldtrip/fileio/private/ft_warning.m	FAIL	MIR cell index lowering expects expression selectors < line 58
+external/fieldtrip/fileio/private/np_read_splitted_fileinfo.m	CRASH	exit 1, no result: Error: Failed to read script file: np_read_splitted_fileinfo.m: invalid utf-8 sequence of 1 bytes from index 2174
+external/fieldtrip/fileio/private/np_readdata.m	CRASH	exit 1, no result: Error: Failed to read script file: np_readdata.m: invalid utf-8 sequence of 1 bytes from index 1733
+external/fieldtrip/fileio/private/plx_orig_header.m	FAIL	expected ']'; found `orig` < line 44
+external/fieldtrip/fileio/private/read_asa.m	FAIL	expected ']'; found `rem` < line 158
+external/fieldtrip/fileio/private/read_ctf_coef.m	MEMORY	stopped at the limit of 8 GB
+external/fieldtrip/fileio/private/read_neuralynx_nst.m	CRASH	exit 1, no result: Error: Failed to read script file: read_neuralynx_nst.m: invalid utf-8 sequence of 1 bytes from index 1335
+external/fieldtrip/fileio/private/read_neuralynx_ntt.m	CRASH	exit 1, no result: Error: Failed to read script file: read_neuralynx_ntt.m: invalid utf-8 sequence of 1 bytes from index 1331
+external/fieldtrip/fileio/private/read_neuroshare.m	FAIL	expected ']'; found `err` < line 83
+external/fieldtrip/fileio/private/read_neurosim_evolution.m	FAIL	expected ']'; found `hdr` < line 125
+external/fieldtrip/fileio/private/read_neurosim_spikes.m	FAIL	expected ']'; found `spike` < line 96
+external/fieldtrip/fileio/private/read_sbin_data.m	FAIL	expected ']'; found `count` < line 135
+external/fieldtrip/fileio/private/read_shm_data.m	FAIL	expected ']'; found `msgId` < line 31
+external/fieldtrip/fileio/private/read_shm_event.m	FAIL	expected ']'; found `msgId` < line 38
+external/fieldtrip/fileio/private/read_shm_header.m	FAIL	expected ']'; found `msgId` < line 33
+external/fieldtrip/fileio/private/read_yokogawa_header.m	FAIL	expected ']'; found `ver` < line 62
+external/fieldtrip/forward/ft_headmodel_localspheres.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 107
+external/fieldtrip/forward/private/ft_headcoordinates.m	FAIL	unexpected token: Newline; found ` ` < line 160
+external/fieldtrip/forward/private/ft_warning.m	FAIL	MIR cell index lowering expects expression selectors < line 58
+external/fieldtrip/ft_connectivityanalysis.m	FAIL	expanding selectors require ordered subscript-path lowering < line 837
+external/fieldtrip/ft_databrowser.m	FAIL	expected ']'; found `ind_minmax` < line 1039
+external/fieldtrip/ft_defacevolume.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 173
+external/fieldtrip/ft_electrodeplacement.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 986
+external/fieldtrip/ft_electroderealign.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 361
+external/fieldtrip/ft_headmovement.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 240
+external/fieldtrip/ft_interactiverealign.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 331
+external/fieldtrip/ft_megrealign.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 359
+external/fieldtrip/ft_neighbourplot.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 137
+external/fieldtrip/ft_sourcedescriptives.m	TIMEOUT	stopped at the limit of 60 s
+external/fieldtrip/ft_sourceplot.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 1379
+external/fieldtrip/inverse/harmony.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 2204: {} versus {23} < line 1
+external/fieldtrip/inverse/minimumnormestimate.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 2109: {} versus {26} < line 1
+external/fieldtrip/inverse/private/ft_warning.m	FAIL	MIR cell index lowering expects expression selectors < line 58
+external/fieldtrip/inverse/private/mkfilt_eloreta.m	CRASH	exit 1, no result: Error: Failed to read script file: mkfilt_eloreta.m: invalid utf-8 sequence of 1 bytes from index 870
+external/fieldtrip/plotting/ft_plot_cloud.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 747
+external/fieldtrip/plotting/ft_plot_dipole.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 185
+external/fieldtrip/plotting/ft_plot_mesh.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 507
+external/fieldtrip/plotting/ft_plot_ortho.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 172
+external/fieldtrip/plotting/ft_plot_patch.m	FAIL	expected ']'; found `minind` < line 232
+external/fieldtrip/plotting/ft_plot_sens.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 450
+external/fieldtrip/plotting/ft_plot_slice.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 542
+external/fieldtrip/plotting/ft_plot_topo3d.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 221
+external/fieldtrip/plotting/ft_select_voxel.m	FAIL	expected ']'; found `v` < line 64
+external/fieldtrip/plotting/private/ft_warning.m	FAIL	MIR cell index lowering expects expression selectors < line 58
+external/fieldtrip/plotting/private/select3d.m	FAIL	expected ']'; found `b` < line 121
+external/fieldtrip/preproc/private/ft_warning.m	FAIL	MIR cell index lowering expects expression selectors < line 58
+external/fieldtrip/private/dimassign.m	FAIL	expected identifier; expected identifier; found `(` < line 44
+external/fieldtrip/private/moviefunction.m	FAIL	expected ']'; found `tmpmax` < line 1047
+external/fieldtrip/private/prepare_mesh_hexahedral.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `clear` < line 132
+external/fieldtrip/private/rejectvisual_channel.m	FAIL	expanding selectors require ordered subscript-path lowering < line 250
+external/fieldtrip/private/rejectvisual_trial.m	FAIL	expanding selectors require ordered subscript-path lowering < line 247
+external/fieldtrip/private/select3d.m	FAIL	expected ']'; found `b` < line 121
+external/fieldtrip/private/sphericalSplineInterpolate.m	FAIL	expected ']'; found `Hds` < line 44
+external/fieldtrip/private/statistics_wrapper.m	FAIL	expanding selectors require ordered subscript-path lowering < line 579
+external/fieldtrip/private/univariate2bivariate.m	FAIL	expanding selectors require ordered subscript-path lowering < line 229
+external/fieldtrip/specest/private/ft_warning.m	FAIL	MIR cell index lowering expects expression selectors < line 58
+external/fieldtrip/utilities/ft_checkdata.m	FAIL	expected ']'; found `y` < line 1399
+external/fieldtrip/utilities/ft_compile_standalone.m	FAIL	expected identifier; expected identifier; found `;` < line 34
+external/fieldtrip/utilities/ft_debug.m	FAIL	MIR cell index lowering expects expression selectors < line 57
+external/fieldtrip/utilities/ft_determine_coordsys.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 137
+external/fieldtrip/utilities/ft_error.m	FAIL	MIR cell index lowering expects expression selectors < line 34
+external/fieldtrip/utilities/ft_headcoordinates.m	FAIL	unexpected token: Newline; found ` ` < line 160
+external/fieldtrip/utilities/ft_info.m	FAIL	MIR cell index lowering expects expression selectors < line 57
+external/fieldtrip/utilities/ft_notice.m	FAIL	MIR cell index lowering expects expression selectors < line 57
+external/fieldtrip/utilities/ft_warning.m	FAIL	MIR cell index lowering expects expression selectors < line 58
+external/mne/mne_read_stc_file.m	FAIL	expected ']'; found `count` < line 56
+matlabbatch/cfg_util.m	FAIL	expanding selectors require ordered subscript-path lowering < line 834
+spm_ADEM.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 813
+spm_ALAP.m	FAIL	expected ']'; found `w` < line 411
+spm_DEM_F.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 69
+spm_DEM_R.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 87
+spm_DEM_embed.m	FAIL	expected ']'; found `N` < line 25
+spm_DEM_eval.m	FAIL	expected ']'; found `D` < line 183
+spm_DEM_qH.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 34
+spm_DEM_qP.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 68
+spm_DEM_qU.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 96
+spm_DFP.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 664
+spm_DFP_plot.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 70
+spm_GDEM.m	FAIL	expected ']'; found `dE` < line 371
+spm_LAPF.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 867
+spm_LAPS.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 880
+spm_MDP_da.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 29
+spm_Markov_blanket.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 211
+spm_api_bmc.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 65
+spm_bms_display_ROI.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 165
+spm_bms_display_vox.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 57
+spm_cva_ui.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 262
+spm_dcm_HMM_plot.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 59
+spm_dcm_average.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 123
+spm_dcm_bmc_peb.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 189
+spm_dcm_bmr.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 220
+spm_dcm_bmr_all.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 264
+spm_dcm_compare.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 90
+spm_dcm_diagnose.m	FAIL	expected ']'; found `i` < line 136
+spm_dcm_fmri_check.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 142
+spm_dcm_fmri_csd_results.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 134
+spm_dcm_fmri_graph_gen.m	FAIL	expected ']'; found `m` < line 55
+spm_dcm_fmri_mar.m	FAIL	expected ']'; found `Hz` < line 188
+spm_dcm_graph_functional.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 139
+spm_dcm_loo.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 98
+spm_dcm_peb_bmc.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 137
+spm_dcm_peb_bmc_fam.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 233
+spm_dcm_peb_review.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 421
+spm_dcm_peb_rnd.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 111
+spm_dcm_post_hoc_old.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 271
+spm_dcm_review.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 167
+spm_dcm_search.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 206
+spm_dcm_sessions.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 93
+spm_dcm_sparse.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 212
+spm_design_within_subject.m	FAIL	expected ']'; found `cci` < line 36
+spm_diff_dx.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 55
+spm_eeg_correct_sensor_data.m	FAIL	expanding selectors require ordered subscript-path lowering < line 127
+spm_eeg_inv_checkdatareg.m	FAIL	'axis' command syntax does not support 'normal'; found `;` < line 89
+spm_eeg_inv_checkforward.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 79
+spm_eeg_inv_checkmeshes.m	FAIL	'axis' command syntax accepts only one argument; found `;` < line 83
+spm_eeg_inv_datareg.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 127
+spm_eeg_inv_extract_ui.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 86
+spm_eeg_inv_results_display.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 90
+spm_eeg_inv_vb_ecd_gui.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 384
+spm_eeg_inv_visu3D_api.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 281
+spm_eeg_invert.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 346
+spm_eeg_invert_classic.m	FAIL	expected ']'; found `E` < line 388
+spm_eeg_invert_classic_mix.m	FAIL	expected ']'; found `E` < line 273
+spm_eeg_invert_display.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 168
+spm_eeg_invert_prepro.m	FAIL	expected ']'; found `E` < line 293
+spm_eeg_invertiter.m	FAIL	expected ']'; found `Dtest` < line 59
+spm_eeg_prep.m	FAIL	expanding selectors require ordered subscript-path lowering < line 139
+spm_eeg_prep_ui.m	FAIL	expanding selectors require ordered subscript-path lowering < line 1082
+spm_eeg_simulate.m	FAIL	expected ']'; found `b1` < line 103
+spm_eeg_spatial_confounds.m	FAIL	expanding selectors require ordered subscript-path lowering < line 56
+spm_est_V.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 125
+spm_figure.m	FAIL	'axis' command syntax accepts only one argument; found `;` < line 1143
+spm_fmin.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 62
+spm_fp_display_density.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 62
+spm_fp_display_nullclines.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 43
+spm_fx_hdm.m	FAIL	unexpected token: Assign; found `=` < line 76
+spm_get_bbox.m	FAIL	expected ']'; found `Y` < line 102
+spm_get_matdim.m	FAIL	expected ']'; found `VX` < line 46
+spm_gn_fmin.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 80
+spm_gx_fmri.m	FAIL	expected ']'; found `m` < line 66
+spm_hdm_priors.m	FAIL	expected ']'; found `J` < line 105
+spm_hdm_ui.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 163
+spm_int_E.m	FAIL	expected ']'; found `D` < line 110
+spm_large_dcm_reduce.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 91
+spm_mb_ui.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 327
+spm_mesh_render.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 65: {0} versus {} < line 1
+spm_mip_ui.m	FAIL	expected ']'; found `x` < line 717
+spm_mvb_bmc.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 82
+spm_mvb_cvk_display.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 41
+spm_mvb_display.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 47
+spm_mvb_p.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 97
+spm_nlsi_AI.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 262
+spm_nlsi_GN_H.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 154
+spm_nlsi_Newton.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 206
+spm_non_sphericity.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 33: {2} versus {} < line 1
+spm_orthviews.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 1070: {29} versus {} < line 1
+spm_peb_ppi.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 513
+spm_preproc.m	TIMEOUT	stopped at the limit of 60 s
+spm_preproc8.m	TIMEOUT	stopped at the limit of 60 s
+spm_regions.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 324
+spm_spy.m	FAIL	'axis' command syntax does not support 'normal'; found ` ` < line 24
+tests/ROBOT_DCM_EEG.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 130
+tests/ROBOT_DCM_fMRI.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 100
+toolbox/DAiSS/bf_output_PLI.m	FAIL	expected ']'; found `ind` < line 197
+toolbox/DAiSS/bf_output_image_dics.m	FAIL	expanding selectors require ordered subscript-path lowering < line 329
+toolbox/DAiSS/bf_output_image_power.m	FAIL	expanding selectors require ordered subscript-path lowering < line 249
+toolbox/DAiSS/bf_output_montage.m	FAIL	expected ']'; found `ind` < line 140
+toolbox/DAiSS/bf_regularise_roi.m	FAIL	expected ']'; found `mind` < line 84
+toolbox/DAiSS/bf_sources.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 151
+toolbox/DAiSS/private/GALA_clustering.m	FAIL	expected ']'; found `md` < line 39
+toolbox/DAiSS/private/GALA_find_localmin.m	FAIL	expected ']'; found `mi` < line 56
+toolbox/DAiSS/private/GALA_invert.m	FAIL	expected ']'; found `E` < line 58
+toolbox/DAiSS/private/champagne_aug2015.m	FAIL	expected ']'; found `x` < line 34
+toolbox/DAiSS/private/mkfilt_eloreta_v2.m	FAIL	expected ']'; found `ng` < line 24
+toolbox/DAiSS/private/vbfa_aug2015.m	FAIL	expected ']'; found `d` < line 29
+toolbox/DEM/ADEM_SHC_demo.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 77
+toolbox/DEM/ADEM_cost.m	FAIL	expected ']'; found `Y` < line 105
+toolbox/DEM/ADEM_cost_SHC.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 122
+toolbox/DEM/ADEM_cued_response.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 241
+toolbox/DEM/ADEM_eyeblink.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 245
+toolbox/DEM/ADEM_learning_Q.m	FAIL	expected ']'; found `x` < line 62
+toolbox/DEM/ADEM_lorenz_entropy.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 158
+toolbox/DEM/ADEM_lorenz_surprise.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 118
+toolbox/DEM/ADEM_motor.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 112
+toolbox/DEM/ADEM_mountaincar_loss.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 133
+toolbox/DEM/ADEM_mountaincar_loss_1.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 132
+toolbox/DEM/ADEM_mountaincar_loss_2.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 137
+toolbox/DEM/ADEM_mountaincar_loss_3.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 137
+toolbox/DEM/ADEM_mountaincar_loss_4.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 112
+toolbox/DEM/ADEM_mountaincar_loss_5.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 114
+toolbox/DEM/ADEM_observe.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 156
+toolbox/DEM/ADEM_occulomotor_delays.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 194
+toolbox/DEM/ADEM_response_set.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 159
+toolbox/DEM/ADEM_salience.m	FAIL	expected ']'; found `L` < line 164
+toolbox/DEM/ADEM_visual.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 94
+toolbox/DEM/ALAP_demo_attenuation.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 143
+toolbox/DEM/DEMO_BAYES_FACTORS.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 103
+toolbox/DEM/DEMO_BMR_PEB.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 248
+toolbox/DEM/DEMO_CVA_RSA.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 127
+toolbox/DEM/DEMO_DCM_PEB.m	FAIL	expected ']'; found `Nm` < line 278
+toolbox/DEM/DEMO_DCM_PEB_FIT.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 277
+toolbox/DEM/DEMO_DCM_PEB_REC.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 189
+toolbox/DEM/DEMO_GROUP_PEB.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 168
+toolbox/DEM/DEMO_Lindley_paradox.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 129
+toolbox/DEM/DEMO_MDP_maze.m	FAIL	'axis' command syntax accepts only one argument; found `,` < line 177
+toolbox/DEM/DEMO_MDP_questions.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 709
+toolbox/DEM/DEMO_MDP_voice.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 663
+toolbox/DEM/DEMO_SLR.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 75
+toolbox/DEM/DEMO_VL.m	FAIL	expected ']'; found `pC` < line 31
+toolbox/DEM/DEMO_niche_construction.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 258
+toolbox/DEM/DEM_FEP_Least_Action.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 77
+toolbox/DEM/DEM_FEP_Lorenz.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 122
+toolbox/DEM/DEM_HB_and_LE.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 98
+toolbox/DEM/DEM_MDP_decision.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 204
+toolbox/DEM/DEM_cells.m	FAIL	expected identifier; expected identifier; found ` ` < line 33
+toolbox/DEM/DEM_cells_cells.m	FAIL	expected identifier; expected identifier; found ` ` < line 35
+toolbox/DEM/DEM_coupled_oscillators.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 201
+toolbox/DEM/DEM_demo_ALAP.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 110
+toolbox/DEM/DEM_demo_Bayesian_Model_Reduction.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 133
+toolbox/DEM/DEM_demo_CM_Lorenz.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 101
+toolbox/DEM/DEM_demo_Cornsweet.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 39
+toolbox/DEM/DEM_demo_DCM_LAP.m	FAIL	expected ']'; found `pC` < line 111
+toolbox/DEM/DEM_demo_DEM.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 50
+toolbox/DEM/DEM_demo_EM.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 100
+toolbox/DEM/DEM_demo_GF_and_KF.m	FAIL	expected ']'; found `S` < line 58
+toolbox/DEM/DEM_demo_GLM.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 44
+toolbox/DEM/DEM_demo_Gabor.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 47
+toolbox/DEM/DEM_demo_LAP.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 88
+toolbox/DEM/DEM_demo_Lagrangian.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 39
+toolbox/DEM/DEM_demo_Lagrangian_flow.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 69
+toolbox/DEM/DEM_demo_Laplace.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 60
+toolbox/DEM/DEM_demo_Lorenz.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 58
+toolbox/DEM/DEM_demo_MDP_DEM.m	FAIL	'axis' command syntax accepts only one argument; found `,` < line 493
+toolbox/DEM/DEM_demo_MDP_X.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 183
+toolbox/DEM/DEM_demo_MDP_XX.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 195
+toolbox/DEM/DEM_demo_MDP_fit.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 177
+toolbox/DEM/DEM_demo_MDP_habits.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 169
+toolbox/DEM/DEM_demo_MDP_maze.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 160
+toolbox/DEM/DEM_demo_MDP_reading.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 329
+toolbox/DEM/DEM_demo_MDP_rule.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 220
+toolbox/DEM/DEM_demo_MDP_search.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 279
+toolbox/DEM/DEM_demo_MMN.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 137
+toolbox/DEM/DEM_demo_PEB.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 56
+toolbox/DEM/DEM_demo_Posner.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 141
+toolbox/DEM/DEM_demo_SOC.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 80
+toolbox/DEM/DEM_demo_connectivity_fMRI.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 122
+toolbox/DEM/DEM_demo_contact_lens.m	FAIL	expected ']'; found `S` < line 69
+toolbox/DEM/DEM_demo_convolution.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 54
+toolbox/DEM/DEM_demo_convolution_LAP.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 109
+toolbox/DEM/DEM_demo_dendrite.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 142
+toolbox/DEM/DEM_demo_double_well.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 44
+toolbox/DEM/DEM_demo_duet.m	FAIL	expected ']'; found `j` < line 171
+toolbox/DEM/DEM_demo_fMRI_HMM.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 198
+toolbox/DEM/DEM_demo_fMRI_PEB.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 123
+toolbox/DEM/DEM_demo_factor_analysis.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 42
+toolbox/DEM/DEM_demo_filtering.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 68
+toolbox/DEM/DEM_demo_hdm.m	FAIL	expected ']'; found `pC` < line 18
+toolbox/DEM/DEM_demo_hdm_LAP.m	FAIL	expected ']'; found `pC` < line 31
+toolbox/DEM/DEM_demo_hdm_SCK.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 135
+toolbox/DEM/DEM_demo_induced_fMRI.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 94
+toolbox/DEM/DEM_demo_large_fMRI.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 84
+toolbox/DEM/DEM_demo_lorenz_LAP.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 120
+toolbox/DEM/DEM_demo_modes_fMRI.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 119
+toolbox/DEM/DEM_demo_song_inference.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 90
+toolbox/DEM/DEM_demo_song_priors.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 103
+toolbox/DEM/DEM_demo_texture.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 150
+toolbox/DEM/DEM_evidence_accumulation.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 90
+toolbox/DEM/DEM_get_faces.m	FAIL	expected ']'; found `j` < line 37
+toolbox/DEM/DEM_morphogenesis.m	FAIL	expected identifier; expected identifier; found ` ` < line 31
+toolbox/DEM/DEM_path_integrals.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 56
+toolbox/DEM/DEM_self_entropy.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 114
+toolbox/DEM/DFP_demo_double_well.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 17
+toolbox/DEM/FEP_MB_demo.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 144
+toolbox/DEM/FEP_Manifold.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 144
+toolbox/DEM/FEP_fluctuations.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 140
+toolbox/DEM/FEP_physics.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 119
+toolbox/DEM/FEP_self_entropy.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 140
+toolbox/DEM/KLDemo.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 115
+toolbox/DEM/MDP_DEM_Oculomotion_Pharma_demo.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 327
+toolbox/DEM/MDP_DEM_Oculomotion_demo.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 272
+toolbox/DEM/MDP_Heart_Beat.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 107
+toolbox/DEM/spm_ADEM_cue_rt.m	FAIL	expected ']'; found `j` < line 61
+toolbox/DEM/spm_ADEM_set_rt.m	FAIL	expected ']'; found `j` < line 65
+toolbox/DEM/spm_DEM_ERP_demo.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 122
+toolbox/DEM/spm_DEM_play_song.m	FAIL	expected ']'; found `m` < line 25
+toolbox/DEM/spm_DEM_qC.m	FAIL	expected ']'; found `dE` < line 119
+toolbox/DEM/spm_MDP.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 289
+toolbox/DEM/spm_MDP_VB_LFP.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 123
+toolbox/DEM/spm_MDP_VB_X.m	TIMEOUT	stopped at the limit of 60 s
+toolbox/DEM/spm_MDP_VB_XX.m	TIMEOUT	stopped at the limit of 60 s
+toolbox/DEM/spm_MDP_game_KL.m	FAIL	expected ']'; found `q` < line 197
+toolbox/DEM/spm_MDP_game_optimism.m	FAIL	expected ']'; found `q` < line 227
+toolbox/DEM/spm_MDP_log_evidence.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 51
+toolbox/DEM/spm_MDP_mountain_car.m	FAIL	expected ']'; found `i` < line 121
+toolbox/DEM/spm_MDP_offer.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 171
+toolbox/DEM/spm_MDP_trust.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 187
+toolbox/DEM/spm_MDP_urn.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 188
+toolbox/DEM/spm_Manifold_solve.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 138
+toolbox/DEM/spm_SCK.m	FAIL	expected ']'; found `indss` < line 651
+toolbox/DEM/spm_cornsweet.m	FAIL	expected ']'; found `j` < line 29
+toolbox/DEM/spm_cost_SHC_path.m	FAIL	expected ']'; found `Y` < line 16
+toolbox/DEM/spm_cost_fx.m	FAIL	expected ']'; found `i` < line 24
+toolbox/DEM/spm_dem_ERP.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 45
+toolbox/DEM/spm_dem_cue_movie.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 50
+toolbox/DEM/spm_dem_mdp_movie.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 154
+toolbox/DEM/spm_dem_occlusion_movie.m	FAIL	'axis' command syntax accepts only one argument; found `,` < line 35
+toolbox/DEM/spm_dem_pursuit_movie.m	FAIL	'axis' command syntax accepts only one argument; found `,` < line 46
+toolbox/DEM/spm_dem_reach_movie.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 37
+toolbox/DEM/spm_dem_reach_plot.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 37
+toolbox/DEM/spm_dem_search_movie.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 141
+toolbox/DEM/spm_dem_search_plot.m	FAIL	'axis' command syntax accepts only one argument; found `,` < line 71
+toolbox/DEM/spm_dem_search_trajectory.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 73
+toolbox/DEM/spm_dem_set_movie.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 50
+toolbox/DEM/spm_fx_Lagrangian.m	FAIL	expected ']'; found `m` < line 10
+toolbox/DEM/spm_fx_hdm_sck.m	FAIL	unexpected token: Assign; found `=` < line 55
+toolbox/DEM/spm_fx_mountaincar.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 101
+toolbox/DEM/spm_mc_fx_2.m	FAIL	expected ']'; found `p` < line 28
+toolbox/DEM/spm_meta_model.m	FAIL	expected ']'; found `DEM` < line 207
+toolbox/DEM/spm_mountaincar_Q.m	FAIL	expected ']'; found `m` < line 16
+toolbox/DEM/spm_mountaincar_movie.m	FAIL	expected ']'; found `j` < line 35
+toolbox/DEM/spm_salience_map.m	FAIL	expected ']'; found `L` < line 1
+toolbox/DEM/spm_soup.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 136
+toolbox/DEM/spm_voice.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 260
+toolbox/DEM/spm_voice_P300.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 183
+toolbox/DEM/spm_voice_ff.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 136
+toolbox/DEM/spm_voice_fundamental.m	FAIL	expected identifier; expected identifier; found `try` < line 30
+toolbox/DEM/spm_voice_get_LEX.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 313
+toolbox/DEM/spm_voice_identity.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 103
+toolbox/DEM/spm_voice_iff.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 123
+toolbox/DEM/spm_voice_test.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 133
+toolbox/FieldMap/FieldMap.m	FAIL	expanding selectors require ordered subscript-path lowering < line 1287
+toolbox/Longitudinal/spm_groupwise_ls.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 928
+toolbox/MEEGtools/spm_eeg_dipole_waveforms.m	FAIL	expanding selectors require ordered subscript-path lowering < line 77
+toolbox/MEEGtools/spm_eeg_fix_ctf_headloc.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 216
+toolbox/MEEGtools/spm_eeg_ft_datareg_manual.m	FAIL	expected ']'; found `ok` < line 63
+toolbox/MEEGtools/spm_eeg_ft_dipolefitting.m	FAIL	expanding selectors require ordered subscript-path lowering < line 45
+toolbox/MEEGtools/spm_eeg_headplot.m	FAIL	expected ']'; found `labels` < line 266
+toolbox/MEEGtools/spm_eeg_img2maps.m	FAIL	expected ']'; found `begsample` < line 70
+toolbox/MEEGtools/spm_eeg_megheadloc.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 269
+toolbox/MEEGtools/spm_eeg_tms_correct.m	FAIL	expected ']'; found `f` < line 87
+toolbox/MEEGtools/spm_eeg_transform_cap.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 93
+toolbox/Neural_Models/DEMO_dcm_fmri_nnm.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 126
+toolbox/Neural_Models/DEMO_model_reduction_ERP.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 274
+toolbox/Neural_Models/NMDA_NMM_MFM/spm_lfp_mtf_sample.m	FAIL	expected ']'; found `M_int` < line 51
+toolbox/Neural_Models/spm_csd_demo.m	FAIL	expected identifier; expected identifier; found ` ` < line 54
+toolbox/Neural_Models/spm_dcm_Granger_Jacobian.m	FAIL	expected ']'; found `Hz` < line 124
+toolbox/Neural_Models/spm_dcm_Granger_asymmetry_demo.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 149
+toolbox/Neural_Models/spm_dcm_Granger_demo.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 195
+toolbox/Neural_Models/spm_dcm_prior_responses.m	FAIL	expected ']'; found `pC` < line 67
+toolbox/Neural_Models/spm_erp2csd_demo.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 106
+toolbox/Neural_Models/spm_ind_demo.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 108
+toolbox/Neural_Models/spm_induced_demo.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 218
+toolbox/Neural_Models/spm_induced_optimise.m	FAIL	expected ']'; found `w` < line 204
+toolbox/Neural_Models/spm_induced_optimise_parameters.m	FAIL	expected ']'; found `M` < line 1
+toolbox/Neural_Models/spm_lfp_demo.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 106
+toolbox/Neural_Models/spm_mfa_G.m	FAIL	expected ']'; found `s` < line 41
+toolbox/Neural_Models/spm_mfa_bi.m	FAIL	expected ']'; found `s` < line 30
+toolbox/Neural_Models/spm_mfa_demo.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 61
+toolbox/Neural_Models/spm_mfm_demo.m	FAIL	expected ']'; found `M` < line 73
+toolbox/Neural_Models/spm_mtf_demo.m	FAIL	expected ']'; found `i` < line 53
+toolbox/Neural_Models/spm_neil.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 53
+toolbox/Neural_Models/spm_nested_oscillations_demo.m	FAIL	expected ']'; found `MF` < line 65
+toolbox/Neural_Models/spm_opt_bfun.m	FAIL	expected ']'; found `j` < line 10
+toolbox/Neural_Models/spm_seizure_demo.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 101
+toolbox/Neural_Models/spm_sigmoid_demo.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 52
+toolbox/OldNorm/spm_affreg.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 484
+toolbox/OldNorm/spm_write_sn.m	FAIL	expected ']'; found `vox0` < line 459
+toolbox/SPEM_and_DCM/spm_SEM_gen.m	FAIL	expected ']'; found `D` < line 50
+toolbox/SRender/spm_srender.m	FAIL	'axis' command syntax accepts only one argument; found `;` < line 51
+toolbox/dcm_meeg/spm_api_nmm.m	FAIL	expected ']'; found `f` < line 139
+toolbox/dcm_meeg/spm_cmc_priors.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 154
+toolbox/dcm_meeg/spm_dcm_csd.m	FAIL	expected ']'; found `Hz` < line 222
+toolbox/dcm_meeg/spm_dcm_csd_data.m	FAIL	expected ']'; found `s` < line 219
+toolbox/dcm_meeg/spm_dcm_csd_plot.m	FAIL	expected ']'; found `pst` < line 55
+toolbox/dcm_meeg/spm_dcm_csd_priors.m	FAIL	expected ']'; found `k` < line 95
+toolbox/dcm_meeg/spm_dcm_csd_results.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 128
+toolbox/dcm_meeg/spm_dcm_csd_source_optimise.m	FAIL	expected ']'; found `PC` < line 25
+toolbox/dcm_meeg/spm_dcm_csd_source_plot.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 86
+toolbox/dcm_meeg/spm_dcm_dem.m	FAIL	expected ']'; found `DEM` < line 168
+toolbox/dcm_meeg/spm_dcm_eeg_channelmodes.m	FAIL	expected ']'; found `pC` < line 31
+toolbox/dcm_meeg/spm_dcm_erp_dipfit.m	FAIL	expanding selectors require ordered subscript-path lowering < line 118
+toolbox/dcm_meeg/spm_dcm_erp_results.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 101
+toolbox/dcm_meeg/spm_dcm_erp_viewspatial.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 158
+toolbox/dcm_meeg/spm_dcm_ind_data.m	FAIL	expected ']'; found `S` < line 379
+toolbox/dcm_meeg/spm_dcm_ind_results.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 122
+toolbox/dcm_meeg/spm_dcm_local_minima.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 44
+toolbox/dcm_meeg/spm_dcm_search_eeg.m	FAIL	expected ']'; found `N` < line 70
+toolbox/dcm_meeg/spm_dcm_ssr_results.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 93
+toolbox/dcm_meeg/spm_dcm_tfm.m	FAIL	expected ']'; found `s` < line 115
+toolbox/dcm_meeg/spm_dcm_tfm_multimodal.m	FAIL	expected ']'; found `name` < line 92
+toolbox/dcm_meeg/spm_dcm_tfm_results.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 119
+toolbox/dcm_meeg/spm_dcm_virtual_electrodes.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 153
+toolbox/dcm_meeg/spm_epileptor_demo.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 96
+toolbox/dcm_meeg/spm_erp_priors.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 132
+toolbox/dcm_meeg/spm_mmc_priors.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 137
+toolbox/dcm_meeg/spm_tfm_priors.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 161
+toolbox/dcm_meeg/spm_x_nmm.m	FAIL	expected ']'; found `M` < line 31
+toolbox/mixture/spm_mix_demo1d.m	FAIL	expected ']'; found `logev` < line 1
+toolbox/mixture/spm_mix_plot1d.m	FAIL	expected ']'; found `b` < line 51
+toolbox/spectral/spm_ccf2mar.m	FAIL	expected ']'; found `m` < line 69
+toolbox/spectral/spm_spectral_plot.m	FAIL	'axis' command syntax does not support 'square'; found `,` < line 43

@@ -1,0 +1,12 @@
+external/NIfTI_20140122/affine.m	FAIL	expected ']'; found `Y` < line 495
+external/NIfTI_20140122/collapse_nii_scan.m	FAIL	expected ']'; found `fileprefix` < line 21
+external/NIfTI_20140122/mat_into_hdr.m	FAIL	expected ']'; found `n` < line 33
+external/NIfTI_20140122/reslice_nii.m	FAIL	expected ']'; found `M` < line 106
+external/NIfTI_20140122/rri_orient.m	FAIL	expected ']'; found `rot_orient` < line 69
+external/NIfTI_20140122/rri_select_file.m	FAIL	expected ']'; found `fname` < line 425
+external/NIfTI_20140122/unxform_nii.m	FAIL	expected ']'; found `unrotate_orient` < line 25
+external/NIfTI_20140122/view_nii.m	FAIL	expected ']'; found `cbarminmax_axes` < line 1254
+external/NIfTI_20140122/view_nii_menu.m	FAIL	expected ']'; found `orient` < line 293
+external/NIfTI_20140122/xform_nii.m	FAIL	expected ']'; found `rot_orient` < line 194
+mvpa/cosmo_chunkize.m	FAIL	expanding selectors require ordered subscript-path lowering < line 122
+tests/test_classify.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `clear` < line 305

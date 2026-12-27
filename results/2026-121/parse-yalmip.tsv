@@ -1,0 +1,15 @@
+@sdpvar/blkdiag.m	FAIL	expected ']'; found `m` < line 20
+@sdpvar/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+dev/tests/robust/test_robust_13.m	FAIL	unexpected token: RParen; found `)` < line 19
+extras/@lmi/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+extras/@ndsdpvar/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+extras/compileinterfacedata.m	FAIL	expected ']'; found `neq` < line 975
+modules/global/addConvexityCuts.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 38: {0} versus {} < line 1
+modules/global/bmibnb_branch_and_bound.m	TIMEOUT	stopped at the limit of 60 s
+modules/global/bnb_branch_and_bound.m	TIMEOUT	stopped at the limit of 60 s
+modules/global/constraint_residuals.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 384: {9} versus {} < line 1
+modules/global/iterative_refinement.m	FAIL	expected ']'; found `x_s` < line 93
+modules/robust/dilate.m	CRASH	exit 1, no result: Error: Failed to read script file: dilate.m: invalid utf-8 sequence of 1 bytes from index 251
+modules/robust/dilate2.m	CRASH	exit 1, no result: Error: Failed to read script file: dilate2.m: invalid utf-8 sequence of 1 bytes from index 236
+operators/huber.m	CRASH	exit 1, no result: Error: Failed to read script file: huber.m: invalid utf-8 sequence of 1 bytes from index 59
+solvers/definesolvers.m	MEMORY	stopped at the limit of 8 GB

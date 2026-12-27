@@ -1,0 +1,230 @@
+{
+ "abstract-methods": [
+  "PASS",
+  ""
+ ],
+ "anonymous-varargin": [
+  "PASS",
+  ""
+ ],
+ "assign-to-all-elements": [
+  "ERROR",
+  "Index out of bounds"
+ ],
+ "axis-command-words": [
+  "ERROR",
+  "'axis' command syntax does not support 'square' (found '"
+ ],
+ "bessel-functions": [
+  "ERROR",
+  "Undefined function: bessely"
+ ],
+ "call-without-parentheses": [
+  "PASS",
+  ""
+ ],
+ "char-results": [
+  "PASS",
+  ""
+ ],
+ "class-folder-on-path": [
+  "ERROR",
+  "Undefined function: pt"
+ ],
+ "class-folder-static-method": [
+  "ERROR",
+  "Undefined function: calc.double_it"
+ ],
+ "class-tests-of-numbers": [
+  "ERROR",
+  "Undefined function: isinteger"
+ ],
+ "command-syntax-words": [
+  "PASS",
+  ""
+ ],
+ "complex-prod": [
+  "ERROR",
+  "prod: complex inputs are not yet supported"
+ ],
+ "coordinate-transforms": [
+  "ERROR",
+  "Undefined function: cart2pol"
+ ],
+ "empty-output-list": [
+  "PASS",
+  ""
+ ],
+ "end-in-nested-brackets": [
+  "PASS",
+  ""
+ ],
+ "end-with-expanded-index": [
+  "ERROR",
+  "contextual end cannot share an index list with variable-width argument expansion"
+ ],
+ "eval-with-second-text": [
+  "FAIL",
+  "output: second ans = 0 ans = 0 3"
+ ],
+ "forward-all-outputs": [
+  "PASS",
+  ""
+ ],
+ "forward-to-java-optional": [
+  "ERROR",
+  "no compatible Java runtime was found"
+ ],
+ "fullfile-empty-part": [
+  "ERROR",
+  "fullfile: arguments must be character vectors, string arrays, or cell arrays of character vectors"
+ ],
+ "function-as-statement": [
+  "ERROR",
+  "semantic function setup expected 0 outputs, got 1"
+ ],
+ "function-name-from-file": [
+  "PASS",
+  ""
+ ],
+ "function-without-end": [
+  "PASS",
+  ""
+ ],
+ "grow-from-nothing": [
+  "ERROR",
+  "Index out of bounds"
+ ],
+ "import-package": [
+  "ERROR",
+  "Undefined function: add_one"
+ ],
+ "index-with-colon-text": [
+  "PASS",
+  ""
+ ],
+ "input-parser": [
+  "PASS",
+  ""
+ ],
+ "java-calls-can-fail": [
+  "ERROR",
+  "no compatible Java runtime was found"
+ ],
+ "keyword-field-names": [
+  "PASS",
+  ""
+ ],
+ "last-error": [
+  "ERROR",
+  "Unrecognized function or variable 'lasterror'."
+ ],
+ "load-nested-values": [
+  "PASS",
+  ""
+ ],
+ "matrix-exponential": [
+  "ERROR",
+  "Undefined function: expm"
+ ],
+ "names-of-the-system": [
+  "PASS",
+  ""
+ ],
+ "nargin-of-function": [
+  "PASS",
+  ""
+ ],
+ "nested-functions": [
+  "PASS",
+  ""
+ ],
+ "old-style-class": [
+  "ERROR",
+  "Undefined function: pair"
+ ],
+ "output-into-cell-element": [
+  "PASS",
+  ""
+ ],
+ "outputs-into-cell-list": [
+  "PASS",
+  ""
+ ],
+ "outputs-without-comma": [
+  "ERROR",
+  "expected ']' (found 'c')"
+ ],
+ "path-before-builtin": [
+  "ERROR",
+  "Plot export failed."
+ ],
+ "rand-state": [
+  "ERROR",
+  "rand: unrecognised option 'state'"
+ ],
+ "regexp-names": [
+  "PASS",
+  ""
+ ],
+ "row-separator-in-literal": [
+  "PASS",
+  ""
+ ],
+ "scalar-constant-times-array": [
+  "PASS",
+  ""
+ ],
+ "script-from-function": [
+  "PASS",
+  ""
+ ],
+ "source-latin1-neighbor": [
+  "PASS",
+  ""
+ ],
+ "source-latin1": [
+  "ERROR",
+  "project composition failed: failed to read companion source './older.m': invalid utf-8 sequence of 1 bytes from index 36"
+ ],
+ "sparse-power": [
+  "ERROR",
+  "power: invalid input: unsupported operand type 2x2 double; expected numeric, logical, or char data"
+ ],
+ "sparse-reductions": [
+  "ERROR",
+  "sum: invalid input: sum: unsupported input type SparseTensor(SparseTensor { rows: 2, cols: 3, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 2, 2, 3]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 1]) } }, storage: Numeric(HostNumericBuffer { sto"
+ ],
+ "strsplit-options": [
+  "PASS",
+  ""
+ ],
+ "superclass-method-in-own-file": [
+  "ERROR",
+  "Unrecognized function or variable 'derived'."
+ ],
+ "try-without-catch": [
+  "PASS",
+  ""
+ ],
+ "unused-file-with-compile-gap": [
+  "PASS",
+  ""
+ ],
+ "unused-file-with-java-or-library-call": [
+  "PASS",
+  ""
+ ],
+ "unused-file-with-other-gap": [
+  "PASS",
+  ""
+ ],
+ "varargin-through-path": [
+  "PASS",
+  ""
+ ],
+ "which-program": [
+  "FAIL",
+  "output: 0 1 1"
+ ]
+}

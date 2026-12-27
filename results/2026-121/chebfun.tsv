@@ -1,0 +1,1102 @@
+adchebfun/test_airy	ERROR	Undefined function: adchebfun.testUnary < test_airy.m:10 < run_test.m:4
+adchebfun/test_bessel	ERROR	Undefined function: adchebfun.testUnary < test_bessel.m:12 < run_test.m:4
+adchebfun/test_cumprodProd	ERROR	Undefined function: adchebfun.testUnary < test_cumprodProd.m:9 < run_test.m:4
+adchebfun/test_cumsumDiffSumMean	ERROR	Undefined function: adchebfun.valueTesting < test_cumsumDiffSumMean.m:21 < run_test.m:4
+adchebfun/test_deflationFun	ERROR	Undefined function: chebfun < test_deflationFun.m:4 < run_test.m:4
+adchebfun/test_ellipj	ERROR	Undefined function: adchebfun.valueTesting < test_ellipj.m:24 < run_test.m:4
+adchebfun/test_erf	ERROR	Undefined function: adchebfun.testUnary < test_erf.m:9 < run_test.m:4
+adchebfun/test_expLog	ERROR	Undefined function: adchebfun.testUnary < test_expLog.m:9 < run_test.m:4
+adchebfun/test_fevalJump	ERROR	Undefined function: adchebfun.valueTesting < test_fevalJump.m:21 < run_test.m:4
+adchebfun/test_fred	ERROR	Undefined function: adchebfun.valueTesting < test_fred.m:17 < run_test.m:4
+adchebfun/test_innerProduct	ERROR	Undefined function: adchebfun.valueTestingBinary < test_innerProduct.m:16 < run_test.m:4
+adchebfun/test_linearityDetection	ERROR	Undefined function: chebfun < test_linearityDetection.m:13 < run_test.m:4
+adchebfun/test_lintest_rdivide	ERROR	Undefined function: chebfun < test_lintest_rdivide.m:6 < run_test.m:4
+adchebfun/test_lintest_times	ERROR	Undefined function: chebfun < test_lintest_times.m:6 < run_test.m:4
+adchebfun/test_norm	ERROR	Undefined function: adchebfun.testUnary < test_norm.m:16 < run_test.m:4
+adchebfun/test_plusMinus	ERROR	Undefined function: adchebfun.valueTestingBinary < test_plusMinus.m:21 < run_test.m:4
+adchebfun/test_pow2Sqrt	ERROR	Undefined function: adchebfun.testUnary < test_pow2Sqrt.m:9 < run_test.m:4
+adchebfun/test_power	ERROR	Undefined function: adchebfun.valueTestingBinary < test_power.m:16 < run_test.m:4
+adchebfun/test_rdivide	ERROR	Undefined function: adchebfun.valueTestingBinary < test_rdivide.m:16 < run_test.m:4
+adchebfun/test_seed	ERROR	Unrecognized function or variable 'chebfunpref'. < test_seed.m:6 < run_test.m:4
+adchebfun/test_times	ERROR	Undefined function: adchebfun.valueTestingBinary < test_times.m:16 < run_test.m:4
+adchebfun/test_trig1	ERROR	Undefined function: adchebfun.testUnary < test_trig1.m:9 < run_test.m:4
+adchebfun/test_trig2	ERROR	Undefined function: adchebfun.testUnary < test_trig2.m:9 < run_test.m:4
+adchebfun/test_trig3	ERROR	Undefined function: adchebfun.testUnary < test_trig3.m:10 < run_test.m:4
+adchebfun/test_trig4	ERROR	Undefined function: adchebfun.testUnary < test_trig4.m:10 < run_test.m:4
+adchebfun/test_volt	ERROR	Undefined function: adchebfun.valueTesting < test_volt.m:17 < run_test.m:4
+ballfun/test_abs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_abs.m:5 < run_test.m:4
+ballfun/test_ballfun	ERROR	Unrecognized function or variable 'chebfunpref'. < test_ballfun.m:5 < run_test.m:4
+ballfun/test_coeffs2vals	ERROR	Unrecognized function or variable 'chebfunpref'. < test_coeffs2vals.m:5 < run_test.m:4
+ballfun/test_coeffs3	ERROR	Undefined function: ballfun < test_coeffs3.m:4 < run_test.m:4
+ballfun/test_conj	ERROR	Unrecognized function or variable 'chebfunpref'. < test_conj.m:5 < run_test.m:4
+ballfun/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:5 < run_test.m:4
+ballfun/test_cos	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cos.m:5 < run_test.m:4
+ballfun/test_cosh	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cosh.m:5 < run_test.m:4
+ballfun/test_diff	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diff.m:5 < run_test.m:4
+ballfun/test_diskfun	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diskfun.m:5 < run_test.m:4
+ballfun/test_exp	ERROR	Unrecognized function or variable 'chebfunpref'. < test_exp.m:5 < run_test.m:4
+ballfun/test_feval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval.m:5 < run_test.m:4
+ballfun/test_gradient	ERROR	Unrecognized function or variable 'chebfunpref'. < test_gradient.m:5 < run_test.m:4
+ballfun/test_helmholtz	ERROR	Unrecognized function or variable 'chebfunpref'. < test_helmholtz.m:6 < run_test.m:4
+ballfun/test_imag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_imag.m:6 < run_test.m:4
+ballfun/test_isempty	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isempty.m:5 < run_test.m:4
+ballfun/test_isequal	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isequal.m:5 < run_test.m:4
+ballfun/test_iszero	ERROR	Unrecognized function or variable 'chebfunpref'. < test_iszero.m:5 < run_test.m:4
+ballfun/test_laplacian	ERROR	Unrecognized function or variable 'chebfunpref'. < test_laplacian.m:5 < run_test.m:4
+ballfun/test_log	ERROR	Unrecognized function or variable 'chebfunpref'. < test_log.m:5 < run_test.m:4
+ballfun/test_mean	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mean.m:5 < run_test.m:4
+ballfun/test_mean2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mean2.m:5 < run_test.m:4
+ballfun/test_mean3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mean3.m:5 < run_test.m:4
+ballfun/test_minus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minus.m:5 < run_test.m:4
+ballfun/test_mrdivide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mrdivide.m:5 < run_test.m:4
+ballfun/test_mtimes	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mtimes.m:5 < run_test.m:4
+ballfun/test_norm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_norm.m:5 < run_test.m:4
+ballfun/test_plus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_plus.m:5 < run_test.m:4
+ballfun/test_poisson	ERROR	Unrecognized function or variable 'chebfunpref'. < test_poisson.m:5 < run_test.m:4
+ballfun/test_power	ERROR	Unrecognized function or variable 'chebfunpref'. < test_power.m:5 < run_test.m:4
+ballfun/test_real	ERROR	Unrecognized function or variable 'chebfunpref'. < test_real.m:5 < run_test.m:4
+ballfun/test_rotate	ERROR	Unrecognized function or variable 'chebfunpref'. < test_rotate.m:5 < run_test.m:4
+ballfun/test_sample	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sample.m:5 < run_test.m:4
+ballfun/test_sin	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sin.m:5 < run_test.m:4
+ballfun/test_sinh	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sinh.m:5 < run_test.m:4
+ballfun/test_size	ERROR	Unrecognized function or variable 'chebfunpref'. < test_size.m:5 < run_test.m:4
+ballfun/test_solharm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_solharm.m:6 < run_test.m:4
+ballfun/test_spherefun	ERROR	Unrecognized function or variable 'chebfunpref'. < test_spherefun.m:5 < run_test.m:4
+ballfun/test_sqrt	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sqrt.m:5 < run_test.m:4
+ballfun/test_sum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum.m:6 < run_test.m:4
+ballfun/test_sum2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum2.m:5 < run_test.m:4
+ballfun/test_sum3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum3.m:5 < run_test.m:4
+ballfun/test_tan	ERROR	Unrecognized function or variable 'chebfunpref'. < test_tan.m:5 < run_test.m:4
+ballfun/test_tanh	ERROR	Unrecognized function or variable 'chebfunpref'. < test_tanh.m:5 < run_test.m:4
+ballfun/test_times	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times.m:6 < run_test.m:4
+ballfun/test_uminus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_uminus.m:6 < run_test.m:4
+ballfun/test_uplus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_uplus.m:6 < run_test.m:4
+ballfun/test_vals2coeffs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vals2coeffs.m:5 < run_test.m:4
+ballfun/test_vscale	ERROR	Undefined function: ballfun < test_vscale.m:6 < run_test.m:4
+ballfunv/test_HelmholtzDecomposition	ERROR	Unrecognized function or variable 'chebfunpref'. < test_HelmholtzDecomposition.m:5 < run_test.m:4
+ballfunv/test_PTdecomposition	ERROR	Unrecognized function or variable 'chebfunpref'. < test_PTdecomposition.m:5 < run_test.m:4
+ballfunv/test_conj	ERROR	Unrecognized function or variable 'chebfunpref'. < test_conj.m:5 < run_test.m:4
+ballfunv/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:5 < run_test.m:4
+ballfunv/test_cross	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cross.m:5 < run_test.m:4
+ballfunv/test_curl	ERROR	Unrecognized function or variable 'chebfunpref'. < test_curl.m:5 < run_test.m:4
+ballfunv/test_divergence	ERROR	Unrecognized function or variable 'chebfunpref'. < test_divergence.m:5 < run_test.m:4
+ballfunv/test_dot	ERROR	Unrecognized function or variable 'chebfunpref'. < test_dot.m:5 < run_test.m:4
+ballfunv/test_feval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval.m:5 < run_test.m:4
+ballfunv/test_imag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_imag.m:5 < run_test.m:4
+ballfunv/test_isempty	ERROR	Unrecognized function or variable 'ballfunv'. < test_isempty.m:4 < run_test.m:4
+ballfunv/test_isequal	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isequal.m:5 < run_test.m:4
+ballfunv/test_iszero	ERROR	Unrecognized function or variable 'chebfunpref'. < test_iszero.m:5 < run_test.m:4
+ballfunv/test_laplacian	ERROR	Unrecognized function or variable 'chebfunpref'. < test_laplacian.m:5 < run_test.m:4
+ballfunv/test_minus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minus.m:5 < run_test.m:4
+ballfunv/test_mrdivide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mrdivide.m:5 < run_test.m:4
+ballfunv/test_mtimes	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mtimes.m:5 < run_test.m:4
+ballfunv/test_norm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_norm.m:5 < run_test.m:4
+ballfunv/test_plus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_plus.m:5 < run_test.m:4
+ballfunv/test_power	ERROR	Unrecognized function or variable 'chebfunpref'. < test_power.m:5 < run_test.m:4
+ballfunv/test_real	ERROR	Unrecognized function or variable 'chebfunpref'. < test_real.m:5 < run_test.m:4
+ballfunv/test_size	ERROR	Undefined function: ballfun < test_size.m:4 < run_test.m:4
+ballfunv/test_times	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times.m:5 < run_test.m:4
+ballfunv/test_uminus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_uminus.m:5 < run_test.m:4
+ballfunv/test_uplus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_uplus.m:5 < run_test.m:4
+bndfun/test_changeMap	ERROR	Unrecognized function or variable 'chebfunpref'. < test_changeMap.m:7 < run_test.m:4
+bndfun/test_compose	ERROR	Unrecognized function or variable 'chebfunpref'. < test_compose.m:6 < run_test.m:4
+bndfun/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:7 < run_test.m:4
+bndfun/test_createMap	ERROR	Undefined function: bndfun.createMap < test_createMap.m:6 < run_test.m:4
+bndfun/test_cumsum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cumsum.m:7 < run_test.m:4
+bndfun/test_diff	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diff.m:7 < run_test.m:4
+bndfun/test_feval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval.m:7 < run_test.m:4
+bndfun/test_innerProduct	ERROR	Unrecognized function or variable 'chebfunpref'. < test_innerProduct.m:7 < run_test.m:4
+bndfun/test_mldivide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mldivide.m:7 < run_test.m:4
+bndfun/test_mrdivide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mrdivide.m:7 < run_test.m:4
+bndfun/test_poly	ERROR	Unrecognized function or variable 'chebfunpref'. < test_poly.m:7 < run_test.m:4
+bndfun/test_qr	ERROR	Unrecognized function or variable 'chebfunpref'. < test_qr.m:7 < run_test.m:4
+bndfun/test_restrict	ERROR	Unrecognized function or variable 'chebfunpref'. < test_restrict.m:7 < run_test.m:4
+bndfun/test_sum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum.m:7 < run_test.m:4
+cheb/test_bernoulli	FAIL	checks 1
+cheb/test_bspline	FAIL	checks 1
+cheb/test_gallery	TIMEOUT	stopped at the limit of 60 s
+cheb/test_gallery2	FAIL	checks 1 2 3 4 5 6 7 8 9
+cheb/test_galleryball	FAIL	checks 1
+cheb/test_gallerytrig	TIMEOUT	stopped at the limit of 60 s
+cheb/test_normal2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_normal2.m:3 < run_test.m:4
+cheb/test_revolution	ERROR	Undefined function: chebfun < test_revolution.m:4 < run_test.m:4
+chebfun/test_aaa	TIMEOUT	stopped at the limit of 60 s
+chebfun/test_aaatrig	ERROR	Undefined function: chebtech.techPref < test_aaatrig.m:6 < run_test.m:4
+chebfun/test_abs	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_addBreaks	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_addBreaksAtRoots	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_airy	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_all	ERROR	Unrecognized function or variable 'chebfunpref'. < test_all.m:6 < run_test.m:4
+chebfun/test_and	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_any	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_arclength	ERROR	Unrecognized function or variable 'chebfunpref'. < test_arclength.m:7 < run_test.m:4
+chebfun/test_assignColumns	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_atan2	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_besselh	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_besselj	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_besselyk	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_besselyk.m':16:5: Syntax error at position 307: expected identifier (found: '(') (expected: identifier) < run_test.m:4
+chebfun/test_bvp4c	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_bvp5c	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_cell2quasi	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cell2quasi.m:7 < run_test.m:4
+chebfun/test_cf	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_changeTech	ERROR	Unrecognized function or variable 'chebfunpref'. < test_changeTech.m:5 < run_test.m:4
+chebfun/test_chebcoeffs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebcoeffs.m:6 < run_test.m:4
+chebfun/test_chebfun_lu	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebfun_lu.m:5 < run_test.m:4
+chebfun/test_chebpade	ERROR	Undefined function: chebfun < test_chebpade.m:12 < run_test.m:4
+chebfun/test_chebpoly	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebpoly.m:6 < run_test.m:4
+chebfun/test_circconv	ERROR	Unrecognized function or variable 'chebfunpref'. < test_circconv.m:7 < run_test.m:4
+chebfun/test_comet	ERROR	Unrecognized function or variable 'chebfunpref'. < test_comet.m:6 < run_test.m:4
+chebfun/test_comet3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_comet3.m:6 < run_test.m:4
+chebfun/test_complex	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_compose_binary	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_compose_chebfuns	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_compose_unary	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_constructor_basic	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_constructor_basic_periodic	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_constructor_equi	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor_equi.m:4 < run_test.m:4
+chebfun/test_constructor_inputs	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_constructor_inputs_periodic	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_constructor_singfun	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_constructor_splitting	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_constructor_turbo	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor_turbo.m:8 < run_test.m:4
+chebfun/test_constructor_unbndfun	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_conv	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_cov	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cov.m:6 < run_test.m:4
+chebfun/test_cummax	ERROR	Undefined function: chebfun < test_cummax.m:6 < run_test.m:4
+chebfun/test_cummin	ERROR	Undefined function: chebfun < test_cummin.m:6 < run_test.m:4
+chebfun/test_cumsum	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_dct	ERROR	Unrecognized function or variable 'chebfunpref'. < test_dct.m:4 < run_test.m:4
+chebfun/test_defineInterval	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_definePoint	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_deltaOps	ERROR	Unrecognized function or variable 'chebfunpref'. < test_deltaOps.m:6 < run_test.m:4
+chebfun/test_deriv	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_diag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diag.m:5 < run_test.m:4
+chebfun/test_diff	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_dlt	ERROR	Unrecognized function or variable 'chebfunpref'. < test_dlt.m:4 < run_test.m:4
+chebfun/test_doubleLength	ERROR	Unrecognized function or variable 'chebfunpref'. < test_doubleLength.m:5 < run_test.m:4
+chebfun/test_dst	ERROR	Unrecognized function or variable 'chebfunpref'. < test_dst.m:4 < run_test.m:4
+chebfun/test_ellipj	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_ellipke	ERROR	Unrecognized function or variable 'chebfunpref'. < test_ellipke.m:4 < run_test.m:4
+chebfun/test_end	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_eq	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_erfX	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_exp	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_exp.m':24:5: Syntax error at position 508: expected identifier (found: '(') (expected: identifier) < run_test.m:4
+chebfun/test_extractColumns	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_feval	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_find	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_fix	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_fliplr	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_flipud	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_floor	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_fracCalc	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_fred	ERROR	Unrecognized function or variable 'chebfunpref'. < test_fred.m:4 < run_test.m:4
+chebfun/test_get	ERROR	Unrecognized function or variable 'chebfunpref'. < test_get.m:6 < run_test.m:4
+chebfun/test_getValuesAtBreakpoints	ERROR	Unrecognized function or variable 'chebfunpref'. < test_getValuesAtBreakpoints.m:6 < run_test.m:4
+chebfun/test_gmres	ERROR	Unrecognized function or variable 'chebfunpref'. < test_gmres.m:7 < run_test.m:4
+chebfun/test_horzcat	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_hypot	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_idlt	ERROR	Unrecognized function or variable 'chebfunpref'. < test_idlt.m:4 < run_test.m:4
+chebfun/test_imag	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_innerProduct	ERROR	Unrecognized function or variable 'chebfunpref'. < test_innerProduct.m:7 < run_test.m:4
+chebfun/test_interp1	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_inv	ERROR	Unrecognized function or variable 'chebfunpref'. < test_inv.m:8 < run_test.m:4
+chebfun/test_isempty	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isempty.m:4 < run_test.m:4
+chebfun/test_isequal	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isequal.m:7 < run_test.m:4
+chebfun/test_isfinite	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isfinite.m:7 < run_test.m:4
+chebfun/test_isinf	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isinf.m:7 < run_test.m:4
+chebfun/test_isnan	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isnan.m:7 < run_test.m:4
+chebfun/test_iszero	ERROR	Unrecognized function or variable 'chebfunpref'. < test_iszero.m:4 < run_test.m:4
+chebfun/test_ivp	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_jaccoeffs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_jaccoeffs.m:4 < run_test.m:4
+chebfun/test_join	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_kron	ERROR	Unrecognized function or variable 'chebfunpref'. < test_kron.m:5 < run_test.m:4
+chebfun/test_kronOp	ERROR	Unrecognized function or variable 'chebfunpref'. < test_kronOp.m:5 < run_test.m:4
+chebfun/test_le	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_legcoeffs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_legcoeffs.m:6 < run_test.m:4
+chebfun/test_log	ERROR	Could not parse function source 'chebfun/tests/chebfun/test_log.m':24:5: Syntax error at position 537: expected identifier (found: '(') (expected: identifier) < run_test.m:4
+chebfun/test_logical	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_lt	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_mat2cell	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_max	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_mean	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_merge	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_min	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_minandmax	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_minus	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_mldivide	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_mrdivide	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_mtimes	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_ne	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_nextpow2	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_nodots	ERROR	Unrecognized function or variable 'chebfunpref'. < test_nodots.m:4 < run_test.m:4
+chebfun/test_norm	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_not	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_null	ERROR	Unrecognized function or variable 'chebfunpref'. < test_null.m:6 < run_test.m:4
+chebfun/test_or	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_orth	ERROR	Unrecognized function or variable 'chebfunpref'. < test_orth.m:6 < run_test.m:4
+chebfun/test_overlap	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_pchip	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_permute	ERROR	Unrecognized function or variable 'chebfunpref'. < test_permute.m:4 < run_test.m:4
+chebfun/test_pinv	ERROR	Unrecognized function or variable 'chebfunpref'. < test_pinv.m:6 < run_test.m:4
+chebfun/test_plot	ERROR	Unrecognized function or variable 'chebfunpref'. < test_plot.m:6 < run_test.m:4
+chebfun/test_plot_xylim	ERROR	Undefined function: chebfun < test_plot_xylim.m:13 < run_test.m:4
+chebfun/test_plotcoeffs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_plotcoeffs.m:6 < run_test.m:4
+chebfun/test_plus	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_points	ERROR	Unrecognized function or variable 'chebfunpref'. < test_points.m:5 < run_test.m:4
+chebfun/test_polyfit	ERROR	Unrecognized function or variable 'chebfunpref'. < test_polyfit.m:6 < run_test.m:4
+chebfun/test_polyfitL1	ERROR	Unrecognized function or variable 'chebfunpref'. < test_polyfitL1.m:5 < run_test.m:4
+chebfun/test_polyval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_polyval.m:6 < run_test.m:4
+chebfun/test_power	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_prod	ERROR	Unrecognized function or variable 'chebfunpref'. < test_prod.m:6 < run_test.m:4
+chebfun/test_qr	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_range	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_rdivide	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_real	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_realpow	ERROR	Unrecognized function or variable 'chebfunpref'. < test_realpow.m:4 < run_test.m:4
+chebfun/test_realsqrt	ERROR	Unrecognized function or variable 'chebfunpref'. < test_realsqrt.m:6 < run_test.m:4
+chebfun/test_removeDeltas	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_repmat	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_residue	ERROR	Unrecognized function or variable 'chebfunpref'. < test_residue.m:4 < run_test.m:4
+chebfun/test_restrict	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_roots	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_round	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_sign	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_simplify	ERROR	Unrecognized function or variable 'chebfunpref'. < test_simplify.m:7 < run_test.m:4
+chebfun/test_spline	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_splitting_abs	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_sqrt	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_subspace	ERROR	Unrecognized function or variable 'chebfunpref'. < test_subspace.m:6 < run_test.m:4
+chebfun/test_subsref	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_sum	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_svd	ERROR	Unrecognized function or variable 'chebfunpref'. < test_svd.m:6 < run_test.m:4
+chebfun/test_tan	ERROR	Unrecognized function or variable 'chebfunpref'. < test_tan.m:4 < run_test.m:4
+chebfun/test_times	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_trig	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_trigcasting	ERROR	Unrecognized function or variable 'chebfunpref'. < test_trigcasting.m:5 < run_test.m:4
+chebfun/test_trigcoeffs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_trigcoeffs.m:4 < run_test.m:4
+chebfun/test_trigpade	ERROR	Unrecognized function or variable 'chebfunpref'. < test_trigpade.m:5 < run_test.m:4
+chebfun/test_trigratinterp	ERROR	Undefined function: chebtech.techPref < test_trigratinterp.m:6 < run_test.m:4
+chebfun/test_trigremez	ERROR	Unrecognized function or variable 'chebfunpref'. < test_trigremez.m:5 < run_test.m:4
+chebfun/test_truncate	ERROR	Unrecognized function or variable 'chebfunpref'. < test_truncate.m:4 < run_test.m:4
+chebfun/test_tweakDomain	ERROR	Unrecognized function or variable 'chebfunpref'. < test_tweakDomain.m:4 < run_test.m:4
+chebfun/test_ultracoeffs	TIMEOUT	stopped at the limit of 60 s
+chebfun/test_unwrap	ERROR	executable.payloads.bytes exceeds its limit of 67108864 < run_test.m:4
+chebfun/test_var	ERROR	Unrecognized function or variable 'chebfunpref'. < test_var.m:4 < run_test.m:4
+chebfun/test_vectorCheck	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vectorCheck.m:4 < run_test.m:4
+chebfun/test_vertcat	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vertcat.m:4 < run_test.m:4
+chebfun/test_volt	ERROR	Unrecognized function or variable 'chebfunpref'. < test_volt.m:4 < run_test.m:4
+chebfun/test_waterfall	ERROR	Unrecognized function or variable 'chebfunpref'. < test_waterfall.m:6 < run_test.m:4
+chebfun2/test_CLA	ERROR	Unrecognized function or variable 'chebfunpref'. < test_CLA.m:5 < run_test.m:4
+chebfun2/test_abs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_abs.m:5 < run_test.m:4
+chebfun2/test_battery	ERROR	Unrecognized function or variable 'chebfunpref'. < test_battery.m:5 < run_test.m:4
+chebfun2/test_biharm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_biharm.m:5 < run_test.m:4
+chebfun2/test_cdr	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cdr.m:5 < run_test.m:4
+chebfun2/test_chebcoeffs2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebcoeffs2.m:5 < run_test.m:4
+chebfun2/test_chebpolyval2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebpolyval2.m:5 < run_test.m:4
+chebfun2/test_chebpts2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebpts2.m:5 < run_test.m:4
+chebfun2/test_chol	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chol.m:5 < run_test.m:4
+chebfun2/test_coefficients	ERROR	Unrecognized function or variable 'chebfunpref'. < test_coefficients.m:6 < run_test.m:4
+chebfun2/test_complex	ERROR	Unrecognized function or variable 'chebfunpref'. < test_complex.m:5 < run_test.m:4
+chebfun2/test_composition_operators	ERROR	Unrecognized function or variable 'chebfunpref'. < test_composition_operators.m:5 < run_test.m:4
+chebfun2/test_conj	ERROR	Unrecognized function or variable 'chebfunpref'. < test_conj.m:5 < run_test.m:4
+chebfun2/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:5 < run_test.m:4
+chebfun2/test_constructor2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor2.m:5 < run_test.m:4
+chebfun2/test_contour	ERROR	Unrecognized function or variable 'chebfunpref'. < test_contour.m:5 < run_test.m:4
+chebfun2/test_contour3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_contour3.m:5 < run_test.m:4
+chebfun2/test_ctorsyntax	TIMEOUT	stopped at the limit of 60 s
+chebfun2/test_cumsum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cumsum.m:4 < run_test.m:4
+chebfun2/test_diag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diag.m:5 < run_test.m:4
+chebfun2/test_diff	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diff.m:5 < run_test.m:4
+chebfun2/test_divide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_divide.m:5 < run_test.m:4
+chebfun2/test_eig	ERROR	Unrecognized function or variable 'chebfunpref'. < test_eig.m:5 < run_test.m:4
+chebfun2/test_emptyObjects	ERROR	Unrecognized function or variable 'chebfun2'. < test_emptyObjects.m:6 < run_test.m:4
+chebfun2/test_end	ERROR	Unrecognized function or variable 'chebfunpref'. < test_end.m:4 < run_test.m:4
+chebfun2/test_equiOption	ERROR	Unrecognized function or variable 'chebfunpref'. < test_equiOption.m:5 < run_test.m:4
+chebfun2/test_feval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval.m:5 < run_test.m:4
+chebfun2/test_fevalm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_fevalm.m:5 < run_test.m:4
+chebfun2/test_gradys_function1	ERROR	Unrecognized function or variable 'chebfunpref'. < test_gradys_function1.m:5 < run_test.m:4
+chebfun2/test_gradys_function2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_gradys_function2.m:5 < run_test.m:4
+chebfun2/test_guide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_guide.m:6 < run_test.m:4
+chebfun2/test_imag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_imag.m:4 < run_test.m:4
+chebfun2/test_integral	ERROR	Unrecognized function or variable 'chebfunpref'. < test_integral.m:5 < run_test.m:4
+chebfun2/test_integral2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_integral2.m:5 < run_test.m:4
+chebfun2/test_integralEqns	ERROR	Unrecognized function or variable 'chebfunpref'. < test_integralEqns.m:5 < run_test.m:4
+chebfun2/test_interpaccuracy	ERROR	Unrecognized function or variable 'chebfunpref'. < test_interpaccuracy.m:6 < run_test.m:4
+chebfun2/test_isPeriodicTech	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isPeriodicTech.m:5 < run_test.m:4
+chebfun2/test_isequal	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isequal.m:6 < run_test.m:4
+chebfun2/test_lu	ERROR	Unrecognized function or variable 'chebfunpref'. < test_lu.m:5 < run_test.m:4
+chebfun2/test_max	ERROR	Unrecognized function or variable 'chebfunpref'. < test_max.m:5 < run_test.m:4
+chebfun2/test_mean	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mean.m:5 < run_test.m:4
+chebfun2/test_min	ERROR	Unrecognized function or variable 'chebfunpref'. < test_min.m:5 < run_test.m:4
+chebfun2/test_minandmax2est	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minandmax2est.m:5 < run_test.m:4
+chebfun2/test_minus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minus.m:5 < run_test.m:4
+chebfun2/test_mixed_tech	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mixed_tech.m:5 < run_test.m:4
+chebfun2/test_norm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_norm.m:4 < run_test.m:4
+chebfun2/test_ode45	ERROR	Unrecognized function or variable 'chebfunpref'. < test_ode45.m:5 < run_test.m:4
+chebfun2/test_optimization	ERROR	Unrecognized function or variable 'chebfunpref'. < test_optimization.m:5 < run_test.m:4
+chebfun2/test_padua	ERROR	Unrecognized function or variable 'chebfunpref'. < test_padua.m:4 < run_test.m:4
+chebfun2/test_plotting	ERROR	Undefined function: chebfun2 < test_plotting.m:5 < run_test.m:4
+chebfun2/test_plus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_plus.m:5 < run_test.m:4
+chebfun2/test_poisson	ERROR	Unrecognized function or variable 'chebfunpref'. < test_poisson.m:5 < run_test.m:4
+chebfun2/test_poldec	ERROR	Unrecognized function or variable 'chebfunpref'. < test_poldec.m:4 < run_test.m:4
+chebfun2/test_qr	ERROR	Unrecognized function or variable 'chebfunpref'. < test_qr.m:5 < run_test.m:4
+chebfun2/test_rank	ERROR	Unrecognized function or variable 'chebfunpref'. < test_rank.m:5 < run_test.m:4
+chebfun2/test_repeatedArithmetic	ERROR	Unrecognized function or variable 'chebfunpref'. < test_repeatedArithmetic.m:6 < run_test.m:4
+chebfun2/test_restriction	ERROR	Unrecognized function or variable 'chebfunpref'. < test_restriction.m:5 < run_test.m:4
+chebfun2/test_roots	ERROR	Undefined function: chebfun2 < test_roots.m:11 < run_test.m:4
+chebfun2/test_roots_syntax	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots_syntax.m:5 < run_test.m:4
+chebfun2/test_scl	ERROR	Unrecognized function or variable 'chebfunpref'. < test_scl.m:6 < run_test.m:4
+chebfun2/test_squeeze	ERROR	Unrecognized function or variable 'chebfunpref'. < test_squeeze.m:5 < run_test.m:4
+chebfun2/test_std	ERROR	Unrecognized function or variable 'chebfunpref'. < test_std.m:5 < run_test.m:4
+chebfun2/test_subsref	ERROR	Unrecognized function or variable 'chebfunpref'. < test_subsref.m:5 < run_test.m:4
+chebfun2/test_sum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum.m:5 < run_test.m:4
+chebfun2/test_sumdisk	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sumdisk.m:5 < run_test.m:4
+chebfun2/test_surf	ERROR	Unrecognized function or variable 'chebfunpref'. < test_surf.m:5 < run_test.m:4
+chebfun2/test_techs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_techs.m:5 < run_test.m:4
+chebfun2/test_times	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times.m:5 < run_test.m:4
+chebfun2/test_transpose	ERROR	Unrecognized function or variable 'chebfunpref'. < test_transpose.m:5 < run_test.m:4
+chebfun2/test_trig	ERROR	Unrecognized function or variable 'chebfunpref'. < test_trig.m:5 < run_test.m:4
+chebfun2/test_uminus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_uminus.m:5 < run_test.m:4
+chebfun2/test_uplus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_uplus.m:5 < run_test.m:4
+chebfun2/test_vectoriseFlag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vectoriseFlag.m:5 < run_test.m:4
+chebfun2/test_vertcat	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vertcat.m:5 < run_test.m:4
+chebfun2/test_zerofunction	ERROR	Unrecognized function or variable 'chebfunpref'. < test_zerofunction.m:6 < run_test.m:4
+chebfun2v/test_arithmetic	ERROR	Unrecognized function or variable 'chebfunpref'. < test_arithmetic.m:7 < run_test.m:4
+chebfun2v/test_coeffs_vals	ERROR	Unrecognized function or variable 'chebfunpref'. < test_coeffs_vals.m:5 < run_test.m:4
+chebfun2v/test_compose	ERROR	Unrecognized function or variable 'chebfunpref'. < test_compose.m:5 < run_test.m:4
+chebfun2v/test_conj	ERROR	Unrecognized function or variable 'chebfunpref'. < test_conj.m:5 < run_test.m:4
+chebfun2v/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:6 < run_test.m:4
+chebfun2v/test_constructor2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor2.m:6 < run_test.m:4
+chebfun2v/test_cross	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cross.m:5 < run_test.m:4
+chebfun2v/test_curl	ERROR	Unrecognized function or variable 'chebfunpref'. < test_curl.m:4 < run_test.m:4
+chebfun2v/test_divergence	ERROR	Unrecognized function or variable 'chebfunpref'. < test_divergence.m:5 < run_test.m:4
+chebfun2v/test_divgrad	ERROR	Unrecognized function or variable 'chebfunpref'. < test_divgrad.m:4 < run_test.m:4
+chebfun2v/test_dot	ERROR	Unrecognized function or variable 'chebfunpref'. < test_dot.m:4 < run_test.m:4
+chebfun2v/test_empty	ERROR	Unrecognized function or variable 'chebfun2v'. < test_empty.m:10 < run_test.m:4
+chebfun2v/test_imag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_imag.m:5 < run_test.m:4
+chebfun2v/test_integral	ERROR	Unrecognized function or variable 'chebfunpref'. < test_integral.m:5 < run_test.m:4
+chebfun2v/test_isPeriodicTech	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isPeriodicTech.m:5 < run_test.m:4
+chebfun2v/test_isreal	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isreal.m:5 < run_test.m:4
+chebfun2v/test_jacobian	ERROR	Unrecognized function or variable 'chebfunpref'. < test_jacobian.m:5 < run_test.m:4
+chebfun2v/test_laplacian	ERROR	Unrecognized function or variable 'chebfunpref'. < test_laplacian.m:5 < run_test.m:4
+chebfun2v/test_minandmax2est	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minandmax2est.m:5 < run_test.m:4
+chebfun2v/test_plotting	ERROR	Undefined function: chebfun2v < test_plotting.m:4 < run_test.m:4
+chebfun2v/test_real	ERROR	Unrecognized function or variable 'chebfunpref'. < test_real.m:5 < run_test.m:4
+chebfun2v/test_roots01	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots01.m:6 < run_test.m:4
+chebfun2v/test_roots02	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots02.m:6 < run_test.m:4
+chebfun2v/test_roots03	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots03.m:6 < run_test.m:4
+chebfun2v/test_roots04	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots04.m:6 < run_test.m:4
+chebfun2v/test_roots05	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots05.m:6 < run_test.m:4
+chebfun2v/test_roots06	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots06.m:6 < run_test.m:4
+chebfun2v/test_roots07	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots07.m:5 < run_test.m:4
+chebfun2v/test_roots08	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots08.m:5 < run_test.m:4
+chebfun2v/test_roots09	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots09.m:5 < run_test.m:4
+chebfun2v/test_roots10	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots10.m:5 < run_test.m:4
+chebfun2v/test_roots_slow	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots_slow.m:6 < run_test.m:4
+chebfun2v/test_roots_syntax	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots_syntax.m:5 < run_test.m:4
+chebfun2v/test_size	ERROR	Unrecognized function or variable 'chebfunpref'. < test_size.m:5 < run_test.m:4
+chebfun2v/test_subsref	ERROR	Unrecognized function or variable 'chebfunpref'. < test_subsref.m:5 < run_test.m:4
+chebfun2v/test_syntax	ERROR	Unrecognized function or variable 'chebfunpref'. < test_syntax.m:6 < run_test.m:4
+chebfun2v/test_threecomponents	ERROR	Unrecognized function or variable 'chebfunpref'. < test_threecomponents.m:7 < run_test.m:4
+chebfun2v/test_times	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times.m:6 < run_test.m:4
+chebfun2v/test_twocomponents	ERROR	Unrecognized function or variable 'chebfunpref'. < test_twocomponents.m:7 < run_test.m:4
+chebfun2v/test_vertcat	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vertcat.m:7 < run_test.m:4
+chebfun3/test_abs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_abs.m:5 < run_test.m:4
+chebfun3/test_battery	ERROR	Unrecognized function or variable 'chebfunpref'. < test_battery.m:5 < run_test.m:4
+chebfun3/test_biharm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_biharm.m:5 < run_test.m:4
+chebfun3/test_chebcoeffs3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebcoeffs3.m:5 < run_test.m:4
+chebfun3/test_chebfun3f	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebfun3f.m:5 < run_test.m:4
+chebfun3/test_chebpolyval3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebpolyval3.m:5 < run_test.m:4
+chebfun3/test_chebpts3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebpts3.m:5 < run_test.m:4
+chebfun3/test_coefficients	ERROR	Unrecognized function or variable 'chebfunpref'. < test_coefficients.m:6 < run_test.m:4
+chebfun3/test_complex	ERROR	Unrecognized function or variable 'chebfunpref'. < test_complex.m:5 < run_test.m:4
+chebfun3/test_compose	ERROR	Unrecognized function or variable 'chebfunpref'. < test_compose.m:5 < run_test.m:4
+chebfun3/test_conj	ERROR	Unrecognized function or variable 'chebfunpref'. < test_conj.m:5 < run_test.m:4
+chebfun3/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:5 < run_test.m:4
+chebfun3/test_constructor2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor2.m:5 < run_test.m:4
+chebfun3/test_construnctorsyntax	TIMEOUT	stopped at the limit of 60 s
+chebfun3/test_cumsum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cumsum.m:4 < run_test.m:4
+chebfun3/test_cumsum3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cumsum3.m:4 < run_test.m:4
+chebfun3/test_diff	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diff.m:5 < run_test.m:4
+chebfun3/test_diffx	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diffx.m:6 < run_test.m:4
+chebfun3/test_diffy	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diffy.m:5 < run_test.m:4
+chebfun3/test_diffz	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diffz.m:5 < run_test.m:4
+chebfun3/test_divide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_divide.m:5 < run_test.m:4
+chebfun3/test_domainChck	ERROR	Undefined function: chebfun3 < test_domainChck.m:7 < run_test.m:4
+chebfun3/test_domainvolume	ERROR	Unrecognized function or variable 'chebfunpref'. < test_domainvolume.m:5 < run_test.m:4
+chebfun3/test_emptyObjects	ERROR	Unrecognized function or variable 'chebfun3'. < test_emptyObjects.m:6 < run_test.m:4
+chebfun3/test_equiFlag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_equiFlag.m:5 < run_test.m:4
+chebfun3/test_feval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval.m:5 < run_test.m:4
+chebfun3/test_fevalt	ERROR	Unrecognized function or variable 'chebfunpref'. < test_fevalt.m:5 < run_test.m:4
+chebfun3/test_fold_unfold	ERROR	Undefined function: chebfun3.unfold < test_fold_unfold.m:8 < run_test.m:4
+chebfun3/test_get	ERROR	Unrecognized function or variable 'chebfunpref'. < test_get.m:5 < run_test.m:4
+chebfun3/test_gradient	ERROR	Unrecognized function or variable 'chebfunpref'. < test_gradient.m:5 < run_test.m:4
+chebfun3/test_guide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_guide.m:5 < run_test.m:4
+chebfun3/test_hosvd	ERROR	Unrecognized function or variable 'chebfunpref'. < test_hosvd.m:5 < run_test.m:4
+chebfun3/test_imag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_imag.m:5 < run_test.m:4
+chebfun3/test_integral	ERROR	Unrecognized function or variable 'chebfunpref'. < test_integral.m:5 < run_test.m:4
+chebfun3/test_integral2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_integral2.m:5 < run_test.m:4
+chebfun3/test_integral3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_integral3.m:5 < run_test.m:4
+chebfun3/test_isPeriodicTech	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isPeriodicTech.m:5 < run_test.m:4
+chebfun3/test_isequal	ERROR	Undefined function: chebfun3 < test_isequal.m:5 < run_test.m:4
+chebfun3/test_isreal	ERROR	Undefined function: chebfun3 < test_isreal.m:4 < run_test.m:4
+chebfun3/test_iszero	ERROR	Undefined function: chebfun3 < test_iszero.m:4 < run_test.m:4
+chebfun3/test_laplacian	ERROR	Unrecognized function or variable 'chebfunpref'. < test_laplacian.m:5 < run_test.m:4
+chebfun3/test_max	ERROR	Unrecognized function or variable 'chebfunpref'. < test_max.m:5 < run_test.m:4
+chebfun3/test_max2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_max2.m:5 < run_test.m:4
+chebfun3/test_max3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_max3.m:5 < run_test.m:4
+chebfun3/test_mean	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mean.m:5 < run_test.m:4
+chebfun3/test_mean2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mean2.m:5 < run_test.m:4
+chebfun3/test_mean3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mean3.m:5 < run_test.m:4
+chebfun3/test_min	ERROR	Unrecognized function or variable 'chebfunpref'. < test_min.m:5 < run_test.m:4
+chebfun3/test_min2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_min2.m:5 < run_test.m:4
+chebfun3/test_min3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_min3.m:5 < run_test.m:4
+chebfun3/test_minandmax3est	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minandmax3est.m:5 < run_test.m:4
+chebfun3/test_minus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minus.m:5 < run_test.m:4
+chebfun3/test_mtimes	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mtimes.m:5 < run_test.m:4
+chebfun3/test_ndf	ERROR	Unrecognized function or variable 'chebfun3'. < test_ndf.m:4 < run_test.m:4
+chebfun3/test_norm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_norm.m:4 < run_test.m:4
+chebfun3/test_optimization	ERROR	Unrecognized function or variable 'chebfunpref'. < test_optimization.m:5 < run_test.m:4
+chebfun3/test_permute	ERROR	Unrecognized function or variable 'chebfunpref'. < test_permute.m:5 < run_test.m:4
+chebfun3/test_plotting	ERROR	Undefined function: chebfun3 < test_plotting.m:5 < run_test.m:4
+chebfun3/test_plus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_plus.m:5 < run_test.m:4
+chebfun3/test_rank	ERROR	Undefined function: chebfun3 < test_rank.m:6 < run_test.m:4
+chebfun3/test_repeatedArithmetic	ERROR	Unrecognized function or variable 'chebfunpref'. < test_repeatedArithmetic.m:4 < run_test.m:4
+chebfun3/test_restrict	ERROR	Unrecognized function or variable 'chebfunpref'. < test_restrict.m:5 < run_test.m:4
+chebfun3/test_root	ERROR	Unrecognized function or variable 'chebfunpref'. < test_root.m:5 < run_test.m:4
+chebfun3/test_scl	ERROR	Unrecognized function or variable 'chebfunpref'. < test_scl.m:5 < run_test.m:4
+chebfun3/test_sin	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sin.m:5 < run_test.m:4
+chebfun3/test_squeeze	ERROR	Unrecognized function or variable 'chebfunpref'. < test_squeeze.m:5 < run_test.m:4
+chebfun3/test_std	ERROR	Unrecognized function or variable 'chebfunpref'. < test_std.m:5 < run_test.m:4
+chebfun3/test_std2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_std2.m:5 < run_test.m:4
+chebfun3/test_std3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_std3.m:5 < run_test.m:4
+chebfun3/test_subsref	ERROR	Unrecognized function or variable 'chebfunpref'. < test_subsref.m:4 < run_test.m:4
+chebfun3/test_sum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum.m:5 < run_test.m:4
+chebfun3/test_sum2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum2.m:5 < run_test.m:4
+chebfun3/test_sum3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum3.m:6 < run_test.m:4
+chebfun3/test_techs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_techs.m:5 < run_test.m:4
+chebfun3/test_times	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times.m:5 < run_test.m:4
+chebfun3/test_trigs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_trigs.m:5 < run_test.m:4
+chebfun3/test_tucker	ERROR	Unrecognized function or variable 'chebfunpref'. < test_tucker.m:5 < run_test.m:4
+chebfun3/test_uminus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_uminus.m:5 < run_test.m:4
+chebfun3/test_uplus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_uplus.m:6 < run_test.m:4
+chebfun3/test_vectoriseFlag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vectoriseFlag.m:5 < run_test.m:4
+chebfun3/test_vertcat	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vertcat.m:5 < run_test.m:4
+chebfun3/test_zerofunction	ERROR	Unrecognized function or variable 'chebfunpref'. < test_zerofunction.m:6 < run_test.m:4
+chebfun3t/test_battery	ERROR	Unrecognized function or variable 'chebfunpref'. < test_battery.m:5 < run_test.m:4
+chebfun3t/test_compose	ERROR	Unrecognized function or variable 'chebfunpref'. < test_compose.m:5 < run_test.m:4
+chebfun3t/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:5 < run_test.m:4
+chebfun3t/test_feval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval.m:5 < run_test.m:4
+chebfun3t/test_get	ERROR	Unrecognized function or variable 'chebfunpref'. < test_get.m:5 < run_test.m:4
+chebfun3t/test_ndf	ERROR	Unrecognized function or variable 'chebfun3t'. < test_ndf.m:4 < run_test.m:4
+chebfun3t/test_sum3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum3.m:6 < run_test.m:4
+chebfun3v/test_arithmetic	ERROR	Unrecognized function or variable 'chebfunpref'. < test_arithmetic.m:5 < run_test.m:4
+chebfun3v/test_compose	ERROR	Unrecognized function or variable 'chebfunpref'. < test_compose.m:5 < run_test.m:4
+chebfun3v/test_conj	ERROR	Unrecognized function or variable 'chebfunpref'. < test_conj.m:5 < run_test.m:4
+chebfun3v/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:6 < run_test.m:4
+chebfun3v/test_constructor2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor2.m:6 < run_test.m:4
+chebfun3v/test_cross	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cross.m:5 < run_test.m:4
+chebfun3v/test_curl	ERROR	Unrecognized function or variable 'chebfunpref'. < test_curl.m:4 < run_test.m:4
+chebfun3v/test_divergence	ERROR	Unrecognized function or variable 'chebfunpref'. < test_divergence.m:5 < run_test.m:4
+chebfun3v/test_divgrad	ERROR	Unrecognized function or variable 'chebfunpref'. < test_divgrad.m:4 < run_test.m:4
+chebfun3v/test_dot	ERROR	Unrecognized function or variable 'chebfunpref'. < test_dot.m:4 < run_test.m:4
+chebfun3v/test_empty	ERROR	Unrecognized function or variable 'chebfun3v'. < test_empty.m:5 < run_test.m:4
+chebfun3v/test_imag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_imag.m:5 < run_test.m:4
+chebfun3v/test_integral	ERROR	Unrecognized function or variable 'chebfunpref'. < test_integral.m:5 < run_test.m:4
+chebfun3v/test_integral2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_integral2.m:5 < run_test.m:4
+chebfun3v/test_isPeriodicTech	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isPeriodicTech.m:5 < run_test.m:4
+chebfun3v/test_isreal	ERROR	Undefined function: chebfun3v < test_isreal.m:4 < run_test.m:4
+chebfun3v/test_jacobian	ERROR	Unrecognized function or variable 'chebfunpref'. < test_jacobian.m:5 < run_test.m:4
+chebfun3v/test_laplacian	ERROR	Unrecognized function or variable 'chebfunpref'. < test_laplacian.m:5 < run_test.m:4
+chebfun3v/test_minandmax3est	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minandmax3est.m:5 < run_test.m:4
+chebfun3v/test_quiver3	ERROR	Undefined function: chebfun3v < test_quiver3.m:4 < run_test.m:4
+chebfun3v/test_real	ERROR	Unrecognized function or variable 'chebfunpref'. < test_real.m:5 < run_test.m:4
+chebfun3v/test_root	ERROR	Unrecognized function or variable 'chebfunpref'. < test_root.m:5 < run_test.m:4
+chebfun3v/test_size	ERROR	Undefined function: chebfun3v < test_size.m:5 < run_test.m:4
+chebfun3v/test_subsref	ERROR	Unrecognized function or variable 'chebfunpref'. < test_subsref.m:5 < run_test.m:4
+chebfun3v/test_syntax	ERROR	Unrecognized function or variable 'chebfunpref'. < test_syntax.m:5 < run_test.m:4
+chebfun3v/test_threecomponents	ERROR	Unrecognized function or variable 'chebfunpref'. < test_threecomponents.m:6 < run_test.m:4
+chebfun3v/test_times	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times.m:5 < run_test.m:4
+chebfun3v/test_twocomponents	ERROR	Unrecognized function or variable 'chebfunpref'. < test_twocomponents.m:5 < run_test.m:4
+chebfun3v/test_vertcat	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vertcat.m:4 < run_test.m:4
+chebgui/test_multipleOutputs	ERROR	Undefined function: stringParser.str2anon < test_multipleOutputs.m:23 < run_test.m:4
+chebgui/test_parSimp	ERROR	Undefined function: stringParser.parSimp < test_parSimp.m:10 < run_test.m:4
+chebgui/test_stringParser	ERROR	Undefined function: stringParser.str2anon < test_stringParser.m:29 < run_test.m:4
+chebgui/test_toFileBVP	ERROR	Undefined function: chebguiExporter.constructor < test_toFileBVP.m:31 < run_test.m:4
+chebgui/test_toFileEIG	ERROR	Undefined function: chebguiExporter.constructor < test_toFileEIG.m:35 < run_test.m:4
+chebgui/test_toFileIVP	ERROR	Undefined function: chebguiExporter.constructor < test_toFileIVP.m:22 < run_test.m:4
+chebgui/test_toFilePDE	ERROR	Undefined function: chebguiExporter.constructor < test_toFilePDE.m:31 < run_test.m:4
+chebmatrix/test_cellfun	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cellfun.m:4 < run_test.m:4
+chebmatrix/test_changeTech	ERROR	Unrecognized function or variable 'chebfunpref'. < test_changeTech.m:5 < run_test.m:4
+chebmatrix/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:4 < run_test.m:4
+chebmatrix/test_deal	ERROR	Unrecognized function or variable 'chebfunpref'. < test_deal.m:5 < run_test.m:4
+chebmatrix/test_flip	ERROR	Unrecognized function or variable 'chebfunpref'. < test_flip.m:7 < run_test.m:4
+chebmatrix/test_isNotMultOrDiff	ERROR	Undefined function: linop.primitiveFunctionals < test_isNotMultOrDiff.m:7 < run_test.m:4
+chebmatrix/test_length	ERROR	Undefined function: chebfun < test_length.m:5 < run_test.m:4
+chebmatrix/test_matrixOutput	TIMEOUT	stopped at the limit of 60 s
+chebmatrix/test_norm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_norm.m:7 < run_test.m:4
+chebmatrix/test_plot	ERROR	Undefined function: operatorBlock.eye < test_plot.m:9 < run_test.m:4
+chebmatrix/test_plotcoeffs	ERROR	Undefined function: chebfun < test_plotcoeffs.m:10 < run_test.m:4
+chebmatrix/test_size	ERROR	Undefined function: chebfun < test_size.m:5 < run_test.m:4
+chebmatrix/test_subsassgn	ERROR	Unrecognized function or variable 'chebfunpref'. < test_subsassgn.m:5 < run_test.m:4
+chebmatrix/test_times	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times.m:4 < run_test.m:4
+chebmatrix/test_waterfall	ERROR	Unrecognized function or variable 'chebfunpref'. < test_waterfall.m:6 < run_test.m:4
+chebop/test_LorenzIVP	ERROR	Undefined function: chebop < test_LorenzIVP.m:9 < run_test.m:4
+chebop/test_adjoint	ERROR	Unrecognized function or variable 'cheboppref'. < test_adjoint.m:5 < run_test.m:4
+chebop/test_autoVectorize	ERROR	Undefined function: chebfun < test_autoVectorize.m:9 < run_test.m:4
+chebop/test_basic_arithmetic	ERROR	Unrecognized function or variable 'cheboppref'. < test_basic_arithmetic.m:7 < run_test.m:4
+chebop/test_bc	ERROR	Unrecognized function or variable 'cheboppref'. < test_bc.m:8 < run_test.m:4
+chebop/test_bcVectorInput	ERROR	Undefined function: chebop < test_bcVectorInput.m:5 < run_test.m:4
+chebop/test_bcsyntax	ERROR	Undefined function: chebop < test_bcsyntax.m:10 < run_test.m:4
+chebop/test_carrier_C1	ERROR	Unrecognized function or variable 'cheboppref'. < test_carrier_C1.m:6 < run_test.m:4
+chebop/test_carrier_C2	ERROR	Unrecognized function or variable 'cheboppref'. < test_carrier_C2.m:6 < run_test.m:4
+chebop/test_carrier_US	ERROR	Unrecognized function or variable 'cheboppref'. < test_carrier_US.m:6 < run_test.m:4
+chebop/test_cellOperator	ERROR	Undefined function: chebop < test_cellOperator.m:4 < run_test.m:4
+chebop/test_chap21	ERROR	Undefined function: chebfun < test_chap21.m:7 < run_test.m:4
+chebop/test_cumsum	ERROR	Unrecognized function or variable 'cheboppref'. < test_cumsum.m:7 < run_test.m:4
+chebop/test_deflate_bratu	ERROR	Undefined function: chebop < test_deflate_bratu.m:5 < run_test.m:4
+chebop/test_deflate_herceg	ERROR	Undefined function: chebop < test_deflate_herceg.m:7 < run_test.m:4
+chebop/test_deflate_painleve	ERROR	Undefined function: chebop < test_deflate_painleve.m:8 < run_test.m:4
+chebop/test_determineDiscretization	ERROR	Unrecognized function or variable 'cheboppref'. < test_determineDiscretization.m:5 < run_test.m:4
+chebop/test_diff	ERROR	Unrecognized function or variable 'cheboppref'. < test_diff.m:8 < run_test.m:4
+chebop/test_domain	ERROR	Undefined function: chebop < test_domain.m:15 < run_test.m:4
+chebop/test_eigs_basic	ERROR	Unrecognized function or variable 'cheboppref'. < test_eigs_basic.m:6 < run_test.m:4
+chebop/test_eigs_drum	ERROR	Unrecognized function or variable 'cheboppref'. < test_eigs_drum.m:7 < run_test.m:4
+chebop/test_eigs_foxli	ERROR	Unrecognized function or variable 'cheboppref'. < test_eigs_foxli.m:6 < run_test.m:4
+chebop/test_eigs_orrsom	ERROR	Unrecognized function or variable 'cheboppref'. < test_eigs_orrsom.m:12 < run_test.m:4
+chebop/test_eigs_periodic	ERROR	Unrecognized function or variable 'cheboppref'. < test_eigs_periodic.m:6 < run_test.m:4
+chebop/test_eigs_piecewise	ERROR	Unrecognized function or variable 'cheboppref'. < test_eigs_piecewise.m:6 < run_test.m:4
+chebop/test_eigs_schrodinger	ERROR	Unrecognized function or variable 'cheboppref'. < test_eigs_schrodinger.m:4 < run_test.m:4
+chebop/test_eigs_system	ERROR	Unrecognized function or variable 'cheboppref'. < test_eigs_system.m:11 < run_test.m:4
+chebop/test_eigs_system2	ERROR	Unrecognized function or variable 'cheboppref'. < test_eigs_system2.m:14 < run_test.m:4
+chebop/test_ellipjODE	ERROR	Unrecognized function or variable 'cheboppref'. < test_ellipjODE.m:9 < run_test.m:4
+chebop/test_exactInitial	ERROR	Unrecognized function or variable 'cheboppref'. < test_exactInitial.m:6 < run_test.m:4
+chebop/test_expm	ERROR	Unrecognized function or variable 'cheboppref'. < test_expm.m:4 < run_test.m:4
+chebop/test_feval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval.m:4 < run_test.m:4
+chebop/test_feval2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval2.m:5 < run_test.m:4
+chebop/test_firstOrderIntegralEqn	ERROR	Undefined function: chebop < test_firstOrderIntegralEqn.m:5 < run_test.m:4
+chebop/test_followpath	ERROR	Undefined function: chebop < test_followpath.m:10 < run_test.m:4
+chebop/test_gmres	ERROR	Unrecognized function or variable 'cheboppref'. < test_gmres.m:6 < run_test.m:4
+chebop/test_initialConditions	ERROR	Unrecognized function or variable 'cheboppref'. < test_initialConditions.m:7 < run_test.m:4
+chebop/test_intops	ERROR	Unrecognized function or variable 'cheboppref'. < test_intops.m:9 < run_test.m:4
+chebop/test_ivp	ERROR	Unrecognized function or variable 'cheboppref'. < test_ivp.m:8 < run_test.m:4
+chebop/test_ivp_chebmatrix_syntax	ERROR	Undefined function: chebop < test_ivp_chebmatrix_syntax.m:9 < run_test.m:4
+chebop/test_jump_scaled	ERROR	Undefined function: chebop < test_jump_scaled.m:4 < run_test.m:4
+chebop/test_jumps_manual	ERROR	Unrecognized function or variable 'cheboppref'. < test_jumps_manual.m:4 < run_test.m:4
+chebop/test_linearInit	ERROR	Unrecognized function or variable 'cheboppref'. < test_linearInit.m:8 < run_test.m:4
+chebop/test_linearScalarODEs	ERROR	Unrecognized function or variable 'cheboppref'. < test_linearScalarODEs.m:9 < run_test.m:4
+chebop/test_linearSystem1	ERROR	Unrecognized function or variable 'cheboppref'. < test_linearSystem1.m:12 < run_test.m:4
+chebop/test_linearSystem2	ERROR	Unrecognized function or variable 'cheboppref'. < test_linearSystem2.m:9 < run_test.m:4
+chebop/test_linearizationDimensions	ERROR	Undefined function: chebop < test_linearizationDimensions.m:6 < run_test.m:4
+chebop/test_linearize	ERROR	Unrecognized function or variable 'cheboppref'. < test_linearize.m:4 < run_test.m:4
+chebop/test_linearize_init_fails	ERROR	Undefined function: chebop < test_linearize_init_fails.m:6 < run_test.m:4
+chebop/test_manualNewton	ERROR	Unrecognized function or variable 'cheboppref'. < test_manualNewton.m:5 < run_test.m:4
+chebop/test_matrix	ERROR	Unrecognized function or variable 'cheboppref'. < test_matrix.m:4 < run_test.m:4
+chebop/test_maxnorm	ERROR	Undefined function: chebop < test_maxnorm.m:5 < run_test.m:4
+chebop/test_minres	ERROR	Unrecognized function or variable 'cheboppref'. < test_minres.m:6 < run_test.m:4
+chebop/test_mtimes	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mtimes.m:4 < run_test.m:4
+chebop/test_multOutputs_simplify	ERROR	Undefined function: chebop < test_multOutputs_simplify.m:6 < run_test.m:4
+chebop/test_multipleOutputs	ERROR	Undefined function: chebop < test_multipleOutputs.m:6 < run_test.m:4
+chebop/test_nonlinSys1Breaks_C1	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSys1Breaks_C1.m:8 < run_test.m:4
+chebop/test_nonlinSys1Breaks_C2	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSys1Breaks_C2.m:8 < run_test.m:4
+chebop/test_nonlinSys1Breaks_US	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSys1Breaks_US.m:8 < run_test.m:4
+chebop/test_nonlinSys1_C1	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSys1_C1.m:8 < run_test.m:4
+chebop/test_nonlinSys1_C2	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSys1_C2.m:8 < run_test.m:4
+chebop/test_nonlinSys1_US	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSys1_US.m:8 < run_test.m:4
+chebop/test_nonlinSys2_C1	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSys2_C1.m:8 < run_test.m:4
+chebop/test_nonlinSys2_C2	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSys2_C2.m:8 < run_test.m:4
+chebop/test_nonlinSys2_US	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSys2_US.m:8 < run_test.m:4
+chebop/test_nonlinSysDampingBreaks_C1	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSysDampingBreaks_C1.m:7 < run_test.m:4
+chebop/test_nonlinSysDampingBreaks_C2	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSysDampingBreaks_C2.m:7 < run_test.m:4
+chebop/test_nonlinSysDampingBreaks_US	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSysDampingBreaks_US.m:7 < run_test.m:4
+chebop/test_nonlinSysDamping_C1	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSysDamping_C1.m:7 < run_test.m:4
+chebop/test_nonlinSysDamping_C2	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSysDamping_C2.m:7 < run_test.m:4
+chebop/test_nonlinSysDamping_US	ERROR	Unrecognized function or variable 'cheboppref'. < test_nonlinSysDamping_US.m:7 < run_test.m:4
+chebop/test_null	ERROR	Unrecognized function or variable 'cheboppref'. < test_null.m:4 < run_test.m:4
+chebop/test_pantograph	ERROR	Unrecognized function or variable 'cheboppref'. < test_pantograph.m:6 < run_test.m:4
+chebop/test_paramODE	ERROR	Unrecognized function or variable 'cheboppref'. < test_paramODE.m:8 < run_test.m:4
+chebop/test_paramODE_inBCs	ERROR	Unrecognized function or variable 'cheboppref'. < test_paramODE_inBCs.m:8 < run_test.m:4
+chebop/test_paramODE_linearization	ERROR	Undefined function: chebfun < test_paramODE_linearization.m:7 < run_test.m:4
+chebop/test_paramODE_nonlin_C1	ERROR	Unrecognized function or variable 'cheboppref'. < test_paramODE_nonlin_C1.m:8 < run_test.m:4
+chebop/test_paramODE_nonlin_C2	ERROR	Unrecognized function or variable 'cheboppref'. < test_paramODE_nonlin_C2.m:8 < run_test.m:4
+chebop/test_paramODE_nonlin_US	ERROR	Unrecognized function or variable 'cheboppref'. < test_paramODE_nonlin_US.m:8 < run_test.m:4
+chebop/test_pcg	ERROR	Unrecognized function or variable 'cheboppref'. < test_pcg.m:6 < run_test.m:4
+chebop/test_periodic	ERROR	Unrecognized function or variable 'cheboppref'. < test_periodic.m:5 < run_test.m:4
+chebop/test_periodic_nonlin	ERROR	Unrecognized function or variable 'cheboppref'. < test_periodic_nonlin.m:5 < run_test.m:4
+chebop/test_periodic_system	ERROR	Unrecognized function or variable 'cheboppref'. < test_periodic_system.m:5 < run_test.m:4
+chebop/test_promote_functional	ERROR	Undefined function: chebop < test_promote_functional.m:8 < run_test.m:4
+chebop/test_quiver	ERROR	Undefined function: chebop < test_quiver.m:10 < run_test.m:4
+chebop/test_scalarODE	ERROR	Unrecognized function or variable 'cheboppref'. < test_scalarODE.m:12 < run_test.m:4
+chebop/test_scalarODE_breakpoints	ERROR	Unrecognized function or variable 'cheboppref'. < test_scalarODE_breakpoints.m:11 < run_test.m:4
+chebop/test_scalarODE_damping	ERROR	Unrecognized function or variable 'cheboppref'. < test_scalarODE_damping.m:12 < run_test.m:4
+chebop/test_scalarODE_sign	ERROR	Unrecognized function or variable 'cheboppref'. < test_scalarODE_sign.m:13 < run_test.m:4
+chebop/test_shortPulses	ERROR	Undefined function: chebfun < test_shortPulses.m:6 < run_test.m:4
+chebop/test_stringConstructor	ERROR	Undefined function: chebop < test_stringConstructor.m:7 < run_test.m:4
+chebop/test_svds	ERROR	Unrecognized function or variable 'cheboppref'. < test_svds.m:4 < run_test.m:4
+chebop/test_system3	ERROR	Unrecognized function or variable 'cheboppref'. < test_system3.m:4 < run_test.m:4
+chebop/test_uminusOp	ERROR	Undefined function: chebop < test_uminusOp.m:3 < run_test.m:4
+chebop/test_undampedNewton	ERROR	Unrecognized function or variable 'cheboppref'. < test_undampedNewton.m:8 < run_test.m:4
+chebop/test_vdpIVP	ERROR	Undefined function: chebop < test_vdpIVP.m:11 < run_test.m:4
+chebop/test_vectorizeOp	ERROR	Undefined function: chebfun < test_vectorizeOp.m:7 < run_test.m:4
+chebop/test_wronskian	ERROR	Undefined function: chebop < test_wronskian.m:8 < run_test.m:4
+chebop/test_zerothOrder	ERROR	Undefined function: chebfun < test_zerothOrder.m:5 < run_test.m:4
+chebop2/test_BartelsStewart	ERROR	Unrecognized function or variable 'chebfunpref'. < test_BartelsStewart.m:5 < run_test.m:4
+chebop2/test_adaptivity	ERROR	Unrecognized function or variable 'chebfunpref'. < test_adaptivity.m:5 < run_test.m:4
+chebop2/test_adtest	ERROR	Unrecognized function or variable 'chebfunpref'. < test_adtest.m:6 < run_test.m:4
+chebop2/test_advectionDiffusion1	ERROR	Unrecognized function or variable 'chebfunpref'. < test_advectionDiffusion1.m:5 < run_test.m:4
+chebop2/test_advectionDiffusion2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_advectionDiffusion2.m:5 < run_test.m:4
+chebop2/test_backwardsWaveEquation	ERROR	Unrecognized function or variable 'chebfunpref'. < test_backwardsWaveEquation.m:6 < run_test.m:4
+chebop2/test_basicArithmetic	ERROR	Unrecognized function or variable 'chebfunpref'. < test_basicArithmetic.m:6 < run_test.m:4
+chebop2/test_battery	ERROR	Unrecognized function or variable 'chebfunpref'. < test_battery.m:6 < run_test.m:4
+chebop2/test_bc	ERROR	Undefined function: chebop2 < test_bc.m:8 < run_test.m:4
+chebop2/test_construction	ERROR	Unrecognized function or variable 'chebfunpref'. < test_construction.m:5 < run_test.m:4
+chebop2/test_domain	ERROR	Unrecognized function or variable 'chebfunpref'. < test_domain.m:6 < run_test.m:4
+chebop2/test_eulerTricomi	ERROR	Unrecognized function or variable 'chebfunpref'. < test_eulerTricomi.m:9 < run_test.m:4
+chebop2/test_generalVariableCoefficients	ERROR	Unrecognized function or variable 'chebfunpref'. < test_generalVariableCoefficients.m:6 < run_test.m:4
+chebop2/test_heatequation	ERROR	Unrecognized function or variable 'chebfunpref'. < test_heatequation.m:6 < run_test.m:4
+chebop2/test_helmholtz	ERROR	Unrecognized function or variable 'chebfunpref'. < test_helmholtz.m:6 < run_test.m:4
+chebop2/test_linearKDV	ERROR	Unrecognized function or variable 'chebfunpref'. < test_linearKDV.m:6 < run_test.m:4
+chebop2/test_linearSchrodinger	PASS	
+chebop2/test_neumann	ERROR	Unrecognized function or variable 'chebfunpref'. < test_neumann.m:6 < run_test.m:4
+chebop2/test_plus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_plus.m:5 < run_test.m:4
+chebop2/test_rhs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_rhs.m:7 < run_test.m:4
+chebop2/test_rhs2	ERROR	Undefined function: chebop2 < test_rhs2.m:7 < run_test.m:4
+chebop2/test_schrodinger	ERROR	Unrecognized function or variable 'chebfunpref'. < test_schrodinger.m:5 < run_test.m:4
+chebop2/test_separableFormat	ERROR	Undefined function: chebop2 < test_separableFormat.m:7 < run_test.m:4
+chebop2/test_squarewaveequation	ERROR	Unrecognized function or variable 'chebfunpref'. < test_squarewaveequation.m:6 < run_test.m:4
+chebop2/test_subsref	ERROR	Undefined function: chebop2 < test_subsref.m:4 < run_test.m:4
+chebop2/test_transport	ERROR	Unrecognized function or variable 'chebfunpref'. < test_transport.m:6 < run_test.m:4
+chebop2/test_univariate	ERROR	Unrecognized function or variable 'chebfunpref'. < test_univariate.m:7 < run_test.m:4
+chebop2/test_waveequation	ERROR	Unrecognized function or variable 'chebfunpref'. < test_waveequation.m:8 < run_test.m:4
+chebop2/test_weakcornersingularities	ERROR	Unrecognized function or variable 'chebfunpref'. < test_weakcornersingularities.m:7 < run_test.m:4
+chebop2/test_withoutAD	ERROR	Unrecognized function or variable 'chebfunpref'. < test_withoutAD.m:6 < run_test.m:4
+chebpref/test_chebfunpref	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebfunpref.m:15 < run_test.m:4
+chebpref/test_cheboppref	ERROR	Unrecognized function or variable 'cheboppref'. < test_cheboppref.m:6 < run_test.m:4
+chebtech/test_abs	ERROR	Undefined function: chebtech.techPref < test_abs.m:4 < run_test.m:4
+chebtech/test_alias	ERROR	Undefined function: chebtech.techPref < test_alias.m:6 < run_test.m:4
+chebtech/test_angles	ERROR	Unrecognized function or variable 'chebfunpref'. < test_angles.m:4 < run_test.m:4
+chebtech/test_any	ERROR	Undefined function: chebtech.techPref < test_any.m:6 < run_test.m:4
+chebtech/test_assignColumns	ERROR	Undefined function: chebtech.techPref < test_assignColumns.m:6 < run_test.m:4
+chebtech/test_bary	ERROR	Undefined function: chebtech.techPref < test_bary.m:8 < run_test.m:4
+chebtech/test_cell2mat	ERROR	Undefined function: chebtech.techPref < test_cell2mat.m:6 < run_test.m:4
+chebtech/test_chebTcoeffs2chebUcoeffs	ERROR	Undefined function: chebtech.chebTcoeffs2chebUcoeffs < test_chebTcoeffs2chebUcoeffs.m:8 < run_test.m:4
+chebtech/test_clenshaw	ERROR	Undefined function: chebtech.clenshaw < test_clenshaw.m:12 < run_test.m:4
+chebtech/test_compose	ERROR	Undefined function: chebtech.techPref < test_compose.m:6 < run_test.m:4
+chebtech/test_conj	ERROR	Undefined function: chebtech.techPref < test_conj.m:6 < run_test.m:4
+chebtech/test_cumsum	ERROR	Undefined function: chebtech.techPref < test_cumsum.m:7 < run_test.m:4
+chebtech/test_diff	ERROR	Undefined function: chebtech.techPref < test_diff.m:7 < run_test.m:4
+chebtech/test_extractBoundaryRoots	ERROR	Undefined function: chebtech.techPref < test_extractBoundaryRoots.m:4 < run_test.m:4
+chebtech/test_feval	ERROR	Undefined function: chebtech.techPref < test_feval.m:7 < run_test.m:4
+chebtech/test_fliplr	ERROR	Undefined function: chebtech.techPref < test_fliplr.m:7 < run_test.m:4
+chebtech/test_flipud	ERROR	Undefined function: chebtech.techPref < test_flipud.m:6 < run_test.m:4
+chebtech/test_happinessCheck	ERROR	Undefined function: chebtech.techPref < test_happinessCheck.m:7 < run_test.m:4
+chebtech/test_imag	ERROR	Undefined function: chebtech.techPref < test_imag.m:6 < run_test.m:4
+chebtech/test_innerProduct	ERROR	Undefined function: chebtech.techPref < test_innerProduct.m:7 < run_test.m:4
+chebtech/test_isempty	ERROR	Unrecognized function or variable 'chebtech1'. < test_isempty.m:7 < run_test.m:4
+chebtech/test_isequal	ERROR	Undefined function: chebtech.techPref < test_isequal.m:7 < run_test.m:4
+chebtech/test_isfinite	ERROR	Undefined function: chebtech.techPref < test_isfinite.m:6 < run_test.m:4
+chebtech/test_isinf	ERROR	Undefined function: chebtech.techPref < test_isinf.m:6 < run_test.m:4
+chebtech/test_isnan	ERROR	Undefined function: chebtech.techPref < test_isnan.m:6 < run_test.m:4
+chebtech/test_isreal	ERROR	Undefined function: chebtech.techPref < test_isreal.m:6 < run_test.m:4
+chebtech/test_iszero	ERROR	Undefined function: chebtech.techPref < test_iszero.m:6 < run_test.m:4
+chebtech/test_legcoeffs	ERROR	Undefined function: chebtech.techPref < test_legcoeffs.m:6 < run_test.m:4
+chebtech/test_length	ERROR	Undefined function: chebtech.techPref < test_length.m:6 < run_test.m:4
+chebtech/test_mat2cell	ERROR	Undefined function: chebtech.techPref < test_mat2cell.m:6 < run_test.m:4
+chebtech/test_max	ERROR	Undefined function: chebtech.techPref < test_max.m:7 < run_test.m:4
+chebtech/test_min	ERROR	Undefined function: chebtech.techPref < test_min.m:7 < run_test.m:4
+chebtech/test_minandmax	ERROR	Undefined function: chebtech.techPref < test_minandmax.m:7 < run_test.m:4
+chebtech/test_minus	ERROR	Undefined function: chebtech.techPref < test_minus.m:7 < run_test.m:4
+chebtech/test_mldivide	ERROR	Undefined function: chebtech.techPref < test_mldivide.m:7 < run_test.m:4
+chebtech/test_mrdivide	ERROR	Undefined function: chebtech.techPref < test_mrdivide.m:7 < run_test.m:4
+chebtech/test_mtimes	ERROR	Undefined function: chebtech.techPref < test_mtimes.m:7 < run_test.m:4
+chebtech/test_plus	ERROR	Undefined function: chebtech.techPref < test_plus.m:7 < run_test.m:4
+chebtech/test_poly	ERROR	Undefined function: chebtech.techPref < test_poly.m:7 < run_test.m:4
+chebtech/test_prolong	ERROR	Undefined function: chebtech.techPref < test_prolong.m:6 < run_test.m:4
+chebtech/test_qr	ERROR	Undefined function: chebtech.techPref < test_qr.m:6 < run_test.m:4
+chebtech/test_quadpts	ERROR	Unrecognized function or variable 'chebtech1'. < test_quadpts.m:9 < run_test.m:4
+chebtech/test_rdivide	ERROR	Undefined function: chebtech.techPref < test_rdivide.m:7 < run_test.m:4
+chebtech/test_real	ERROR	Undefined function: chebtech.techPref < test_real.m:6 < run_test.m:4
+chebtech/test_restrict	ERROR	Undefined function: chebtech.techPref < test_restrict.m:7 < run_test.m:4
+chebtech/test_roots	ERROR	Undefined function: chebtech.techPref < test_roots.m:6 < run_test.m:4
+chebtech/test_sample	ERROR	Undefined function: chebtech.techPref < test_sample.m:7 < run_test.m:4
+chebtech/test_scaleInvariance	ERROR	Undefined function: chebtech.techPref < test_scaleInvariance.m:6 < run_test.m:4
+chebtech/test_sign	ERROR	Undefined function: chebtech.techPref < test_sign.m:4 < run_test.m:4
+chebtech/test_simplify	ERROR	Undefined function: chebtech.techPref < test_simplify.m:7 < run_test.m:4
+chebtech/test_size	ERROR	Undefined function: chebtech.techPref < test_size.m:6 < run_test.m:4
+chebtech/test_sum	ERROR	Undefined function: chebtech.techPref < test_sum.m:7 < run_test.m:4
+chebtech/test_times	ERROR	Undefined function: chebtech.techPref < test_times.m:7 < run_test.m:4
+chebtech/test_trigcoeffs	ERROR	Undefined function: chebtech.techPref < test_trigcoeffs.m:7 < run_test.m:4
+chebtech/test_turbo	ERROR	Undefined function: chebtech.techPref < test_turbo.m:7 < run_test.m:4
+chebtech1/test_alias	ERROR	Undefined function: chebtech1.alias < test_alias.m:13 < run_test.m:4
+chebtech1/test_chebpts	ERROR	Undefined function: chebtech1.chebpts < test_chebpts.m:9 < run_test.m:4
+chebtech1/test_coeffs2vals	ERROR	Undefined function: chebtech1.coeffs2vals < test_coeffs2vals.m:11 < run_test.m:4
+chebtech1/test_constructor	ERROR	Undefined function: chebtech.techPref < test_constructor.m:8 < run_test.m:4
+chebtech1/test_extrapolate	ERROR	Undefined function: chebtech.techPref < test_extrapolate.m:7 < run_test.m:4
+chebtech1/test_vals2coeffs	ERROR	Undefined function: chebtech1.vals2coeffs < test_vals2coeffs.m:11 < run_test.m:4
+chebtech2/test_alias	ERROR	Undefined function: chebtech2.alias < test_alias.m:13 < run_test.m:4
+chebtech2/test_chebpts	ERROR	Undefined function: chebtech2.chebpts < test_chebpts.m:9 < run_test.m:4
+chebtech2/test_coeffs2vals	ERROR	Undefined function: chebtech2.coeffs2vals < test_coeffs2vals.m:11 < run_test.m:4
+chebtech2/test_constructor	ERROR	Undefined function: chebtech.techPref < test_constructor.m:8 < run_test.m:4
+chebtech2/test_extrapolate	ERROR	Undefined function: chebtech.techPref < test_extrapolate.m:7 < run_test.m:4
+chebtech2/test_vals2coeffs	ERROR	Undefined function: chebtech2.vals2coeffs < test_vals2coeffs.m:11 < run_test.m:4
+classicfun/test_isempty	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isempty.m:6 < run_test.m:4
+classicfun/test_isequal	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isequal.m:7 < run_test.m:4
+classicfun/test_mat2cell	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mat2cell.m:7 < run_test.m:4
+classicfun/test_max	ERROR	Unrecognized function or variable 'chebfunpref'. < test_max.m:7 < run_test.m:4
+classicfun/test_min	ERROR	Unrecognized function or variable 'chebfunpref'. < test_min.m:7 < run_test.m:4
+classicfun/test_minandmax	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minandmax.m:7 < run_test.m:4
+classicfun/test_minus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minus.m:7 < run_test.m:4
+classicfun/test_mtimes	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mtimes.m:7 < run_test.m:4
+classicfun/test_plus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_plus.m:7 < run_test.m:4
+classicfun/test_rdivide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_rdivide.m:7 < run_test.m:4
+classicfun/test_roots	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots.m:6 < run_test.m:4
+classicfun/test_times	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times.m:7 < run_test.m:4
+deltafun/test_anyDelta	ERROR	Unrecognized function or variable 'chebfunpref'. < test_anyDelta.m:6 < run_test.m:4
+deltafun/test_chebcoeffs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebcoeffs.m:6 < run_test.m:4
+deltafun/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:6 < run_test.m:4
+deltafun/test_conv	ERROR	Unrecognized function or variable 'chebfunpref'. < test_conv.m:6 < run_test.m:4
+deltafun/test_cumsum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cumsum.m:6 < run_test.m:4
+deltafun/test_diff	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diff.m:6 < run_test.m:4
+deltafun/test_feval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval.m:6 < run_test.m:4
+deltafun/test_imag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_imag.m:6 < run_test.m:4
+deltafun/test_innerProduct	ERROR	Unrecognized function or variable 'chebfunpref'. < test_innerProduct.m:6 < run_test.m:4
+deltafun/test_isempty	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isempty.m:6 < run_test.m:4
+deltafun/test_isequal	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isequal.m:6 < run_test.m:4
+deltafun/test_iszero	ERROR	Unrecognized function or variable 'chebfunpref'. < test_iszero.m:6 < run_test.m:4
+deltafun/test_minandmax	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minandmax.m:6 < run_test.m:4
+deltafun/test_plus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_plus.m:6 < run_test.m:4
+deltafun/test_real	ERROR	Unrecognized function or variable 'chebfunpref'. < test_real.m:6 < run_test.m:4
+deltafun/test_restrict	ERROR	Unrecognized function or variable 'chebfunpref'. < test_restrict.m:6 < run_test.m:4
+deltafun/test_sum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum.m:6 < run_test.m:4
+deltafun/test_times	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times.m:6 < run_test.m:4
+deltafun/test_zeroDeltaFun	ERROR	Unrecognized function or variable 'chebfunpref'. < test_zeroDeltaFun.m:6 < run_test.m:4
+diskfun/test_BMCsvd	ERROR	Unrecognized function or variable 'chebfunpref'. < test_BMCsvd.m:4 < run_test.m:4
+diskfun/test_Poisson	ERROR	Unrecognized function or variable 'chebfunpref'. < test_Poisson.m:4 < run_test.m:4
+diskfun/test_abs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_abs.m:4 < run_test.m:4
+diskfun/test_biharm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_biharm.m:3 < run_test.m:4
+diskfun/test_cdr	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cdr.m:4 < run_test.m:4
+diskfun/test_coeffs2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_coeffs2.m:4 < run_test.m:4
+diskfun/test_coeffs2diskfun	ERROR	Unrecognized function or variable 'chebfunpref'. < test_coeffs2diskfun.m:4 < run_test.m:4
+diskfun/test_coeffs2vals_vals2coeffs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_coeffs2vals_vals2coeffs.m:5 < run_test.m:4
+diskfun/test_composition_operators	ERROR	Unrecognized function or variable 'chebfunpref'. < test_composition_operators.m:5 < run_test.m:4
+diskfun/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:5 < run_test.m:4
+diskfun/test_contour3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_contour3.m:5 < run_test.m:4
+diskfun/test_curl	ERROR	Unrecognized function or variable 'chebfunpref'. < test_curl.m:4 < run_test.m:4
+diskfun/test_diag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diag.m:4 < run_test.m:4
+diskfun/test_diff	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diff.m:3 < run_test.m:4
+diskfun/test_emptyObjects	ERROR	Unrecognized function or variable 'diskfun'. < test_emptyObjects.m:6 < run_test.m:4
+diskfun/test_feval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval.m:4 < run_test.m:4
+diskfun/test_fevalm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_fevalm.m:5 < run_test.m:4
+diskfun/test_flipshiftrotate	ERROR	Unrecognized function or variable 'chebfunpref'. < test_flipshiftrotate.m:4 < run_test.m:4
+diskfun/test_get	ERROR	Unrecognized function or variable 'chebfunpref'. < test_get.m:5 < run_test.m:4
+diskfun/test_grad	ERROR	Unrecognized function or variable 'chebfunpref'. < test_grad.m:4 < run_test.m:4
+diskfun/test_harmonic	ERROR	Unrecognized function or variable 'chebfunpref'. < test_harmonic.m:4 < run_test.m:4
+diskfun/test_helmholtz	ERROR	Unrecognized function or variable 'chebfunpref'. < test_helmholtz.m:4 < run_test.m:4
+diskfun/test_inherited	ERROR	Unrecognized function or variable 'chebfunpref'. < test_inherited.m:4 < run_test.m:4
+diskfun/test_integral	ERROR	Unrecognized function or variable 'chebfunpref'. < test_integral.m:4 < run_test.m:4
+diskfun/test_integral2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_integral2.m:3 < run_test.m:4
+diskfun/test_isempty	ERROR	Unrecognized function or variable 'diskfun'. < test_isempty.m:4 < run_test.m:4
+diskfun/test_iszero	ERROR	Undefined function: diskfun < test_iszero.m:4 < run_test.m:4
+diskfun/test_laplacian	ERROR	Unrecognized function or variable 'chebfunpref'. < test_laplacian.m:4 < run_test.m:4
+diskfun/test_mean	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mean.m:4 < run_test.m:4
+diskfun/test_median	ERROR	Unrecognized function or variable 'chebfunpref'. < test_median.m:4 < run_test.m:4
+diskfun/test_minandmax2est	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minandmax2est.m:5 < run_test.m:4
+diskfun/test_norm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_norm.m:4 < run_test.m:4
+diskfun/test_optimization	ERROR	Unrecognized function or variable 'chebfunpref'. < test_optimization.m:5 < run_test.m:4
+diskfun/test_partitionCombine	ERROR	Unrecognized function or variable 'chebfunpref'. < test_partitionCombine.m:4 < run_test.m:4
+diskfun/test_plotting	ERROR	Undefined function: diskfun < test_plotting.m:4 < run_test.m:4
+diskfun/test_plus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_plus.m:4 < run_test.m:4
+diskfun/test_power	ERROR	Unrecognized function or variable 'chebfunpref'. < test_power.m:4 < run_test.m:4
+diskfun/test_projection	ERROR	Unrecognized function or variable 'chebfunpref'. < test_projection.m:4 < run_test.m:4
+diskfun/test_rank	ERROR	Undefined function: diskfun < test_rank.m:6 < run_test.m:4
+diskfun/test_roots	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots.m:5 < run_test.m:4
+diskfun/test_sample	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sample.m:4 < run_test.m:4
+diskfun/test_subsref	ERROR	Unrecognized function or variable 'chebfunpref'. < test_subsref.m:4 < run_test.m:4
+diskfun/test_sum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum.m:4 < run_test.m:4
+diskfun/test_sum2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum2.m:4 < run_test.m:4
+diskfun/test_svd	ERROR	Unrecognized function or variable 'chebfunpref'. < test_svd.m:4 < run_test.m:4
+diskfun/test_times	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times.m:4 < run_test.m:4
+diskfun/test_vertcat	ERROR	Undefined function: diskfun < test_vertcat.m:4 < run_test.m:4
+diskfunv/test_arithmetic	ERROR	Unrecognized function or variable 'chebfunpref'. < test_arithmetic.m:5 < run_test.m:4
+diskfunv/test_coeffs_vals	ERROR	Unrecognized function or variable 'chebfunpref'. < test_coeffs_vals.m:5 < run_test.m:4
+diskfunv/test_compose	ERROR	Unrecognized function or variable 'chebfunpref'. < test_compose.m:5 < run_test.m:4
+diskfunv/test_conj_imag_real	ERROR	Unrecognized function or variable 'chebfunpref'. < test_conj_imag_real.m:5 < run_test.m:4
+diskfunv/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:5 < run_test.m:4
+diskfunv/test_cross	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cross.m:4 < run_test.m:4
+diskfunv/test_curl	ERROR	Unrecognized function or variable 'chebfunpref'. < test_curl.m:4 < run_test.m:4
+diskfunv/test_diff	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diff.m:4 < run_test.m:4
+diskfunv/test_div	ERROR	Unrecognized function or variable 'chebfunpref'. < test_div.m:4 < run_test.m:4
+diskfunv/test_dot	ERROR	Unrecognized function or variable 'chebfunpref'. < test_dot.m:4 < run_test.m:4
+diskfunv/test_empty	ERROR	Unrecognized function or variable 'diskfunv'. < test_empty.m:9 < run_test.m:4
+diskfunv/test_feval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval.m:4 < run_test.m:4
+diskfunv/test_get	ERROR	Unrecognized function or variable 'chebfunpref'. < test_get.m:5 < run_test.m:4
+diskfunv/test_jacobian	ERROR	Unrecognized function or variable 'chebfunpref'. < test_jacobian.m:4 < run_test.m:4
+diskfunv/test_minandmax2est	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minandmax2est.m:5 < run_test.m:4
+diskfunv/test_plotting	ERROR	Undefined function: diskfun < test_plotting.m:4 < run_test.m:4
+diskfunv/test_size	ERROR	Undefined function: diskfunv < test_size.m:5 < run_test.m:4
+diskfunv/test_subsref	ERROR	Unrecognized function or variable 'chebfunpref'. < test_subsref.m:5 < run_test.m:4
+diskfunv/test_syntax	ERROR	Unrecognized function or variable 'chebfunpref'. < test_syntax.m:6 < run_test.m:4
+diskfunv/test_times_divide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times_divide.m:5 < run_test.m:4
+diskfunv/test_transpose	ERROR	Unrecognized function or variable 'chebfunpref'. < test_transpose.m:4 < run_test.m:4
+diskfunv/test_vectorRelations	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vectorRelations.m:4 < run_test.m:4
+diskfunv/test_vertcat	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vertcat.m:6 < run_test.m:4
+diskfunv/test_vscale	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vscale.m:4 < run_test.m:4
+domain/test_merge	ERROR	Unrecognized function or variable 'chebfunpref'. < test_merge.m:4 < run_test.m:4
+domain/test_poly	ERROR	Unrecognized function or variable 'chebfunpref'. < test_poly.m:6 < run_test.m:4
+domain/test_polyfit	ERROR	Unrecognized function or variable 'chebfunpref'. < test_polyfit.m:6 < run_test.m:4
+fun/test_detectEdge	ERROR	Unrecognized function or variable 'chebfunpref'. < test_detectEdge.m:9 < run_test.m:4
+functionalBlock/test_isNotMultOrDiff	ERROR	Undefined function: linop.primitiveFunctionals < test_isNotMultOrDiff.m:7 < run_test.m:4
+linop/test_chebmatrix	ERROR	Unrecognized function or variable 'cheboppref'. < test_chebmatrix.m:5 < run_test.m:4
+linop/test_coeffs	ERROR	Undefined function: operatorBlock.eye < test_coeffs.m:6 < run_test.m:4
+linop/test_concatenation	ERROR	Undefined function: operatorBlock.eye < test_concatenation.m:5 < run_test.m:4
+linop/test_discretization	ERROR	Unrecognized function or variable 'cheboppref'. < test_discretization.m:5 < run_test.m:4
+linop/test_eigs	ERROR	Undefined function: operatorBlock.diff < test_eigs.m:7 < run_test.m:4
+linop/test_eigsGeneralized	ERROR	Unrecognized function or variable 'cheboppref'. < test_eigsGeneralized.m:4 < run_test.m:4
+linop/test_eigsGeneralizedSys	ERROR	Unrecognized function or variable 'cheboppref'. < test_eigsGeneralizedSys.m:4 < run_test.m:4
+linop/test_eigsPiecewise	ERROR	Unrecognized function or variable 'chebfunpref'. < test_eigsPiecewise.m:8 < run_test.m:4
+linop/test_eigsRayleigh	ERROR	Unrecognized function or variable 'cheboppref'. < test_eigsRayleigh.m:4 < run_test.m:4
+linop/test_expm	ERROR	Undefined function: chebfun < test_expm.m:6 < run_test.m:4
+linop/test_feval_lr	ERROR	Undefined function: chebfun < test_feval_lr.m:10 < run_test.m:4
+linop/test_fitBCs	ERROR	Unrecognized function or variable 'cheboppref'. < test_fitBCs.m:4 < run_test.m:4
+linop/test_functionForm	ERROR	Undefined function: operatorBlock.eye < test_functionForm.m:5 < run_test.m:4
+linop/test_functionals	ERROR	Undefined function: chebfun < test_functionals.m:7 < run_test.m:4
+linop/test_integralops	ERROR	Undefined function: chebfun < test_integralops.m:17 < run_test.m:4
+linop/test_iszero	ERROR	Undefined function: domain < test_iszero.m:7 < run_test.m:4
+linop/test_linearsystems	ERROR	Undefined function: operatorBlock.eye < test_linearsystems.m:9 < run_test.m:4
+linop/test_linjump	ERROR	Undefined function: linop.primitiveOperators < test_linjump.m:14 < run_test.m:4
+linop/test_linop	ERROR	Undefined function: operatorBlock.eye < test_linop.m:6 < run_test.m:4
+linop/test_linopAdjoint	ERROR	Unrecognized function or variable 'cheboppref'. < test_linopAdjoint.m:5 < run_test.m:4
+linop/test_mult_op	ERROR	Undefined function: chebfun < test_mult_op.m:10 < run_test.m:4
+linop/test_oldschool	ERROR	Undefined function: domain < test_oldschool.m:6 < run_test.m:4
+linop/test_operarith	ERROR	Undefined function: linop.primitiveOperators < test_operarith.m:6 < run_test.m:4
+linop/test_periodicbvp	ERROR	Undefined function: linop.primitiveOperators < test_periodicbvp.m:8 < run_test.m:4
+linop/test_svds	ERROR	Unrecognized function or variable 'cheboppref'. < test_svds.m:5 < run_test.m:4
+linop/test_systemapply	ERROR	Undefined function: linop.primitiveOperators < test_systemapply.m:9 < run_test.m:4
+linop/test_times	ERROR	Unrecognized function or variable 'cheboppref'. < test_times.m:4 < run_test.m:4
+misc/test_bary	ERROR	Unrecognized function or variable 'chebfunpref'. < test_bary.m:6 < run_test.m:4
+misc/test_besselroots	ERROR	Unrecognized function or variable 'chebfunpref'. < test_besselroots.m:6 < run_test.m:4
+misc/test_blowup	ERROR	Unrecognized function or variable 'chebfunpref'. < test_blowup.m:4 < run_test.m:4
+misc/test_cheb2jac	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cheb2jac.m:4 < run_test.m:4
+misc/test_cheb2leg	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cheb2leg.m:4 < run_test.m:4
+misc/test_chebpoly	TIMEOUT	stopped at the limit of 60 s
+misc/test_chebpolyval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebpolyval.m:4 < run_test.m:4
+misc/test_chebpolyvalm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebpolyvalm.m:4 < run_test.m:4
+misc/test_chebvar	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebvar.m:4 < run_test.m:4
+misc/test_coeffs2vals	ERROR	Unrecognized function or variable 'chebfunpref'. < test_coeffs2vals.m:4 < run_test.m:4
+misc/test_conformal	ERROR	Unrecognized function or variable 'chebfunpref'. < test_conformal.m:6 < run_test.m:4
+misc/test_conformal2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_conformal2.m:6 < run_test.m:4
+misc/test_cumsummat	ERROR	Unrecognized function or variable 'cheboppref'. < test_cumsummat.m:4 < run_test.m:4
+misc/test_diffmat	ERROR	Unrecognized function or variable 'cheboppref'. < test_diffmat.m:4 < run_test.m:4
+misc/test_fov	ERROR	Unrecognized function or variable 'chebfunpref'. < test_fov.m:7 < run_test.m:4
+misc/test_gpr	TIMEOUT	stopped at the limit of 60 s
+misc/test_hermpoly	ERROR	Unrecognized function or variable 'chebfunpref'. < test_hermpoly.m:5 < run_test.m:4
+misc/test_hermpts	ERROR	Unrecognized function or variable 'chebfunpref'. < test_hermpts.m:4 < run_test.m:4
+misc/test_inufft	ERROR	Unrecognized function or variable 'chebfunpref'. < test_inufft.m:4 < run_test.m:4
+misc/test_isSubset	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isSubset.m:4 < run_test.m:4
+misc/test_jac2cheb	ERROR	Unrecognized function or variable 'chebfunpref'. < test_jac2cheb.m:4 < run_test.m:4
+misc/test_jac2jac	ERROR	Unrecognized function or variable 'chebtech1'. < test_jac2jac.m:165 < test_jac2jac.m:20
+misc/test_jacpoly	ERROR	Unrecognized function or variable 'chebfunpref'. < test_jacpoly.m:6 < run_test.m:4
+misc/test_jacpts	TIMEOUT	stopped at the limit of 60 s
+misc/test_lagpoly	ERROR	Unrecognized function or variable 'chebfunpref'. < test_lagpoly.m:5 < run_test.m:4
+misc/test_lagpts	ERROR	Unrecognized function or variable 'chebfunpref'. < test_lagpts.m:4 < run_test.m:4
+misc/test_lebesgue	ERROR	Unrecognized function or variable 'chebfunpref'. < test_lebesgue.m:7 < run_test.m:4
+misc/test_leg2cheb	ERROR	Unrecognized function or variable 'chebfunpref'. < test_leg2cheb.m:4 < run_test.m:4
+misc/test_legpoly	ERROR	Unrecognized function or variable 'chebfunpref'. < test_legpoly.m:6 < run_test.m:4
+misc/test_legpts	TIMEOUT	stopped at the limit of 60 s
+misc/test_lobpts	TIMEOUT	stopped at the limit of 60 s
+misc/test_minimax	ERROR	Undefined function: chebfun < test_minimax.m:9 < run_test.m:4
+misc/test_nufft	ERROR	Unrecognized function or variable 'chebfunpref'. < test_nufft.m:4 < run_test.m:4
+misc/test_nufft2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_nufft2.m:4 < run_test.m:4
+misc/test_padeapprox	TIMEOUT	stopped at the limit of 60 s
+misc/test_pde15s	ERROR	Unrecognized function or variable 'chebfunpref'. < test_pde15s.m:4 < run_test.m:4
+misc/test_pswf	ERROR	Unrecognized function or variable 'chebfunpref'. < test_pswf.m:6 < run_test.m:4
+misc/test_pswfpts	ERROR	Unrecognized function or variable 'chebfunpref'. < test_pswfpts.m:6 < run_test.m:4
+misc/test_quantumstates	ERROR	Undefined function: chebfun < test_quantumstates.m:7 < run_test.m:4
+misc/test_radaupts	TIMEOUT	stopped at the limit of 60 s
+misc/test_randnfun	ERROR	Unrecognized function or variable 'chebfunpref'. < test_randnfun.m:4 < run_test.m:4
+misc/test_randnfun2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_randnfun2.m:4 < run_test.m:4
+misc/test_randnfundisk	ERROR	Unrecognized function or variable 'chebfunpref'. < test_randnfundisk.m:4 < run_test.m:4
+misc/test_randnfunsphere	ERROR	Unrecognized function or variable 'chebfunpref'. < test_randnfunsphere.m:4 < run_test.m:4
+misc/test_ratinterp	ERROR	Undefined function: chebfun < test_ratinterp.m:9 < run_test.m:4
+misc/test_scribble	ERROR	Unrecognized function or variable 'chebfunpref'. < test_scribble.m:6 < run_test.m:4
+misc/test_smoothie	ERROR	Unrecognized function or variable 'chebfunpref'. < test_smoothie.m:4 < run_test.m:4
+misc/test_splitting	ERROR	Unrecognized function or variable 'chebfunpref'. < test_splitting.m:4 < run_test.m:4
+misc/test_trigBary	ERROR	Unrecognized function or variable 'chebfunpref'. < test_trigBary.m:5 < run_test.m:4
+misc/test_ultra2ultra	ERROR	Unrecognized function or variable 'chebfunpref'. < test_ultra2ultra.m:10 < run_test.m:4
+misc/test_ultrapoly	ERROR	Unrecognized function or variable 'chebfunpref'. < test_ultrapoly.m:6 < run_test.m:4
+misc/test_ultrapts	TIMEOUT	stopped at the limit of 60 s
+operatorBlock/test_isNotMultOrDiff	ERROR	Undefined function: linop.primitiveOperators < test_isNotMultOrDiff.m:7 < run_test.m:4
+singfun/test_chebcoeffs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_chebcoeffs.m:4 < run_test.m:4
+singfun/test_compose	ERROR	Unrecognized function or variable 'chebfunpref'. < test_compose.m:6 < run_test.m:4
+singfun/test_conj	ERROR	Unrecognized function or variable 'chebfunpref'. < test_conj.m:7 < run_test.m:4
+singfun/test_cumsum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cumsum.m:7 < run_test.m:4
+singfun/test_diff	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diff.m:7 < run_test.m:4
+singfun/test_feval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval.m:7 < run_test.m:4
+singfun/test_flipud	ERROR	Unrecognized function or variable 'chebfunpref'. < test_flipud.m:7 < run_test.m:4
+singfun/test_imag	ERROR	Unrecognized function or variable 'chebfunpref'. < test_imag.m:7 < run_test.m:4
+singfun/test_innerProduct	ERROR	Unrecognized function or variable 'chebfunpref'. < test_innerProduct.m:7 < run_test.m:4
+singfun/test_isempty	ERROR	Unrecognized function or variable 'singfun'. < test_isempty.m:8 < run_test.m:4
+singfun/test_isequal	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isequal.m:7 < run_test.m:4
+singfun/test_isfinite	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isfinite.m:7 < run_test.m:4
+singfun/test_isnan	ERROR	Unrecognized function or variable 'chebfunpref'. < test_isnan.m:7 < run_test.m:4
+singfun/test_make	ERROR	Unrecognized function or variable 'chebfunpref'. < test_make.m:7 < run_test.m:4
+singfun/test_minandmax	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minandmax.m:7 < run_test.m:4
+singfun/test_plus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_plus.m:7 < run_test.m:4
+singfun/test_rdivide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_rdivide.m:7 < run_test.m:4
+singfun/test_real	ERROR	Unrecognized function or variable 'chebfunpref'. < test_real.m:7 < run_test.m:4
+singfun/test_restrict	ERROR	Unrecognized function or variable 'chebfunpref'. < test_restrict.m:7 < run_test.m:4
+singfun/test_roots	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots.m:7 < run_test.m:4
+singfun/test_singfun_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_singfun_constructor.m:7 < run_test.m:4
+singfun/test_sum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum.m:7 < run_test.m:4
+singfun/test_times	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times.m:7 < run_test.m:4
+singfun/test_zeroSingFun	ERROR	Unrecognized function or variable 'chebfunpref'. < test_zeroSingFun.m:7 < run_test.m:4
+spherefun/test_BMCsvd	ERROR	Unrecognized function or variable 'chebfunpref'. < test_BMCsvd.m:4 < run_test.m:4
+spherefun/test_HelmholtzSolver	ERROR	Undefined function: spherefun.sphharm < test_HelmholtzSolver.m:21 < run_test.m:4
+spherefun/test_Poisson	ERROR	Unrecognized function or variable 'chebfunpref'. < test_Poisson.m:7 < run_test.m:4
+spherefun/test_abs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_abs.m:4 < run_test.m:4
+spherefun/test_biharm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_biharm.m:3 < run_test.m:4
+spherefun/test_cdr	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cdr.m:4 < run_test.m:4
+spherefun/test_coeffs2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_coeffs2.m:4 < run_test.m:4
+spherefun/test_coeffs2vals_vals2coeffs	ERROR	Unrecognized function or variable 'chebfunpref'. < test_coeffs2vals_vals2coeffs.m:5 < run_test.m:4
+spherefun/test_composition_operators	ERROR	Unrecognized function or variable 'chebfunpref'. < test_composition_operators.m:5 < run_test.m:4
+spherefun/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:5 < run_test.m:4
+spherefun/test_contour3	ERROR	Unrecognized function or variable 'chebfunpref'. < test_contour3.m:5 < run_test.m:4
+spherefun/test_curl	ERROR	Unrecognized function or variable 'chebfunpref'. < test_curl.m:4 < run_test.m:4
+spherefun/test_diff	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diff.m:3 < run_test.m:4
+spherefun/test_emptyObjects	ERROR	Unrecognized function or variable 'spherefun'. < test_emptyObjects.m:6 < run_test.m:4
+spherefun/test_feval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval.m:4 < run_test.m:4
+spherefun/test_fevalm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_fevalm.m:5 < run_test.m:4
+spherefun/test_gaussfilt	ERROR	Unrecognized function or variable 'chebfunpref'. < test_gaussfilt.m:4 < run_test.m:4
+spherefun/test_get	ERROR	Unrecognized function or variable 'chebfunpref'. < test_get.m:5 < run_test.m:4
+spherefun/test_grad	ERROR	Unrecognized function or variable 'chebfunpref'. < test_grad.m:4 < run_test.m:4
+spherefun/test_inherited	ERROR	Unrecognized function or variable 'chebfunpref'. < test_inherited.m:4 < run_test.m:4
+spherefun/test_isempty	ERROR	Unrecognized function or variable 'spherefun'. < test_isempty.m:4 < run_test.m:4
+spherefun/test_iszero	ERROR	Undefined function: spherefun < test_iszero.m:4 < run_test.m:4
+spherefun/test_laplacian	ERROR	Unrecognized function or variable 'chebfunpref'. < test_laplacian.m:3 < run_test.m:4
+spherefun/test_minandmax2est	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minandmax2est.m:5 < run_test.m:4
+spherefun/test_norm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_norm.m:4 < run_test.m:4
+spherefun/test_optimization	ERROR	Unrecognized function or variable 'chebfunpref'. < test_optimization.m:5 < run_test.m:4
+spherefun/test_partitionCombine	ERROR	Unrecognized function or variable 'chebfunpref'. < test_partitionCombine.m:4 < run_test.m:4
+spherefun/test_plotting	ERROR	Undefined function: spherefun < test_plotting.m:4 < run_test.m:4
+spherefun/test_plus	ERROR	Unrecognized function or variable 'chebfunpref'. < test_plus.m:4 < run_test.m:4
+spherefun/test_power	ERROR	Unrecognized function or variable 'chebfunpref'. < test_power.m:4 < run_test.m:4
+spherefun/test_projection	ERROR	Unrecognized function or variable 'chebfunpref'. < test_projection.m:4 < run_test.m:4
+spherefun/test_rank	ERROR	Unrecognized function or variable 'chebfunpref'. < test_rank.m:5 < run_test.m:4
+spherefun/test_roots	ERROR	Unrecognized function or variable 'chebfunpref'. < test_roots.m:5 < run_test.m:4
+spherefun/test_rotate	ERROR	Unrecognized function or variable 'chebfunpref'. < test_rotate.m:5 < run_test.m:4
+spherefun/test_sample	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sample.m:4 < run_test.m:4
+spherefun/test_sphharm	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sphharm.m:4 < run_test.m:4
+spherefun/test_subsref	ERROR	Unrecognized function or variable 'chebfunpref'. < test_subsref.m:4 < run_test.m:4
+spherefun/test_sum2	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum2.m:4 < run_test.m:4
+spherefun/test_svd	ERROR	Unrecognized function or variable 'chebfunpref'. < test_svd.m:4 < run_test.m:4
+spherefun/test_times	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times.m:4 < run_test.m:4
+spherefun/test_vertcat	ERROR	Undefined function: spherefun < test_vertcat.m:4 < run_test.m:4
+spherefunv/test_arithmetic	ERROR	Unrecognized function or variable 'chebfunpref'. < test_arithmetic.m:5 < run_test.m:4
+spherefunv/test_coeffs_vals	ERROR	Unrecognized function or variable 'chebfunpref'. < test_coeffs_vals.m:5 < run_test.m:4
+spherefunv/test_compose	ERROR	Unrecognized function or variable 'chebfunpref'. < test_compose.m:5 < run_test.m:4
+spherefunv/test_conj_imag_real	ERROR	Unrecognized function or variable 'chebfunpref'. < test_conj_imag_real.m:5 < run_test.m:4
+spherefunv/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:5 < run_test.m:4
+spherefunv/test_cross	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cross.m:4 < run_test.m:4
+spherefunv/test_curl	ERROR	Unrecognized function or variable 'chebfunpref'. < test_curl.m:4 < run_test.m:4
+spherefunv/test_div	ERROR	Unrecognized function or variable 'chebfunpref'. < test_div.m:4 < run_test.m:4
+spherefunv/test_dot	ERROR	Unrecognized function or variable 'chebfunpref'. < test_dot.m:4 < run_test.m:4
+spherefunv/test_empty	ERROR	Unrecognized function or variable 'spherefunv'. < test_empty.m:9 < run_test.m:4
+spherefunv/test_feval	ERROR	Unrecognized function or variable 'chebfunpref'. < test_feval.m:4 < run_test.m:4
+spherefunv/test_helmholtzdecomp	ERROR	Unrecognized function or variable 'chebfunpref'. < test_helmholtzdecomp.m:4 < run_test.m:4
+spherefunv/test_minandmax2est	ERROR	Unrecognized function or variable 'chebfunpref'. < test_minandmax2est.m:5 < run_test.m:4
+spherefunv/test_plotting	ERROR	Undefined function: spherefun < test_plotting.m:4 < run_test.m:4
+spherefunv/test_size	ERROR	Undefined function: spherefunv < test_size.m:5 < run_test.m:4
+spherefunv/test_subsref	ERROR	Unrecognized function or variable 'chebfunpref'. < test_subsref.m:5 < run_test.m:4
+spherefunv/test_syntax	ERROR	Unrecognized function or variable 'chebfunpref'. < test_syntax.m:6 < run_test.m:4
+spherefunv/test_tangentnormal	ERROR	Unrecognized function or variable 'chebfunpref'. < test_tangentnormal.m:4 < run_test.m:4
+spherefunv/test_times_divide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_times_divide.m:5 < run_test.m:4
+spherefunv/test_transpose	ERROR	Unrecognized function or variable 'chebfunpref'. < test_transpose.m:4 < run_test.m:4
+spherefunv/test_vectorRelations	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vectorRelations.m:4 < run_test.m:4
+spherefunv/test_vertcat	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vertcat.m:6 < run_test.m:4
+spherefunv/test_vort	ERROR	Unrecognized function or variable 'chebfunpref'. < test_vort.m:4 < run_test.m:4
+spinop/test_spin	ERROR	Undefined function: spinop < test_spin.m:10 < run_test.m:4
+spinop/test_spinop	ERROR	Undefined function: spinop < test_spinop.m:6 < run_test.m:4
+spinop2/test_spin2	ERROR	Undefined function: spinop2 < test_spin2.m:10 < run_test.m:4
+spinop2/test_spinop2	ERROR	Undefined function: spinop2 < test_spinop2.m:6 < run_test.m:4
+spinop3/test_spin3	ERROR	Undefined function: spinop3 < test_spin3.m:10 < run_test.m:4
+spinop3/test_spinop3	ERROR	Undefined function: spinop3 < test_spinop3.m:6 < run_test.m:4
+spinopsphere/test_spinopsphere	ERROR	Undefined function: spinopsphere < test_spinopsphere.m:6 < run_test.m:4
+spinopsphere/test_spinsphere	ERROR	Undefined function: spinopsphere < test_spinsphere.m:10 < run_test.m:4
+spinpref/test_spinpref	ERROR	Undefined function: spinpref < test_spinpref.m:6 < run_test.m:4
+spinpref2/test_spinpref2	ERROR	Undefined function: spinpref2 < test_spinpref2.m:6 < run_test.m:4
+spinpref3/test_spinpref3	ERROR	Undefined function: spinpref3 < test_spinpref3.m:6 < run_test.m:4
+spinprefsphere/test_spinprefsphere	ERROR	Undefined function: spinprefsphere < test_spinprefsphere.m:6 < run_test.m:4
+spinscheme/test_phiFun	ERROR	Undefined function: expinteg.phiFun < test_phiFun.m:14 < run_test.m:4
+spinscheme/test_startMultistep	ERROR	Undefined function: spinop < test_startMultistep.m:11 < run_test.m:4
+treeVar/test_bivariate	ERROR	Undefined function: treeVar.toFirstOrder < test_bivariate.m:34 < run_test.m:4
+treeVar/test_diffArguments	ERROR	Undefined function: chebfun < test_diffArguments.m:8 < run_test.m:4
+treeVar/test_plotTree	ERROR	Unrecognized function or variable 'treeVar'. < test_plotTree.m:7 < run_test.m:4
+treeVar/test_printTree	ERROR	Unrecognized function or variable 'treeVar'. < test_printTree.m:5 < run_test.m:4
+treeVar/test_sortConditions	ERROR	Undefined function: treeVar.sortConditions < test_sortConditions.m:10 < run_test.m:4
+treeVar/test_toFirstOrder	ERROR	Undefined function: chebfun < test_toFirstOrder.m:6 < run_test.m:4
+treeVar/test_univariate	ERROR	Undefined function: treeVar.toFirstOrder < test_univariate.m:37 < run_test.m:4
+trigspec/test_multmat	ERROR	Undefined function: trigtech.techPref < test_multmat.m:4 < run_test.m:4
+trigtech/test_abs	ERROR	Undefined function: trigtech.techPref < test_abs.m:4 < run_test.m:4
+trigtech/test_alias	ERROR	Undefined function: trigtech.alias < test_alias.m:12 < run_test.m:4
+trigtech/test_any	ERROR	Undefined function: trigtech.techPref < test_any.m:6 < run_test.m:4
+trigtech/test_assignColumns	ERROR	Undefined function: trigtech.techPref < test_assignColumns.m:6 < run_test.m:4
+trigtech/test_cell2mat	ERROR	Undefined function: trigtech.techPref < test_cell2mat.m:6 < run_test.m:4
+trigtech/test_circconv	ERROR	Undefined function: trigtech.techPref < test_circconv.m:7 < run_test.m:4
+trigtech/test_coeffs2vals	ERROR	Undefined function: trigtech.coeffs2vals < test_coeffs2vals.m:11 < run_test.m:4
+trigtech/test_compose	ERROR	Undefined function: trigtech.techPref < test_compose.m:6 < run_test.m:4
+trigtech/test_conj	ERROR	Undefined function: trigtech.techPref < test_conj.m:6 < run_test.m:4
+trigtech/test_constructor	ERROR	Undefined function: trigtech.techPref < test_constructor.m:8 < run_test.m:4
+trigtech/test_cumsum	ERROR	Undefined function: trigtech.techPref < test_cumsum.m:6 < run_test.m:4
+trigtech/test_diff	ERROR	Undefined function: trigtech.techPref < test_diff.m:7 < run_test.m:4
+trigtech/test_diffmat	ERROR	Undefined function: trigtech.techPref < test_diffmat.m:7 < run_test.m:4
+trigtech/test_feval	ERROR	Undefined function: trigtech.techPref < test_feval.m:7 < run_test.m:4
+trigtech/test_fliplr	ERROR	Undefined function: trigtech.techPref < test_fliplr.m:7 < run_test.m:4
+trigtech/test_flipud	ERROR	Undefined function: trigtech.techPref < test_flipud.m:7 < run_test.m:4
+trigtech/test_happinessCheck	ERROR	Undefined function: trigtech.techPref < test_happinessCheck.m:7 < run_test.m:4
+trigtech/test_imag	ERROR	Undefined function: trigtech.techPref < test_imag.m:7 < run_test.m:4
+trigtech/test_innerProduct	ERROR	Undefined function: trigtech.techPref < test_innerProduct.m:7 < run_test.m:4
+trigtech/test_isempty	ERROR	Unrecognized function or variable 'trigtech'. < test_isempty.m:5 < run_test.m:4
+trigtech/test_isequal	ERROR	Undefined function: trigtech.techPref < test_isequal.m:7 < run_test.m:4
+trigtech/test_isfinite	ERROR	Undefined function: trigtech.techPref < test_isfinite.m:7 < run_test.m:4
+trigtech/test_isinf	ERROR	Undefined function: trigtech.techPref < test_isinf.m:7 < run_test.m:4
+trigtech/test_isnan	ERROR	Undefined function: trigtech.techPref < test_isnan.m:7 < run_test.m:4
+trigtech/test_isreal	ERROR	Undefined function: trigtech.techPref < test_isreal.m:7 < run_test.m:4
+trigtech/test_iszero	ERROR	Undefined function: trigtech.techPref < test_iszero.m:7 < run_test.m:4
+trigtech/test_length	ERROR	Undefined function: trigtech.techPref < test_length.m:6 < run_test.m:4
+trigtech/test_mat2cell	ERROR	Undefined function: trigtech.techPref < test_mat2cell.m:6 < run_test.m:4
+trigtech/test_max	ERROR	Undefined function: trigtech.techPref < test_max.m:7 < run_test.m:4
+trigtech/test_min	ERROR	Undefined function: trigtech.techPref < test_min.m:7 < run_test.m:4
+trigtech/test_minandmax	ERROR	Undefined function: trigtech.techPref < test_minandmax.m:7 < run_test.m:4
+trigtech/test_minus	ERROR	Undefined function: trigtech.techPref < test_minus.m:7 < run_test.m:4
+trigtech/test_mldivide	ERROR	Undefined function: trigtech.techPref < test_mldivide.m:7 < run_test.m:4
+trigtech/test_mrdivide	ERROR	Undefined function: trigtech.techPref < test_mrdivide.m:7 < run_test.m:4
+trigtech/test_mtimes	ERROR	Undefined function: trigtech.techPref < test_mtimes.m:7 < run_test.m:4
+trigtech/test_plus	ERROR	Undefined function: trigtech.techPref < test_plus.m:7 < run_test.m:4
+trigtech/test_poly	ERROR	Undefined function: trigtech.techPref < test_poly.m:7 < run_test.m:4
+trigtech/test_prolong	ERROR	Undefined function: trigtech.techPref < test_prolong.m:6 < run_test.m:4
+trigtech/test_qr	ERROR	Undefined function: trigtech.techPref < test_qr.m:7 < run_test.m:4
+trigtech/test_quadpts	ERROR	Unrecognized function or variable 'trigtech'. < test_quadpts.m:9 < run_test.m:4
+trigtech/test_rdivide	ERROR	Undefined function: trigtech.techPref < test_rdivide.m:7 < run_test.m:4
+trigtech/test_real	ERROR	Undefined function: trigtech.techPref < test_real.m:7 < run_test.m:4
+trigtech/test_restrict	ERROR	Undefined function: trigtech.techPref < test_restrict.m:7 < run_test.m:4
+trigtech/test_roots	ERROR	Undefined function: trigtech.techPref < test_roots.m:6 < run_test.m:4
+trigtech/test_sample	ERROR	Undefined function: trigtech.techPref < test_sample.m:7 < run_test.m:4
+trigtech/test_scaleInvariance	ERROR	Undefined function: trigtech.techPref < test_scaleInvariance.m:7 < run_test.m:4
+trigtech/test_sign	ERROR	Undefined function: trigtech.techPref < test_sign.m:6 < run_test.m:4
+trigtech/test_simplify	ERROR	Undefined function: trigtech.techPref < test_simplify.m:7 < run_test.m:4
+trigtech/test_size	ERROR	Undefined function: trigtech.techPref < test_size.m:7 < run_test.m:4
+trigtech/test_sum	ERROR	Undefined function: trigtech.techPref < test_sum.m:7 < run_test.m:4
+trigtech/test_times	ERROR	Undefined function: trigtech.techPref < test_times.m:7 < run_test.m:4
+trigtech/test_trigcoeffs	ERROR	Undefined function: trigtech.techPref < test_trigcoeffs.m:7 < run_test.m:4
+trigtech/test_vals2coeffs	ERROR	Undefined function: trigtech.vals2coeffs < test_vals2coeffs.m:11 < run_test.m:4
+unbndfun/test_changeMap	ERROR	Unrecognized function or variable 'chebfunpref'. < test_changeMap.m:7 < run_test.m:4
+unbndfun/test_compose	ERROR	Unrecognized function or variable 'chebfunpref'. < test_compose.m:6 < run_test.m:4
+unbndfun/test_constructor	ERROR	Unrecognized function or variable 'chebfunpref'. < test_constructor.m:6 < run_test.m:4
+unbndfun/test_createMap	ERROR	Undefined function: unbndfun.createMap < test_createMap.m:9 < run_test.m:4
+unbndfun/test_cumsum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_cumsum.m:6 < run_test.m:4
+unbndfun/test_diff	ERROR	Unrecognized function or variable 'chebfunpref'. < test_diff.m:6 < run_test.m:4
+unbndfun/test_innerProduct	ERROR	Unrecognized function or variable 'chebfunpref'. < test_innerProduct.m:4 < run_test.m:4
+unbndfun/test_mldivide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mldivide.m:7 < run_test.m:4
+unbndfun/test_mrdivide	ERROR	Unrecognized function or variable 'chebfunpref'. < test_mrdivide.m:7 < run_test.m:4
+unbndfun/test_restrict	ERROR	Unrecognized function or variable 'chebfunpref'. < test_restrict.m:6 < run_test.m:4
+unbndfun/test_sum	ERROR	Unrecognized function or variable 'chebfunpref'. < test_sum.m:6 < run_test.m:4

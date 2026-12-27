@@ -6,66 +6,66 @@ Each entry is a small program with its expected output. *Packages* and *files* s
 
 🟢 yes: the output is correct. 🔴 no: the program runs, but the output is wrong. 🟠 error, crash, timeout or memory: the program stops.
 
-| Behavior | Packages | Files | v0.6.2 | v0.7.8 | octave-11.3.0 |
-|---|---:|---:|---|---|---|
-| [A function file can leave out the closing `end` of its functions](#function-without-end) | 16 | 15836 | 🟠 error | 🟠 error | 🟢 yes |
-| [The constructor of a class in an `@` folder is found through `addpath`](#class-folder-on-path) | 12 | 5933 | 🟠 error | 🟠 error | 🟢 yes |
-| [A function that is found through `addpath` can use `varargin`, `nargin` and optional inputs](#varargin-through-path) | 18 | 5305 | 🟠 error | 🟢 yes | 🟢 yes |
-| [`fullfile` accepts an empty part](#fullfile-empty-part) | 17 | 1609 | 🟠 error | 🟠 error | 🟢 yes |
-| [A function file is called by its file name, not by the name in its first line](#function-name-from-file) | 15 | 1544 | 🟠 error | 🟠 error | 🟢 yes |
-| [`isinteger`, `isfloat`, `isstruct` and `cast` exist](#class-tests-of-numbers) | 18 | 1383 | 🟠 error | 🟠 error | 🟢 yes |
-| [All elements of a cell array can be the outputs of a call](#outputs-into-cell-list) | 13 | 885 | 🟠 error | 🟢 yes | 🟢 yes |
-| [A wrapper can forward all inputs and outputs](#forward-all-outputs) | 9 | 718 | 🟠 error | 🟢 yes | 🟢 yes |
-| [A method in its own file can call the method of the superclass](#superclass-method-in-own-file) | 7 | 545 | 🟠 error | 🟠 error | 🟢 yes |
-| [Command syntax of `axis` accepts all its words, also several](#axis-command-words) | 11 | 520 | 🟠 error | 🟠 error | 🟢 yes |
-| [`filesep`, `pathsep`, `mexext`, `computer` and `ispc` work without parentheses in a function](#names-of-the-system) | 16 | 489 | 🟠 error | 🔴 no | 🟢 yes |
-| [`load` gives back structures that hold cell arrays](#load-nested-values) | 14 | 410 | 🟠 error | 🟢 yes | 🟢 yes |
-| [The outputs of a call can be separated by spaces](#outputs-without-comma) | 12 | 409 | 🟠 error | 🟠 error | 🟢 yes |
-| [`version`, `ver`, `computer` and `exist` answer the usual questions about the program](#which-program) | 18 | 384 | 🟠 error | 🟠 error | 🟢 yes |
-| [The name of a function alone is a statement that calls it](#function-as-statement) | 17 | 345 | 🟠 error | 🟠 error | 🟢 yes |
-| [`lasterr` and `lasterror` give the last error in a `catch` without a variable](#last-error) | 14 | 320 | 🟠 error | 🟠 error | 🟢 yes |
-| [An output of a call can go into an element of a cell array or a structure](#output-into-cell-element) | 13 | 266 | 🟢 yes | 🟢 yes | 🟢 yes |
-| [A keyword after a dot is a field name](#keyword-field-names) | 10 | 212 | 🟠 error | 🟠 error | 🟢 yes |
-| [`expm`, `logm` and `orth` exist](#matrix-exponential) | 8 | 205 | 🟠 error | 🟠 error | 🟢 yes |
-| [A file that is not used does not stop the other functions of its folder](#unused-file-with-java-or-library-call) | 11 | 177 | 🟢 yes | 🟠 error | 🟢 yes |
-| [An anonymous function can pass `varargin{:}` to another function](#anonymous-varargin) | 12 | 174 | 🟠 error | 🟠 error | 🟢 yes |
-| [A `:` in a cell array can be an index](#index-with-colon-text) | 14 | 164 | 🟠 error | 🟠 error | 🟢 yes |
-| [`usejava` exists, and a Java call that fails raises an error that `try` can catch](#java-calls-can-fail) | 13 | 152 | 🟠 error | 🟢 yes | 🟢 yes |
-| [`end` works inside brackets inside an index](#end-in-nested-brackets) | 11 | 132 | 🟠 error | 🟠 error | 🟢 yes |
-| [`rand` and `randn` accept the option `state` or `seed`](#rand-state) | 9 | 129 | 🟠 error | 🟠 error | 🟢 yes |
-| [An indexed assignment can make a new variable](#grow-from-nothing) | 9 | 128 | 🟠 error | 🟠 error | 🟢 yes |
-| [`eval(a, b)` runs `b` when `a` raises an error](#eval-with-second-text) | 4 | 115 | 🟠 error | 🟠 error | 🟢 yes |
-| [`cart2pol`, `pol2cart`, `cart2sph` and `sph2cart` exist](#coordinate-transforms) | 7 | 102 | 🟠 error | 🟠 error | 🟢 yes |
-| [`nargin` and `nargout` accept the name or the handle of a function](#nargin-of-function) | 11 | 89 | 🟠 error | 🟢 yes | 🟢 yes |
-| [A function can have an empty output list](#empty-output-list) | 5 | 74 | 🟠 error | 🟠 error | 🟢 yes |
-| [A source file can have bytes that are not valid UTF-8](#source-latin1) | 8 | 72 | 🟠 error | 🟠 error | 🟢 yes |
-| [A class can be made with `class(s, 'name')` in an `@` folder](#old-style-class) | 6 | 57 | 🟠 error | 🟠 error | 🟢 yes |
-| [Library functions give `char` and `cell` results for `char` input](#char-results) | 11 | 56 | 🔴 no | 🔴 no | 🟢 yes |
-| [The Bessel functions of all kinds exist](#bessel-functions) | 7 | 52 | 🟠 error | 🟠 error | 🟢 yes |
-| [`import pk.*` and `import pk.f` make the functions of a package known by their short names](#import-package) | 7 | 40 | 🟠 error | 🟠 error | 🟠 error |
-| [A field of all elements of a structure array can be the output of one call](#assign-to-all-elements) | 6 | 40 | 🟠 error | 🟠 error | 🟢 yes |
-| [`inputParser` with calls through a dot and through a function](#input-parser) | 6 | 38 | 🟠 error | 🟠 error | 🟢 yes |
-| [`regexp` with the option `names` gives a structure](#regexp-names) | 8 | 26 | 🟠 error | 🟠 error | 🟢 yes |
-| [`strsplit` accepts the options `CollapseDelimiters` and `DelimiterType` in any case](#strsplit-options) | 9 | 23 | 🟢 yes | 🟢 yes | 🟢 yes |
-| [`end` can share an index with `idx{:}`](#end-with-expanded-index) | 6 | 6 | 🟠 error | 🟠 error | 🟢 yes |
-| [A method block with `Abstract` accepts all forms of a signature](#abstract-methods) | - | - | 🟠 error | 🟠 error | 🟠 error |
-| [A function without arguments is called by its name alone, also with several outputs](#call-without-parentheses) | - | - | 🟠 error | 🟢 yes | 🟢 yes |
-| [A static method in its own file of an `@` folder is called through the class name](#class-folder-static-method) | - | - | 🟠 error | 🟠 error | 🟢 yes |
-| [Command syntax passes its words as text](#command-syntax-words) | - | - | 🟠 error | 🟢 yes | 🟢 yes |
-| [`prod`, `cumsum` and `cumprod` accept complex input](#complex-prod) | - | - | 🟠 error | 🟠 error | 🟢 yes |
-| [A file that names Java classes in a branch that does not run is no error](#forward-to-java-optional) | - | - | 🟢 yes | 🟢 yes | 🟢 yes |
-| [A nested function shares the variables of its parent](#nested-functions) | - | - | 🟠 error | 🟢 yes | 🟢 yes |
-| [A function file on the path replaces a library function with the same name](#path-before-builtin) | - | - | 🟠 error | 🟠 error | 🟢 yes |
-| [A line break ends a row of a matrix literal, also after an expression with a transpose](#row-separator-in-literal) | - | - | 🟠 error | 🟢 yes | 🟢 yes |
-| [`eps`, `Inf`, `NaN` and `pi` without parentheses are scalars in each expression](#scalar-constant-times-array) | - | - | 🟢 yes | 🟢 yes | 🟢 yes |
-| [A function can call a script, which uses the variables of the function](#script-from-function) | - | - | 🟠 error | 🟠 error | 🟢 yes |
-| [A file that is not valid UTF-8 does not stop other functions in its folder](#source-latin1-neighbor) | - | - | 🟢 yes | 🟠 error | 🟢 yes |
-| [Element-wise power accepts a sparse operand](#sparse-power) | - | - | 🟠 error | 🟠 error | 🟢 yes |
-| [`sum`, `any`, `all`, `prod` and `max` accept sparse input](#sparse-reductions) | - | - | 🟠 error | 🟠 error | 🟢 yes |
-| [A `try` block can have no `catch`](#try-without-catch) | - | - | 🟠 error | 🟢 yes | 🟢 yes |
-| [A file that does not compile yet stops only its own functions](#unused-file-with-compile-gap) | - | - | 🟢 yes | 🟠 error | 🟢 yes |
-| [A file with a form that is not supported yet stops only its own functions](#unused-file-with-other-gap) | - | - | 🟢 yes | 🟢 yes | 🟢 yes |
-| **Correct** | | | **8 of 57** | **16 of 57** | **55 of 57** |
+| Behavior | Packages | Files | v0.6.2 | v0.7.8 | 2026-121 | octave-11.3.0 |
+|---|---:|---:|---|---|---|---|
+| [A function file can leave out the closing `end` of its functions](#function-without-end) | 16 | 15836 | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
+| [The constructor of a class in an `@` folder is found through `addpath`](#class-folder-on-path) | 12 | 5933 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [A function that is found through `addpath` can use `varargin`, `nargin` and optional inputs](#varargin-through-path) | 18 | 5305 | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
+| [`fullfile` accepts an empty part](#fullfile-empty-part) | 17 | 1609 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [A function file is called by its file name, not by the name in its first line](#function-name-from-file) | 15 | 1544 | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
+| [`isinteger`, `isfloat`, `isstruct` and `cast` exist](#class-tests-of-numbers) | 18 | 1383 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [All elements of a cell array can be the outputs of a call](#outputs-into-cell-list) | 13 | 885 | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
+| [A wrapper can forward all inputs and outputs](#forward-all-outputs) | 9 | 718 | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
+| [A method in its own file can call the method of the superclass](#superclass-method-in-own-file) | 7 | 545 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [Command syntax of `axis` accepts all its words, also several](#axis-command-words) | 11 | 520 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [`filesep`, `pathsep`, `mexext`, `computer` and `ispc` work without parentheses in a function](#names-of-the-system) | 16 | 489 | 🟠 error | 🔴 no | 🟢 yes | 🟢 yes |
+| [`load` gives back structures that hold cell arrays](#load-nested-values) | 14 | 410 | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
+| [The outputs of a call can be separated by spaces](#outputs-without-comma) | 12 | 409 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [`version`, `ver`, `computer` and `exist` answer the usual questions about the program](#which-program) | 18 | 384 | 🟠 error | 🟠 error | 🔴 no | 🟢 yes |
+| [The name of a function alone is a statement that calls it](#function-as-statement) | 17 | 345 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [`lasterr` and `lasterror` give the last error in a `catch` without a variable](#last-error) | 14 | 320 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [An output of a call can go into an element of a cell array or a structure](#output-into-cell-element) | 13 | 266 | 🟢 yes | 🟢 yes | 🟢 yes | 🟢 yes |
+| [A keyword after a dot is a field name](#keyword-field-names) | 10 | 212 | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
+| [`expm`, `logm` and `orth` exist](#matrix-exponential) | 8 | 205 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [A file that is not used does not stop the other functions of its folder](#unused-file-with-java-or-library-call) | 11 | 177 | 🟢 yes | 🟠 error | 🟢 yes | 🟢 yes |
+| [An anonymous function can pass `varargin{:}` to another function](#anonymous-varargin) | 12 | 174 | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
+| [A `:` in a cell array can be an index](#index-with-colon-text) | 14 | 164 | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
+| [`usejava` exists, and a Java call that fails raises an error that `try` can catch](#java-calls-can-fail) | 13 | 152 | 🟠 error | 🟢 yes | 🟠 error | 🟢 yes |
+| [`end` works inside brackets inside an index](#end-in-nested-brackets) | 11 | 132 | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
+| [`rand` and `randn` accept the option `state` or `seed`](#rand-state) | 9 | 129 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [An indexed assignment can make a new variable](#grow-from-nothing) | 9 | 128 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [`eval(a, b)` runs `b` when `a` raises an error](#eval-with-second-text) | 4 | 115 | 🟠 error | 🟠 error | 🔴 no | 🟢 yes |
+| [`cart2pol`, `pol2cart`, `cart2sph` and `sph2cart` exist](#coordinate-transforms) | 7 | 102 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [`nargin` and `nargout` accept the name or the handle of a function](#nargin-of-function) | 11 | 89 | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
+| [A function can have an empty output list](#empty-output-list) | 5 | 74 | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
+| [A source file can have bytes that are not valid UTF-8](#source-latin1) | 8 | 72 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [A class can be made with `class(s, 'name')` in an `@` folder](#old-style-class) | 6 | 57 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [Library functions give `char` and `cell` results for `char` input](#char-results) | 11 | 56 | 🔴 no | 🔴 no | 🟢 yes | 🟢 yes |
+| [The Bessel functions of all kinds exist](#bessel-functions) | 7 | 52 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [`import pk.*` and `import pk.f` make the functions of a package known by their short names](#import-package) | 7 | 40 | 🟠 error | 🟠 error | 🟠 error | 🟠 error |
+| [A field of all elements of a structure array can be the output of one call](#assign-to-all-elements) | 6 | 40 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [`inputParser` with calls through a dot and through a function](#input-parser) | 6 | 38 | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
+| [`regexp` with the option `names` gives a structure](#regexp-names) | 8 | 26 | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
+| [`strsplit` accepts the options `CollapseDelimiters` and `DelimiterType` in any case](#strsplit-options) | 9 | 23 | 🟢 yes | 🟢 yes | 🟢 yes | 🟢 yes |
+| [`end` can share an index with `idx{:}`](#end-with-expanded-index) | 6 | 6 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [A method block with `Abstract` accepts all forms of a signature](#abstract-methods) | - | - | 🟠 error | 🟠 error | 🟢 yes | 🟠 error |
+| [A function without arguments is called by its name alone, also with several outputs](#call-without-parentheses) | - | - | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
+| [A static method in its own file of an `@` folder is called through the class name](#class-folder-static-method) | - | - | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [Command syntax passes its words as text](#command-syntax-words) | - | - | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
+| [`prod`, `cumsum` and `cumprod` accept complex input](#complex-prod) | - | - | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [A file that names Java classes in a branch that does not run is no error](#forward-to-java-optional) | - | - | 🟢 yes | 🟢 yes | 🟠 error | 🟢 yes |
+| [A nested function shares the variables of its parent](#nested-functions) | - | - | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
+| [A function file on the path replaces a library function with the same name](#path-before-builtin) | - | - | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [A line break ends a row of a matrix literal, also after an expression with a transpose](#row-separator-in-literal) | - | - | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
+| [`eps`, `Inf`, `NaN` and `pi` without parentheses are scalars in each expression](#scalar-constant-times-array) | - | - | 🟢 yes | 🟢 yes | 🟢 yes | 🟢 yes |
+| [A function can call a script, which uses the variables of the function](#script-from-function) | - | - | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
+| [A file that is not valid UTF-8 does not stop other functions in its folder](#source-latin1-neighbor) | - | - | 🟢 yes | 🟠 error | 🟢 yes | 🟢 yes |
+| [Element-wise power accepts a sparse operand](#sparse-power) | - | - | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [`sum`, `any`, `all`, `prod` and `max` accept sparse input](#sparse-reductions) | - | - | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
+| [A `try` block can have no `catch`](#try-without-catch) | - | - | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
+| [A file that does not compile yet stops only its own functions](#unused-file-with-compile-gap) | - | - | 🟢 yes | 🟠 error | 🟢 yes | 🟢 yes |
+| [A file with a form that is not supported yet stops only its own functions](#unused-file-with-other-gap) | - | - | 🟢 yes | 🟢 yes | 🟢 yes | 🟢 yes |
+| **Correct** | | | **8 of 57** | **16 of 57** | **30 of 57** | **55 of 57** |
 
 <a id="function-without-end"></a>
 
@@ -100,6 +100,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Could not parse function source 'first.m': Syntax error at position 0: expected 'end'`
 - v0.7.8: 🟠 error: `Could not parse function source 'first.m': Syntax error at position 151: expected 'end'`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^function-without-end$' --keep`
@@ -163,6 +164,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Undefined function: pt`
 - v0.7.8: 🟠 error: `Undefined function: pt`
+- 2026-121: 🟠 error: `Undefined function: pt`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^class-folder-on-path$' --keep`
@@ -209,6 +211,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Could not compile function source 'lib/opt.m': local may be read before it is assigned`
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^varargin-through-path$' --keep`
@@ -236,6 +239,7 @@ a/b
 
 - v0.6.2: 🟠 error: `undefined variable 'filesep'`
 - v0.7.8: 🟠 error: `fullfile: arguments must be character vectors, string arrays, or cell arrays of character vectors`
+- 2026-121: 🟠 error: `fullfile: arguments must be character vectors, string arrays, or cell arrays of character vectors`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^fullfile-empty-part$' --keep`
@@ -268,6 +272,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Function source 'real_name.m' does not define 'real_name'.`
 - v0.7.8: 🟠 error: `source does not define requested function 'real_name'`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^function-name-from-file$' --keep`
@@ -296,6 +301,7 @@ uint8
 
 - v0.6.2: 🟠 error: `Undefined function: isinteger`
 - v0.7.8: 🟠 error: `Undefined function: isinteger`
+- 2026-121: 🟠 error: `Undefined function: isinteger`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^class-tests-of-numbers$' --keep`
@@ -326,6 +332,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `MIR cell index lowering expects expression selectors or end-relative selectors`
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^outputs-into-cell-list$' --keep`
@@ -363,6 +370,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `dynamic output count is not supported for expanded builtin calls`
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^forward-all-outputs$' --keep`
@@ -425,6 +433,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Undefined function: derived`
 - v0.7.8: 🟠 error: `Unrecognized function or variable 'derived'.`
+- 2026-121: 🟠 error: `Unrecognized function or variable 'derived'.`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^superclass-method-in-own-file$' --keep`
@@ -454,6 +463,7 @@ done
 
 - v0.6.2: 🟠 error: `'axis' command syntax does not support 'square' (found '`
 - v0.7.8: 🟠 error: `'axis' command syntax does not support 'square' (found '`
+- 2026-121: 🟠 error: `'axis' command syntax does not support 'square' (found '`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^axis-command-words$' --keep`
@@ -485,6 +495,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Could not lower function source 'lib/sys_names.m': undefined variable 'filesep'`
 - v0.7.8: 🔴 no: `output: 0`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^names-of-the-system$' --keep`
@@ -519,6 +530,7 @@ int8
 
 - v0.6.2: 🟠 error: `Undefined variable: s`
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^load-nested-values$' --keep`
@@ -549,6 +561,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `expected ']' (found 'c')`
 - v0.7.8: 🟠 error: `expected ']' (found 'c')`
+- 2026-121: 🟠 error: `expected ']' (found 'c')`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^outputs-without-comma$' --keep`
@@ -578,6 +591,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `undefined variable 'ver'`
 - v0.7.8: 🟠 error: `Unrecognized function or variable 'ver'.`
+- 2026-121: 🔴 no: `output: 0 1 1`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^which-program$' --keep`
@@ -613,6 +627,7 @@ called
 
 - v0.6.2: 🟠 error: `undefined variable 'setup'`
 - v0.7.8: 🟠 error: `semantic function setup expected 0 outputs, got 1`
+- 2026-121: 🟠 error: `semantic function setup expected 0 outputs, got 1`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^function-as-statement$' --keep`
@@ -640,6 +655,7 @@ q:r
 
 - v0.6.2: 🟠 error: `undefined variable 'lasterr'`
 - v0.7.8: 🟠 error: `Unrecognized function or variable 'lasterr'.`
+- 2026-121: 🟠 error: `Unrecognized function or variable 'lasterror'.`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^last-error$' --keep`
@@ -670,6 +686,7 @@ Expected output:
 
 - v0.6.2: 🟢 yes
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^output-into-cell-element$' --keep`
@@ -701,6 +718,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `expected identifier`
 - v0.7.8: 🟠 error: `expected identifier (expected identifier) (found 'import')`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^keyword-field-names$' --keep`
@@ -728,6 +746,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Undefined function: expm`
 - v0.7.8: 🟠 error: `Undefined function: expm`
+- 2026-121: 🟠 error: `Undefined function: expm`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^matrix-exponential$' --keep`
@@ -771,6 +790,7 @@ Expected output:
 
 - v0.6.2: 🟢 yes
 - v0.7.8: 🟠 error: `selected foreign interop has no exact bundle`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^unused-file-with-java-or-library-call$' --keep`
@@ -810,6 +830,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `semantic function anonymous#2 expected 1 inputs, got 2`
 - v0.7.8: 🟠 error: `dynamic output count is not supported for expanded semantic calls`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^anonymous-varargin$' --keep`
@@ -839,6 +860,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `feval: unsupported function value: Tensor(Tensor { storage: F64([16.0, 5.0, 9.0, 4.0, 2.0, 11.0, 7.0, 14.0, 3.0, 10.0, 6.0, 15.0, 13.0, 8.0, 12.0, 1.0]), shape: [4, 4], rows: 4, cols: 4 })`
 - v0.7.8: 🟠 error: `Unsupported index type for slicing`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^index-with-colon-text$' --keep`
@@ -869,6 +891,7 @@ continues
 
 - v0.6.2: 🟠 error: `Undefined function: usejava`
 - v0.7.8: 🟢 yes
+- 2026-121: 🟠 error: `no compatible Java runtime was found`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^java-calls-can-fail$' --keep`
@@ -901,6 +924,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `expected ']' to close matrix literal (expected ']') (found 'end')`
 - v0.7.8: 🟠 error: `expected ']' to close matrix literal (expected ']') (found 'end')`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^end-in-nested-brackets$' --keep`
@@ -931,6 +955,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `rand: unrecognised option 'state'`
 - v0.7.8: 🟠 error: `rand: unrecognised option 'state'`
+- 2026-121: 🟠 error: `rand: unrecognised option 'state'`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^rand-state$' --keep`
@@ -967,6 +992,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Undefined variable: s`
 - v0.7.8: 🟠 error: `Index out of bounds`
+- 2026-121: 🟠 error: `Index out of bounds`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^grow-from-nothing$' --keep`
@@ -992,6 +1018,7 @@ second
 
 - v0.6.2: 🟠 error: `undefined variable 'q'`
 - v0.7.8: 🟠 error: `eval takes 1 arguments`
+- 2026-121: 🔴 no: `output: second ans = 0 ans = 0 3`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^eval-with-second-text$' --keep`
@@ -1020,6 +1047,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Undefined function: cart2pol`
 - v0.7.8: 🟠 error: `Undefined function: cart2pol`
+- 2026-121: 🟠 error: `Undefined function: cart2pol`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^coordinate-transforms$' --keep`
@@ -1059,6 +1087,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `nargin takes 0 arguments`
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^nargin-of-function$' --keep`
@@ -1091,6 +1120,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Could not parse function source 'show_it.m': Syntax error at position 0: expected identifier or '~'`
 - v0.7.8: 🟠 error: `Could not parse function source 'show_it.m': Syntax error at position 10: expected identifier or '~' (found: ']') (expected: identifier or '~')`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^empty-output-list$' --keep`
@@ -1124,6 +1154,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Could not read function source 'older.m': invalid utf-8 sequence of 1 bytes from index 36`
 - v0.7.8: 🟠 error: `project composition failed: failed to read companion source './older.m': invalid utf-8 sequence of 1 bytes from index 36`
+- 2026-121: 🟠 error: `project composition failed: failed to read companion source './older.m': invalid utf-8 sequence of 1 bytes from index 36`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^source-latin1$' --keep`
@@ -1171,6 +1202,7 @@ pair
 
 - v0.6.2: 🟠 error: `Undefined function: pair`
 - v0.7.8: 🟠 error: `Undefined function: pair`
+- 2026-121: 🟠 error: `Undefined function: pair`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^old-style-class$' --keep`
@@ -1206,6 +1238,7 @@ Expected output:
 
 - v0.6.2: 🔴 no: `output: 0 0 0 "<" "text" ">"`
 - v0.7.8: 🔴 no: `output: 0 1 1 <text>`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^char-results$' --keep`
@@ -1232,6 +1265,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Undefined function: besselj`
 - v0.7.8: 🟠 error: `Undefined function: bessely`
+- 2026-121: 🟠 error: `Undefined function: bessely`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^bessel-functions$' --keep`
@@ -1275,6 +1309,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Undefined function: add_one`
 - v0.7.8: 🟠 error: `Undefined function: add_one`
+- 2026-121: 🟠 error: `Undefined function: add_one`
 - octave-11.3.0: 🟠 error: `the import function is not yet implemented in Octave`
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^import-package$' --keep`
@@ -1308,6 +1343,7 @@ xx
 
 - v0.6.2: 🟠 error: `Undefined variable: t`
 - v0.7.8: 🟠 error: `Index out of bounds`
+- 2026-121: 🟠 error: `Index out of bounds`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^assign-to-all-elements$' --keep`
@@ -1337,6 +1373,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `getfield: getfield with an end or numeric text index is a RunMat extension; enable runmat compatibility mode to use it`
 - v0.7.8: 🟠 error: `getfield: invalid textual index 'a'`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^input-parser$' --keep`
@@ -1365,6 +1402,7 @@ a-b
 
 - v0.6.2: 🟠 error: `cannot convert to string array: Cell(CellArray { data: [String("a"), String("b")], shape: [1, 2], rows: 1, cols: 2 })`
 - v0.7.8: 🟠 error: `LoadMember on non-object`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^regexp-names$' --keep`
@@ -1392,6 +1430,7 @@ Expected output:
 
 - v0.6.2: 🟢 yes
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^strsplit-options$' --keep`
@@ -1425,6 +1464,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `feval: unsupported function value: Tensor(Tensor { storage: F64([1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0]), shape: [3, 4], rows: 3, cols: 4 })`
 - v0.7.8: 🟠 error: `contextual end cannot share an index list with variable-width argument expansion`
+- 2026-121: 🟠 error: `contextual end cannot share an index list with variable-width argument expansion`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^end-with-expanded-index$' --keep`
@@ -1480,6 +1520,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Invalid abstract method declaration in class shape`
 - v0.7.8: 🟠 error: `Invalid abstract method declaration in class shape`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟠 error: `external methods are only allowed in @-folders near line 4, column 19 in file shape.m`
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^abstract-methods$' --keep`
@@ -1531,6 +1572,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Could not lower function source 'lib/use_it.m': undefined variable 'constants'`
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^call-without-parentheses$' --keep`
@@ -1574,6 +1616,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Undefined function: calc.double_it`
 - v0.7.8: 🟠 error: `Undefined function: calc.double_it`
+- 2026-121: 🟠 error: `Undefined function: calc.double_it`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^class-folder-static-method$' --keep`
@@ -1609,6 +1652,7 @@ x(3)|y|
 
 - v0.6.2: 🟠 error: `Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))). (found 'words')`
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^command-syntax-words$' --keep`
@@ -1635,6 +1679,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `prod: complex inputs are not yet supported`
 - v0.7.8: 🟠 error: `prod: complex inputs are not yet supported`
+- 2026-121: 🟠 error: `prod: complex inputs are not yet supported`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^complex-prod$' --keep`
@@ -1670,6 +1715,7 @@ Expected output:
 
 - v0.6.2: 🟢 yes
 - v0.7.8: 🟢 yes
+- 2026-121: 🟠 error: `no compatible Java runtime was found`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^forward-to-java-optional$' --keep`
@@ -1705,6 +1751,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `Could not parse function source 'total.m': Syntax error at position 0: expected '('`
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^nested-functions$' --keep`
@@ -1748,6 +1795,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `bar: invalid argument: cannot convert Num(3.0) to Tensor`
 - v0.7.8: 🟠 error: `Plot export failed.`
+- 2026-121: 🟠 error: `Plot export failed.`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^path-before-builtin$' --keep`
@@ -1776,6 +1824,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `horzcat: dimension 1 mismatch between input 1 (size 2) and input 3 (size 1)`
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^row-separator-in-literal$' --keep`
@@ -1805,6 +1854,7 @@ Expected output:
 
 - v0.6.2: 🟢 yes
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^scalar-constant-times-array$' --keep`
@@ -1843,6 +1893,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `undefined variable 'set_z'`
 - v0.7.8: 🟠 error: `source does not define requested function 'set_z'`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^script-from-function$' --keep`
@@ -1884,6 +1935,7 @@ Expected output:
 
 - v0.6.2: 🟢 yes
 - v0.7.8: 🟠 error: `project composition failed: failed to read companion source './unused.m': invalid utf-8 sequence of 1 bytes from index 26`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^source-latin1-neighbor$' --keep`
@@ -1911,6 +1963,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `power: invalid input: unsupported operand type SparseTensor(SparseTensor { rows: 2, cols: 2, col_ptrs: [0, 1, 2], row_indices: [0, 1], storage: F64([3.0, 4.0]) }); expected numeric, logical, or char data`
 - v0.7.8: 🟠 error: `power: invalid input: unsupported operand type 2x2 double; expected numeric, logical, or char data`
+- 2026-121: 🟠 error: `power: invalid input: unsupported operand type 2x2 double; expected numeric, logical, or char data`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^sparse-power$' --keep`
@@ -1942,6 +1995,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `sum: invalid input: sum: unsupported input type SparseTensor(SparseTensor { rows: 2, cols: 3, col_ptrs: [0, 2, 2, 3], row_indices: [0, 1, 1], storage: F64([4.0, 5.0, -6.0]) }); expected numeric or logical values`
 - v0.7.8: 🟠 error: `sum: invalid input: sum: unsupported input type SparseTensor(SparseTensor { rows: 2, cols: 3, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 2, 2, 3]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 1]) } }, storage: Numeric(HostNumericBuffer { sto`
+- 2026-121: 🟠 error: `sum: invalid input: sum: unsupported input type SparseTensor(SparseTensor { rows: 2, cols: 3, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 2, 2, 3]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 1]) } }, storage: Numeric(HostNumericBuffer { sto`
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^sparse-reductions$' --keep`
@@ -1970,6 +2024,7 @@ Expected output:
 
 - v0.6.2: 🟠 error: `expected 'catch' after try`
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^try-without-catch$' --keep`
@@ -2012,6 +2067,7 @@ Expected output:
 
 - v0.6.2: 🟢 yes
 - v0.7.8: 🟠 error: `invalid MIR subscript chain: subscript chain index step does not have a read result context`
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^unused-file-with-compile-gap$' --keep`
@@ -2051,6 +2107,7 @@ Expected output:
 
 - v0.6.2: 🟢 yes
 - v0.7.8: 🟢 yes
+- 2026-121: 🟢 yes
 - octave-11.3.0: 🟢 yes
 
 Repeat: `python3 -m runmat_oss behaviors --runmat <program> --pattern '^unused-file-with-other-gap$' --keep`

@@ -1,0 +1,41 @@
+etc/estimators/guess_j_pro.m	TIMEOUT	stopped at the limit of 60 s
+examples/dnp_liq/jdnp/fig_5_spatial_distribution.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 94
+examples/fitting/nmr_rdc/saupe_example.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 46
+examples/fundamentals/spin_lock.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 66
+examples/imaging/distant_dipolar/ddf_bore_image.m	FAIL	'axis' command syntax accepts only one argument; found `;` < line 106
+examples/microfluidics/plain_diff.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 90
+examples/microfluidics/plain_flow.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 91
+examples/microfluidics/reacting_flow.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 78
+examples/quantum_tech/circuit_qed/cavity_binomial_safe.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 216
+examples/relaxation_theory/from_md/rwalk_plot.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 30
+examples/relaxation_theory/sle_esr_pot_psi_1.m	FAIL	invalid MIR expression region: MIR end expression is not enclosed by a contextual index component < line 1
+examples/relaxation_theory/sle_esr_pot_psi_2.m	FAIL	invalid MIR expression region: MIR end expression is not enclosed by a contextual index component < line 1
+examples/relaxation_theory/sle_esr_pot_psi_3.m	FAIL	invalid MIR expression region: MIR end expression is not enclosed by a contextual index component < line 1
+examples/spin_chemistry/singlet_yield_anisotropy_1.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 54
+examples/spin_chemistry/singlet_yield_anisotropy_2.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 69
+experiments/cce/hahn_echo.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 4969: {43, 44} versus {} < line 1
+experiments/cce/noise_correlation.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 1126: {8} versus {} < line 1
+experiments/imaging/crazed_echo.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 28: {0, 1, 2, 3} versus {} < line 1
+experiments/imaging/maxcrazed.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 218: {0, 1, 2} versus {} < line 1
+kernel/cce/cce_clusters.m	FAIL	expanding selectors require ordered subscript-path lowering < line 281
+kernel/cce/cce_compile.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 282: {0, 1} versus {} < line 1
+kernel/cce/cce_graph.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 196: {0, 1} versus {} < line 1
+kernel/create.m	TIMEOUT	stopped at the limit of 60 s
+kernel/grids/grid_plot.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 77
+kernel/grids/repulsion.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 107
+kernel/hamiltonian.m	TIMEOUT	stopped at the limit of 60 s
+kernel/kinetics/react_gen.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 91: {0} versus {} < line 1
+kernel/optimcon/optimcon.m	TIMEOUT	stopped at the limit of 60 s
+kernel/plotting/cst_display.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 250
+kernel/plotting/efg_display.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 256
+kernel/plotting/hfc_display.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 252
+kernel/plotting/plot_2d.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 192
+kernel/plotting/write_movie.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 27
+kernel/relaxation.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 2621: {} versus {20} < line 1
+kernel/utilities/ddf_hamiltonian.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 143: {0} versus {} < line 1
+kernel/utilities/kill_spin.m	FAIL	expanding selectors require ordered subscript-path lowering < line 345
+kernel/utilities/path_trace.m	FAIL	expanding selectors require ordered subscript-path lowering < line 166
+tests/kernel/test_cce_deer.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 3549: {39} versus {} < line 1
+tests/kernel/test_cce_examples.m	MEMORY	stopped at the limit of 8 GB
+tests/kernel/test_plotting_remaining_suite.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 422
+tests/kernel/test_snapshot_pod.m	TIMEOUT	stopped at the limit of 60 s

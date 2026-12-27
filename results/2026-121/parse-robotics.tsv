@@ -1,0 +1,24 @@
+@CodeGenerator/genccodecoriolis.m	FAIL	expected ']'; found `hstring` < line 73
+@CodeGenerator/genccodefdyn.m	FAIL	expected ']'; found `hstring` < line 69
+@CodeGenerator/genccodefkine.m	FAIL	expected ']'; found `hstring` < line 71
+@CodeGenerator/genccodefriction.m	FAIL	expected ']'; found `hstring` < line 69
+@CodeGenerator/genccodegravload.m	FAIL	expected ']'; found `hstring` < line 70
+@CodeGenerator/genccodeinertia.m	FAIL	expected ']'; found `hstring` < line 73
+@CodeGenerator/genccodeinvdyn.m	FAIL	expected ']'; found `hstring` < line 68
+@CodeGenerator/genccodejacobian.m	FAIL	expected ']'; found `hstring` < line 69
+@CodeGenerator/genmfunfdyn.m	FAIL	expected ']'; found `qd` < line 67
+@SerialLink/ikine6s.m	TIMEOUT	stopped at the limit of 60 s
+@SerialLink/teach.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 164: {6} versus {} < line 1
+Octave/@Link/sigma.m	FAIL	invalid MIR expression region: MIR end expression is not enclosed by a contextual index component < line 1
+Octave/@Quaternion/Quaternion.m	FAIL	Invalid token: '#'; found `#` < line 45
+Octave/@SerialLink/char.m	FAIL	expected 'end' < line 78
+Octave/@SerialLink/subsref.m	FAIL	unexpected token: Assign; found `=` < line 166
+PoseGraph.m	FAIL	expected identifier; expected identifier; found `(` < line 520
+ccodefunctionstring.m	FAIL	expected ']'; found `hdrstr` < line 71
+interfaces/@Create/Create.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 45: {0} versus {} < line 1
+interfaces/Arbotix/Arbotix.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 24: {0} versus {} < line 1
+interfaces/EV3/Command.m	CRASH	exit 1, no result: Error: Failed to read script file: Command.m: invalid utf-8 sequence of 1 bytes from index 9253
+private/Ellipse_plot.m	FAIL	expected ']'; found `D` < line 57
+private/arrow.m	TIMEOUT	stopped at the limit of 60 s
+unit_test/CodeGeneratorTest.m	FAIL	expected ']'; found `symQD` < line 301
+unit_test/old/quaternion.m	FAIL	expected 'end' < line 81

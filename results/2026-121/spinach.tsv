@@ -1,0 +1,288 @@
+test_apodisation_exp_window	PASS	
+test_basis_hash	TIMEOUT	stopped at the limit of 60 s
+test_bmrb_parser	ERROR	upper: upper with string scalars inside a cell array is a RunMat extension; enable runmat compatibility mode to use it < read_bmrb.m:106 < test_bmrb_parser.m:131
+test_c2spinach	ERROR	textscan: expected whitespace as a string scalar or character vector < c2spinach.m:68 < test_c2spinach.m:33
+test_cache_temp_scratch	ERROR	parallel pool has no property 'Cluster' < cacheman.m:30 < test_cache_temp_scratch.m:52
+test_cce_analysis	ERROR	Undefined function: erfinv < cce_analyse.m:146 < test_cce_analysis.m:26
+test_cce_analytic	TIMEOUT	stopped at the limit of 60 s
+test_cce_bath	TIMEOUT	stopped at the limit of 60 s
+test_cce_ccex_fixtures	TIMEOUT	stopped at the limit of 60 s
+test_cce_checkpoint	TIMEOUT	stopped at the limit of 60 s
+test_cce_clusters	ERROR	{0, 1} versus {} < test_cce_clusters.m:49 < run_test.m:6
+test_cce_conditioning	ERROR	expanding selectors require ordered subscript-path lowering < test_cce_conditioning.m:28 < run_test.m:6
+test_cce_controls	TIMEOUT	stopped at the limit of 60 s
+test_cce_convergence	TIMEOUT	stopped at the limit of 60 s
+test_cce_deer	ERROR	{39} versus {} < run_test.m:6
+test_cce_diagnostics	TIMEOUT	stopped at the limit of 60 s
+test_cce_erbium_s12	TIMEOUT	stopped at the limit of 60 s
+test_cce_exact	TIMEOUT	stopped at the limit of 60 s
+test_cce_examples	MEMORY	stopped at the limit of 8 GB
+test_cce_hamiltonian	TIMEOUT	stopped at the limit of 60 s
+test_cce_interlacing	TIMEOUT	stopped at the limit of 60 s
+test_cce_isotopologues	TIMEOUT	stopped at the limit of 60 s
+test_cce_lunghi_fixtures	TIMEOUT	stopped at the limit of 60 s
+test_cce_noise	TIMEOUT	stopped at the limit of 60 s
+test_cce_parallel	TIMEOUT	stopped at the limit of 60 s
+test_cce_partition	TIMEOUT	stopped at the limit of 60 s
+test_cce_projection	TIMEOUT	stopped at the limit of 60 s
+test_cce_pycce_fixtures	TIMEOUT	stopped at the limit of 60 s
+test_cce_reduction	ERROR	expanding selectors require ordered subscript-path lowering < test_cce_reduction.m:27 < run_test.m:6
+test_cce_sampling	TIMEOUT	stopped at the limit of 60 s
+test_cce_spectrum	TIMEOUT	stopped at the limit of 60 s
+test_cce_units	TIMEOUT	stopped at the limit of 60 s
+test_cg_consumers	TIMEOUT	stopped at the limit of 60 s
+test_chemical_exchange_conservation	TIMEOUT	stopped at the limit of 60 s
+test_clexpn_context	TIMEOUT	stopped at the limit of 60 s
+test_clexpn_descriptors	TIMEOUT	stopped at the limit of 60 s
+test_clexpn_ensemble	TIMEOUT	stopped at the limit of 60 s
+test_clexpn_experiments	TIMEOUT	stopped at the limit of 60 s
+test_clexpn_fixtures	TIMEOUT	stopped at the limit of 60 s
+test_clexpn_generators	TIMEOUT	stopped at the limit of 60 s
+test_clexpn_master	TIMEOUT	stopped at the limit of 60 s
+test_clexpn_noise	TIMEOUT	stopped at the limit of 60 s
+test_clexpn_observation	TIMEOUT	stopped at the limit of 60 s
+test_clexpn_options	TIMEOUT	stopped at the limit of 60 s
+test_clexpn_orientation	TIMEOUT	stopped at the limit of 60 s
+test_clexpn_subsystem	TIMEOUT	stopped at the limit of 60 s
+test_clexpn_transition	TIMEOUT	stopped at the limit of 60 s
+test_coherent	TIMEOUT	stopped at the limit of 60 s
+test_commutator_utility	PASS	
+test_coop_gradient	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_ctx_custom_grids_hilbert	TIMEOUT	stopped at the limit of 60 s
+test_ctx_doublerot_acquire	TIMEOUT	stopped at the limit of 60 s
+test_ctx_floquet_acquire	TIMEOUT	stopped at the limit of 60 s
+test_ctx_gridfree_acquire	TIMEOUT	stopped at the limit of 60 s
+test_ctx_liquid_acquire	TIMEOUT	stopped at the limit of 60 s
+test_ctx_powder_average	TIMEOUT	stopped at the limit of 60 s
+test_ctx_powder_crystal	TIMEOUT	stopped at the limit of 60 s
+test_ctx_singlerot_acquire	TIMEOUT	stopped at the limit of 60 s
+test_cuda_product	PASS	
+test_cwdm_blocks	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_contexts	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_filters	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_flux	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_formalisms	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_kinetics	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_records	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_rejections	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_relaxation	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_retired	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_selectors	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_sequences	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_spatial	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_states	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_thermalisation	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_zeeman	TIMEOUT	stopped at the limit of 60 s
+test_cwdm_zeeman_kin	TIMEOUT	stopped at the limit of 60 s
+test_dac_solvent	TIMEOUT	stopped at the limit of 60 s
+test_dac_symmetry	TIMEOUT	stopped at the limit of 60 s
+test_ddf_bore	ERROR	Could not parse function source 'spinach/examples/imaging/distant_dipolar/ddf_bore_image.m':106:28: Syntax error at position 4103: 'axis' command syntax accepts only one argument (found: ';') < test_ddf_bore.m:26 < run_test.m:6
+test_ddf_cartesian	PASS	
+test_ddf_chen_helix	TIMEOUT	stopped at the limit of 60 s
+test_ddf_galerkin	ERROR	sum: invalid input: sum: unsupported input type SparseTensor(SparseTensor { rows: 343, cols: 343, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+test_ddf_homogenized	ERROR	Undefined function: islocalmax < test_ddf_homogenized.m:28 < run_test.m:6
+test_ddf_imaging	TIMEOUT	stopped at the limit of 60 s
+test_ddf_maxcrazed	TIMEOUT	stopped at the limit of 60 s
+test_ddf_pgse	TIMEOUT	stopped at the limit of 60 s
+test_ddf_sphere	ERROR	sum: invalid input: sum: unsupported input type SparseTensor(SparseTensor { rows: 2, cols: 2, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 2]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([1, 0]) } }, storage: Numeric(HostNumericBuffer { storage: 
+test_ddf_tracer	TIMEOUT	stopped at the limit of 60 s
+test_ddf_waveform	TIMEOUT	stopped at the limit of 60 s
+test_diagonal_guard	TIMEOUT	stopped at the limit of 60 s
+test_diff_btensor	TIMEOUT	stopped at the limit of 60 s
+test_dipshift	TIMEOUT	stopped at the limit of 60 s
+test_dnp_fft	TIMEOUT	stopped at the limit of 60 s
+test_dnp_train	TIMEOUT	stopped at the limit of 60 s
+test_drift_weights	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_chem_geometry_suite	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_cubic_mex_suite	ERROR	failed to load MEX module tmp/runmat-ordinary-mex-Oixhie/cubic_roots.mexa64: libmx.so: cannot open shared object file: No such file or directory (dependency: libmx.so) < test_dynamic_cubic_mex_suite.m:31 < run_test.m:6
+test_dynamic_equilibrium_frontends	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_examples_smoke	ERROR	Undefined function: findall < test_graphics.m:17 < test_dynamic_examples_smoke.m:32
+test_dynamic_filter_frontends	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_fp_contexts	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_frame_frontends	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_grid_plot	ERROR	Undefined function: uniquetol < voronoisphere.m:107 < voronoisphere.m:42
+test_dynamic_integrity_includes_mex_suite	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_iserstep_highorder	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_metadata_partition_suite	ERROR	Undefined function: parallel.internal.pool.isPoolWorker < isworkernode.m:24 < test_dynamic_metadata_partition_suite.m:42
+test_dynamic_optimcon_remaining	ERROR	real: invalid input: unsupported input type 4x4 double; expected numeric, logical, or char input < firf.m:63 < test_dynamic_optimcon_remaining.m:67
+test_dynamic_overload_cell_struct_suite	ERROR	plus: invalid input: unsupported operand type 1x2 cell; expected numeric or logical data < test_dynamic_overload_cell_struct_suite.m:35 < run_test.m:6
+test_dynamic_overload_sparse_polyadic_suite	ERROR	Undefined function: findall < test_graphics.m:17 < test_dynamic_overload_sparse_polyadic_suite.m:18
+test_dynamic_overload_ttclass_suite	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_parse_text_reporting_suite	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_physics_formulae_suite	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_dynamic_propagation_frontends	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_pulse_utilities_deep	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_relaxation_models_suite	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_remaining_core_suite	ERROR	Undefined function: polyadic
+test_dynamic_remaining_parallel_suite	ERROR	Undefined function: findall < test_graphics.m:17 < test_dynamic_remaining_parallel_suite.m:18
+test_dynamic_remaining_regularisation_suite	ERROR	Undefined function: findall < test_graphics.m:17 < test_dynamic_remaining_regularisation_suite.m:19
+test_dynamic_remaining_spectral_suite	ERROR	0x2 double < rspt_eig.m:79 < test_dynamic_remaining_spectral_suite.m:64
+test_dynamic_rlx_split_suite	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_shaped_pulses_deep	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_spin_edit_suite	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_state_equilibrium_suite	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_state_projection_suite	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_superop	TIMEOUT	stopped at the limit of 60 s
+test_dynamic_trajectory_frontends	ERROR	Undefined function: findall < test_graphics.m:17 < test_dynamic_trajectory_frontends.m:26
+test_dynamic_voitlander	TIMEOUT	stopped at the limit of 60 s
+test_echo_sweep_liouv	TIMEOUT	stopped at the limit of 60 s
+test_ens_weight_traj	TIMEOUT	stopped at the limit of 60 s
+test_ens_weights	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_ens_zeros	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_epr_orisel	TIMEOUT	stopped at the limit of 60 s
+test_eseem_3p	TIMEOUT	stopped at the limit of 60 s
+test_euler_inv	PASS	
+test_euler_rotation_matrix	PASS	
+test_exorcise_block_layout	FAIL	compact block -- the checker must answer "Now ye are clean"
+test_exponential_krylov_suite	ERROR	Undefined function: dct < cheb_coeff.m:37 < test_exponential_krylov_suite.m:49
+test_fdnb_j	ERROR	Undefined field 'k_couplings' < test_fdnb_j.m:25 < run_test.m:6
+test_fft_echo	TIMEOUT	stopped at the limit of 60 s
+test_fft_polyadic	ERROR	Undefined function: csc < fourdif.m:88 < test_fft_polyadic.m:24
+test_fieldsweep_custom_grid	TIMEOUT	stopped at the limit of 60 s
+test_finite_difference_suite	ERROR	Undefined function: spalloc < fdmat.m:38 < test_finite_difference_suite.m:38
+test_floquet_magnus	ERROR	isfinite: invalid input: unsupported input representation < floquet_magnus.m:169 < floquet_magnus.m:47
+test_flux_relaxation	TIMEOUT	stopped at the limit of 60 s
+test_fme_context	TIMEOUT	stopped at the limit of 60 s
+test_fourier_poly	ERROR	Undefined function: csc < fourdif.m:88 < test_fourier_poly.m:26
+test_fourlap_poly	ERROR	Undefined function: csc < fourdif.m:100 < fourlap.m:42
+test_freeze_map	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_gamma_groups	TIMEOUT	stopped at the limit of 60 s
+test_gcce_density	TIMEOUT	stopped at the limit of 60 s
+test_gcce_exact	TIMEOUT	stopped at the limit of 60 s
+test_gcce_observed_mediation	TIMEOUT	stopped at the limit of 60 s
+test_giant_cache	TIMEOUT	stopped at the limit of 60 s
+test_giant_ham_descr	TIMEOUT	stopped at the limit of 60 s
+test_grape_gate	TIMEOUT	stopped at the limit of 60 s
+test_grape_repeat	TIMEOUT	stopped at the limit of 60 s
+test_graph_geometry_suite	TIMEOUT	stopped at the limit of 60 s
+test_grid_geometry_suite	ERROR	Undefined function: delaunay < grid_polar.m:63 < test_grid_geometry_suite.m:64
+test_gridfree_pot	TIMEOUT	stopped at the limit of 60 s
+test_gridfree_tilt	TIMEOUT	stopped at the limit of 60 s
+test_hades_cache	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_hades_control	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_hades_coords	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_hades_counts	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_hades_freeze	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_hades_groups	TIMEOUT	stopped at the limit of 60 s
+test_hades_input	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_hades_monitor	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_hades_plot	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_hades_restart	TIMEOUT	stopped at the limit of 60 s
+test_hades_search	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_hades_spin	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_hades_zero	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_hfc_isotopes	TIMEOUT	stopped at the limit of 60 s
+test_hilb_pulse_prop	TIMEOUT	stopped at the limit of 60 s
+test_hilbert_operator	TIMEOUT	stopped at the limit of 60 s
+test_hilbert_state	TIMEOUT	stopped at the limit of 60 s
+test_homodec_adapt	TIMEOUT	stopped at the limit of 60 s
+test_hydro_fft	ERROR	Undefined function: csc < fourdif.m:88 < hydrodynamics.m:67
+test_indexing_inverse_suite	PASS	
+test_indexing_roundtrip_suite	PASS	
+test_isot2elem	PASS	
+test_jcamp_export	ERROR	arrayfun: Undefined function: isinteger < jcamp_export.m:408 < jcamp_export.m:125
+test_jcamp_spinach	TIMEOUT	stopped at the limit of 60 s
+test_keyhole_guard	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_kill_spin_duplicates	TIMEOUT	stopped at the limit of 60 s
+test_kinetics_flux_report	TIMEOUT	stopped at the limit of 60 s
+test_kinetics_generator_suite	TIMEOUT	stopped at the limit of 60 s
+test_kinetics_invariants_suite	TIMEOUT	stopped at the limit of 60 s
+test_kpcs_grid	ERROR	Undefined function: interpn < kpcs.m:107 < test_kpcs_grid.m:24
+test_lcce_echo	TIMEOUT	stopped at the limit of 60 s
+test_linear_perturbation_suite	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_liouville_commutator	TIMEOUT	stopped at the limit of 60 s
+test_liquid_single_spin_fid	TIMEOUT	stopped at the limit of 60 s
+test_lowlevel_utilities_suite	ERROR	Slicing only supported on tensors < test_close.m:48 < test_lowlevel_utilities_suite.m:58
+test_mas_frames	TIMEOUT	stopped at the limit of 60 s
+test_matrix_utility_suite	ERROR	Undefined function: polyadic < test_matrix_utility_suite.m:36 < run_test.m:6
+test_mecce_exact	TIMEOUT	stopped at the limit of 60 s
+test_mecce_rates	TIMEOUT	stopped at the limit of 60 s
+test_merge_inp	TIMEOUT	stopped at the limit of 60 s
+test_mode_removal	TIMEOUT	stopped at the limit of 60 s
+test_multiprop_adaptive	ERROR	Undefined function: isinteger < multiprop.m:98 < multiprop.m:33
+test_nmr_liquids_alignment_suite	TIMEOUT	stopped at the limit of 60 s
+test_nqi_isotopes	ERROR	props.isotopes must be a cell array of isotope strings, e.g. '13C', with one entry per atom of props.symbols. < g2spinach.m:323 < g2spinach.m:112
+test_ocparse	ERROR	Index out of bounds < ocparse.m:47 < test_ocparse.m:28
+test_oia_pulse	ERROR	Undefined function: wrapToPi < polar2cartesian.m:75 < oia_pulse.m:125
+test_operator_basis_suite	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_operator_conversion_suite	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_operator_elementary_suite	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_operator_expansion_suite	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_optimcon_grape_one_spin	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_optimcon_parfor_worker	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_optimcon_support_paths	ERROR	Undefined function: spalloc < fdmat.m:38 < penalty.m:110
+test_orca_parser	ERROR	textscan: expected whitespace as a string scalar or character vector < oparse.m:77 < test_orca_parser.m:32
+test_orientation_average_suite	TIMEOUT	stopped at the limit of 60 s
+test_overload_arithmetic_suite	ERROR	plus: invalid input: unsupported operand type 1x2 cell; expected numeric or logical data < test_overload_arithmetic_suite.m:33 < run_test.m:6
+test_pauli_spin_half_algebra	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_pauli_spin_one_algebra	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_pcs_covariance	ERROR	Undefined function: legendre < spher_harmon.m:30 < ppcs.m:55
+test_pdb_residues	PASS	
+test_period_lines	ERROR	Undefined function: expm < period_propagators.m:77 < periodic_acquire.m:79
+test_periodic_fid	TIMEOUT	stopped at the limit of 60 s
+test_perm_group_suite	PASS	
+test_pi_pulse_rotation	TIMEOUT	stopped at the limit of 60 s
+test_pisema_trace	TIMEOUT	stopped at the limit of 60 s
+test_plotting_helpers_offscreen	ERROR	Undefined function: findall < test_graphics.m:17 < test_plotting_helpers_offscreen.m:28
+test_plotting_remaining_suite	ERROR	Could not parse function source 'spinach/tests/kernel/test_plotting_remaining_suite.m':422:11: Syntax error at position 19869: 'axis' command syntax does not support 'vis3d' (found: ';') < run_test.m:6
+test_polyadic_kron	ERROR	Undefined function: polyadic < test_polyadic_kron.m:39 < run_test.m:6
+test_ppm_hz_roundtrip	TIMEOUT	stopped at the limit of 60 s
+test_prop_cache	TIMEOUT	stopped at the limit of 60 s
+test_prop_unrounded	TIMEOUT	stopped at the limit of 60 s
+test_protein_csa	ERROR	upper: upper with string scalars inside a cell array is a RunMat extension; enable runmat compatibility mode to use it
+test_pulses_propagation_suite	ERROR	Undefined function: wrapToPi < polar2cartesian.m:75 < test_pulses_propagation_suite.m:39
+test_pulses_waveform_suite	ERROR	sawtooth: expected 1 or 2 arguments: got 3 < test_pulses_waveform_suite.m:31 < run_test.m:6
+test_quad_iso_shift	ERROR	complex: invalid input: complex: unsupported input type SparseTensor(SparseTensor { rows: 4, cols: 4, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 0, 1, 2, 3]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 2]) } }, storage: Numeric(HostNumericB
+test_relaxation_t2_rate	TIMEOUT	stopped at the limit of 60 s
+test_relay_echo	TIMEOUT	stopped at the limit of 60 s
+test_remtrace_tensor	PASS	
+test_respdor	TIMEOUT	stopped at the limit of 60 s
+test_rf_cartesian_polar	ERROR	Undefined function: wrapToPi < polar2cartesian.m:75 < test_rf_cartesian_polar.m:32
+test_rf_gain	PASS	
+test_rotcorr	PASS	
+test_rotor_assume	TIMEOUT	stopped at the limit of 60 s
+test_rotor_orient	TIMEOUT	stopped at the limit of 60 s
+test_rotor_rf	ERROR	real: invalid input: unsupported input type 3x3 double; expected numeric, logical, or char input < firf.m:63 < test_rotor_rf.m:42
+test_rspt_field_ref	ERROR	Undefined function: expm < propagator.m:44 < equilibrium.m:182
+test_runner_output	ERROR	Undefined function: findall < test_graphics.m:17 < test_runner_output.m:13
+test_s2spinach	TIMEOUT	stopped at the limit of 60 s
+test_sat_transfer	TIMEOUT	stopped at the limit of 60 s
+test_scalar_coupling_hamiltonian	TIMEOUT	stopped at the limit of 60 s
+test_scan2kin	ERROR	graph: expected string, character, or cellstr vector, got 1x1 double < scan2kin2d.m:73 < test_scan2kin.m:41
+test_shaped_pulse_rotation	TIMEOUT	stopped at the limit of 60 s
+test_sim2liouv_cache	TIMEOUT	stopped at the limit of 60 s
+test_sle2rlx	TIMEOUT	stopped at the limit of 60 s
+test_sle_xlk	ERROR	fileparts: filename must be a character vector, string array, or cell array of character vectors < sle_xlk.m:55 < test_sle_xlk.m:58
+test_slowpass_fft_parity	TIMEOUT	stopped at the limit of 60 s
+test_slowpass_sat	TIMEOUT	stopped at the limit of 60 s
+test_slowpass_unit_states	TIMEOUT	stopped at the limit of 60 s
+test_slr_pulse	ERROR	Undefined function: expm < test_slr_pulse.m:63 < run_test.m:6
+test_snapshot_pod	TIMEOUT	stopped at the limit of 60 s
+test_sparse_tensor_graph_suite	ERROR	Undefined function: tensorprod < kronm_new.m:43 < test_sparse_tensor_graph_suite.m:40
+test_sparse_tensor_utility_suite	ERROR	Undefined function: tensorprod < kronm_new.m:43 < test_sparse_tensor_utility_suite.m:32
+test_spin_table	TIMEOUT	stopped at the limit of 60 s
+test_spsortrows_mex_suite	ERROR	sortrows: unsupported input type 0x0 double; expected numeric, logical, complex, or char arrays < test_spsortrows_mex_suite.m:35 < run_test.m:6
+test_spunicols_mex_suite	ERROR	unique: unsupported input type 0x0 double; expected numeric, logical, char, string, or complex values < test_spunicols_mex_suite.m:34 < run_test.m:6
+test_srsk_form	TIMEOUT	stopped at the limit of 60 s
+test_srsk_thermal	TIMEOUT	stopped at the limit of 60 s
+test_stack_reduce	TIMEOUT	stopped at the limit of 60 s
+test_state_constructor_suite	TIMEOUT	stopped at the limit of 60 s
+test_states_composite_suite	TIMEOUT	stopped at the limit of 60 s
+test_step_matches_expm	TIMEOUT	stopped at the limit of 60 s
+test_step_sparse_gpu	TIMEOUT	stopped at the limit of 60 s
+test_step_zero_time	TIMEOUT	stopped at the limit of 60 s
+test_stmas	TIMEOUT	stopped at the limit of 60 s
+test_stmas_filter	TIMEOUT	stopped at the limit of 60 s
+test_tedor	TIMEOUT	stopped at the limit of 60 s
+test_tensor_vector_suite	PASS	
+test_transform_rotation_suite	ERROR	Undefined function: wrapToPi < euler_sup.m:40 < test_transform_rotation_suite.m:63
+test_transform_roundtrip_suite	PASS	
+test_transform_tensor_suite	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test_transform_units_coordinates_suite	TIMEOUT	stopped at the limit of 60 s
+test_tsar	TIMEOUT	stopped at the limit of 60 s
+test_tt_phase	ERROR	Undefined function: ttclass < test_tt_phase.m:46 < run_test.m:6
+test_unit_conversion_suite	PASS	
+test_wave_basis_orthonormality	ERROR	Undefined function: orth < wave_basis.m:78 < test_wave_basis_orthonormality.m:30
+test_wigner_angular_suite	TIMEOUT	stopped at the limit of 60 s
+test_wlg4	TIMEOUT	stopped at the limit of 60 s
+test_zeeman_hamiltonian	TIMEOUT	stopped at the limit of 60 s

@@ -1,0 +1,420 @@
+testAddCustomLabel	TIMEOUT	stopped at the limit of 60 s
+testAddCustomLabel/test_add_valid_label	ERROR	did not complete
+testAddCustomLabel/test_custom_label_with_makeLabel	ERROR	did not complete
+testAddCustomLabel/test_multiple_labels	ERROR	did not complete
+testAddCustomLabel/test_non_char_error	ERROR	did not complete
+testAddGradients	FAIL	7 of 7 test functions
+testAddGradients/test_different_channels_error	ERROR	did not complete
+testAddGradients/test_non_cell_error	ERROR	did not complete
+testAddGradients/test_opposing_traps	ERROR	did not complete
+testAddGradients/test_single_gradient_error	ERROR	did not complete
+testAddGradients/test_sum_identical_traps	ERROR	did not complete
+testAddGradients/test_three_traps	ERROR	did not complete
+testAddGradients/test_trap_plus_extended	ERROR	did not complete
+testAddRamps	FAIL	4 of 4 test functions
+testAddRamps/test_multi_channel	ERROR	did not complete
+testAddRamps/test_rf_padding	ERROR	did not complete
+testAddRamps/test_single_channel	ERROR	did not complete
+testAddRamps/test_zero_start_end	ERROR	did not complete
+testAlign	FAIL	8 of 8 test functions
+testAlign/test_center_align	ERROR	did not complete
+testAlign/test_first_param_must_be_string	ERROR	did not complete
+testAlign/test_left_align	ERROR	did not complete
+testAlign/test_mixed_alignment	ERROR	did not complete
+testAlign/test_required_duration	ERROR	did not complete
+testAlign/test_required_duration_too_short	ERROR	did not complete
+testAlign/test_right_align	ERROR	did not complete
+testAlign/test_single_output	ERROR	did not complete
+testAutoLabel	FAIL	3 of 3 test functions
+testAutoLabel/test_apply_labels	ERROR	did not complete
+testAutoLabel/test_detect_labels	ERROR	did not complete
+testAutoLabel/test_reflect_reorder_3d	ERROR	did not complete
+testAuxFindFlank	PASS	
+testAuxFindFlank/test_cutoff_zero	PASS	
+testAuxFindFlank/test_gaussian_flank	PASS	
+testAuxFindFlank/test_plateau	PASS	
+testAuxFindFlank/test_step_function	PASS	
+testAuxStrstrip	FAIL	6 of 6 test functions
+testAuxStrstrip/test_empty	ERROR	did not complete
+testAuxStrstrip/test_internal_whitespace	ERROR	did not complete
+testAuxStrstrip/test_leading_trailing_spaces	ERROR	did not complete
+testAuxStrstrip/test_no_whitespace	ERROR	did not complete
+testAuxStrstrip/test_only_spaces	ERROR	did not complete
+testAuxStrstrip/test_tabs_newlines	ERROR	did not complete
+testAuxVersion	PASS	
+testAuxVersion/test_combined	PASS	
+testAuxVersion/test_default_format	PASS	
+testAuxVersion/test_output_struct	PASS	
+testBinarySignature	FAIL	1 of 1 test functions
+testBinarySignature/test_binary_signature_roundtrip_multiple_sequences	ERROR	did not complete
+testBlock	FAIL	17 of 17 test functions
+testBlock/testGradientContinuity1	ERROR	did not complete
+testBlock/testGradientContinuity2	ERROR	did not complete
+testBlock/testGradientContinuity3	ERROR	did not complete
+testBlock/testGradientContinuity4	ERROR	did not complete
+testBlock/testGradientContinuity5	ERROR	did not complete
+testBlock/testGradientContinuity6	ERROR	did not complete
+testBlock/testGradientContinuity7	ERROR	did not complete
+testBlock/testGradientContinuityRot1	ERROR	did not complete
+testBlock/testGradientContinuityRot10	ERROR	did not complete
+testBlock/testGradientContinuityRot2	ERROR	did not complete
+testBlock/testGradientContinuityRot3	ERROR	did not complete
+testBlock/testGradientContinuityRot4	ERROR	did not complete
+testBlock/testGradientContinuityRot5	ERROR	did not complete
+testBlock/testGradientContinuityRot6	ERROR	did not complete
+testBlock/testGradientContinuityRot7	ERROR	did not complete
+testBlock/testGradientContinuityRot8	ERROR	did not complete
+testBlock/testGradientContinuityRot9	ERROR	did not complete
+testBlock2events	FAIL	4 of 4 test functions
+testBlock2events/test_block_struct	ERROR	did not complete
+testBlock2events/test_cell_passthrough	ERROR	did not complete
+testBlock2events/test_nested_cell_unwrap	ERROR	did not complete
+testBlock2events/test_single_event_block	ERROR	did not complete
+testCalcADCSegments	FAIL	1 of 1 test functions
+testCalcADCSegments/testCalcADC	ERROR	did not complete
+testCalcDuration	FAIL	3 of 4 test functions
+testCalcDuration/testEventCombinations2	ERROR	did not complete
+testCalcDuration/testEventCombinations3	ERROR	did not complete
+testCalcDuration/testNoEvent	PASS	
+testCalcDuration/testSingleEvents	ERROR	did not complete
+testCalcRamp	FAIL	4 of 4 test functions
+testCalcRamp/test_maxpoints_zero	ERROR	did not complete
+testCalcRamp/test_output_shape	ERROR	did not complete
+testCalcRamp/test_simple_ramp_x	ERROR	did not complete
+testCalcRamp/test_zero_to_zero	ERROR	did not complete
+testCalcRfBandwidth	FAIL	4 of 4 test functions
+testCalcRfBandwidth/test_block_pulse_bw	ERROR	did not complete
+testCalcRfBandwidth/test_custom_cutoff	ERROR	did not complete
+testCalcRfBandwidth/test_sinc_pulse_bw	ERROR	did not complete
+testCalcRfBandwidth/test_six_outputs	ERROR	did not complete
+testCalcRfCenter	FAIL	5 of 5 test functions
+testCalcRfCenter/test_block_pulse_center	ERROR	did not complete
+testCalcRfCenter/test_explicit_center	ERROR	did not complete
+testCalcRfCenter/test_gauss_pulse_center	ERROR	did not complete
+testCalcRfCenter/test_sinc_pulse_center	ERROR	did not complete
+testCalcRfCenter/test_three_outputs	ERROR	did not complete
+testCalcRfPower	FAIL	5 of 5 test functions
+testCalcRfPower/test_block_pulse_energy	ERROR	did not complete
+testCalcRfPower/test_dt_consistency	ERROR	did not complete
+testCalcRfPower/test_rms_relation	ERROR	did not complete
+testCalcRfPower/test_shaped_less_than_block	ERROR	did not complete
+testCalcRfPower/test_single_output	ERROR	did not complete
+testCheckTiming	FAIL	1 of 1 test functions
+testCheckTiming/test_check_timing	ERROR	did not complete
+testCompressShape	FAIL	2 of 9 test functions
+testCompressShape/test_constant_waveform	PASS	
+testCompressShape/test_inf_sample_error	ERROR	did not complete
+testCompressShape/test_linear_ramp	PASS	
+testCompressShape/test_nan_sample_error	ERROR	did not complete
+testCompressShape/test_num_samples_field	PASS	
+testCompressShape/test_random_waveform	PASS	
+testCompressShape/test_round_trip	PASS	
+testCompressShape/test_short_waveform_force_compression	PASS	
+testCompressShape/test_short_waveform_no_compression	PASS	
+testConvert	FAIL	14 of 14 test functions
+testConvert/test_b1_T_to_Hz	ERROR	did not complete
+testConvert/test_b1_mT_to_Hz	ERROR	did not complete
+testConvert/test_b1_uT_to_Hz	ERROR	did not complete
+testConvert/test_custom_gamma	ERROR	did not complete
+testConvert/test_default_toUnit_gradient	ERROR	did not complete
+testConvert/test_default_toUnit_slew	ERROR	did not complete
+testConvert/test_grad_radmsmm_to_Hzm	ERROR	did not complete
+testConvert/test_gradient_mTm_to_Hzm	ERROR	did not complete
+testConvert/test_identity_conversion	ERROR	did not complete
+testConvert/test_round_trip_gradient	ERROR	did not complete
+testConvert/test_round_trip_slew	ERROR	did not complete
+testConvert/test_slew_Tms_to_Hzms	ERROR	did not complete
+testConvert/test_slew_mTmms_to_Hzms	ERROR	did not complete
+testConvert/test_slew_radmsmmms_to_Hzms	ERROR	did not complete
+testDecompressShape	PASS	
+testDecompressShape/test_force_decompression	PASS	
+testDecompressShape/test_output_length	PASS	
+testDecompressShape/test_round_trip_constant	PASS	
+testDecompressShape/test_round_trip_linear	PASS	
+testDecompressShape/test_round_trip_random	PASS	
+testDecompressShape/test_round_trip_sinusoid	PASS	
+testDecompressShape/test_uncompressed_passthrough	PASS	
+testDemoSeq	FAIL	1 of 1 test functions
+testDemoSeq/test_run_all_demo_seqs	ERROR	did not complete
+testGetSupportedLabels	TIMEOUT	stopped at the limit of 60 s
+testGetSupportedLabels/test_consistency	ERROR	did not complete
+testGetSupportedLabels/test_control_labels_present	ERROR	did not complete
+testGetSupportedLabels/test_default_labels	ERROR	did not complete
+testGetSupportedLabels/test_default_labels_count	ERROR	did not complete
+testGetSupportedLabels/test_flags_present	ERROR	did not complete
+testGetSupportedRfUse	FAIL	2 of 5 test functions
+testGetSupportedRfUse/test_expected_entries	PASS	
+testGetSupportedRfUse/test_returns_cell	PASS	
+testGetSupportedRfUse/test_short_names	ERROR	did not complete
+testGetSupportedRfUse/test_two_outputs	ERROR	did not complete
+testGetSupportedRfUse/test_undefined_and_other	PASS	
+testGradSpectrum	FAIL	7 of 7 test functions
+testGradSpectrum/test_different_axis_amplitudes	ERROR	did not complete
+testGradSpectrum/test_empty_gradient_sequence_errors	ERROR	did not complete
+testGradSpectrum/test_missing_axes_and_combined_response	ERROR	did not complete
+testGradSpectrum/test_overlapping_window_spectrum	ERROR	did not complete
+testGradSpectrum/test_plot_defaults_and_forbidden_bands	ERROR	did not complete
+testGradSpectrum/test_short_spectrum_and_frequency_cutoff	ERROR	did not complete
+testGradSpectrum/test_siemens_asc_bands	ERROR	did not complete
+testLegacy	FAIL	1 of 1 test functions
+testLegacy/test_enumerate_and_run_legacy_tests	ERROR	did not complete
+testMakeAdc	FAIL	3 of 3 test functions
+testMakeAdc/test_makeAdc_given_numSamples_and_Duration_is_valid	ERROR	did not complete
+testMakeAdc/test_makeAdc_given_numSamples_and_Dwell_is_valid	ERROR	did not complete
+testMakeAdc/test_makeAdc_without_timing_should_fail	ERROR	did not complete
+testMakeAdiabaticPulse	FAIL	4 of 4 test functions
+testMakeAdiabaticPulse/test_hypsec	ERROR	did not complete
+testMakeAdiabaticPulse/test_hypsec_duration	ERROR	did not complete
+testMakeAdiabaticPulse/test_with_slice_thickness	ERROR	did not complete
+testMakeAdiabaticPulse/test_wurst	ERROR	did not complete
+testMakeArbitraryGrad	FAIL	9 of 9 test functions
+testMakeArbitraryGrad/test_area_calculation	ERROR	did not complete
+testMakeArbitraryGrad/test_explicit_first_last	ERROR	did not complete
+testMakeArbitraryGrad/test_maxGrad_violation	ERROR	did not complete
+testMakeArbitraryGrad/test_maxSlew_violation	ERROR	did not complete
+testMakeArbitraryGrad/test_no_first_last_warnings	ERROR	did not complete
+testMakeArbitraryGrad/test_oversampling_even_error	ERROR	did not complete
+testMakeArbitraryGrad/test_oversampling_odd	ERROR	did not complete
+testMakeArbitraryGrad/test_triangle_waveform	ERROR	did not complete
+testMakeArbitraryGrad/test_valid_channels	ERROR	did not complete
+testMakeArbitraryRf	FAIL	6 of 6 test functions
+testMakeArbitraryRf/test_bw_and_tbw_error	ERROR	did not complete
+testMakeArbitraryRf/test_complex_signal	ERROR	did not complete
+testMakeArbitraryRf/test_explicit_center	ERROR	did not complete
+testMakeArbitraryRf/test_rectangular_signal	ERROR	did not complete
+testMakeArbitraryRf/test_shape_dur	ERROR	did not complete
+testMakeArbitraryRf/test_with_slice_selection	ERROR	did not complete
+testMakeBlockPulse	FAIL	4 of 4 test functions
+testMakeBlockPulse/test_amp_calculation	ERROR	did not complete
+testMakeBlockPulse/test_bandwidth_and_duration_error	ERROR	did not complete
+testMakeBlockPulse/test_generation_methods	ERROR	did not complete
+testMakeBlockPulse/test_invalid_use_error	ERROR	did not complete
+testMakeExtendedTrapezoidArea	FAIL	6 of 6 test functions
+testMakeExtendedTrapezoidArea/test_amplitude_within_limits	ERROR	did not complete
+testMakeExtendedTrapezoidArea/test_channel_y	ERROR	did not complete
+testMakeExtendedTrapezoidArea/test_large_area	ERROR	did not complete
+testMakeExtendedTrapezoidArea/test_negative_area	ERROR	did not complete
+testMakeExtendedTrapezoidArea/test_nonzero_gs_ge	ERROR	did not complete
+testMakeExtendedTrapezoidArea/test_small_area	ERROR	did not complete
+testMakeGaussPulse	FAIL	1 of 1 test functions
+testMakeGaussPulse/test_make_gauss_pulse	ERROR	did not complete
+testMakeHexagonGradientArea	FAIL	17 of 17 test functions
+testMakeHexagonGradientArea/test_case_01_zero_zero_pos	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_02_zero_zero_neg	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_03_zero_zero_small	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_04_zero_zero_large	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_05_posstart_zeroend	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_06_zerostart_posend	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_07_pos_pos_pos	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_08_neg_neg_neg	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_09_pos_neg	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_10_neg_pos	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_11_equal_edges	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_12_nearmax_small_area	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_13_zero_area_equal_edges	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_14_zero_area_antisym_edges	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_15_zero_area_onesided	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_16_zero_area_unequal_edges	ERROR	did not complete
+testMakeHexagonGradientArea/test_case_17_zero_area_nearmax_edges	ERROR	did not complete
+testMakeLabel	TIMEOUT	stopped at the limit of 60 s
+testMakeLabel/test_inc_label	ERROR	did not complete
+testMakeLabel/test_invalid_label_error	ERROR	did not complete
+testMakeLabel/test_invalid_type_error	ERROR	did not complete
+testMakeLabel/test_logical_flag	ERROR	did not complete
+testMakeLabel/test_missing_args_error	ERROR	did not complete
+testMakeLabel/test_negative_increment	ERROR	did not complete
+testMakeLabel/test_set_label	ERROR	did not complete
+testMakeLabel/test_standard_counters	ERROR	did not complete
+testMakeLabel/test_standard_flags	ERROR	did not complete
+testMakeRfShim	FAIL	3 of 7 test functions
+testMakeRfShim/test_addblock_getblock_roundtrip	ERROR	did not complete
+testMakeRfShim/test_basic_shim	PASS	
+testMakeRfShim/test_column_input	PASS	
+testMakeRfShim/test_complex_shim	ERROR	did not complete
+testMakeRfShim/test_row_to_column	PASS	
+testMakeRfShim/test_single_element	PASS	
+testMakeRfShim/test_writeread_getblock_roundtrip	ERROR	did not complete
+testMakeSLRpulse	FAIL	3 of 3 test functions
+testMakeSLRpulse/test_basic_slr	ERROR	did not complete
+testMakeSLRpulse/test_slr_excitation	ERROR	did not complete
+testMakeSLRpulse/test_slr_with_slice	ERROR	did not complete
+testMakeSoftDelay	FAIL	5 of 5 test functions
+testMakeSoftDelay/test_custom_offset_factor	ERROR	did not complete
+testMakeSoftDelay/test_different_numids	ERROR	did not complete
+testMakeSoftDelay/test_negative_factor	ERROR	did not complete
+testMakeSoftDelay/test_valid_creation	ERROR	did not complete
+testMakeSoftDelay/test_whitespace_hint_error	ERROR	did not complete
+testMakeTrapezoid	FAIL	1 of 1 test functions
+testMakeTrapezoid/test_make_trapezoid	ERROR	did not complete
+testMd5	PASS	
+testMd5/test_abc	PASS	
+testMd5/test_alphabet	PASS	
+testMd5/test_determinism	PASS	
+testMd5/test_empty_string	PASS	
+testMd5/test_message_digest	PASS	
+testMd5/test_quick_brown_fox	PASS	
+testMd5/test_single_char_a	PASS	
+testMd5/test_source	PASS	
+testMd5/test_transposed_input	PASS	
+testOpts	FAIL	8 of 8 test functions
+testOpts/test_consistency	ERROR	did not complete
+testOpts/test_custom_maxGrad	ERROR	did not complete
+testOpts/test_custom_maxSlew	ERROR	did not complete
+testOpts/test_custom_rfDeadTime	ERROR	did not complete
+testOpts/test_default_fields	ERROR	did not complete
+testOpts/test_default_values	ERROR	did not complete
+testOpts/test_gamma_B0	ERROR	did not complete
+testOpts/test_riseTime	ERROR	did not complete
+testPts2waveform	PASS	
+testPts2waveform/test_constant_amplitude	PASS	
+testPts2waveform/test_multi_point	PASS	
+testPts2waveform/test_output_vector	PASS	
+testPts2waveform/test_two_point_ramp	PASS	
+testQuaternion	ERROR	source does not define requested function 'testQuaternion' < run_test.m:4
+testQuaternion/test_conjugate	ERROR	did not complete
+testQuaternion/test_conjugate_identity	ERROR	did not complete
+testQuaternion/test_fromRotMat_90deg_x	ERROR	did not complete
+testQuaternion/test_fromRotMat_identity	ERROR	did not complete
+testQuaternion/test_fromRotMat_roundtrip	ERROR	did not complete
+testQuaternion/test_multiply_associativity	ERROR	did not complete
+testQuaternion/test_multiply_conjugate_gives_identity	ERROR	did not complete
+testQuaternion/test_multiply_identity	ERROR	did not complete
+testQuaternion/test_normalize_arbitrary	ERROR	did not complete
+testQuaternion/test_normalize_general	ERROR	did not complete
+testQuaternion/test_normalize_unit	ERROR	did not complete
+testQuaternion/test_rotate_90deg_z	ERROR	did not complete
+testQuaternion/test_rotate_identity	ERROR	did not complete
+testQuaternion/test_rotate_matches_toRotMat	ERROR	did not complete
+testQuaternion/test_rotate_preserves_norm	ERROR	did not complete
+testQuaternion/test_toRotMat_180deg_x	ERROR	did not complete
+testQuaternion/test_toRotMat_90deg_z	ERROR	did not complete
+testQuaternion/test_toRotMat_identity	ERROR	did not complete
+testQuaternion/test_toRotMat_orthogonal	ERROR	did not complete
+testReadWriteBinaryRoundtrip	FAIL	2 of 2 test functions
+testReadWriteBinaryRoundtrip/test_legacy_approved_binary_and_text	ERROR	did not complete
+testReadWriteBinaryRoundtrip/test_seq_text_binary_text_roundtrip	ERROR	did not complete
+testRestoreAdditionalShapeSamples	FAIL	3 of 3 test functions
+testRestoreAdditionalShapeSamples/test_constant_waveform	ERROR	did not complete
+testRestoreAdditionalShapeSamples/test_output_valid	ERROR	did not complete
+testRestoreAdditionalShapeSamples/test_trapezoid_corners	ERROR	did not complete
+testRfOptionalDelayOutput	FAIL	1 of 1 test functions
+testRfOptionalDelayOutput/test_optional_delay_output_duration	ERROR	did not complete
+testRfUseEventIdentity	FAIL	3 of 3 test functions
+testRfUseEventIdentity/test_rf_use_is_part_of_event_identity	ERROR	did not complete
+testRfUseEventIdentity/test_rf_use_survives_write_read	ERROR	did not complete
+testRfUseEventIdentity/test_set_type_rekeys_events	ERROR	did not complete
+testRotate	FAIL	15 of 15 test functions
+testRotate/test_45deg_split	ERROR	did not complete
+testRotate/test_90deg_x_rotation	ERROR	did not complete
+testRotate/test_90deg_y_rotation	ERROR	did not complete
+testRotate/test_90deg_z_rotation	ERROR	did not complete
+testRotate/test_cross_validate_single_grad_all_axes	ERROR	did not complete
+testRotate/test_cross_validate_x	ERROR	did not complete
+testRotate/test_cross_validate_y	ERROR	did not complete
+testRotate/test_cross_validate_z	ERROR	did not complete
+testRotate/test_invalid_axis_error	ERROR	did not complete
+testRotate/test_non_grad_passthrough	ERROR	did not complete
+testRotate/test_non_scalar_angle_error	ERROR	did not complete
+testRotate/test_parallel_gradient_unchanged	ERROR	did not complete
+testRotate/test_two_gradients	ERROR	did not complete
+testRotate/test_with_system	ERROR	did not complete
+testRotate/test_zero_angle	ERROR	did not complete
+testRotate3D	FAIL	13 of 13 test functions
+testRotate3D/test_45deg_x_rotation	ERROR	did not complete
+testRotate3D/test_45deg_y_rotation	ERROR	did not complete
+testRotate3D/test_45deg_z_rotation	ERROR	did not complete
+testRotate3D/test_90deg_x_rotation	ERROR	did not complete
+testRotate3D/test_90deg_y_rotation	ERROR	did not complete
+testRotate3D/test_90deg_z_rotation	ERROR	did not complete
+testRotate3D/test_duplicate_axis_error	ERROR	did not complete
+testRotate3D/test_identity_rotation	ERROR	did not complete
+testRotate3D/test_invalid_rotation_error	ERROR	did not complete
+testRotate3D/test_non_grad_passthrough	ERROR	did not complete
+testRotate3D/test_oblique_rotation_and_inverse	ERROR	did not complete
+testRotate3D/test_quaternion_input	ERROR	did not complete
+testRotate3D/test_with_system	ERROR	did not complete
+testRotationExtension	ERROR	source does not define requested function 'testRotationExtension' < run_test.m:4
+testRotationExtension/test_plot	ERROR	did not complete
+testRotationExtension/test_recreate	ERROR	did not complete
+testRotationExtension/test_sequence_save_expected	ERROR	did not complete
+testRotationExtension/test_vs_rotate	ERROR	did not complete
+testRotationExtension/test_writeread	ERROR	did not complete
+testScaleGrad	FAIL	8 of 8 test functions
+testScaleGrad/test_id_field_removed	ERROR	did not complete
+testScaleGrad/test_maxGrad_violation	ERROR	did not complete
+testScaleGrad/test_maxSlew_violation	ERROR	did not complete
+testScaleGrad/test_scale_arbitrary_grad	ERROR	did not complete
+testScaleGrad/test_scale_by_zero	ERROR	did not complete
+testScaleGrad/test_scale_extended_grad	ERROR	did not complete
+testScaleGrad/test_scale_trap_by_2	ERROR	did not complete
+testScaleGrad/test_scale_trap_negate	ERROR	did not complete
+testSequence	ERROR	source does not define requested function 'testSequence' < run_test.m:4
+testSequence/test_plot	ERROR	did not complete
+testSequence/test_recreate	ERROR	did not complete
+testSequence/test_save_expected	ERROR	did not complete
+testSequence/test_sequence	ERROR	did not complete
+testSequence/test_writeread	ERROR	did not complete
+testSimRf	FAIL	4 of 4 test functions
+testSimRf/test_180deg_inversion	ERROR	did not complete
+testSimRf/test_90deg_excitation	ERROR	did not complete
+testSimRf/test_output_dimensions	ERROR	did not complete
+testSimRf/test_sinc_pulse_profile	ERROR	did not complete
+testSplitGradient	FAIL	5 of 5 test functions
+testSplitGradient/test_arbitrary_grad_error	ERROR	did not complete
+testSplitGradient/test_channel_preserved	ERROR	did not complete
+testSplitGradient/test_split_durations	ERROR	did not complete
+testSplitGradient/test_split_standard_trap	ERROR	did not complete
+testSplitGradient/test_split_triangular	ERROR	did not complete
+testSplitGradientAt	FAIL	7 of 7 test functions
+testSplitGradientAt/test_cut_after_end_error	ERROR	did not complete
+testSplitGradientAt/test_single_output	ERROR	did not complete
+testSplitGradientAt/test_split_arbitrary	ERROR	did not complete
+testSplitGradientAt/test_split_arbitrary_with_oversampling	ERROR	did not complete
+testSplitGradientAt/test_split_at_flat_top	ERROR	did not complete
+testSplitGradientAt/test_split_at_rise	ERROR	did not complete
+testSplitGradientAt/test_split_extended_trap	ERROR	did not complete
+testTextSignature	FAIL	1 of 1 test functions
+testTextSignature/test_text_signature_roundtrip	ERROR	did not complete
+testTraj2grad	FAIL	5 of 5 test functions
+testTraj2grad/test_custom_raster	ERROR	did not complete
+testTraj2grad/test_linear_trajectory	ERROR	did not complete
+testTraj2grad/test_multi_channel	ERROR	did not complete
+testTraj2grad/test_output_dimensions	ERROR	did not complete
+testTraj2grad/test_zero_trajectory	ERROR	did not complete
+testTransformFOV	FAIL	33 of 36 test functions
+testTransformFOV/test_applyToSeq_basic	ERROR	did not complete
+testTransformFOV/test_applyToSeq_blockRange	ERROR	did not complete
+testTransformFOV/test_combined_all_three	ERROR	did not complete
+testTransformFOV/test_combined_rotation_translation	ERROR	did not complete
+testTransformFOV/test_constructor_no_args	PASS	
+testTransformFOV/test_constructor_rotation	ERROR	did not complete
+testTransformFOV/test_constructor_scale	ERROR	did not complete
+testTransformFOV/test_constructor_transform_with_rotation_error	PASS	
+testTransformFOV/test_constructor_transform_with_translation_error	PASS	
+testTransformFOV/test_constructor_translation	ERROR	did not complete
+testTransformFOV/test_double_rotation_sequential	ERROR	did not complete
+testTransformFOV/test_kspace_180_rotation_inverts	ERROR	did not complete
+testTransformFOV/test_kspace_combined_transform_analytic	ERROR	did not complete
+testTransformFOV/test_kspace_rotation_analytic	ERROR	did not complete
+testTransformFOV/test_labels_multiple_labels_preserved	ERROR	did not complete
+testTransformFOV/test_labels_norot_takes_effect	ERROR	did not complete
+testTransformFOV/test_labels_single_label_preserved	ERROR	did not complete
+testTransformFOV/test_rotation_45z_splits_area	ERROR	did not complete
+testTransformFOV/test_rotation_90x_gy_to_gz	ERROR	did not complete
+testTransformFOV/test_rotation_90z_gx_to_gy	ERROR	did not complete
+testTransformFOV/test_rotation_analytic_area_vector	ERROR	did not complete
+testTransformFOV/test_rotation_extension_grads_not_rotated	ERROR	did not complete
+testTransformFOV/test_rotation_extension_produces_event	ERROR	did not complete
+testTransformFOV/test_rotation_identity	ERROR	did not complete
+testTransformFOV/test_rotation_preserves_total_area	ERROR	did not complete
+testTransformFOV/test_scale_negate	ERROR	did not complete
+testTransformFOV/test_scale_selective_channel	ERROR	did not complete
+testTransformFOV/test_scale_trap_x2	ERROR	did not complete
+testTransformFOV/test_three_axis_rotation_chain	ERROR	did not complete
+testTransformFOV/test_transform_4x4_identity	ERROR	did not complete
+testTransformFOV/test_translation_adc_freq_offset	ERROR	did not complete
+testTransformFOV/test_translation_gradient_only_block	ERROR	did not complete
+testTransformFOV/test_translation_phase_accumulation	ERROR	did not complete
+testTransformFOV/test_translation_rf_freq_offset	ERROR	did not complete
+testTransformFOV/test_translation_rf_only_block	ERROR	did not complete
+testTransformFOV/test_translation_zero_no_change	ERROR	did not complete

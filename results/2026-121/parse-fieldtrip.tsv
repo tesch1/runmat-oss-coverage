@@ -1,0 +1,286 @@
+compat/obsolete/ft_prepare_concentricspheres.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 93
+compat/obsolete/ft_prepare_localspheres.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 90
+compat/obsolete/ft_sensorrealign.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 283
+data2bids.m	TIMEOUT	stopped at the limit of 60 s
+external/afni/AFNI_CoordChange.m	FAIL	expected identifier; expected identifier; found `(` < line 77
+external/afni/AFNI_IndexChange.m	FAIL	expected identifier; expected identifier; found `(` < line 85
+external/afni/AFNI_OrientCode.m	FAIL	expected identifier; expected identifier; found `(` < line 55
+external/afni/AFNI_SliceDispManip.m	FAIL	expected identifier; expected identifier; found `(` < line 55
+external/afni/Args_to_opts.m	FAIL	expected identifier; expected identifier; found `(` < line 18
+external/afni/CA_EZ_Prep.m	FAIL	expected identifier; expected identifier; found `(` < line 53
+external/afni/CA_EZ_Prep_genx.m	FAIL	expected identifier; expected identifier; found `(` < line 94
+external/afni/Change1D2Carray.m	FAIL	expected identifier; expected identifier; found `(` < line 25
+external/afni/CheckBrikHEAD.m	FAIL	expected identifier; expected identifier; found `(` < line 85
+external/afni/CompCondNum.m	FAIL	expected identifier; expected identifier; found `(` < line 43
+external/afni/ContrVec.m	FAIL	expected identifier; expected identifier; found `(` < line 44
+external/afni/ContrastTest.m	FAIL	expected identifier; expected identifier; found `(` < line 43
+external/afni/DeOblique.m	FAIL	expected identifier; expected identifier; found `(` < line 87
+external/afni/DispIVSurf.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 374
+external/afni/DisplayAfniSlice.m	FAIL	expected identifier; expected identifier; found `(` < line 122
+external/afni/ExamineXmat.m	FAIL	unexpected token: Assign; found `=` < line 128
+external/afni/FigPrint.m	FAIL	expected identifier; expected identifier; found `(` < line 109
+external/afni/GE_readHeaderImage.m	TIMEOUT	stopped at the limit of 60 s
+external/afni/GS_orth_1D.m	FAIL	expected identifier; expected identifier; found `(` < line 49
+external/afni/GetAfniSlice.m	FAIL	expected identifier; expected identifier; found `(` < line 98
+external/afni/GetAfniSliceTriplet.m	FAIL	expected identifier; expected identifier; found `(` < line 64
+external/afni/GroupAna.m	FAIL	expected identifier; expected identifier; found `(` < line 210
+external/afni/HEAD_Rules.m	FAIL	expected identifier; expected identifier; found `(` < line 90
+external/afni/HistoryTrace.m	FAIL	expected identifier; expected identifier; found `(` < line 73
+external/afni/IndiAna.m	FAIL	expected identifier; expected identifier; found `(` < line 109
+external/afni/IntProj.m	FAIL	expected identifier; expected identifier; found `(` < line 34
+external/afni/MATVEC_to_WARP.m	FAIL	Invalid token: '!'; found `!` < line 10
+external/afni/MakeColorMap.m	FAIL	expected identifier; expected identifier; found `(` < line 145
+external/afni/NewCs.m	FAIL	expected identifier; expected identifier; found `(` < line 564
+external/afni/New_input.m	FAIL	unexpected token: Dot; found `.` < line 33
+external/afni/Norm.m	FAIL	expected identifier; expected identifier; found `(` < line 85
+external/afni/PeakFinder.m	FAIL	expected identifier; expected identifier; found `(` < line 98
+external/afni/PhaseEstimator.m	FAIL	expected identifier; expected identifier; found `(` < line 4
+external/afni/Plane_Equation.m	FAIL	expected identifier; expected identifier; found `(` < line 55
+external/afni/PreProc.m	FAIL	expected identifier; expected identifier; found `(` < line 302
+external/afni/ROIcmap.m	FAIL	expected identifier; expected identifier; found `(` < line 53
+external/afni/RVT_from_PeakFinder.m	FAIL	expected identifier; expected identifier; found `(` < line 11
+external/afni/Read_1D.m	FAIL	expected identifier; expected identifier; found `(` < line 153
+external/afni/RetroTS.m	FAIL	expected identifier; expected identifier; found `(` < line 211
+external/afni/RotateAboutAxis.m	FAIL	expected identifier; expected identifier; found `(` < line 20
+external/afni/ShowPlane.m	FAIL	expected identifier; expected identifier; found `(` < line 79
+external/afni/ShowRegressors.m	FAIL	expected identifier; expected identifier; found `(` < line 52
+external/afni/Show_RVT_Peak.m	FAIL	expected identifier; expected identifier; found `(` < line 2
+external/afni/SumsOfSquares.m	FAIL	expected identifier; expected identifier; found `(` < line 362
+external/afni/THD_3dmm_to_dicomm.m	FAIL	expected identifier; expected identifier; found `(` < line 47
+external/afni/THD_dicomm_to_3dmm.m	FAIL	expected identifier; expected identifier; found `(` < line 40
+external/afni/TaskTest.m	FAIL	expected identifier; expected identifier; found `(` < line 45
+external/afni/TellAfni.m	FAIL	expected identifier; expected identifier; found `(` < line 59
+external/afni/TellAfniCheck.m	FAIL	expected identifier; expected identifier; found `(` < line 53
+external/afni/TellAfni_Commands.m	FAIL	expected identifier; expected identifier; found `(` < line 99
+external/afni/Test_New_HEAD.m	FAIL	expected identifier; expected identifier; found `(` < line 79
+external/afni/Test_TellAfni.m	FAIL	expected identifier; expected identifier; found `(` < line 108
+external/afni/Test_m3dReorder.m	FAIL	expected identifier; expected identifier; found `(` < line 7
+external/afni/ToyTalk.m	CRASH	exit 1, no result: Error: Failed to read script file: ToyTalk.m: invalid utf-8 sequence of 1 bytes from index 236
+external/afni/VectStat.m	FAIL	expected identifier; expected identifier; found `(` < line 65
+external/afni/WaverBasisOption.m	FAIL	expected identifier; expected identifier; found `(` < line 48
+external/afni/WhichSubBricks.m	FAIL	expected identifier; expected identifier; found `(` < line 49
+external/afni/WriteBrik.m	FAIL	expected identifier; expected identifier; found `(` < line 441
+external/afni/WriteBrikHEAD.m	FAIL	expected identifier; expected identifier; found `(` < line 101
+external/afni/afni_fig_interface.m	FAIL	expected identifier; expected identifier; found `(` < line 46
+external/afni/afni_ni_rowtype_name_to_code.m	FAIL	expected identifier; expected identifier; found `(` < line 6
+external/afni/afni_niml_test_io.m	FAIL	expected ']'; found `e` < line 88
+external/afni/basis_col.m	FAIL	expected ']'; found `pivot_columns` < line 51
+external/afni/m3dReorder.m	FAIL	expected identifier; expected identifier; found `(` < line 78
+external/afni/private/Norm.m	FAIL	expected identifier; expected identifier; found `(` < line 85
+external/afni/readXcol.m	FAIL	expected identifier; expected identifier; found `(` < line 39
+external/afni/readmtc.m	FAIL	expected identifier; expected identifier; found `(` < line 114
+external/afni/readsrf.m	FAIL	expected identifier; expected identifier; found `(` < line 109
+external/afni/rgbdectohex.m	FAIL	expected identifier; expected identifier; found `(` < line 117
+external/afni/spm_bf.m	FAIL	expected ']'; found `p` < line 50
+external/afni/suma_stitch.m	FAIL	expected identifier; expected identifier; found `(` < line 14
+external/afni/tross_Encode_String.m	FAIL	expected identifier; expected identifier; found `(` < line 54
+external/afni/writeSPMmat.m	FAIL	expected identifier; expected identifier; found `(` < line 111
+external/afni/wryte3.m	FAIL	expected identifier; expected identifier; found `(` < line 153
+external/afni/zglobb.m	FAIL	expected identifier; expected identifier; found `(` < line 104
+external/bayesFactor/+bf/anova.m	FAIL	invalid MIR expression region: MIR end expression is not enclosed by a contextual index component < line 1
+external/bayesFactor/+bf/bfFromR2.m	CRASH	exit 1, no result: Error: Failed to read script file: bfFromR2.m: invalid utf-8 sequence of 1 bytes from index 433
+external/bayesFactor/examples/commonDesigns.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 168
+external/bayesFactor/examples/regressionExample.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 36
+external/bayesFactor/examples/schoenbrodtFigures.m	CRASH	exit 1, no result: Error: Failed to read script file: schoenbrodtFigures.m: invalid utf-8 sequence of 1 bytes from index 262
+external/bct/assortativity_bin.m	CRASH	exit 1, no result: Error: Failed to read script file: assortativity_bin.m: invalid utf-8 sequence of 1 bytes from index 1241
+external/bct/modularity_finetune_und_sign.m	FAIL	expected ']'; found `q` < line 1
+external/bct/modularity_louvain_und.m	FAIL	expected ']'; found `Q` < line 1
+external/bct/modularity_louvain_und_sign.m	FAIL	expected ']'; found `Q` < line 1
+external/bct/modularity_probtune_und_sign.m	FAIL	expected ']'; found `q` < line 1
+external/bemcp/bemcp_example.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 612
+external/besa/readBESAlft.m	FAIL	expected ']'; found `lf` < line 1
+external/besa/readBESAloc.m	FAIL	expected ']'; found `IndicesNeighbourNodes` < line 1
+external/besa/readBESApos.m	CRASH	exit 1, no result: Error: Failed to read script file: readBESApos.m: invalid utf-8 sequence of 1 bytes from index 220
+external/biosig/private/bkropen.m	CRASH	exit 1, no result: Error: Failed to read script file: bkropen.m: invalid utf-8 sequence of 1 bytes from index 1780
+external/biosig/private/cntopen.m	CRASH	exit 1, no result: Error: Failed to read script file: cntopen.m: invalid utf-8 sequence of 1 bytes from index 19666
+external/biosig/private/gdfdatatype.m	CRASH	exit 1, no result: Error: Failed to read script file: gdfdatatype.m: invalid utf-8 sequence of 1 bytes from index 312
+external/biosig/private/getfiletype.m	TIMEOUT	stopped at the limit of 60 s
+external/biosig/private/iopen.m	TIMEOUT	stopped at the limit of 60 s
+external/biosig/private/matread.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 1233: {11} versus {} < line 1
+external/biosig/private/mwfopen.m	CRASH	exit 1, no result: Error: Failed to read script file: mwfopen.m: invalid utf-8 sequence of 1 bytes from index 11173
+external/biosig/private/opendicom.m	TIMEOUT	stopped at the limit of 60 s
+external/biosig/private/physicalunits.m	CRASH	exit 1, no result: Error: Failed to read script file: physicalunits.m: invalid utf-8 sequence of 1 bytes from index 6468
+external/biosig/private/scpopen.m	TIMEOUT	stopped at the limit of 60 s
+external/biosig/sopen.m	TIMEOUT	stopped at the limit of 60 s
+external/biosig/sread.m	TIMEOUT	stopped at the limit of 60 s
+external/brainstorm/in_fopen_nk.m	CRASH	exit 1, no result: Error: Failed to read script file: in_fopen_nk.m: invalid utf-8 sequence of 1 bytes from index 21441
+external/brainstorm/private/bst_get.m	MEMORY	stopped at the limit of 8 GB
+external/cca/ccabss.m	CRASH	exit 1, no result: Error: Failed to read script file: ccabss.m: invalid utf-8 sequence of 1 bytes from index 717
+external/cmocean/cmocean.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 114
+external/colorcet/colorcet.m	TIMEOUT	stopped at the limit of 60 s
+external/ctf/addCTFtrial.m	FAIL	expected ']'; found `nDim` < line 1110
+external/ctf/getCTFdata.m	FAIL	expected ']'; found `chan_index` < line 195
+external/ctf/setCTFDataBalance.m	FAIL	expected ']'; found `MEGorder` < line 371
+external/ctf/writeCTFds.m	FAIL	expected ']'; found `len_chanNames` < line 237
+external/ctf/writeRes4.m	FAIL	expected ']'; found `len_chanNames` < line 78
+external/dss/orig/dss_preprocess.m	FAIL	expected ']'; found `state` < line 17
+external/eeglab/binica.m	FAIL	expected ']'; found `s` < line 420
+external/eeglab/floatwrite.m	FAIL	expected ']'; found `fname1` < line 52
+external/eeglab/private/std_maketrialinfo.m	FAIL	expected ']'; found `tmpind` < line 110
+external/eeglab/runica.m	FAIL	expected ']'; found `frames` < line 140
+external/eeglab/varimax.m	FAIL	expected ']'; found `index` < line 132
+external/egi_mff_v2/mff_getSummaryInfo.m	FAIL	expected ']'; found `pibBlocks` < line 47
+external/egi_mff_v2/read_mff_data.m	FAIL	expected ']'; found `beginSample` < line 44
+external/fastica/Contents.m	CRASH	exit 1, no result: Error: Failed to read script file: Contents.m: invalid utf-8 sequence of 1 bytes from index 86
+external/fastica/demosig.m	FAIL	expected ']'; found `mean` < line 27
+external/fastica/fastica.m	CRASH	exit 1, no result: Error: Failed to read script file: fastica.m: invalid utf-8 sequence of 1 bytes from index 453
+external/fastica/fasticag.m	CRASH	exit 1, no result: Error: Failed to read script file: fasticag.m: invalid utf-8 sequence of 1 bytes from index 8708
+external/fastica/fpica.m	CRASH	exit 1, no result: Error: Failed to read script file: fpica.m: invalid utf-8 sequence of 1 bytes from index 13052
+external/fastica/gui_help.m	CRASH	exit 1, no result: Error: Failed to read script file: gui_help.m: invalid utf-8 sequence of 1 bytes from index 1836
+external/fileexchange/arrow.m	TIMEOUT	stopped at the limit of 60 s
+external/fileexchange/icp.m	FAIL	expected ']'; found `mindist` < line 203
+external/freesurfer/MRIread.m	FAIL	expected ']'; found `fstem` < line 76
+external/freesurfer/MRIwrite.m	FAIL	expected ']'; found `fstem` < line 85
+external/freesurfer/load_analyze.m	FAIL	expected ']'; found `nitemsread` < line 98
+external/freesurfer/load_dicom_fl.m	FAIL	expected ']'; found `ind` < line 195
+external/freesurfer/load_dicom_series.m	FAIL	expected ']'; found `dcminfo` < line 51
+external/freesurfer/load_mgh.m	FAIL	expected ']'; found `count` < line 176
+external/freesurfer/vox2ras_dfmeas.m	FAIL	expected ']'; found `c` < line 181
+external/gcmi/gccmi_ccd.m	FAIL	expected ']'; found `I` < line 1
+external/gcmi/matlab_examples/continuous_meg.m	FAIL	invalid MIR expression region: MIR end expression is not enclosed by a contextual index component < line 1
+external/gcmi/matlab_examples/eeg_temporal_interaction.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 124
+external/gcmi/mi_mixture_gd_vec.m	FAIL	expected ']'; found `class_means` < line 52
+external/gcmi/mi_model_gd_vec.m	FAIL	expected ']'; found `class_means` < line 66
+external/gtec/ghdf5read.m	CRASH	exit 1, no result: Error: Failed to read script file: ghdf5read.m: invalid utf-8 sequence of 1 bytes from index 2061
+external/icasso/cca.m	FAIL	expected ']'; found `dim` < line 58
+external/icasso/signalplot.m	FAIL	expected ']'; found `N` < line 59
+external/icasso/som_linkage.m	FAIL	expected ']'; found `dim` < line 77
+external/icasso/som_set.m	FAIL	expected ']'; found `dim` < line 369
+external/iso2mesh/maxsurf.m	FAIL	expected ']'; found `maxsize` < line 1
+external/iso2mesh/mesh2vol.m	FAIL	expected ']'; found `weight` < line 1
+external/iso2mesh/metchgui.m	FAIL	expected ']'; found `dat` < line 399
+external/iso2mesh/metchgui_one.m	FAIL	expected ']'; found `dat` < line 401
+external/iso2mesh/proj2mesh.m	FAIL	expected ']'; found `elemid` < line 1
+external/iso2mesh/readoff.m	FAIL	expected ']'; found `nodalcount` < line 32
+external/iso2mesh/savebj.m	FAIL	indexed destination step has inconsistent selector context at instruction 653 < line 1
+external/jsonlab/savebj.m	FAIL	indexed destination step has inconsistent selector context at instruction 653 < line 1
+external/lagextraction/data/synth/TruncatedGaussian.m	FAIL	expected ']'; found `meaneffective` < line 1
+external/lagextraction/pop_extractlag.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 415
+external/mars/spm_mars_core.m	FAIL	expected ']'; found `N` < line 185
+external/mars/spm_mars_mrf.m	FAIL	expected ']'; found `vx1` < line 31
+external/mars/spm_mars_newSeg.m	FAIL	expected ']'; found `vx1` < line 24
+external/mffmatlabio/private/convertlocs.m	FAIL	expected ']'; found `sph_theta` < line 99
+external/mffmatlabio/private/eeg_checkchanlocs.m	FAIL	expected ']'; found `chaninfo` < line 184
+external/mffmatlabio/private/eeg_checkset.m	FAIL	expected ']'; found `tmpind` < line 345
+external/mffmatlabio/private/pop_editeventvals.m	FAIL	expected ']'; found `I` < line 431
+external/mffmatlabio/private/pop_fileio2.m	FAIL	expanding selectors require ordered subscript-path lowering < line 118
+external/mne/mne_read_stc_file.m	FAIL	expected ']'; found `count` < line 56
+external/neurone/eegplugin_neurone.m	FAIL	expected ']'; found `filename` < line 40
+external/neurone/pop_readneurone.m	FAIL	expected ']'; found `folder` < line 99
+external/npmk/@KTUEAImpedanceFile/KTUEAImpedanceFile.m	FAIL	expected ']'; found `obj` < line 42
+external/npmk/@KTUEAMapFile/KTUEAMapFile.m	FAIL	expected ']'; found `obj` < line 81
+external/npmk/Dependent Functions/parseCommand.m	FAIL	expected ']'; found `errorFlag` < line 24
+external/npmk/NEV Utilities/findEventTimes.m	FAIL	expected ']'; found `allSnippets` < line 1
+external/npmk/NEV Utilities/openNEVTracking.m	FAIL	expected ']'; found `pathName` < line 259
+external/npmk/NEV Utilities/saveNEVSpikes.m	FAIL	expected ']'; found `dataFolder` < line 70
+external/npmk/NEV Utilities/saveNEVSubSpikes.m	FAIL	expected ']'; found `dataFolder` < line 79
+external/npmk/NSx Utilities/matrixToNSx.m	CRASH	exit 1, no result: Error: Failed to read script file: matrixToNSx.m: invalid utf-8 sequence of 1 bytes from index 666
+external/npmk/NSx Utilities/mergeNSxNEV.m	FAIL	expected ']'; found `NEV1dataFolder` < line 180
+external/npmk/NSx Utilities/rethresholdNSx.m	CRASH	exit 1, no result: Error: Failed to read script file: rethresholdNSx.m: invalid utf-8 sequence of 1 bytes from index 399
+external/npmk/NSx Utilities/saveChNSx.m	FAIL	expected ']'; found `fname` < line 62
+external/npmk/NTrode Utilities/saveNEVTetrodes.m	FAIL	expected ']'; found `dataFolder` < line 37
+external/npmk/Other tools/offline2Struct.m	FAIL	unexpected token: Semicolon; found `;` < line 16
+external/npmk/Other tools/parseCCF.m	FAIL	expected ']'; found `pathName` < line 37
+external/npmk/Other tools/settingsManager.m	FAIL	unexpected token: Assign; found `=` < line 41
+external/npmk/openNEV.m	FAIL	expected ']'; found `error` < line 920
+external/npmk/openNSx.m	TIMEOUT	stopped at the limit of 60 s
+external/plot2svg/plot2svg.m	FAIL	expected ']'; found `n` < line 3138
+external/spm12/@file_array/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+external/spm12/spm_figure.m	FAIL	'axis' command syntax accepts only one argument; found `;` < line 1062
+external/spm12/spm_get_bbox.m	FAIL	expected ']'; found `Y` < line 101
+external/spm12/spm_preproc.m	TIMEOUT	stopped at the limit of 60 s
+external/spm12/spm_preproc8.m	TIMEOUT	stopped at the limit of 60 s
+external/spm12/toolbox/OldNorm/spm_affreg.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 483
+external/spm12/toolbox/OldNorm/spm_get_bbox.m	FAIL	expected ']'; found `Y` < line 102
+external/spm12/toolbox/OldNorm/spm_write_sn.m	FAIL	expected ']'; found `vox0` < line 456
+external/spm2/spm_affreg.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 531
+external/spm2/spm_vol_minc.m	CRASH	exit 1, no result: Error: Failed to read script file: spm_vol_minc.m: invalid utf-8 sequence of 1 bytes from index 409
+external/spm8/@file_array/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+external/spm8/@meeg/meeg.m	FAIL	expected ']'; found `D` < line 108
+external/spm8/@meeg/private/checkmeeg.m	FAIL	expected ']'; found `meegstruct` < line 1
+external/spm8/matlabbatch/cfg_getfile.m	FAIL	expected ']'; found `n` < line 115
+external/spm8/spm_affreg.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 542
+external/spm8/spm_figure.m	FAIL	expected ']'; found `pn` < line 422
+external/spm8/spm_get_bbox.m	FAIL	expected ']'; found `vx` < line 1
+external/spm8/spm_jobman.m	FAIL	expected ']'; found `comp` < line 119
+external/spm8/spm_matlab_version_chk.m	FAIL	expected ']'; found `tmp` < line 103
+external/spm8/spm_orthviews.m	FAIL	expected ']'; found `yp` < line 1668
+external/spm8/spm_preproc.m	TIMEOUT	stopped at the limit of 60 s
+external/spm8/spm_select.m	FAIL	expected ']'; found `sts` < line 86
+external/sqdproject/@acqparam/subsasgn.m	FAIL	unexpected token: Assign; found `=` < line 10
+external/stats/tinv.m	FAIL	expected ']'; found `p` < line 16
+external/wavefront/read_wobj.m	FAIL	expected ']'; found `fdata` < line 371
+external/xsens/load_mvnx.m	FAIL	expected ']'; found `b` < line 122
+fileio/ft_chantype.m	FAIL	expected 'end' < line 822
+fileio/ft_filetype.m	TIMEOUT	stopped at the limit of 60 s
+fileio/ft_read_event.m	MEMORY	stopped at the limit of 8 GB
+fileio/ft_read_header.m	TIMEOUT	stopped at the limit of 60 s
+fileio/private/ft_headcoordinates.m	FAIL	unexpected token: Newline; found ` ` < line 162
+fileio/private/np_read_splitted_fileinfo.m	CRASH	exit 1, no result: Error: Failed to read script file: np_read_splitted_fileinfo.m: invalid utf-8 sequence of 1 bytes from index 2174
+fileio/private/np_readdata.m	CRASH	exit 1, no result: Error: Failed to read script file: np_readdata.m: invalid utf-8 sequence of 1 bytes from index 1733
+fileio/private/read_ctf_coef.m	MEMORY	stopped at the limit of 8 GB
+fileio/private/read_neuralynx_nst.m	CRASH	exit 1, no result: Error: Failed to read script file: read_neuralynx_nst.m: invalid utf-8 sequence of 1 bytes from index 1335
+fileio/private/read_neuralynx_ntt.m	CRASH	exit 1, no result: Error: Failed to read script file: read_neuralynx_ntt.m: invalid utf-8 sequence of 1 bytes from index 1331
+forward/ft_headmodel_localspheres.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 107
+forward/private/ft_headcoordinates.m	FAIL	unexpected token: Newline; found ` ` < line 162
+ft_connectivityanalysis.m	TIMEOUT	stopped at the limit of 60 s
+ft_databrowser.m	TIMEOUT	stopped at the limit of 60 s
+ft_denoise_ssp.m	FAIL	invalid MIR expression region: MIR end expression is not enclosed by a contextual index component < line 1
+ft_denoise_synthetic.m	FAIL	invalid MIR expression region: MIR end expression is not enclosed by a contextual index component < line 1
+ft_dipolefitting.m	FAIL	expected '(' or end of function signature < line 696
+ft_electrodeplacement.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 1180
+ft_electroderealign.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 368
+ft_electrodeselection.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 440
+ft_freqanalysis.m	TIMEOUT	stopped at the limit of 60 s
+ft_geometryplot.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 226
+ft_headmovement.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 364
+ft_interactiverealign.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 453
+ft_megrealign.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 343
+ft_neighbourplot.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 160
+ft_sourceanalysis.m	TIMEOUT	stopped at the limit of 60 s
+ft_sourcedescriptives.m	TIMEOUT	stopped at the limit of 60 s
+ft_sourceplot.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 1425
+inverse/ft_inverse_eloreta.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 1387: {} versus {18} < line 1
+inverse/ft_inverse_harmony.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 2265: {} versus {23} < line 1
+inverse/ft_inverse_mne.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 2099: {} versus {26} < line 1
+inverse/private/mkfilt_eloreta.m	CRASH	exit 1, no result: Error: Failed to read script file: mkfilt_eloreta.m: invalid utf-8 sequence of 1 bytes from index 869
+plotting/ft_plot_cloud.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 745
+plotting/ft_plot_dipole.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 193
+plotting/ft_plot_mesh.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 571
+plotting/ft_plot_mesh_interactive.m	FAIL	'axis' command syntax accepts only one argument; found `;` < line 160
+plotting/ft_plot_ortho.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 211
+plotting/ft_plot_sens.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 573
+plotting/ft_plot_slice.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 654
+plotting/ft_plot_topo3d.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 246
+private/dimassign.m	FAIL	expected identifier; expected identifier; found `(` < line 44
+private/moviefunction.m	FAIL	expanding selectors require ordered subscript-path lowering < line 146
+private/prepare_mesh_fittemplate.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 43
+private/rejectvisual_channel.m	FAIL	expanding selectors require ordered subscript-path lowering < line 270
+private/rejectvisual_trial.m	FAIL	expanding selectors require ordered subscript-path lowering < line 268
+private/topoplot_common.m	TIMEOUT	stopped at the limit of 60 s
+private/univariate2bivariate.m	FAIL	expanding selectors require ordered subscript-path lowering < line 231
+qsub/private/fexec.m	FAIL	expected identifier; expected identifier; found ` ` < line 245
+realtime/online_eeg/private/compile_midi.m	FAIL	Unexpected adjacency: interpret as function call? Use parentheses (e.g., foo(b(1))).; found `mex` < line 2
+realtime/online_meg/ft_realtime_headlocalizer.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 917
+test/inspect_ft_sourcemovie.m	FAIL	expected 'end' < line 155
+test/inspect_historical.m	FAIL	expected identifier; expected identifier; found ` ` < line 41
+test/invalid/failed_bug1913.m	FAIL	unexpected token: Newline; found ` ` < line 15
+test/invalid/failed_bug2355.m	FAIL	unexpected token: Newline; found ` ` < line 28
+test/invalid/failed_ft_prepare_headmodel.m	FAIL	unexpected token: Semicolon; found `;` < line 461
+test/invalid/failed_tutorial_headmodel_meg.m	FAIL	expected ')' after arguments; expected ')'; found `]` < line 9
+test/test_bug1607.m	FAIL	expected ']'; found `loc` < line 40
+test/test_bug1652.m	FAIL	unexpected token: Newline; found ` ` < line 16
+test/test_bug1976.m	FAIL	expected ']'; found `theta` < line 17
+test/test_bug2096.m	FAIL	expected ']'; found `Y` < line 20
+test/test_bug2336.m	FAIL	expected ']'; found `lf` < line 39
+test/test_bug2954.m	FAIL	unexpected token: Newline; found ` ` < line 58
+test/test_bug3042.m	FAIL	'colormap' command syntax does not support 'colorcube'; found ` ` < line 25
+test/test_example_compute_leadfield20220113.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 40
+test/test_example_ecog_ny20220113.m	FAIL	unexpected token: Newline; found ` ` < line 188
+test/test_example_planar_orientation20220113.m	FAIL	unexpected token: Newline; found ` ` < line 24
+test/test_ft_appendtimelock.m	FAIL	unexpected token: Newline; found ` ` < line 49
+test/test_ft_selectdata.m	FAIL	unexpected token: Newline; found ` ` < line 235
+test/test_ft_spikedensity.m	FAIL	expected ']'; found `sdfdata` < line 31
+utilities/ft_compile_standalone.m	FAIL	expected identifier; expected identifier; found `;` < line 34
+utilities/ft_determine_coordsys.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 147
+utilities/ft_headcoordinates.m	FAIL	unexpected token: Newline; found ` ` < line 162
