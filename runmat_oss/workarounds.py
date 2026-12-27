@@ -89,8 +89,6 @@ def file_name(text, stem):
 
 
 ALL = {"function-end": lambda text, stem: function_end(text), "utf8": lambda text, stem: utf8(text), "file-name": file_name}
-SUFFIX = {"function-end": "-noend", "utf8": "+utf8", "file-name": "+file-name"}
-
 
 def change(names, data, stem):
     """The bytes of one file after the named changes."""
