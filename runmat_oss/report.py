@@ -112,9 +112,19 @@ def gaps(label, limit=100):
     (RESULTS / label / "GAPS.md").write_text("\n".join(out))
 
 
-def order(label):
-    parts = re.findall(r"\d+", label)
-    return (label.startswith("octave"), [int(p) for p in parts])
+order = behaviors.order
+MARKS = {"PASS": "🟢", "FAIL": "🔴", "ERROR": "🟠", "CRASH": "🟠", "TIMEOUT": "🟠", "MEMORY": "🟠", "SKIP": "⚪"}
+NOT_RUN = "⚪ not run"
+
+
+def colored(counts, bold=False):
+    """The rate with a mark: green from 90%, yellow from 10%, red below."""
+    total = sum(counts.values()) - counts.get("SKIP", 0)
+    if not total:
+        return "⚪ no tests"
+    good = counts.get("PASS", 0) / total
+    text = f"**{rate(counts)}**" if bold else rate(counts)
+    return f"{'🟢' if good >= 0.9 else '🟡' if good >= 0.1 else '🔴'} {text}"
 
 
 def table(names, labels, title):
@@ -127,10 +137,10 @@ def table(names, labels, title):
             counts = summary(label).get(name, {}).get("counts")
             totals[k].update(counts or {})
             complete[k] &= bool(counts)
-            cells.append(rate(counts) if counts else "not run")
+            cells.append(colored(counts) if counts else NOT_RUN)
         rows.append(f"| {name.removeprefix('parse-')} | " + " | ".join(cells) + " |")
     if len(names) > 1:
-        rows.append("| **Total** | " + " | ".join(f"**{rate(t)}**" if c else "not complete" for t, c in zip(totals, complete)) + " |")
+        rows.append("| **Total** | " + " | ".join(colored(t, True) if c else "⚪ not complete" for t, c in zip(totals, complete)) + " |")
     return rows
 
 
@@ -142,11 +152,11 @@ def octave_table(labels):
             groups[k]["**Total**"][status] += 1
     names = sorted({n for g in groups for n in g} - {"**Total**"}) + ["**Total**"]
     return ["| Octave source folder | " + " | ".join(labels) + " |", "|---|" + "---:|" * len(labels)] + \
-        [f"| {n} | " + " | ".join(rate(g[n]) if n in g else "not run" for g in groups) + " |" for n in names]
+        [f"| {n} | " + " | ".join(colored(g[n]) if n in g else NOT_RUN for g in groups) + " |" for n in names]
 
 
 def outcome_table(names, labels):
-    rows = ["| Version | " + " | ".join(runner.STATUSES) + " |", "|---|" + "---:|" * len(runner.STATUSES)]
+    rows = ["| Version | " + " | ".join(f"{MARKS[s]} {s}" for s in runner.STATUSES) + " |", "|---|" + "---:|" * len(runner.STATUSES)]
     for label in labels:
         total = collections.Counter()
         for n in names:
@@ -162,13 +172,13 @@ def readme():
     parse_names = [n for n in (f"parse-{p}" for p in runner.PARSE) if n in every]
     for label in labels:
         gaps(label)
-    out = [BEGIN, "", "### Behaviors to correct, the most used first", "", *behaviors.overview(), "",
+    out = [BEGIN, "", "### Behaviors to correct, the most used first", "", behaviors.LEGEND, "", *behaviors.overview(), "",
            "All behaviors, each with an example: [BEHAVIORS.md](BEHAVIORS.md).", ""]
     if package_names:
         out += ["### Tests of the packages", "", *table(package_names, labels, "Package"), "",
                 "All outcomes of these tests:", "", *outcome_table(package_names, labels), ""]
     if "octave" in every:
-        out += ["### Test blocks of GNU Octave", "", *octave_table(labels), ""]
+        out += ["### Test blocks of GNU Octave", "", *octave_table([l for l in labels if "octave" in summary(l)]), ""]
     if parse_names:
         programs = [l for l in labels if any(n in summary(l) for n in parse_names)]
         out += ["### Files that parse and compile", "", *table(parse_names, programs, "Package"), ""]

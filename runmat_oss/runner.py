@@ -103,7 +103,7 @@ class Run:
             (folder / other).parent.mkdir(parents=True, exist_ok=True)
             (folder / other).write_bytes(data)
         if isinstance(script, pathlib.Path):
-            shutil.copy(script, file)
+            file.write_bytes(workarounds.change(self.options.workaround, script.read_bytes(), script.stem))
         else:
             body, _, functions = script.partition("<<functions>>")
             # Octave defines the functions of a script when it comes to them, so they go first there.

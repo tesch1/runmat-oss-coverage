@@ -89,6 +89,15 @@ def file_name(text, stem):
 
 
 ALL = {"function-end": lambda text, stem: function_end(text), "utf8": lambda text, stem: utf8(text), "file-name": file_name}
+SUFFIX = {"function-end": "-noend", "utf8": "+utf8", "file-name": "+file-name"}
+
+
+def change(names, data, stem):
+    """The bytes of one file after the named changes."""
+    text = data.decode("latin-1")
+    for name in names:
+        text = ALL[name](text, stem)
+    return text.encode("latin-1")
 
 
 def apply(name, root):
@@ -96,9 +105,9 @@ def apply(name, root):
     count = 0
     for path in root.rglob("*.m"):
         if path.is_file() and not path.is_symlink():
-            text = path.read_bytes().decode("latin-1")
-            new = ALL[name](text, path.stem)
-            if new != text:
-                path.write_bytes(new.encode("latin-1"))
+            data = path.read_bytes()
+            new = change([name], data, path.stem)
+            if new != data:
+                path.write_bytes(new)
                 count += 1
     return count

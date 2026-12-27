@@ -47,7 +47,7 @@ def program(args):
         path = str(releases.get(path))
     p = runner.Program(path, getattr(args, "label", None), args.gpu)
     if args.workaround and not getattr(args, "label", None):
-        p.label += "+" + "+".join(args.workaround)
+        p.label += "".join(workarounds.SUFFIX[w] for w in args.workaround)
     return p
 
 

@@ -40,6 +40,15 @@ class FunctionEnd(unittest.TestCase):
                      "function f\nproperties = 1;\ns.end = 2;\nend\n"):
             self.assertEqual(workarounds.function_end(text), text)
 
+    def test_change_of_one_file(self):
+        self.assertEqual(workarounds.change(["function-end"], b"function f\n% \xe9\n", "f"), b"function f\n% \xe9\nend\n")
+        self.assertEqual(workarounds.change([], b"function f\r\n", "f"), b"function f\r\n")
+
+    def test_marks(self):
+        self.assertEqual([report.colored({"PASS": n, "ERROR": 100 - n})[0] for n in (0, 9, 10, 89, 90)], list("🔴🔴🟡🟡🟢"))
+        self.assertEqual(sorted(["octave-11.3.0", "v0.7.8-noend", "v0.7.8", "v0.6.2"], key=report.order),
+                         ["v0.6.2", "v0.7.8", "v0.7.8-noend", "octave-11.3.0"])
+
     def test_file_name(self):
         text = "% note\nfunction [a, b] = test(x)\na = test2(x);\n"
         self.assertEqual(workarounds.file_name(text, "erot"), text.replace("= test(", "= erot("))
