@@ -124,7 +124,7 @@ class Run:
             return r.limit, f"stopped at the limit of {self.options.cpu} s" if r.limit == "TIMEOUT" else \
                 f"stopped at the limit of {self.options.memory:g} GB"
         found = re.findall(r"^@(PASS|SKIP|FAIL|ERR|RAISED)\b ?(.*)", r.out, re.M)
-        panic = re.search(r"panicked at .*?(?:\n.*)?", r.err)
+        panic = re.search(r"panicked at .*(?:\n.*)?", r.err)
         if found and not (r.code < 0 or panic):
             kind, message = found[-1]
             places = re.findall(r"^@AT (.*)", r.out, re.M)

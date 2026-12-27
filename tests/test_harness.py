@@ -95,6 +95,14 @@ class Folders(unittest.TestCase):
             r = runner.Run(program, work, options).execute("echo ok\n", command=lambda f: ["/bin/sh", str(f)])
             self.assertEqual(r.out.strip(), "ok")
 
+    def test_text_of_a_panic(self):
+        options = types.SimpleNamespace(cpu=10, memory=1, min_free=0, keep=False)
+        with tempfile.TemporaryDirectory() as work:
+            r = runner.Run(types.SimpleNamespace(gpu=False), work, options)
+            err = "\nthread 'main' panicked at crates/a/src/b.rs:10:5:\nindex out of bounds\nnote: more\n"
+            self.assertEqual(r.classify(process.Result(101, "", err, 1, 1, None)),
+                             ("CRASH", "panic: panicked at crates/a/src/b.rs:10:5: index out of bounds"))
+
 
 class Behaviors(unittest.TestCase):
     def test_files(self):
