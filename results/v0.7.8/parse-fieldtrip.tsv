@@ -2739,6 +2739,7 @@ ft_conjunctionanalysis.m	FAIL	expected 'end' < line 241
 ft_connectivityanalysis.m	FAIL	expected 'end' < line 1372
 ft_connectivityplot.m	FAIL	expected 'end' < line 409
 ft_connectivitysimulation.m	FAIL	expected 'end' < line 485
+ft_databrowser.m	TIMEOUT	stopped at the limit of 60 s
 ft_defacemesh.m	FAIL	expected 'end' < line 83
 ft_defacevolume.m	FAIL	expected 'end' < line 353
 ft_definetrial.m	FAIL	expected 'end' < line 246

@@ -1,3 +1,4 @@
+etc/estimators/guess_j_pro.m	TIMEOUT	stopped at the limit of 60 s
 examples/cce/cce_nv_diamond.m	FAIL	expected 'function' after function modifier; found `=` < line 69
 examples/dnp_liq/jdnp/fig_5_spatial_distribution.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 94
 examples/dnp_sol/steady_state/novel_x_rep_time_ensemble_b1.m	FAIL	dynamic output count is not supported for expanded static calls < line 54
@@ -100,7 +101,7 @@ kernel/kinetics/react_gen.m	FAIL	captured comma-separated sequence state disagre
 kernel/optimcon/ens_block.m	FAIL	dynamic output count is not supported for expanded static calls < line 188
 kernel/optimcon/hades_iter.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 77
 kernel/optimcon/mas_drifts.m	FAIL	dynamic output count is not supported for expanded static calls < line 70
-kernel/optimcon/optimcon.m	FAIL	dynamic output count is not supported for expanded static calls < line 1522
+kernel/optimcon/optimcon.m	TIMEOUT	stopped at the limit of 60 s
 kernel/overloads/@ttclass/amensolve.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 369
 kernel/plotting/cst_display.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 250
 kernel/plotting/efg_display.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 256
@@ -112,7 +113,7 @@ kernel/utilities/ddf_hamiltonian.m	FAIL	captured comma-separated sequence state 
 tests/kernel/test_cce_bath.m	FAIL	expected multi-assignment target; found `isolated` < line 337
 tests/kernel/test_cce_convergence.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 129
 tests/kernel/test_cce_deer.m	FAIL	dynamic output count is not supported for expanded static calls < line 458
-tests/kernel/test_cce_examples.m	TIMEOUT	stopped at the limit of 60 s
+tests/kernel/test_cce_examples.m	MEMORY	stopped at the limit of 8 GB
 tests/kernel/test_clexpn_generators.m	FAIL	expected 'function' after function modifier; found `=` < line 98
 tests/kernel/test_period_lines.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 83
 tests/kernel/test_plotting_remaining_suite.m	FAIL	'axis' command syntax does not support 'vis3d'; found `;` < line 422

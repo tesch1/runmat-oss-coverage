@@ -18,7 +18,7 @@ matlab/demoSeq/writeMPRAGE_4ge.m	FAIL	dynamic output count is not supported for 
 matlab/demoUnsorted/+mrMusic/init.m	FAIL	expected 'end' < line 112
 matlab/demoUnsorted/+mrMusic/melodyToPitchesAndDurations.m	FAIL	expected 'end' < line 101
 matlab/demoUnsorted/+mrMusic/melodyToScale.m	FAIL	expected 'end' < line 27
-matlab/demoUnsorted/musicRootBeerRag.m	TIMEOUT	stopped at the limit of 60 s
+matlab/demoUnsorted/musicRootBeerRag.m	MEMORY	stopped at the limit of 8 GB
 matlab/demoUnsorted/rf_sim.m	FAIL	expected 'end' < line 96
 matlab/demoUnsorted/rf_simq.m	FAIL	expected 'end' < line 104
 matlab/demoUnsorted/simKoma.m	FAIL	expected 'end' < line 97

@@ -34,8 +34,10 @@ easyspin/private/p_lineshape.m	FAIL	expected ']' to close matrix literal; expect
 easyspin/private/s_plotting.m	FAIL	expected 'end' < line 176
 easyspin/private/s_predefinedexperiments.m	FAIL	expected 'end' < line 156
 easyspin/private/s_propagationsetup.m	FAIL	expected 'end' < line 287
+easyspin/private/s_sequencer.m	TIMEOUT	stopped at the limit of 60 s
 easyspin/private/s_thyme.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 802
 easyspin/private/stochtraj_wignerdquat.m	FAIL	expected 'end' < line 95
+easyspin/private/validatespinsys.m	TIMEOUT	stopped at the limit of 60 s
 easyspin/rapidscan2spc.m	FAIL	expected 'end' < line 125
 easyspin/resfields.m	TIMEOUT	stopped at the limit of 60 s
 easyspin/rotview.m	FAIL	dynamic output count is not supported for expanded nested semantic calls < line 97

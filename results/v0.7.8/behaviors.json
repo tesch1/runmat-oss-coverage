@@ -72,8 +72,8 @@
   ""
  ],
  "forward-to-java-optional": [
-  "PASS",
-  ""
+  "ERROR",
+  "no compatible Java runtime was found"
  ],
  "fullfile-empty-part": [
   "ERROR",
@@ -108,8 +108,8 @@
   "getfield: invalid textual index 'a'"
  ],
  "java-calls-can-fail": [
-  "PASS",
-  ""
+  "ERROR",
+  "no compatible Java runtime was found"
  ],
  "keyword-field-names": [
   "ERROR",

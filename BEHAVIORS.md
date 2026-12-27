@@ -30,7 +30,7 @@ Each entry is a small program with its expected output. *Packages* and *files* s
 | [A file that is not used does not stop the other functions of its folder](#unused-file-with-java-or-library-call) | 11 | 177 | 🟢 yes | 🟠 error | 🟢 yes | 🟢 yes |
 | [An anonymous function can pass `varargin{:}` to another function](#anonymous-varargin) | 12 | 174 | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
 | [A `:` in a cell array can be an index](#index-with-colon-text) | 14 | 164 | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
-| [`usejava` exists, and a Java call that fails raises an error that `try` can catch](#java-calls-can-fail) | 13 | 152 | 🟠 error | 🟢 yes | 🟠 error | 🟢 yes |
+| [`usejava` exists, and a Java call that fails raises an error that `try` can catch](#java-calls-can-fail) | 13 | 152 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
 | [`end` works inside brackets inside an index](#end-in-nested-brackets) | 11 | 132 | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
 | [`rand` and `randn` accept the option `state` or `seed`](#rand-state) | 9 | 129 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
 | [An indexed assignment can make a new variable](#grow-from-nothing) | 9 | 128 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
@@ -53,7 +53,7 @@ Each entry is a small program with its expected output. *Packages* and *files* s
 | [A static method in its own file of an `@` folder is called through the class name](#class-folder-static-method) | - | - | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
 | [Command syntax passes its words as text](#command-syntax-words) | - | - | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
 | [`prod`, `cumsum` and `cumprod` accept complex input](#complex-prod) | - | - | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
-| [A file that names Java classes in a branch that does not run is no error](#forward-to-java-optional) | - | - | 🟢 yes | 🟢 yes | 🟠 error | 🟢 yes |
+| [A file that names Java classes in a branch that does not run is no error](#forward-to-java-optional) | - | - | 🟢 yes | 🟠 error | 🟠 error | 🟢 yes |
 | [A nested function shares the variables of its parent](#nested-functions) | - | - | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
 | [A function file on the path replaces a library function with the same name](#path-before-builtin) | - | - | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
 | [A line break ends a row of a matrix literal, also after an expression with a transpose](#row-separator-in-literal) | - | - | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
@@ -65,7 +65,7 @@ Each entry is a small program with its expected output. *Packages* and *files* s
 | [A `try` block can have no `catch`](#try-without-catch) | - | - | 🟠 error | 🟢 yes | 🟢 yes | 🟢 yes |
 | [A file that does not compile yet stops only its own functions](#unused-file-with-compile-gap) | - | - | 🟢 yes | 🟠 error | 🟢 yes | 🟢 yes |
 | [A file with a form that is not supported yet stops only its own functions](#unused-file-with-other-gap) | - | - | 🟢 yes | 🟢 yes | 🟢 yes | 🟢 yes |
-| **Correct** | | | **8 of 57** | **16 of 57** | **30 of 57** | **55 of 57** |
+| **Correct** | | | **8 of 57** | **14 of 57** | **30 of 57** | **55 of 57** |
 
 <a id="function-without-end"></a>
 
@@ -890,7 +890,7 @@ continues
 ```
 
 - v0.6.2: 🟠 error: `Undefined function: usejava`
-- v0.7.8: 🟢 yes
+- v0.7.8: 🟠 error: `no compatible Java runtime was found`
 - 2026-121: 🟠 error: `no compatible Java runtime was found`
 - octave-11.3.0: 🟢 yes
 
@@ -1714,7 +1714,7 @@ Expected output:
 ```
 
 - v0.6.2: 🟢 yes
-- v0.7.8: 🟢 yes
+- v0.7.8: 🟠 error: `no compatible Java runtime was found`
 - 2026-121: 🟠 error: `no compatible Java runtime was found`
 - octave-11.3.0: 🟢 yes
 

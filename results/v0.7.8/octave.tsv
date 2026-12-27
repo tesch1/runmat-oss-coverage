@@ -6,58 +6,58 @@ liboctinterp/corefcn/numeric/__ilu__.cc:1006	PASS
 liboctinterp/corefcn/numeric/__qp__.cc:523	PASS	
 liboctinterp/corefcn/numeric/amd.cc:202	ERROR	Undefined function: amd
 liboctinterp/corefcn/numeric/amd.cc:203	ERROR	Undefined function: amd
-liboctinterp/corefcn/numeric/besselj.cc:1000	ERROR	Undefined function: besselh < run_test.m:107
+liboctinterp/corefcn/numeric/besselj.cc:1000	ERROR	Undefined function: besselh < run_test.m:115
 liboctinterp/corefcn/numeric/besselj.cc:1002	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:1003	ERROR	Undefined function: bessely < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1004	ERROR	Undefined function: besseli < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1005	ERROR	Undefined function: besselk < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1006	ERROR	Undefined function: besselh < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1007	ERROR	Undefined function: besselh < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1009	ERROR	oss_assert: the values differ by up to 0.342182 < oss_assert.m:24 < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1010	ERROR	Undefined function: bessely < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1011	ERROR	Undefined function: besseli < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1012	ERROR	Undefined function: besselk < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1013	ERROR	Undefined function: besselh < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1014	ERROR	Undefined function: besselh < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1016	ERROR	oss_assert: the values differ by up to 0.342182 < oss_assert.m:24 < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1017	ERROR	Undefined function: bessely < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1018	ERROR	Undefined function: besseli < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1019	ERROR	Undefined function: besselk < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1020	ERROR	Undefined function: besselh < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:1021	ERROR	Undefined function: besselh < run_test.m:107
+liboctinterp/corefcn/numeric/besselj.cc:1003	ERROR	Undefined function: bessely < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1004	ERROR	Undefined function: besseli < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1005	ERROR	Undefined function: besselk < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1006	ERROR	Undefined function: besselh < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1007	ERROR	Undefined function: besselh < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1009	ERROR	oss_assert: the values differ by up to 0.342182 < oss_assert.m:24 < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1010	ERROR	Undefined function: bessely < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1011	ERROR	Undefined function: besseli < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1012	ERROR	Undefined function: besselk < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1013	ERROR	Undefined function: besselh < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1014	ERROR	Undefined function: besselh < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1016	ERROR	oss_assert: the values differ by up to 0.342182 < oss_assert.m:24 < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1017	ERROR	Undefined function: bessely < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1018	ERROR	Undefined function: besseli < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1019	ERROR	Undefined function: besselk < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1020	ERROR	Undefined function: besselh < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:1021	ERROR	Undefined function: besselh < run_test.m:115
 liboctinterp/corefcn/numeric/besselj.cc:1031	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:1032	ERROR	Undefined function: bessely < run_test.m:120
-liboctinterp/corefcn/numeric/besselj.cc:1033	ERROR	Undefined function: besseli < run_test.m:120
-liboctinterp/corefcn/numeric/besselj.cc:1034	ERROR	Undefined function: besselk < run_test.m:120
-liboctinterp/corefcn/numeric/besselj.cc:1035	ERROR	Undefined function: besselh < run_test.m:120
-liboctinterp/corefcn/numeric/besselj.cc:1036	ERROR	Undefined function: besselh < run_test.m:120
+liboctinterp/corefcn/numeric/besselj.cc:1032	ERROR	Undefined function: bessely < run_test.m:129
+liboctinterp/corefcn/numeric/besselj.cc:1033	ERROR	Undefined function: besseli < run_test.m:129
+liboctinterp/corefcn/numeric/besselj.cc:1034	ERROR	Undefined function: besselk < run_test.m:129
+liboctinterp/corefcn/numeric/besselj.cc:1035	ERROR	Undefined function: besselh < run_test.m:129
+liboctinterp/corefcn/numeric/besselj.cc:1036	ERROR	Undefined function: besselh < run_test.m:129
 liboctinterp/corefcn/numeric/besselj.cc:1038	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:1039	ERROR	Undefined function: bessely < run_test.m:120
-liboctinterp/corefcn/numeric/besselj.cc:1040	ERROR	Undefined function: besseli < run_test.m:120
-liboctinterp/corefcn/numeric/besselj.cc:1041	ERROR	Undefined function: besselk < run_test.m:120
-liboctinterp/corefcn/numeric/besselj.cc:1042	ERROR	Undefined function: besselh < run_test.m:120
-liboctinterp/corefcn/numeric/besselj.cc:1043	ERROR	Undefined function: besselh < run_test.m:120
-liboctinterp/corefcn/numeric/besselj.cc:1047	ERROR	oss_assert: the values differ by up to 1.36429 < oss_assert.m:24 < run_test.m:127
-liboctinterp/corefcn/numeric/besselj.cc:1048	ERROR	Undefined function: bessely < run_test.m:127
-liboctinterp/corefcn/numeric/besselj.cc:1049	ERROR	Undefined function: besseli < run_test.m:127
-liboctinterp/corefcn/numeric/besselj.cc:1050	ERROR	Undefined function: besselk < run_test.m:127
-liboctinterp/corefcn/numeric/besselj.cc:1051	ERROR	Undefined function: besselh < run_test.m:127
-liboctinterp/corefcn/numeric/besselj.cc:1052	ERROR	Undefined function: besselh < run_test.m:127
-liboctinterp/corefcn/numeric/besselj.cc:1054	ERROR	oss_assert: the values differ by up to 1.36429 < oss_assert.m:24 < run_test.m:127
-liboctinterp/corefcn/numeric/besselj.cc:1055	ERROR	Undefined function: bessely < run_test.m:127
-liboctinterp/corefcn/numeric/besselj.cc:1056	ERROR	Undefined function: besseli < run_test.m:127
-liboctinterp/corefcn/numeric/besselj.cc:1057	ERROR	Undefined function: besselk < run_test.m:127
-liboctinterp/corefcn/numeric/besselj.cc:1058	ERROR	Undefined function: besselh < run_test.m:127
-liboctinterp/corefcn/numeric/besselj.cc:1059	ERROR	Undefined function: besselh < run_test.m:127
-liboctinterp/corefcn/numeric/besselj.cc:1090	ERROR	besselj: size mismatch: nu and Z must match in size or one must be scalar < run_test.m:149
-liboctinterp/corefcn/numeric/besselj.cc:1160	ERROR	besselj: size mismatch: nu and Z must match in size or one must be scalar < run_test.m:150
-liboctinterp/corefcn/numeric/besselj.cc:1190	ERROR	Undefined function: besseli < run_test.m:139
-liboctinterp/corefcn/numeric/besselj.cc:1248	ERROR	Undefined function: besseli < run_test.m:150
+liboctinterp/corefcn/numeric/besselj.cc:1039	ERROR	Undefined function: bessely < run_test.m:129
+liboctinterp/corefcn/numeric/besselj.cc:1040	ERROR	Undefined function: besseli < run_test.m:129
+liboctinterp/corefcn/numeric/besselj.cc:1041	ERROR	Undefined function: besselk < run_test.m:129
+liboctinterp/corefcn/numeric/besselj.cc:1042	ERROR	Undefined function: besselh < run_test.m:129
+liboctinterp/corefcn/numeric/besselj.cc:1043	ERROR	Undefined function: besselh < run_test.m:129
+liboctinterp/corefcn/numeric/besselj.cc:1047	ERROR	oss_assert: the values differ by up to 1.36429 < oss_assert.m:24 < run_test.m:137
+liboctinterp/corefcn/numeric/besselj.cc:1048	ERROR	Undefined function: bessely < run_test.m:137
+liboctinterp/corefcn/numeric/besselj.cc:1049	ERROR	Undefined function: besseli < run_test.m:137
+liboctinterp/corefcn/numeric/besselj.cc:1050	ERROR	Undefined function: besselk < run_test.m:137
+liboctinterp/corefcn/numeric/besselj.cc:1051	ERROR	Undefined function: besselh < run_test.m:137
+liboctinterp/corefcn/numeric/besselj.cc:1052	ERROR	Undefined function: besselh < run_test.m:137
+liboctinterp/corefcn/numeric/besselj.cc:1054	ERROR	oss_assert: the values differ by up to 1.36429 < oss_assert.m:24 < run_test.m:137
+liboctinterp/corefcn/numeric/besselj.cc:1055	ERROR	Undefined function: bessely < run_test.m:137
+liboctinterp/corefcn/numeric/besselj.cc:1056	ERROR	Undefined function: besseli < run_test.m:137
+liboctinterp/corefcn/numeric/besselj.cc:1057	ERROR	Undefined function: besselk < run_test.m:137
+liboctinterp/corefcn/numeric/besselj.cc:1058	ERROR	Undefined function: besselh < run_test.m:137
+liboctinterp/corefcn/numeric/besselj.cc:1059	ERROR	Undefined function: besselh < run_test.m:137
+liboctinterp/corefcn/numeric/besselj.cc:1090	ERROR	besselj: size mismatch: nu and Z must match in size or one must be scalar < run_test.m:159
+liboctinterp/corefcn/numeric/besselj.cc:1160	ERROR	besselj: size mismatch: nu and Z must match in size or one must be scalar < run_test.m:160
+liboctinterp/corefcn/numeric/besselj.cc:1190	ERROR	Undefined function: besseli < run_test.m:149
+liboctinterp/corefcn/numeric/besselj.cc:1248	ERROR	Undefined function: besseli < run_test.m:160
 liboctinterp/corefcn/numeric/besselj.cc:1279	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:1286	ERROR	Undefined function: besseli < run_test.m:129
-liboctinterp/corefcn/numeric/besselj.cc:1293	ERROR	besselj: size mismatch: nu and Z must match in size or one must be scalar < run_test.m:143
-liboctinterp/corefcn/numeric/besselj.cc:1322	ERROR	besselj: size mismatch: nu and Z must match in size or one must be scalar < run_test.m:143
-liboctinterp/corefcn/numeric/besselj.cc:1346	ERROR	besselj: size mismatch: nu and Z must match in size or one must be scalar < run_test.m:150
+liboctinterp/corefcn/numeric/besselj.cc:1286	ERROR	Undefined function: besseli < run_test.m:139
+liboctinterp/corefcn/numeric/besselj.cc:1293	ERROR	besselj: size mismatch: nu and Z must match in size or one must be scalar < run_test.m:153
+liboctinterp/corefcn/numeric/besselj.cc:1322	ERROR	besselj: size mismatch: nu and Z must match in size or one must be scalar < run_test.m:153
+liboctinterp/corefcn/numeric/besselj.cc:1346	ERROR	besselj: size mismatch: nu and Z must match in size or one must be scalar < run_test.m:160
 liboctinterp/corefcn/numeric/besselj.cc:361	ERROR	besselj: numerical failure: total precision loss: no significant digits remain < run_test.m:3
 liboctinterp/corefcn/numeric/besselj.cc:476	ERROR	Undefined function: besseli < run_test.m:3
 liboctinterp/corefcn/numeric/besselj.cc:730	ERROR	Undefined function: airy < run_test.m:4
@@ -92,118 +92,118 @@ liboctinterp/corefcn/numeric/besselj.cc:816	ERROR	Undefined function: besselk < 
 liboctinterp/corefcn/numeric/besselj.cc:817	ERROR	Undefined function: besselh < run_test.m:18
 liboctinterp/corefcn/numeric/besselj.cc:818	ERROR	Undefined function: besselh < run_test.m:18
 liboctinterp/corefcn/numeric/besselj.cc:824	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:825	ERROR	Undefined function: bessely < run_test.m:27
-liboctinterp/corefcn/numeric/besselj.cc:826	ERROR	Undefined function: besseli < run_test.m:27
-liboctinterp/corefcn/numeric/besselj.cc:827	ERROR	Undefined function: besselk < run_test.m:27
-liboctinterp/corefcn/numeric/besselj.cc:828	ERROR	Undefined function: besselh < run_test.m:27
-liboctinterp/corefcn/numeric/besselj.cc:829	ERROR	Undefined function: besselh < run_test.m:27
+liboctinterp/corefcn/numeric/besselj.cc:825	ERROR	Undefined function: bessely < run_test.m:28
+liboctinterp/corefcn/numeric/besselj.cc:826	ERROR	Undefined function: besseli < run_test.m:28
+liboctinterp/corefcn/numeric/besselj.cc:827	ERROR	Undefined function: besselk < run_test.m:28
+liboctinterp/corefcn/numeric/besselj.cc:828	ERROR	Undefined function: besselh < run_test.m:28
+liboctinterp/corefcn/numeric/besselj.cc:829	ERROR	Undefined function: besselh < run_test.m:28
 liboctinterp/corefcn/numeric/besselj.cc:831	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:832	ERROR	Undefined function: bessely < run_test.m:27
-liboctinterp/corefcn/numeric/besselj.cc:833	ERROR	Undefined function: besseli < run_test.m:27
-liboctinterp/corefcn/numeric/besselj.cc:834	ERROR	Undefined function: besselk < run_test.m:27
-liboctinterp/corefcn/numeric/besselj.cc:835	ERROR	Undefined function: besselh < run_test.m:27
-liboctinterp/corefcn/numeric/besselj.cc:836	ERROR	Undefined function: besselh < run_test.m:27
+liboctinterp/corefcn/numeric/besselj.cc:832	ERROR	Undefined function: bessely < run_test.m:28
+liboctinterp/corefcn/numeric/besselj.cc:833	ERROR	Undefined function: besseli < run_test.m:28
+liboctinterp/corefcn/numeric/besselj.cc:834	ERROR	Undefined function: besselk < run_test.m:28
+liboctinterp/corefcn/numeric/besselj.cc:835	ERROR	Undefined function: besselh < run_test.m:28
+liboctinterp/corefcn/numeric/besselj.cc:836	ERROR	Undefined function: besselh < run_test.m:28
 liboctinterp/corefcn/numeric/besselj.cc:845	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:846	ERROR	Undefined function: bessely < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:847	ERROR	Undefined function: besseli < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:848	ERROR	Undefined function: besselk < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:849	ERROR	Undefined function: besselh < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:850	ERROR	Undefined function: besselh < run_test.m:39
+liboctinterp/corefcn/numeric/besselj.cc:846	ERROR	Undefined function: bessely < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:847	ERROR	Undefined function: besseli < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:848	ERROR	Undefined function: besselk < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:849	ERROR	Undefined function: besselh < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:850	ERROR	Undefined function: besselh < run_test.m:41
 liboctinterp/corefcn/numeric/besselj.cc:852	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:853	ERROR	Undefined function: bessely < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:854	ERROR	Undefined function: besseli < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:855	ERROR	Undefined function: besselk < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:856	ERROR	Undefined function: besselh < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:857	ERROR	Undefined function: besselh < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:859	ERROR	oss_assert: the values differ by up to 0.342182 < oss_assert.m:24 < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:860	ERROR	Undefined function: bessely < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:861	ERROR	Undefined function: besseli < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:862	ERROR	Undefined function: besselk < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:863	ERROR	Undefined function: besselh < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:864	ERROR	Undefined function: besselh < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:866	ERROR	oss_assert: the values differ by up to 0.342182 < oss_assert.m:24 < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:867	ERROR	Undefined function: bessely < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:868	ERROR	Undefined function: besseli < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:869	ERROR	Undefined function: besselk < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:870	ERROR	Undefined function: besselh < run_test.m:39
-liboctinterp/corefcn/numeric/besselj.cc:871	ERROR	Undefined function: besselh < run_test.m:39
+liboctinterp/corefcn/numeric/besselj.cc:853	ERROR	Undefined function: bessely < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:854	ERROR	Undefined function: besseli < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:855	ERROR	Undefined function: besselk < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:856	ERROR	Undefined function: besselh < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:857	ERROR	Undefined function: besselh < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:859	ERROR	oss_assert: the values differ by up to 0.342182 < oss_assert.m:24 < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:860	ERROR	Undefined function: bessely < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:861	ERROR	Undefined function: besseli < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:862	ERROR	Undefined function: besselk < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:863	ERROR	Undefined function: besselh < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:864	ERROR	Undefined function: besselh < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:866	ERROR	oss_assert: the values differ by up to 0.342182 < oss_assert.m:24 < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:867	ERROR	Undefined function: bessely < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:868	ERROR	Undefined function: besseli < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:869	ERROR	Undefined function: besselk < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:870	ERROR	Undefined function: besselh < run_test.m:41
+liboctinterp/corefcn/numeric/besselj.cc:871	ERROR	Undefined function: besselh < run_test.m:41
 liboctinterp/corefcn/numeric/besselj.cc:879	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:880	ERROR	Undefined function: bessely < run_test.m:50
-liboctinterp/corefcn/numeric/besselj.cc:881	ERROR	Undefined function: besseli < run_test.m:50
-liboctinterp/corefcn/numeric/besselj.cc:882	ERROR	Undefined function: besselk < run_test.m:50
-liboctinterp/corefcn/numeric/besselj.cc:883	ERROR	Undefined function: besselh < run_test.m:50
-liboctinterp/corefcn/numeric/besselj.cc:884	ERROR	Undefined function: besselh < run_test.m:50
+liboctinterp/corefcn/numeric/besselj.cc:880	ERROR	Undefined function: bessely < run_test.m:53
+liboctinterp/corefcn/numeric/besselj.cc:881	ERROR	Undefined function: besseli < run_test.m:53
+liboctinterp/corefcn/numeric/besselj.cc:882	ERROR	Undefined function: besselk < run_test.m:53
+liboctinterp/corefcn/numeric/besselj.cc:883	ERROR	Undefined function: besselh < run_test.m:53
+liboctinterp/corefcn/numeric/besselj.cc:884	ERROR	Undefined function: besselh < run_test.m:53
 liboctinterp/corefcn/numeric/besselj.cc:886	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:887	ERROR	Undefined function: bessely < run_test.m:50
-liboctinterp/corefcn/numeric/besselj.cc:888	ERROR	Undefined function: besseli < run_test.m:50
-liboctinterp/corefcn/numeric/besselj.cc:889	ERROR	Undefined function: besselk < run_test.m:50
-liboctinterp/corefcn/numeric/besselj.cc:890	ERROR	Undefined function: besselh < run_test.m:50
-liboctinterp/corefcn/numeric/besselj.cc:891	ERROR	Undefined function: besselh < run_test.m:50
+liboctinterp/corefcn/numeric/besselj.cc:887	ERROR	Undefined function: bessely < run_test.m:53
+liboctinterp/corefcn/numeric/besselj.cc:888	ERROR	Undefined function: besseli < run_test.m:53
+liboctinterp/corefcn/numeric/besselj.cc:889	ERROR	Undefined function: besselk < run_test.m:53
+liboctinterp/corefcn/numeric/besselj.cc:890	ERROR	Undefined function: besselh < run_test.m:53
+liboctinterp/corefcn/numeric/besselj.cc:891	ERROR	Undefined function: besselh < run_test.m:53
 liboctinterp/corefcn/numeric/besselj.cc:901	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:902	ERROR	Undefined function: bessely < run_test.m:63
-liboctinterp/corefcn/numeric/besselj.cc:903	ERROR	Undefined function: besseli < run_test.m:63
-liboctinterp/corefcn/numeric/besselj.cc:904	ERROR	Undefined function: besselk < run_test.m:63
-liboctinterp/corefcn/numeric/besselj.cc:905	ERROR	Undefined function: besselh < run_test.m:63
-liboctinterp/corefcn/numeric/besselj.cc:906	ERROR	Undefined function: besselh < run_test.m:63
+liboctinterp/corefcn/numeric/besselj.cc:902	ERROR	Undefined function: bessely < run_test.m:67
+liboctinterp/corefcn/numeric/besselj.cc:903	ERROR	Undefined function: besseli < run_test.m:67
+liboctinterp/corefcn/numeric/besselj.cc:904	ERROR	Undefined function: besselk < run_test.m:67
+liboctinterp/corefcn/numeric/besselj.cc:905	ERROR	Undefined function: besselh < run_test.m:67
+liboctinterp/corefcn/numeric/besselj.cc:906	ERROR	Undefined function: besselh < run_test.m:67
 liboctinterp/corefcn/numeric/besselj.cc:908	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:909	ERROR	Undefined function: bessely < run_test.m:63
-liboctinterp/corefcn/numeric/besselj.cc:910	ERROR	Undefined function: besseli < run_test.m:63
-liboctinterp/corefcn/numeric/besselj.cc:911	ERROR	Undefined function: besselk < run_test.m:63
-liboctinterp/corefcn/numeric/besselj.cc:912	ERROR	Undefined function: besselh < run_test.m:63
-liboctinterp/corefcn/numeric/besselj.cc:913	ERROR	Undefined function: besselh < run_test.m:63
-liboctinterp/corefcn/numeric/besselj.cc:917	ERROR	oss_assert: the values differ by up to 1.36429 < oss_assert.m:24 < run_test.m:70
-liboctinterp/corefcn/numeric/besselj.cc:918	ERROR	Undefined function: bessely < run_test.m:70
-liboctinterp/corefcn/numeric/besselj.cc:919	ERROR	Undefined function: besseli < run_test.m:70
-liboctinterp/corefcn/numeric/besselj.cc:920	ERROR	Undefined function: besselk < run_test.m:70
-liboctinterp/corefcn/numeric/besselj.cc:921	ERROR	Undefined function: besselh < run_test.m:70
-liboctinterp/corefcn/numeric/besselj.cc:922	ERROR	Undefined function: besselh < run_test.m:70
-liboctinterp/corefcn/numeric/besselj.cc:924	ERROR	oss_assert: the values differ by up to 1.36429 < oss_assert.m:24 < run_test.m:70
-liboctinterp/corefcn/numeric/besselj.cc:925	ERROR	Undefined function: bessely < run_test.m:70
-liboctinterp/corefcn/numeric/besselj.cc:926	ERROR	Undefined function: besseli < run_test.m:70
-liboctinterp/corefcn/numeric/besselj.cc:927	ERROR	Undefined function: besselk < run_test.m:70
-liboctinterp/corefcn/numeric/besselj.cc:928	ERROR	Undefined function: besselh < run_test.m:70
-liboctinterp/corefcn/numeric/besselj.cc:929	ERROR	Undefined function: besselh < run_test.m:70
+liboctinterp/corefcn/numeric/besselj.cc:909	ERROR	Undefined function: bessely < run_test.m:67
+liboctinterp/corefcn/numeric/besselj.cc:910	ERROR	Undefined function: besseli < run_test.m:67
+liboctinterp/corefcn/numeric/besselj.cc:911	ERROR	Undefined function: besselk < run_test.m:67
+liboctinterp/corefcn/numeric/besselj.cc:912	ERROR	Undefined function: besselh < run_test.m:67
+liboctinterp/corefcn/numeric/besselj.cc:913	ERROR	Undefined function: besselh < run_test.m:67
+liboctinterp/corefcn/numeric/besselj.cc:917	ERROR	oss_assert: the values differ by up to 1.36429 < oss_assert.m:24 < run_test.m:75
+liboctinterp/corefcn/numeric/besselj.cc:918	ERROR	Undefined function: bessely < run_test.m:75
+liboctinterp/corefcn/numeric/besselj.cc:919	ERROR	Undefined function: besseli < run_test.m:75
+liboctinterp/corefcn/numeric/besselj.cc:920	ERROR	Undefined function: besselk < run_test.m:75
+liboctinterp/corefcn/numeric/besselj.cc:921	ERROR	Undefined function: besselh < run_test.m:75
+liboctinterp/corefcn/numeric/besselj.cc:922	ERROR	Undefined function: besselh < run_test.m:75
+liboctinterp/corefcn/numeric/besselj.cc:924	ERROR	oss_assert: the values differ by up to 1.36429 < oss_assert.m:24 < run_test.m:75
+liboctinterp/corefcn/numeric/besselj.cc:925	ERROR	Undefined function: bessely < run_test.m:75
+liboctinterp/corefcn/numeric/besselj.cc:926	ERROR	Undefined function: besseli < run_test.m:75
+liboctinterp/corefcn/numeric/besselj.cc:927	ERROR	Undefined function: besselk < run_test.m:75
+liboctinterp/corefcn/numeric/besselj.cc:928	ERROR	Undefined function: besselh < run_test.m:75
+liboctinterp/corefcn/numeric/besselj.cc:929	ERROR	Undefined function: besselh < run_test.m:75
 liboctinterp/corefcn/numeric/besselj.cc:937	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:938	ERROR	Undefined function: bessely < run_test.m:81
-liboctinterp/corefcn/numeric/besselj.cc:939	ERROR	Undefined function: besseli < run_test.m:81
-liboctinterp/corefcn/numeric/besselj.cc:940	ERROR	Undefined function: besselk < run_test.m:81
-liboctinterp/corefcn/numeric/besselj.cc:941	ERROR	Undefined function: besselh < run_test.m:81
-liboctinterp/corefcn/numeric/besselj.cc:942	ERROR	Undefined function: besselh < run_test.m:81
+liboctinterp/corefcn/numeric/besselj.cc:938	ERROR	Undefined function: bessely < run_test.m:87
+liboctinterp/corefcn/numeric/besselj.cc:939	ERROR	Undefined function: besseli < run_test.m:87
+liboctinterp/corefcn/numeric/besselj.cc:940	ERROR	Undefined function: besselk < run_test.m:87
+liboctinterp/corefcn/numeric/besselj.cc:941	ERROR	Undefined function: besselh < run_test.m:87
+liboctinterp/corefcn/numeric/besselj.cc:942	ERROR	Undefined function: besselh < run_test.m:87
 liboctinterp/corefcn/numeric/besselj.cc:944	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:945	ERROR	Undefined function: bessely < run_test.m:81
-liboctinterp/corefcn/numeric/besselj.cc:946	ERROR	Undefined function: besseli < run_test.m:81
-liboctinterp/corefcn/numeric/besselj.cc:947	ERROR	Undefined function: besselk < run_test.m:81
-liboctinterp/corefcn/numeric/besselj.cc:948	ERROR	Undefined function: besselh < run_test.m:81
-liboctinterp/corefcn/numeric/besselj.cc:949	ERROR	Undefined function: besselh < run_test.m:81
+liboctinterp/corefcn/numeric/besselj.cc:945	ERROR	Undefined function: bessely < run_test.m:87
+liboctinterp/corefcn/numeric/besselj.cc:946	ERROR	Undefined function: besseli < run_test.m:87
+liboctinterp/corefcn/numeric/besselj.cc:947	ERROR	Undefined function: besselk < run_test.m:87
+liboctinterp/corefcn/numeric/besselj.cc:948	ERROR	Undefined function: besselh < run_test.m:87
+liboctinterp/corefcn/numeric/besselj.cc:949	ERROR	Undefined function: besselh < run_test.m:87
 liboctinterp/corefcn/numeric/besselj.cc:959	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:960	ERROR	Undefined function: bessely < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:961	ERROR	Undefined function: besseli < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:962	ERROR	Undefined function: besselk < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:963	ERROR	Undefined function: besselh < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:964	ERROR	Undefined function: besselh < run_test.m:94
+liboctinterp/corefcn/numeric/besselj.cc:960	ERROR	Undefined function: bessely < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:961	ERROR	Undefined function: besseli < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:962	ERROR	Undefined function: besselk < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:963	ERROR	Undefined function: besselh < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:964	ERROR	Undefined function: besselh < run_test.m:101
 liboctinterp/corefcn/numeric/besselj.cc:966	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:967	ERROR	Undefined function: bessely < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:968	ERROR	Undefined function: besseli < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:969	ERROR	Undefined function: besselk < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:970	ERROR	Undefined function: besselh < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:971	ERROR	Undefined function: besselh < run_test.m:94
+liboctinterp/corefcn/numeric/besselj.cc:967	ERROR	Undefined function: bessely < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:968	ERROR	Undefined function: besseli < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:969	ERROR	Undefined function: besselk < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:970	ERROR	Undefined function: besselh < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:971	ERROR	Undefined function: besselh < run_test.m:101
 liboctinterp/corefcn/numeric/besselj.cc:973	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:974	ERROR	Undefined function: bessely < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:975	ERROR	Undefined function: besseli < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:976	ERROR	Undefined function: besselk < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:977	ERROR	Undefined function: besselh < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:978	ERROR	Undefined function: besselh < run_test.m:94
+liboctinterp/corefcn/numeric/besselj.cc:974	ERROR	Undefined function: bessely < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:975	ERROR	Undefined function: besseli < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:976	ERROR	Undefined function: besselk < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:977	ERROR	Undefined function: besselh < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:978	ERROR	Undefined function: besselh < run_test.m:101
 liboctinterp/corefcn/numeric/besselj.cc:980	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:981	ERROR	Undefined function: bessely < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:982	ERROR	Undefined function: besseli < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:983	ERROR	Undefined function: besselk < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:984	ERROR	Undefined function: besselh < run_test.m:94
-liboctinterp/corefcn/numeric/besselj.cc:985	ERROR	Undefined function: besselh < run_test.m:94
+liboctinterp/corefcn/numeric/besselj.cc:981	ERROR	Undefined function: bessely < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:982	ERROR	Undefined function: besseli < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:983	ERROR	Undefined function: besselk < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:984	ERROR	Undefined function: besselh < run_test.m:101
+liboctinterp/corefcn/numeric/besselj.cc:985	ERROR	Undefined function: besselh < run_test.m:101
 liboctinterp/corefcn/numeric/besselj.cc:995	PASS	
-liboctinterp/corefcn/numeric/besselj.cc:996	ERROR	Undefined function: bessely < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:997	ERROR	Undefined function: besseli < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:998	ERROR	Undefined function: besselk < run_test.m:107
-liboctinterp/corefcn/numeric/besselj.cc:999	ERROR	Undefined function: besselh < run_test.m:107
+liboctinterp/corefcn/numeric/besselj.cc:996	ERROR	Undefined function: bessely < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:997	ERROR	Undefined function: besseli < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:998	ERROR	Undefined function: besselk < run_test.m:115
+liboctinterp/corefcn/numeric/besselj.cc:999	ERROR	Undefined function: besselh < run_test.m:115
 liboctinterp/corefcn/numeric/bitfcns.cc:1145	PASS	
 liboctinterp/corefcn/numeric/bitfcns.cc:1146	PASS	
 liboctinterp/corefcn/numeric/bitfcns.cc:1147	PASS	
@@ -1666,7 +1666,7 @@ liboctinterp/corefcn/numeric/data.cc:6834	PASS
 liboctinterp/corefcn/numeric/data.cc:6835	PASS	
 liboctinterp/corefcn/numeric/data.cc:6836	PASS	
 liboctinterp/corefcn/numeric/data.cc:6837	PASS	
-liboctinterp/corefcn/numeric/data.cc:6838	CRASH	panic: panicked at
+liboctinterp/corefcn/numeric/data.cc:6838	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
 liboctinterp/corefcn/numeric/data.cc:6841	PASS	
 liboctinterp/corefcn/numeric/data.cc:6844	PASS	
 liboctinterp/corefcn/numeric/data.cc:6845	PASS	
@@ -2239,7 +2239,7 @@ liboctinterp/corefcn/numeric/filter.cc:620	PASS
 liboctinterp/corefcn/numeric/filter.cc:628	PASS	
 liboctinterp/corefcn/numeric/filter.cc:629	PASS	
 liboctinterp/corefcn/numeric/filter.cc:630	PASS	
-liboctinterp/corefcn/numeric/filter.cc:634	ERROR	filter: invalid initial state input: filter: initial conditions must have shape [2, 1], received [1, 2] < run_test.m:37
+liboctinterp/corefcn/numeric/filter.cc:634	ERROR	filter: invalid initial state input: filter: initial conditions must have shape [2, 1], received [1, 2] < run_test.m:40
 liboctinterp/corefcn/numeric/filter.cc:635	PASS	
 liboctinterp/corefcn/numeric/filter.cc:636	PASS	
 liboctinterp/corefcn/numeric/filter.cc:637	PASS	
@@ -2420,11 +2420,11 @@ liboctinterp/corefcn/numeric/mappers.cc:1123	PASS
 liboctinterp/corefcn/numeric/mappers.cc:1126	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:1127	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:116	ERROR	oss_assert: the values differ by up to 6.28319 < oss_assert.m:24 < run_test.m:16
-liboctinterp/corefcn/numeric/mappers.cc:1170	ERROR	gamma: invalid input: expected real single or double input < run_test.m:18
+liboctinterp/corefcn/numeric/mappers.cc:1170	ERROR	gamma: invalid input: expected real single or double input < run_test.m:19
 liboctinterp/corefcn/numeric/mappers.cc:1174	PASS	
-liboctinterp/corefcn/numeric/mappers.cc:1179	ERROR	gamma: invalid input: expected real single or double input < run_test.m:18
+liboctinterp/corefcn/numeric/mappers.cc:1179	ERROR	gamma: invalid input: expected real single or double input < run_test.m:19
 liboctinterp/corefcn/numeric/mappers.cc:1183	PASS	
-liboctinterp/corefcn/numeric/mappers.cc:1188	ERROR	oss_assert: the values differ by up to NaN < oss_assert.m:24 < run_test.m:20
+liboctinterp/corefcn/numeric/mappers.cc:1188	ERROR	oss_assert: the values differ by up to NaN < oss_assert.m:24 < run_test.m:21
 liboctinterp/corefcn/numeric/mappers.cc:1195	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:1196	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:1213	PASS	
@@ -2457,14 +2457,14 @@ liboctinterp/corefcn/numeric/mappers.cc:1545	PASS
 liboctinterp/corefcn/numeric/mappers.cc:1548	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:1550	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:1551	PASS	
-liboctinterp/corefcn/numeric/mappers.cc:1631	ERROR	oss_assert: size [1 9], expected [1 11] < oss_assert.m:24 < run_test.m:16
+liboctinterp/corefcn/numeric/mappers.cc:1631	ERROR	oss_assert: size [1 9], expected [1 11] < oss_assert.m:24 < run_test.m:17
 liboctinterp/corefcn/numeric/mappers.cc:1633	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:1634	PASS	
-liboctinterp/corefcn/numeric/mappers.cc:1711	ERROR	gammaln: invalid input: complex input is not supported < run_test.m:18
+liboctinterp/corefcn/numeric/mappers.cc:1711	ERROR	gammaln: invalid input: complex input is not supported < run_test.m:19
 liboctinterp/corefcn/numeric/mappers.cc:1715	PASS	
-liboctinterp/corefcn/numeric/mappers.cc:1720	ERROR	gammaln: invalid input: complex input is not supported < run_test.m:18
+liboctinterp/corefcn/numeric/mappers.cc:1720	ERROR	gammaln: invalid input: complex input is not supported < run_test.m:19
 liboctinterp/corefcn/numeric/mappers.cc:1724	PASS	
-liboctinterp/corefcn/numeric/mappers.cc:1729	ERROR	gammaln: input must be nonnegative: input values must be nonnegative < run_test.m:19
+liboctinterp/corefcn/numeric/mappers.cc:1729	ERROR	gammaln: input must be nonnegative: input values must be nonnegative < run_test.m:20
 liboctinterp/corefcn/numeric/mappers.cc:1735	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:1736	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:1763	PASS	
@@ -2620,36 +2620,36 @@ liboctinterp/corefcn/numeric/mappers.cc:637	PASS
 liboctinterp/corefcn/numeric/mappers.cc:642	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:647	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:648	PASS	
-liboctinterp/corefcn/numeric/mappers.cc:685	ERROR	erf: invalid input: complex inputs are not supported < run_test.m:18
-liboctinterp/corefcn/numeric/mappers.cc:689	ERROR	Undefined function: erfc < run_test.m:21
-liboctinterp/corefcn/numeric/mappers.cc:697	ERROR	erf: invalid input: complex inputs are not supported < run_test.m:18
-liboctinterp/corefcn/numeric/mappers.cc:701	ERROR	Undefined function: erfc < run_test.m:21
-liboctinterp/corefcn/numeric/mappers.cc:709	ERROR	erf: invalid input: complex inputs are not supported < run_test.m:19
+liboctinterp/corefcn/numeric/mappers.cc:685	ERROR	erf: invalid input: complex inputs are not supported < run_test.m:19
+liboctinterp/corefcn/numeric/mappers.cc:689	ERROR	Undefined function: erfc < run_test.m:22
+liboctinterp/corefcn/numeric/mappers.cc:697	ERROR	erf: invalid input: complex inputs are not supported < run_test.m:19
+liboctinterp/corefcn/numeric/mappers.cc:701	ERROR	Undefined function: erfc < run_test.m:22
+liboctinterp/corefcn/numeric/mappers.cc:709	ERROR	erf: invalid input: complex inputs are not supported < run_test.m:20
 liboctinterp/corefcn/numeric/mappers.cc:71	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:716	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:717	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:72	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:73	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:74	PASS	
-liboctinterp/corefcn/numeric/mappers.cc:741	ERROR	Undefined function: erfinv < run_test.m:16
-liboctinterp/corefcn/numeric/mappers.cc:742	ERROR	Undefined function: erfinv < run_test.m:16
-liboctinterp/corefcn/numeric/mappers.cc:745	ERROR	Undefined function: erfinv < run_test.m:16
-liboctinterp/corefcn/numeric/mappers.cc:747	ERROR	Undefined function: erfinv < run_test.m:16
+liboctinterp/corefcn/numeric/mappers.cc:741	ERROR	Undefined function: erfinv < run_test.m:17
+liboctinterp/corefcn/numeric/mappers.cc:742	ERROR	Undefined function: erfinv < run_test.m:17
+liboctinterp/corefcn/numeric/mappers.cc:745	ERROR	Undefined function: erfinv < run_test.m:17
+liboctinterp/corefcn/numeric/mappers.cc:747	ERROR	Undefined function: erfinv < run_test.m:17
 liboctinterp/corefcn/numeric/mappers.cc:75	PASS	
-liboctinterp/corefcn/numeric/mappers.cc:750	ERROR	Undefined function: erfinv < run_test.m:16
-liboctinterp/corefcn/numeric/mappers.cc:752	ERROR	Undefined function: erfinv < run_test.m:16
-liboctinterp/corefcn/numeric/mappers.cc:755	ERROR	Undefined function: erfinv < run_test.m:16
+liboctinterp/corefcn/numeric/mappers.cc:750	ERROR	Undefined function: erfinv < run_test.m:17
+liboctinterp/corefcn/numeric/mappers.cc:752	ERROR	Undefined function: erfinv < run_test.m:17
+liboctinterp/corefcn/numeric/mappers.cc:755	ERROR	Undefined function: erfinv < run_test.m:17
 liboctinterp/corefcn/numeric/mappers.cc:756	ERROR	Undefined function: erfinv
 liboctinterp/corefcn/numeric/mappers.cc:758	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:759	ERROR	Undefined function: erfinv
 liboctinterp/corefcn/numeric/mappers.cc:77	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:78	PASS	
-liboctinterp/corefcn/numeric/mappers.cc:783	ERROR	Undefined function: erfc < run_test.m:16
-liboctinterp/corefcn/numeric/mappers.cc:784	ERROR	Undefined function: erfc < run_test.m:16
-liboctinterp/corefcn/numeric/mappers.cc:787	ERROR	Undefined function: erfc < run_test.m:16
-liboctinterp/corefcn/numeric/mappers.cc:789	ERROR	Undefined function: erfc < run_test.m:16
+liboctinterp/corefcn/numeric/mappers.cc:783	ERROR	Undefined function: erfc < run_test.m:17
+liboctinterp/corefcn/numeric/mappers.cc:784	ERROR	Undefined function: erfc < run_test.m:17
+liboctinterp/corefcn/numeric/mappers.cc:787	ERROR	Undefined function: erfc < run_test.m:17
+liboctinterp/corefcn/numeric/mappers.cc:789	ERROR	Undefined function: erfc < run_test.m:17
 liboctinterp/corefcn/numeric/mappers.cc:79	PASS	
-liboctinterp/corefcn/numeric/mappers.cc:792	ERROR	Undefined function: erfc < run_test.m:16
+liboctinterp/corefcn/numeric/mappers.cc:792	ERROR	Undefined function: erfc < run_test.m:17
 liboctinterp/corefcn/numeric/mappers.cc:80	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:803	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:804	ERROR	erfcinv: invalid input: complex inputs are not supported
@@ -2657,18 +2657,18 @@ liboctinterp/corefcn/numeric/mappers.cc:806	PASS
 liboctinterp/corefcn/numeric/mappers.cc:807	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:81	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:83	PASS	
-liboctinterp/corefcn/numeric/mappers.cc:832	ERROR	Undefined function: erfc < run_test.m:18
+liboctinterp/corefcn/numeric/mappers.cc:832	ERROR	Undefined function: erfc < run_test.m:19
 liboctinterp/corefcn/numeric/mappers.cc:836	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:837	ERROR	Undefined function: erfc
 liboctinterp/corefcn/numeric/mappers.cc:84	PASS	
-liboctinterp/corefcn/numeric/mappers.cc:869	ERROR	Undefined function: erfcx < run_test.m:18
-liboctinterp/corefcn/numeric/mappers.cc:873	ERROR	Undefined function: erfcx < run_test.m:19
+liboctinterp/corefcn/numeric/mappers.cc:869	ERROR	Undefined function: erfcx < run_test.m:19
+liboctinterp/corefcn/numeric/mappers.cc:873	ERROR	Undefined function: erfcx < run_test.m:20
 liboctinterp/corefcn/numeric/mappers.cc:878	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:879	ERROR	Undefined function: erfcx
-liboctinterp/corefcn/numeric/mappers.cc:911	ERROR	Undefined function: erfi < run_test.m:18
+liboctinterp/corefcn/numeric/mappers.cc:911	ERROR	Undefined function: erfi < run_test.m:19
 liboctinterp/corefcn/numeric/mappers.cc:915	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:916	ERROR	Undefined function: erfi
-liboctinterp/corefcn/numeric/mappers.cc:948	ERROR	Undefined function: dawson < run_test.m:19
+liboctinterp/corefcn/numeric/mappers.cc:948	ERROR	Undefined function: dawson < run_test.m:20
 liboctinterp/corefcn/numeric/mappers.cc:954	PASS	
 liboctinterp/corefcn/numeric/mappers.cc:955	ERROR	Undefined function: dawson
 liboctinterp/corefcn/numeric/mappers.cc:988	PASS	
@@ -2864,55 +2864,55 @@ liboctinterp/corefcn/numeric/max.cc:1580	ERROR	max: invalid input: max: expected
 liboctinterp/corefcn/numeric/max.cc:1582	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:5
 liboctinterp/corefcn/numeric/max.cc:1586	PASS	
 liboctinterp/corefcn/numeric/max.cc:1597	PASS	
-liboctinterp/corefcn/numeric/max.cc:1606	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:27
-liboctinterp/corefcn/numeric/max.cc:1611	ERROR	oss_assert: class double, expected logical < oss_assert.m:24 < run_test.m:29
+liboctinterp/corefcn/numeric/max.cc:1606	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:29
+liboctinterp/corefcn/numeric/max.cc:1611	ERROR	oss_assert: class double, expected logical < oss_assert.m:24 < run_test.m:31
 liboctinterp/corefcn/numeric/max.cc:1617	PASS	
 liboctinterp/corefcn/numeric/max.cc:1629	PASS	
 liboctinterp/corefcn/numeric/max.cc:1636	PASS	
-liboctinterp/corefcn/numeric/max.cc:1641	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:50
-liboctinterp/corefcn/numeric/max.cc:1642	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:50
-liboctinterp/corefcn/numeric/max.cc:1644	ERROR	oss_assert: class double, expected logical < oss_assert.m:24 < run_test.m:50
-liboctinterp/corefcn/numeric/max.cc:1645	ERROR	oss_assert: class double, expected logical < oss_assert.m:24 < run_test.m:50
-liboctinterp/corefcn/numeric/max.cc:1647	ERROR	oss_assert: class double, expected single < oss_assert.m:24 < run_test.m:53
+liboctinterp/corefcn/numeric/max.cc:1641	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:55
+liboctinterp/corefcn/numeric/max.cc:1642	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:55
+liboctinterp/corefcn/numeric/max.cc:1644	ERROR	oss_assert: class double, expected logical < oss_assert.m:24 < run_test.m:55
+liboctinterp/corefcn/numeric/max.cc:1645	ERROR	oss_assert: class double, expected logical < oss_assert.m:24 < run_test.m:55
+liboctinterp/corefcn/numeric/max.cc:1647	ERROR	oss_assert: class double, expected single < oss_assert.m:24 < run_test.m:58
 liboctinterp/corefcn/numeric/max.cc:1654	PASS	
-liboctinterp/corefcn/numeric/max.cc:1688	ERROR	fliplr: unsupported input type < run_test.m:96
-liboctinterp/corefcn/numeric/max.cc:1694	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1695	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1696	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
+liboctinterp/corefcn/numeric/max.cc:1688	ERROR	fliplr: unsupported input type < run_test.m:103
+liboctinterp/corefcn/numeric/max.cc:1694	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1695	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1696	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
 liboctinterp/corefcn/numeric/max.cc:1699	PASS	
-liboctinterp/corefcn/numeric/max.cc:1700	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1704	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1705	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1706	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1707	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1708	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1709	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1710	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1712	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
+liboctinterp/corefcn/numeric/max.cc:1700	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1704	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1705	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1706	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1707	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1708	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1709	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1710	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1712	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
 liboctinterp/corefcn/numeric/max.cc:1713	ERROR	max: invalid argument: max: unrecognised argument CharArray(CharArray { data: ExactArrayStorage(SharedOrdinary { payload: ExactArrayPayload { values: [Utf16CodeUnit(114), Utf16CodeUnit(101), Utf16CodeUnit(97), Utf16CodeUnit(108)], claim: OnceLock(<uninit>) }, len: 4 }), shape: SharedShape(ShapePaylo
-liboctinterp/corefcn/numeric/max.cc:1715	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1716	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1717	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1718	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1719	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1721	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1723	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
+liboctinterp/corefcn/numeric/max.cc:1715	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1716	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1717	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1718	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1719	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1721	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1723	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
 liboctinterp/corefcn/numeric/max.cc:1724	ERROR	max: invalid argument: max: unrecognised argument CharArray(CharArray { data: ExactArrayStorage(SharedOrdinary { payload: ExactArrayPayload { values: [Utf16CodeUnit(114), Utf16CodeUnit(101), Utf16CodeUnit(97), Utf16CodeUnit(108)], claim: OnceLock(<uninit>) }, len: 4 }), shape: SharedShape(ShapePaylo
-liboctinterp/corefcn/numeric/max.cc:1726	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1729	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
+liboctinterp/corefcn/numeric/max.cc:1726	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1729	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
 liboctinterp/corefcn/numeric/max.cc:1731	PASS	
-liboctinterp/corefcn/numeric/max.cc:1732	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
+liboctinterp/corefcn/numeric/max.cc:1732	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
 liboctinterp/corefcn/numeric/max.cc:1734	PASS	
-liboctinterp/corefcn/numeric/max.cc:1735	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
+liboctinterp/corefcn/numeric/max.cc:1735	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
 liboctinterp/corefcn/numeric/max.cc:1737	PASS	
-liboctinterp/corefcn/numeric/max.cc:1738	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:104
+liboctinterp/corefcn/numeric/max.cc:1738	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:112
 liboctinterp/corefcn/numeric/max.cc:1740	PASS	
-liboctinterp/corefcn/numeric/max.cc:1743	ERROR	oss_assert: the values differ by up to NaN < oss_assert.m:24 < run_test.m:104
-liboctinterp/corefcn/numeric/max.cc:1744	ERROR	oss_assert: the values differ by up to NaN < oss_assert.m:24 < run_test.m:104
+liboctinterp/corefcn/numeric/max.cc:1743	ERROR	oss_assert: the values differ by up to NaN < oss_assert.m:24 < run_test.m:112
+liboctinterp/corefcn/numeric/max.cc:1744	ERROR	oss_assert: the values differ by up to NaN < oss_assert.m:24 < run_test.m:112
 liboctinterp/corefcn/numeric/max.cc:1745	PASS	
 liboctinterp/corefcn/numeric/max.cc:1746	PASS	
 liboctinterp/corefcn/numeric/max.cc:1747	PASS	
-liboctinterp/corefcn/numeric/max.cc:1753	ERROR	oss_assert: the values differ by up to NaN < oss_assert.m:24 < run_test.m:104
+liboctinterp/corefcn/numeric/max.cc:1753	ERROR	oss_assert: the values differ by up to NaN < oss_assert.m:24 < run_test.m:112
 liboctinterp/corefcn/numeric/max.cc:1755	PASS	
 liboctinterp/corefcn/numeric/max.cc:1756	PASS	
 liboctinterp/corefcn/numeric/max.cc:1757	PASS	
@@ -2924,20 +2924,20 @@ liboctinterp/corefcn/numeric/max.cc:1762	PASS
 liboctinterp/corefcn/numeric/max.cc:1763	PASS	
 liboctinterp/corefcn/numeric/max.cc:1766	PASS	
 liboctinterp/corefcn/numeric/max.cc:1773	PASS	
-liboctinterp/corefcn/numeric/max.cc:1779	ERROR	oss_assert: the values differ by up to 1 < oss_assert.m:24 < run_test.m:111
+liboctinterp/corefcn/numeric/max.cc:1779	ERROR	oss_assert: the values differ by up to 1 < oss_assert.m:24 < run_test.m:120
 liboctinterp/corefcn/numeric/max.cc:1780	PASS	
-liboctinterp/corefcn/numeric/max.cc:1781	ERROR	oss_assert: the values differ by up to 1 < oss_assert.m:24 < run_test.m:111
+liboctinterp/corefcn/numeric/max.cc:1781	ERROR	oss_assert: the values differ by up to 1 < oss_assert.m:24 < run_test.m:120
 liboctinterp/corefcn/numeric/max.cc:1782	PASS	
-liboctinterp/corefcn/numeric/max.cc:1783	ERROR	oss_assert: the values differ by up to 1 < oss_assert.m:24 < run_test.m:111
+liboctinterp/corefcn/numeric/max.cc:1783	ERROR	oss_assert: the values differ by up to 1 < oss_assert.m:24 < run_test.m:120
 liboctinterp/corefcn/numeric/max.cc:1784	FAIL	no error is raised
-liboctinterp/corefcn/numeric/max.cc:1785	ERROR	oss_assert: the values differ by up to 3 < oss_assert.m:24 < run_test.m:111
-liboctinterp/corefcn/numeric/max.cc:1786	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:111
-liboctinterp/corefcn/numeric/max.cc:1787	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:111
+liboctinterp/corefcn/numeric/max.cc:1785	ERROR	oss_assert: the values differ by up to 3 < oss_assert.m:24 < run_test.m:120
+liboctinterp/corefcn/numeric/max.cc:1786	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:120
+liboctinterp/corefcn/numeric/max.cc:1787	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:120
 liboctinterp/corefcn/numeric/max.cc:1788	PASS	
 liboctinterp/corefcn/numeric/max.cc:1789	FAIL	no error is raised
-liboctinterp/corefcn/numeric/max.cc:1790	ERROR	oss_assert: size [1 1], expected [0 4] < oss_assert.m:24 < run_test.m:111
+liboctinterp/corefcn/numeric/max.cc:1790	ERROR	oss_assert: size [1 1], expected [0 4] < oss_assert.m:24 < run_test.m:120
 liboctinterp/corefcn/numeric/max.cc:1791	PASS	
-liboctinterp/corefcn/numeric/max.cc:1792	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:111
+liboctinterp/corefcn/numeric/max.cc:1792	ERROR	max: invalid input: max: expected numeric or logical input, received non-numeric value < run_test.m:120
 liboctinterp/corefcn/numeric/max.cc:1794	PASS	
 liboctinterp/corefcn/numeric/max.cc:1795	FAIL	no error is raised
 liboctinterp/corefcn/numeric/max.cc:1796	PASS	
@@ -2945,7 +2945,7 @@ liboctinterp/corefcn/numeric/max.cc:1797	FAIL	no error is raised
 liboctinterp/corefcn/numeric/max.cc:1798	FAIL	no error is raised
 liboctinterp/corefcn/numeric/max.cc:1799	FAIL	no error is raised
 liboctinterp/corefcn/numeric/max.cc:1800	FAIL	no error is raised
-liboctinterp/corefcn/numeric/max.cc:1801	ERROR	oss_assert: size [1 0], expected [3 0] < oss_assert.m:24 < run_test.m:111
+liboctinterp/corefcn/numeric/max.cc:1801	ERROR	oss_assert: size [1 0], expected [3 0] < oss_assert.m:24 < run_test.m:120
 liboctinterp/corefcn/numeric/max.cc:1806	ERROR	max: invalid argument: max: 'linear' cannot be combined with an explicit dimension < run_test.m:6
 liboctinterp/corefcn/numeric/max.cc:1811	ERROR	max: invalid argument: max: 'linear' cannot be combined with an explicit dimension < run_test.m:6
 liboctinterp/corefcn/numeric/max.cc:1816	ERROR	max: invalid argument: max: 'linear' cannot be combined with an explicit dimension < run_test.m:6
@@ -3162,9 +3162,9 @@ liboctinterp/corefcn/numeric/pinv.cc:211	PASS
 liboctinterp/corefcn/numeric/pinv.cc:212	PASS	
 liboctinterp/corefcn/numeric/pinv.cc:213	PASS	
 liboctinterp/corefcn/numeric/pinv.cc:214	PASS	
-liboctinterp/corefcn/numeric/pinv.cc:215	CRASH	panic: panicked at
+liboctinterp/corefcn/numeric/pinv.cc:215	CRASH	panic: panicked at /cargo-home/registry/src/index.crates.io-1949cf8c6b5b557f/nalgebra-0.32.6/src/base/blas_uninit.rs:141:5: Gemv: dimensions mismatch.
 liboctinterp/corefcn/numeric/pinv.cc:216	PASS	
-liboctinterp/corefcn/numeric/pinv.cc:217	CRASH	panic: panicked at
+liboctinterp/corefcn/numeric/pinv.cc:217	CRASH	panic: panicked at /cargo-home/registry/src/index.crates.io-1949cf8c6b5b557f/nalgebra-0.32.6/src/base/blas_uninit.rs:141:5: Gemv: dimensions mismatch.
 liboctinterp/corefcn/numeric/pinv.cc:220	ERROR	pinv: unsupported input type CharArray(CharArray { data: ExactArrayStorage(SharedOrdinary { payload: ExactArrayPayload { values: [Utf16CodeUnit(72), Utf16CodeUnit(101), Utf16CodeUnit(108), Utf16CodeUnit(108), Utf16CodeUnit(111), Utf16CodeUnit(32), Utf16CodeUnit(87), Utf16CodeUnit(111), Utf16CodeUnit
 liboctinterp/corefcn/numeric/pinv.cc:221	ERROR	pinv: unsupported input type Cell(CellArray { data: ExactArrayStorage(SharedOrdinary { payload: ExactArrayPayload { values: [Num(1.0)], claim: OnceLock(<uninit>) }, len: 1 }), shape: SharedShape(ShapePayload { dimensions: [1, 1], _retained_claim: OnceLock(<uninit>) }), rows: 1, cols: 1 }); expected 
 liboctinterp/corefcn/numeric/pinv.cc:222	PASS	
@@ -4962,9 +4962,9 @@ scripts/general/cplxpair.m:161	ERROR	Undefined function: cplxpair < run_test.m:9
 scripts/general/cplxpair.m:162	ERROR	Undefined function: cplxpair < run_test.m:9
 scripts/general/cplxpair.m:163	ERROR	Undefined function: cplxpair < run_test.m:9
 scripts/general/cplxpair.m:164	ERROR	Undefined function: cplxpair < run_test.m:9
-scripts/general/cplxpair.m:166	ERROR	Index out of bounds < run_test.m:14
-scripts/general/cplxpair.m:167	ERROR	Index out of bounds < run_test.m:14
-scripts/general/cplxpair.m:171	ERROR	Undefined function: cplxpair < run_test.m:14
+scripts/general/cplxpair.m:166	ERROR	Index out of bounds < run_test.m:15
+scripts/general/cplxpair.m:167	ERROR	Index out of bounds < run_test.m:15
+scripts/general/cplxpair.m:171	ERROR	Undefined function: cplxpair < run_test.m:15
 scripts/general/cplxpair.m:173	ERROR	Undefined function: cplxpair
 scripts/general/cplxpair.m:175	ERROR	Undefined function: cplxpair
 scripts/general/cplxpair.m:179	PASS	
@@ -5132,24 +5132,24 @@ scripts/general/integral2.m:294	ERROR	Undefined function: integral2 < run_test.m
 scripts/general/integral2.m:295	ERROR	Undefined function: integral2 < run_test.m:5
 scripts/general/integral2.m:296	ERROR	Undefined function: integral2 < run_test.m:5
 scripts/general/integral2.m:299	PASS	
-scripts/general/integral2.m:301	ERROR	Undefined function: integral2 < run_test.m:10
+scripts/general/integral2.m:301	ERROR	Undefined function: integral2 < run_test.m:11
 scripts/general/integral2.m:304	PASS	
-scripts/general/integral2.m:306	ERROR	Undefined function: integral2 < run_test.m:15
-scripts/general/integral2.m:307	ERROR	Undefined function: integral2 < run_test.m:15
-scripts/general/integral2.m:308	ERROR	Undefined function: integral2 < run_test.m:15
+scripts/general/integral2.m:306	ERROR	Undefined function: integral2 < run_test.m:17
+scripts/general/integral2.m:307	ERROR	Undefined function: integral2 < run_test.m:17
+scripts/general/integral2.m:308	ERROR	Undefined function: integral2 < run_test.m:17
 scripts/general/integral2.m:312	PASS	
-scripts/general/integral2.m:314	ERROR	Undefined function: integral2 < run_test.m:20
-scripts/general/integral2.m:315	ERROR	Undefined function: integral2 < run_test.m:20
-scripts/general/integral2.m:316	ERROR	Undefined function: integral2 < run_test.m:20
-scripts/general/integral2.m:318	ERROR	Undefined function: integral2 < run_test.m:20
-scripts/general/integral2.m:320	ERROR	Undefined function: integral2 < run_test.m:20
-scripts/general/integral2.m:323	ERROR	Undefined function: integral2 < run_test.m:20
-scripts/general/integral2.m:326	ERROR	Undefined function: integral2 < run_test.m:20
-scripts/general/integral2.m:328	ERROR	Undefined function: integral2 < run_test.m:20
-scripts/general/integral2.m:330	ERROR	Undefined function: integral2 < run_test.m:20
-scripts/general/integral2.m:333	ERROR	Undefined function: integral2 < run_test.m:20
-scripts/general/integral2.m:334	ERROR	Undefined function: integral2 < run_test.m:20
-scripts/general/integral2.m:338	ERROR	Undefined function: integral2 < run_test.m:20
+scripts/general/integral2.m:314	ERROR	Undefined function: integral2 < run_test.m:23
+scripts/general/integral2.m:315	ERROR	Undefined function: integral2 < run_test.m:23
+scripts/general/integral2.m:316	ERROR	Undefined function: integral2 < run_test.m:23
+scripts/general/integral2.m:318	ERROR	Undefined function: integral2 < run_test.m:23
+scripts/general/integral2.m:320	ERROR	Undefined function: integral2 < run_test.m:23
+scripts/general/integral2.m:323	ERROR	Undefined function: integral2 < run_test.m:23
+scripts/general/integral2.m:326	ERROR	Undefined function: integral2 < run_test.m:23
+scripts/general/integral2.m:328	ERROR	Undefined function: integral2 < run_test.m:23
+scripts/general/integral2.m:330	ERROR	Undefined function: integral2 < run_test.m:23
+scripts/general/integral2.m:333	ERROR	Undefined function: integral2 < run_test.m:23
+scripts/general/integral2.m:334	ERROR	Undefined function: integral2 < run_test.m:23
+scripts/general/integral2.m:338	ERROR	Undefined function: integral2 < run_test.m:23
 scripts/general/integral2.m:341	PASS	
 scripts/general/integral2.m:342	ERROR	Undefined function: integral2
 scripts/general/integral2.m:343	ERROR	Undefined function: integral2
@@ -5176,17 +5176,17 @@ scripts/general/integral2.m:369	ERROR	Undefined function: integral2
 scripts/general/integral2.m:370	ERROR	Undefined function: integral2
 scripts/general/integral2.m:371	ERROR	Undefined function: integral2
 scripts/general/integral2.m:372	ERROR	Undefined function: integral2
-scripts/general/integral2.m:373	ERROR	Undefined function: integral2 < run_test.m:20
+scripts/general/integral2.m:373	ERROR	Undefined function: integral2 < run_test.m:23
 scripts/general/integral3.m:326	ERROR	Undefined function: integral3 < run_test.m:5
 scripts/general/integral3.m:327	ERROR	Undefined function: integral3 < run_test.m:5
 scripts/general/integral3.m:328	ERROR	Undefined function: integral3 < run_test.m:5
 scripts/general/integral3.m:329	ERROR	Undefined function: integral3 < run_test.m:5
 scripts/general/integral3.m:332	ERROR	Undefined function: integral3 < run_test.m:7
 scripts/general/integral3.m:337	PASS	
-scripts/general/integral3.m:339	ERROR	Undefined function: integral3 < run_test.m:16
-scripts/general/integral3.m:340	ERROR	Undefined function: integral3 < run_test.m:16
-scripts/general/integral3.m:341	ERROR	Undefined function: integral3 < run_test.m:16
-scripts/general/integral3.m:346	ERROR	Undefined function: integral3 < run_test.m:20
+scripts/general/integral3.m:339	ERROR	Undefined function: integral3 < run_test.m:18
+scripts/general/integral3.m:340	ERROR	Undefined function: integral3 < run_test.m:18
+scripts/general/integral3.m:341	ERROR	Undefined function: integral3 < run_test.m:18
+scripts/general/integral3.m:346	ERROR	Undefined function: integral3 < run_test.m:22
 scripts/general/integral3.m:354	PASS	
 scripts/general/integral3.m:355	ERROR	Undefined function: integral3
 scripts/general/integral3.m:356	ERROR	Undefined function: integral3
@@ -5226,72 +5226,72 @@ scripts/general/interp1.m:508	PASS
 scripts/general/interp1.m:509	PASS	
 scripts/general/interp1.m:510	PASS	
 scripts/general/interp1.m:511	PASS	
-scripts/general/interp1.m:512	ERROR	oss_assert: size [7 1 2], expected [7 2] < oss_assert.m:24 < run_test.m:15
+scripts/general/interp1.m:512	ERROR	oss_assert: size [7 1 2], expected [7 2] < oss_assert.m:24 < run_test.m:16
 scripts/general/interp1.m:514	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
 scripts/general/interp1.m:517	PASS	
-scripts/general/interp1.m:519	ERROR	interp1: unsupported interpolation method 'pp' < run_test.m:15
+scripts/general/interp1.m:519	ERROR	interp1: unsupported interpolation method 'pp' < run_test.m:16
 scripts/general/interp1.m:521	PASS	
-scripts/general/interp1.m:522	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:16
+scripts/general/interp1.m:522	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:17
 scripts/general/interp1.m:524	PASS	
-scripts/general/interp1.m:526	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:20
-scripts/general/interp1.m:527	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:20
-scripts/general/interp1.m:528	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:20
-scripts/general/interp1.m:529	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:20
-scripts/general/interp1.m:530	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:20
-scripts/general/interp1.m:531	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:20
-scripts/general/interp1.m:532	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:20
+scripts/general/interp1.m:526	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:22
+scripts/general/interp1.m:527	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:22
+scripts/general/interp1.m:528	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:22
+scripts/general/interp1.m:529	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:22
+scripts/general/interp1.m:530	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:22
+scripts/general/interp1.m:531	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:22
+scripts/general/interp1.m:532	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:22
 scripts/general/interp1.m:534	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
-scripts/general/interp1.m:537	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:20
-scripts/general/interp1.m:539	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:20
-scripts/general/interp1.m:541	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:20
+scripts/general/interp1.m:537	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:22
+scripts/general/interp1.m:539	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:22
+scripts/general/interp1.m:541	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:22
 scripts/general/interp1.m:543	PASS	
 scripts/general/interp1.m:546	PASS	
-scripts/general/interp1.m:549	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:25
-scripts/general/interp1.m:550	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:25
-scripts/general/interp1.m:551	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:25
-scripts/general/interp1.m:552	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:25
-scripts/general/interp1.m:553	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:25
-scripts/general/interp1.m:554	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:25
-scripts/general/interp1.m:555	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:25
+scripts/general/interp1.m:549	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:28
+scripts/general/interp1.m:550	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:28
+scripts/general/interp1.m:551	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:28
+scripts/general/interp1.m:552	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:28
+scripts/general/interp1.m:553	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:28
+scripts/general/interp1.m:554	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:28
+scripts/general/interp1.m:555	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:28
 scripts/general/interp1.m:557	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
-scripts/general/interp1.m:564	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:25
+scripts/general/interp1.m:564	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:28
 scripts/general/interp1.m:566	PASS	
-scripts/general/interp1.m:567	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:25
+scripts/general/interp1.m:567	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:28
 scripts/general/interp1.m:569	PASS	
-scripts/general/interp1.m:571	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:30
-scripts/general/interp1.m:572	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:30
-scripts/general/interp1.m:573	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:30
-scripts/general/interp1.m:574	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:30
-scripts/general/interp1.m:575	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:30
-scripts/general/interp1.m:576	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:30
-scripts/general/interp1.m:577	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:30
+scripts/general/interp1.m:571	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:34
+scripts/general/interp1.m:572	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:34
+scripts/general/interp1.m:573	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:34
+scripts/general/interp1.m:574	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:34
+scripts/general/interp1.m:575	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:34
+scripts/general/interp1.m:576	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:34
+scripts/general/interp1.m:577	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:34
 scripts/general/interp1.m:579	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
-scripts/general/interp1.m:584	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:30
-scripts/general/interp1.m:586	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:30
+scripts/general/interp1.m:584	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:34
+scripts/general/interp1.m:586	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:34
 scripts/general/interp1.m:588	PASS	
 scripts/general/interp1.m:591	PASS	
-scripts/general/interp1.m:594	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:35
-scripts/general/interp1.m:595	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:35
-scripts/general/interp1.m:596	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:35
-scripts/general/interp1.m:597	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:35
-scripts/general/interp1.m:598	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:35
-scripts/general/interp1.m:599	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:35
-scripts/general/interp1.m:600	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:35
+scripts/general/interp1.m:594	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:40
+scripts/general/interp1.m:595	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:40
+scripts/general/interp1.m:596	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:40
+scripts/general/interp1.m:597	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:40
+scripts/general/interp1.m:598	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:40
+scripts/general/interp1.m:599	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:40
+scripts/general/interp1.m:600	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:40
 scripts/general/interp1.m:602	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
-scripts/general/interp1.m:607	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:35
+scripts/general/interp1.m:607	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:40
 scripts/general/interp1.m:609	PASS	
-scripts/general/interp1.m:610	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:35
+scripts/general/interp1.m:610	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:40
 scripts/general/interp1.m:612	PASS	
-scripts/general/interp1.m:614	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:40
-scripts/general/interp1.m:615	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:40
-scripts/general/interp1.m:616	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:40
-scripts/general/interp1.m:617	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:40
-scripts/general/interp1.m:618	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:40
-scripts/general/interp1.m:619	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:40
-scripts/general/interp1.m:620	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:40
+scripts/general/interp1.m:614	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:46
+scripts/general/interp1.m:615	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:46
+scripts/general/interp1.m:616	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:46
+scripts/general/interp1.m:617	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:46
+scripts/general/interp1.m:618	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:46
+scripts/general/interp1.m:619	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:46
+scripts/general/interp1.m:620	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:46
 scripts/general/interp1.m:622	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
-scripts/general/interp1.m:627	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:40
-scripts/general/interp1.m:629	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:40
+scripts/general/interp1.m:627	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:46
+scripts/general/interp1.m:629	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:46
 scripts/general/interp1.m:631	PASS	
 scripts/general/interp1.m:634	PASS	
 scripts/general/interp1.m:637	PASS	
@@ -5300,24 +5300,24 @@ scripts/general/interp1.m:639	PASS
 scripts/general/interp1.m:640	PASS	
 scripts/general/interp1.m:641	PASS	
 scripts/general/interp1.m:642	PASS	
-scripts/general/interp1.m:643	ERROR	oss_assert: size [7 1 2], expected [7 2] < oss_assert.m:24 < run_test.m:45
+scripts/general/interp1.m:643	ERROR	oss_assert: size [7 1 2], expected [7 2] < oss_assert.m:24 < run_test.m:52
 scripts/general/interp1.m:645	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
 scripts/general/interp1.m:648	PASS	
-scripts/general/interp1.m:650	ERROR	interp1: unsupported interpolation method 'pp' < run_test.m:45
+scripts/general/interp1.m:650	ERROR	interp1: unsupported interpolation method 'pp' < run_test.m:52
 scripts/general/interp1.m:652	PASS	
-scripts/general/interp1.m:653	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:46
+scripts/general/interp1.m:653	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:53
 scripts/general/interp1.m:655	PASS	
-scripts/general/interp1.m:657	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:50
-scripts/general/interp1.m:658	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:50
-scripts/general/interp1.m:659	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:50
-scripts/general/interp1.m:660	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:50
-scripts/general/interp1.m:661	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:50
-scripts/general/interp1.m:662	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:50
-scripts/general/interp1.m:663	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:50
+scripts/general/interp1.m:657	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:58
+scripts/general/interp1.m:658	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:58
+scripts/general/interp1.m:659	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:58
+scripts/general/interp1.m:660	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:58
+scripts/general/interp1.m:661	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:58
+scripts/general/interp1.m:662	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:58
+scripts/general/interp1.m:663	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:58
 scripts/general/interp1.m:665	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
-scripts/general/interp1.m:668	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:50
-scripts/general/interp1.m:670	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:50
-scripts/general/interp1.m:672	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:50
+scripts/general/interp1.m:668	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:58
+scripts/general/interp1.m:670	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:58
+scripts/general/interp1.m:672	ERROR	interp1: unsupported interpolation method '*linear' < run_test.m:58
 scripts/general/interp1.m:676	PASS	
 scripts/general/interp1.m:679	PASS	
 scripts/general/interp1.m:682	PASS	
@@ -5326,24 +5326,24 @@ scripts/general/interp1.m:684	PASS
 scripts/general/interp1.m:685	PASS	
 scripts/general/interp1.m:686	PASS	
 scripts/general/interp1.m:687	PASS	
-scripts/general/interp1.m:688	ERROR	oss_assert: size [7 1 2], expected [7 2] < oss_assert.m:24 < run_test.m:55
+scripts/general/interp1.m:688	ERROR	oss_assert: size [7 1 2], expected [7 2] < oss_assert.m:24 < run_test.m:64
 scripts/general/interp1.m:690	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
 scripts/general/interp1.m:693	PASS	
-scripts/general/interp1.m:695	ERROR	interp1: unsupported interpolation method 'pp' < run_test.m:55
+scripts/general/interp1.m:695	ERROR	interp1: unsupported interpolation method 'pp' < run_test.m:64
 scripts/general/interp1.m:697	PASS	
-scripts/general/interp1.m:698	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:56
+scripts/general/interp1.m:698	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:65
 scripts/general/interp1.m:700	PASS	
-scripts/general/interp1.m:702	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:60
-scripts/general/interp1.m:703	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:60
-scripts/general/interp1.m:704	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:60
-scripts/general/interp1.m:705	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:60
-scripts/general/interp1.m:706	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:60
-scripts/general/interp1.m:707	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:60
-scripts/general/interp1.m:708	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:60
+scripts/general/interp1.m:702	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:70
+scripts/general/interp1.m:703	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:70
+scripts/general/interp1.m:704	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:70
+scripts/general/interp1.m:705	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:70
+scripts/general/interp1.m:706	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:70
+scripts/general/interp1.m:707	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:70
+scripts/general/interp1.m:708	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:70
 scripts/general/interp1.m:710	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
-scripts/general/interp1.m:713	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:60
-scripts/general/interp1.m:715	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:60
-scripts/general/interp1.m:717	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:60
+scripts/general/interp1.m:713	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:70
+scripts/general/interp1.m:715	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:70
+scripts/general/interp1.m:717	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:70
 scripts/general/interp1.m:719	PASS	
 scripts/general/interp1.m:722	PASS	
 scripts/general/interp1.m:725	PASS	
@@ -5352,24 +5352,24 @@ scripts/general/interp1.m:727	PASS
 scripts/general/interp1.m:728	PASS	
 scripts/general/interp1.m:729	PASS	
 scripts/general/interp1.m:730	PASS	
-scripts/general/interp1.m:731	ERROR	oss_assert: size [7 1 2], expected [7 2] < oss_assert.m:24 < run_test.m:65
+scripts/general/interp1.m:731	ERROR	oss_assert: size [7 1 2], expected [7 2] < oss_assert.m:24 < run_test.m:76
 scripts/general/interp1.m:733	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
 scripts/general/interp1.m:736	PASS	
-scripts/general/interp1.m:738	ERROR	interp1: unsupported interpolation method 'pp' < run_test.m:65
+scripts/general/interp1.m:738	ERROR	interp1: unsupported interpolation method 'pp' < run_test.m:76
 scripts/general/interp1.m:740	PASS	
-scripts/general/interp1.m:741	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:66
+scripts/general/interp1.m:741	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:77
 scripts/general/interp1.m:743	PASS	
-scripts/general/interp1.m:745	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:70
-scripts/general/interp1.m:746	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:70
-scripts/general/interp1.m:747	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:70
-scripts/general/interp1.m:748	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:70
-scripts/general/interp1.m:749	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:70
-scripts/general/interp1.m:750	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:70
-scripts/general/interp1.m:751	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:70
+scripts/general/interp1.m:745	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:82
+scripts/general/interp1.m:746	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:82
+scripts/general/interp1.m:747	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:82
+scripts/general/interp1.m:748	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:82
+scripts/general/interp1.m:749	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:82
+scripts/general/interp1.m:750	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:82
+scripts/general/interp1.m:751	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:82
 scripts/general/interp1.m:753	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
-scripts/general/interp1.m:756	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:70
-scripts/general/interp1.m:758	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:70
-scripts/general/interp1.m:760	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:70
+scripts/general/interp1.m:756	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:82
+scripts/general/interp1.m:758	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:82
+scripts/general/interp1.m:760	ERROR	interp1: unsupported interpolation method '*pchip' < run_test.m:82
 scripts/general/interp1.m:762	PASS	
 scripts/general/interp1.m:765	PASS	
 scripts/general/interp1.m:768	PASS	
@@ -5378,44 +5378,44 @@ scripts/general/interp1.m:770	PASS
 scripts/general/interp1.m:771	PASS	
 scripts/general/interp1.m:772	PASS	
 scripts/general/interp1.m:773	PASS	
-scripts/general/interp1.m:774	ERROR	oss_assert: size [7 1 2], expected [7 2] < oss_assert.m:24 < run_test.m:75
+scripts/general/interp1.m:774	ERROR	oss_assert: size [7 1 2], expected [7 2] < oss_assert.m:24 < run_test.m:88
 scripts/general/interp1.m:776	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
 scripts/general/interp1.m:779	PASS	
-scripts/general/interp1.m:781	ERROR	interp1: unsupported interpolation method 'pp' < run_test.m:75
+scripts/general/interp1.m:781	ERROR	interp1: unsupported interpolation method 'pp' < run_test.m:88
 scripts/general/interp1.m:783	PASS	
-scripts/general/interp1.m:784	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:76
+scripts/general/interp1.m:784	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:89
 scripts/general/interp1.m:786	PASS	
-scripts/general/interp1.m:788	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:80
-scripts/general/interp1.m:789	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:80
-scripts/general/interp1.m:790	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:80
-scripts/general/interp1.m:791	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:80
-scripts/general/interp1.m:792	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:80
-scripts/general/interp1.m:793	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:80
-scripts/general/interp1.m:794	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:80
+scripts/general/interp1.m:788	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:94
+scripts/general/interp1.m:789	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:94
+scripts/general/interp1.m:790	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:94
+scripts/general/interp1.m:791	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:94
+scripts/general/interp1.m:792	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:94
+scripts/general/interp1.m:793	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:94
+scripts/general/interp1.m:794	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:94
 scripts/general/interp1.m:796	ERROR	interp1: interp1: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 6], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(0.0, 0.0), ComplexElement(0.5877852522924732, 0.34
-scripts/general/interp1.m:799	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:80
-scripts/general/interp1.m:801	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:80
-scripts/general/interp1.m:803	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:80
+scripts/general/interp1.m:799	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:94
+scripts/general/interp1.m:801	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:94
+scripts/general/interp1.m:803	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:94
 scripts/general/interp1.m:805	PASS	
 scripts/general/interp1.m:810	PASS	
 scripts/general/interp1.m:811	PASS	
-scripts/general/interp1.m:812	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:80
-scripts/general/interp1.m:813	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:80
+scripts/general/interp1.m:812	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:94
+scripts/general/interp1.m:813	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:94
 scripts/general/interp1.m:814	PASS	
 scripts/general/interp1.m:816	PASS	
 scripts/general/interp1.m:819	PASS	
-scripts/general/interp1.m:820	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:80
-scripts/general/interp1.m:821	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:80
+scripts/general/interp1.m:820	ERROR	interp1: unsupported interpolation method 'previous' < run_test.m:94
+scripts/general/interp1.m:821	ERROR	interp1: unsupported interpolation method 'next' < run_test.m:94
 scripts/general/interp1.m:822	PASS	
 scripts/general/interp1.m:823	PASS	
 scripts/general/interp1.m:824	PASS	
 scripts/general/interp1.m:825	PASS	
-scripts/general/interp1.m:827	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:80
-scripts/general/interp1.m:828	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:80
-scripts/general/interp1.m:829	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:80
-scripts/general/interp1.m:831	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:80
-scripts/general/interp1.m:832	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:80
-scripts/general/interp1.m:833	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:80
+scripts/general/interp1.m:827	ERROR	interp1: unsupported interpolation method '*nearest' < run_test.m:94
+scripts/general/interp1.m:828	ERROR	interp1: unsupported interpolation method '*previous' < run_test.m:94
+scripts/general/interp1.m:829	ERROR	interp1: unsupported interpolation method '*next' < run_test.m:94
+scripts/general/interp1.m:831	ERROR	interp1: unsupported interpolation method '*cubic' < run_test.m:94
+scripts/general/interp1.m:832	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:94
+scripts/general/interp1.m:833	ERROR	interp1: unsupported interpolation method '*spline' < run_test.m:94
 scripts/general/interp1.m:835	PASS	
 scripts/general/interp1.m:838	PASS	
 scripts/general/interp1.m:845	PASS	
@@ -5432,13 +5432,13 @@ scripts/general/interp1.m:856	PASS
 scripts/general/interp1.m:857	PASS	
 scripts/general/interp1.m:858	ERROR	interp1: unsupported interpolation method 'invalid'
 scripts/general/interp2.m:672	ERROR	interp2: invalid input: complex Z requires the spline method in this implementation < run_test.m:15
-scripts/general/interp2.m:684	ERROR	interp2: invalid argument: expected Z, Xq, and Yq or X, Y, Z, Xq, and Yq < run_test.m:31
+scripts/general/interp2.m:684	ERROR	interp2: invalid argument: expected Z, Xq, and Yq or X, Y, Z, Xq, and Yq < run_test.m:32
 scripts/general/interp2.m:695	PASS	
 scripts/general/interp2.m:699	PASS	
 scripts/general/interp2.m:719	PASS	
-scripts/general/interp2.m:726	ERROR	oss_assert: the values differ by up to 1 < oss_assert.m:24 < run_test.m:48
-scripts/general/interp2.m:731	ERROR	interp2: invalid argument: Y axis must be strictly increasing < run_test.m:46
-scripts/general/interp2.m:732	ERROR	interp2: invalid argument: X axis must be strictly increasing < run_test.m:46
+scripts/general/interp2.m:726	ERROR	oss_assert: the values differ by up to 1 < oss_assert.m:24 < run_test.m:51
+scripts/general/interp2.m:731	ERROR	interp2: invalid argument: Y axis must be strictly increasing < run_test.m:49
+scripts/general/interp2.m:732	ERROR	interp2: invalid argument: X axis must be strictly increasing < run_test.m:49
 scripts/general/interp2.m:735	PASS	
 scripts/general/interp2.m:742	ERROR	interp2: invalid argument: expected Z, Xq, and Yq or X, Y, Z, Xq, and Yq < run_test.m:10
 scripts/general/interp2.m:743	ERROR	interp2: invalid argument: expected Z, Xq, and Yq or X, Y, Z, Xq, and Yq < run_test.m:10
@@ -5560,7 +5560,7 @@ scripts/general/isequal.m:371	PASS
 scripts/general/isequal.m:375	PASS	
 scripts/general/isequal.m:376	PASS	
 scripts/general/isequal.m:377	PASS	
-scripts/general/isequal.m:387	CRASH	panic: panicked at
+scripts/general/isequal.m:387	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
 scripts/general/isequal.m:399	PASS	
 scripts/general/isequal.m:400	PASS	
 scripts/general/isequal.m:401	PASS	
@@ -5795,18 +5795,18 @@ scripts/general/polyarea.m:71	ERROR	Undefined function: polyarea < run_test.m:7
 scripts/general/polyarea.m:72	ERROR	Undefined function: polyarea < run_test.m:7
 scripts/general/quad2d.m:455	ERROR	Undefined function: quad2d < run_test.m:5
 scripts/general/quad2d.m:457	PASS	
-scripts/general/quad2d.m:459	ERROR	Undefined function: quad2d < run_test.m:10
-scripts/general/quad2d.m:460	ERROR	Undefined function: quad2d < run_test.m:10
-scripts/general/quad2d.m:461	ERROR	Undefined function: quad2d < run_test.m:10
+scripts/general/quad2d.m:459	ERROR	Undefined function: quad2d < run_test.m:11
+scripts/general/quad2d.m:460	ERROR	Undefined function: quad2d < run_test.m:11
+scripts/general/quad2d.m:461	ERROR	Undefined function: quad2d < run_test.m:11
 scripts/general/quad2d.m:464	PASS	
-scripts/general/quad2d.m:466	ERROR	Undefined function: quad2d < run_test.m:15
-scripts/general/quad2d.m:467	ERROR	Undefined function: quad2d < run_test.m:15
-scripts/general/quad2d.m:468	ERROR	Undefined function: quad2d < run_test.m:15
-scripts/general/quad2d.m:470	ERROR	Undefined function: quad2d < run_test.m:15
-scripts/general/quad2d.m:471	ERROR	Undefined function: quad2d < run_test.m:15
-scripts/general/quad2d.m:473	ERROR	Undefined function: quad2d < run_test.m:15
-scripts/general/quad2d.m:476	ERROR	Undefined function: quad2d < run_test.m:15
-scripts/general/quad2d.m:478	ERROR	Undefined function: quad2d < run_test.m:15
+scripts/general/quad2d.m:466	ERROR	Undefined function: quad2d < run_test.m:17
+scripts/general/quad2d.m:467	ERROR	Undefined function: quad2d < run_test.m:17
+scripts/general/quad2d.m:468	ERROR	Undefined function: quad2d < run_test.m:17
+scripts/general/quad2d.m:470	ERROR	Undefined function: quad2d < run_test.m:17
+scripts/general/quad2d.m:471	ERROR	Undefined function: quad2d < run_test.m:17
+scripts/general/quad2d.m:473	ERROR	Undefined function: quad2d < run_test.m:17
+scripts/general/quad2d.m:476	ERROR	Undefined function: quad2d < run_test.m:17
+scripts/general/quad2d.m:478	ERROR	Undefined function: quad2d < run_test.m:17
 scripts/general/quad2d.m:481	PASS	
 scripts/general/quad2d.m:482	ERROR	Undefined function: quad2d
 scripts/general/quad2d.m:483	ERROR	Undefined function: quad2d
@@ -5840,7 +5840,7 @@ scripts/general/quad2d.m:520	ERROR	Undefined function: quad2d
 scripts/general/quad2d.m:521	ERROR	Undefined function: quad2d
 scripts/general/quad2d.m:522	ERROR	Undefined function: quad2d
 scripts/general/quad2d.m:523	ERROR	Undefined function: quad2d
-scripts/general/quad2d.m:524	ERROR	Undefined function: quad2d < run_test.m:15
+scripts/general/quad2d.m:524	ERROR	Undefined function: quad2d < run_test.m:17
 scripts/general/quadgk.m:622	ERROR	Undefined function: quadgk < run_test.m:3
 scripts/general/quadgk.m:626	ERROR	Undefined function: quadgk < run_test.m:3
 scripts/general/quadgk.m:627	ERROR	Undefined function: quadgk < run_test.m:3
@@ -7124,8 +7124,8 @@ scripts/linear-algebra/tensorprod.m:383	ERROR	Undefined function: tensorprod < r
 scripts/linear-algebra/tensorprod.m:384	ERROR	Undefined function: tensorprod < run_test.m:12
 scripts/linear-algebra/tensorprod.m:385	ERROR	Undefined function: tensorprod < run_test.m:12
 scripts/linear-algebra/tensorprod.m:387	ERROR	Undefined function: tensorprod < run_test.m:15
-scripts/linear-algebra/tensorprod.m:393	ERROR	Undefined function: tensorprod < run_test.m:23
-scripts/linear-algebra/tensorprod.m:399	ERROR	Undefined function: tensorprod < run_test.m:31
+scripts/linear-algebra/tensorprod.m:393	ERROR	Undefined function: tensorprod < run_test.m:24
+scripts/linear-algebra/tensorprod.m:399	ERROR	Undefined function: tensorprod < run_test.m:33
 scripts/linear-algebra/tensorprod.m:406	PASS	
 scripts/linear-algebra/tensorprod.m:407	ERROR	Undefined function: tensorprod
 scripts/linear-algebra/tensorprod.m:408	ERROR	Undefined function: tensorprod
@@ -7764,8 +7764,8 @@ scripts/ode/odeget.m:89	ERROR	Undefined function: odeget
 scripts/ode/odeget.m:90	ERROR	Undefined function: odeget
 scripts/ode/odeget.m:91	ERROR	Undefined function: odeget
 scripts/ode/odeset.m:262	PASS	
-scripts/ode/odeset.m:267	ERROR	odeset: unsupported ODE option 'NormControl' < run_test.m:14
-scripts/ode/odeset.m:272	ERROR	oss_assert: class struct, expected double < oss_assert.m:24 < run_test.m:22
+scripts/ode/odeset.m:267	ERROR	odeset: unsupported ODE option 'NormControl' < run_test.m:15
+scripts/ode/odeset.m:272	ERROR	oss_assert: class struct, expected double < oss_assert.m:24 < run_test.m:24
 scripts/ode/odeset.m:283	PASS	
 scripts/ode/odeset.m:284	PASS	
 scripts/ode/odeset.m:285	PASS	
@@ -8534,8 +8534,8 @@ scripts/polynomial/conv.m:100	PASS
 scripts/polynomial/conv.m:103	PASS	
 scripts/polynomial/conv.m:104	PASS	
 scripts/polynomial/conv.m:106	PASS	
-scripts/polynomial/conv.m:108	ERROR	oss_assert: the values differ by up to 11 < oss_assert.m:24 < run_test.m:17
-scripts/polynomial/conv.m:109	ERROR	oss_assert: the values differ by up to 11 < oss_assert.m:24 < run_test.m:17
+scripts/polynomial/conv.m:108	ERROR	oss_assert: the values differ by up to 11 < oss_assert.m:24 < run_test.m:19
+scripts/polynomial/conv.m:109	ERROR	oss_assert: the values differ by up to 11 < oss_assert.m:24 < run_test.m:19
 scripts/polynomial/conv.m:111	PASS	
 scripts/polynomial/conv.m:114	PASS	
 scripts/polynomial/conv.m:115	PASS	
@@ -8654,8 +8654,8 @@ scripts/polynomial/polyfit.m:234	PASS
 scripts/polynomial/polyfit.m:235	ERROR	polyfit: degree must be a scalar numeric value, got 1x4 logical < run_test.m:5
 scripts/polynomial/polyfit.m:238	ERROR	polyfit: degree must be a scalar numeric value, got 1x4 logical < run_test.m:8
 scripts/polynomial/polyfit.m:276	PASS	
-scripts/polynomial/polyfit.m:285	ERROR	polyfit: X must be a vector < run_test.m:28
-scripts/polynomial/polyfit.m:293	ERROR	Undefined field 'yf' < run_test.m:38
+scripts/polynomial/polyfit.m:285	ERROR	polyfit: X must be a vector < run_test.m:30
+scripts/polynomial/polyfit.m:293	ERROR	Undefined field 'yf' < run_test.m:41
 scripts/polynomial/polyfit.m:390	PASS	
 scripts/polynomial/polyfit.m:391	PASS	
 scripts/polynomial/polyfit.m:392	PASS	
@@ -8768,11 +8768,11 @@ scripts/polynomial/spline.m:258	ERROR	spline: spline: unsupported input type Com
 scripts/polynomial/spline.m:259	ERROR	spline: spline: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 11], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(1.0, 0.0), ComplexElement(0.5403023058681398, 0.841
 scripts/polynomial/spline.m:264	ERROR	spline: spline: unsupported input type ComplexTensor(ComplexTensor { shape: SharedShape(ShapePayload { dimensions: [1, 11], _retained_claim: OnceLock(<uninit>) }), storage: F64(HostComplexBuffer { storage: HostBuffer { payload: Rust([ComplexElement(1.0, 0.0), ComplexElement(0.5403023058681398, 0.841
 scripts/polynomial/spline.m:267	PASS	
-scripts/polynomial/spline.m:271	ERROR	spline: X must be strictly increasing < run_test.m:22
-scripts/polynomial/spline.m:275	ERROR	Undefined function: unmkpp < run_test.m:30
-scripts/polynomial/spline.m:281	ERROR	spline: X must be strictly increasing < run_test.m:38
-scripts/polynomial/spline.m:289	ERROR	Undefined function: unmkpp < run_test.m:51
-scripts/polynomial/spline.m:297	ERROR	Undefined function: unmkpp < run_test.m:62
+scripts/polynomial/spline.m:271	ERROR	spline: X must be strictly increasing < run_test.m:24
+scripts/polynomial/spline.m:275	ERROR	Undefined function: unmkpp < run_test.m:33
+scripts/polynomial/spline.m:281	ERROR	spline: X must be strictly increasing < run_test.m:42
+scripts/polynomial/spline.m:289	ERROR	Undefined function: unmkpp < run_test.m:56
+scripts/polynomial/spline.m:297	ERROR	Undefined function: unmkpp < run_test.m:68
 scripts/polynomial/unmkpp.m:104	PASS	
 scripts/polynomial/unmkpp.m:105	ERROR	Undefined function: unmkpp
 scripts/polynomial/unmkpp.m:106	ERROR	Undefined function: unmkpp
@@ -9470,15 +9470,15 @@ scripts/sparse/bicgstab.m:503	ERROR	sum: invalid input: sum: unsupported input t
 scripts/sparse/bicgstab.m:513	ERROR	sum: invalid input: sum: unsupported input type SparseTensor(SparseTensor { rows: 100, cols: 100, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 2, 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47, 50, 53, 56, 59, 62, 65, 68, 71, 74, 77, 80, 83, 86, 89, 92, 95, 98, 101, 
 scripts/sparse/cgs.m:371	ERROR	sum: invalid input: sum: unsupported input type SparseTensor(SparseTensor { rows: 5, cols: 5, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 2, 5, 8, 11, 13]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 0, 1, 2, 1, 2, 3, 2, 3, 4, 3, 4]) } }, st
 scripts/sparse/cgs.m:404	ERROR	sum: invalid input: sum: unsupported input type SparseTensor(SparseTensor { rows: 100, cols: 100, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 2, 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47, 50, 53, 56, 59, 62, 65, 68, 71, 74, 77, 80, 83, 86, 89, 92, 95, 98, 101, 
-scripts/sparse/cgs.m:415	ERROR	Undefined function: cgs < run_test.m:25
-scripts/sparse/cgs.m:420	ERROR	Undefined function: cgs < run_test.m:34
+scripts/sparse/cgs.m:415	ERROR	Undefined function: cgs < run_test.m:26
+scripts/sparse/cgs.m:420	ERROR	Undefined function: cgs < run_test.m:36
 scripts/sparse/cgs.m:427	ERROR	sum: invalid input: sum: unsupported input type SparseTensor(SparseTensor { rows: 5, cols: 5, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 2, 5, 8, 11, 13]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 0, 1, 2, 1, 2, 3, 2, 3, 4, 3, 4]) } }, st
-scripts/sparse/cgs.m:435	ERROR	Undefined function: cgs < run_test.m:52
-scripts/sparse/cgs.m:441	ERROR	Undefined function: cgs < run_test.m:60
-scripts/sparse/cgs.m:447	ERROR	Undefined function: cgs < run_test.m:68
+scripts/sparse/cgs.m:435	ERROR	Undefined function: cgs < run_test.m:56
+scripts/sparse/cgs.m:441	ERROR	Undefined function: cgs < run_test.m:65
+scripts/sparse/cgs.m:447	ERROR	Undefined function: cgs < run_test.m:74
 scripts/sparse/cgs.m:453	PASS	
-scripts/sparse/cgs.m:461	ERROR	toeplitz: invalid input: unsupported input 1x5 double < run_test.m:75
-scripts/sparse/cgs.m:469	ERROR	toeplitz: invalid input: unsupported input 1x5 double < run_test.m:85
+scripts/sparse/cgs.m:461	ERROR	toeplitz: invalid input: unsupported input 1x5 double < run_test.m:82
+scripts/sparse/cgs.m:469	ERROR	toeplitz: invalid input: unsupported input 1x5 double < run_test.m:93
 scripts/sparse/colperm.m:48	ERROR	Undefined function: colperm < run_test.m:3
 scripts/sparse/eigs.m:1414	ERROR	sparse: v must be a real numeric vector, got 1x56 double < run_test.m:10
 scripts/sparse/eigs.m:1433	ERROR	sparse: v must be a real numeric vector, got 1x56 double < run_test.m:10
@@ -9679,14 +9679,14 @@ scripts/sparse/svds.m:321	ERROR	unrecognised option 'state' < run_test.m:21
 scripts/sparse/tfqmr.m:351	ERROR	toeplitz: invalid input: unsupported input 1x5 double < run_test.m:5
 scripts/sparse/tfqmr.m:384	ERROR	sum: invalid input: sum: unsupported input type SparseTensor(SparseTensor { rows: 100, cols: 100, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 2, 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47, 50, 53, 56, 59, 62, 65, 68, 71, 74, 77, 80, 83, 86, 89, 92, 95, 98, 101, 
 scripts/sparse/tfqmr.m:395	PASS	
-scripts/sparse/tfqmr.m:407	ERROR	Undefined function: hilb < run_test.m:27
-scripts/sparse/tfqmr.m:422	ERROR	Undefined function: tfqmr < run_test.m:44
-scripts/sparse/tfqmr.m:429	ERROR	Undefined function: tfqmr < run_test.m:53
-scripts/sparse/tfqmr.m:442	ERROR	Undefined function: tfqmr < run_test.m:67
-scripts/sparse/tfqmr.m:448	ERROR	Undefined function: tfqmr < run_test.m:75
-scripts/sparse/tfqmr.m:454	ERROR	Undefined function: tfqmr < run_test.m:83
+scripts/sparse/tfqmr.m:407	ERROR	Undefined function: hilb < run_test.m:28
+scripts/sparse/tfqmr.m:422	ERROR	Undefined function: tfqmr < run_test.m:46
+scripts/sparse/tfqmr.m:429	ERROR	Undefined function: tfqmr < run_test.m:56
+scripts/sparse/tfqmr.m:442	ERROR	Undefined function: tfqmr < run_test.m:71
+scripts/sparse/tfqmr.m:448	ERROR	Undefined function: tfqmr < run_test.m:80
+scripts/sparse/tfqmr.m:454	ERROR	Undefined function: tfqmr < run_test.m:89
 scripts/sparse/tfqmr.m:460	PASS	
-scripts/sparse/tfqmr.m:468	ERROR	toeplitz: invalid input: unsupported input 1x5 double < run_test.m:89
+scripts/sparse/tfqmr.m:468	ERROR	toeplitz: invalid input: unsupported input 1x5 double < run_test.m:96
 scripts/sparse/treelayout.m:218	ERROR	treelayout: too many output arguments; maximum is 2 < run_test.m:5
 scripts/sparse/treelayout.m:226	ERROR	expected 1 args, got 2 < run_test.m:5
 scripts/sparse/treelayout.m:234	ERROR	expected 1 args, got 2 < run_test.m:5
@@ -13627,33 +13627,33 @@ test/classdef/classdef.tst:970	ERROR	Could not lower function source '<work>/hel
 test/classdef/classdef.tst:978	ERROR	Could not lower function source '<work>/helpers/classdef/foo_handle_class.m': invalid access value 'class_access_fcn ()' in class 'class_access_fcn_call' properties (allowed: public, private, protected) < run_test.m:7
 test/classdef/classdef.tst:988	ERROR	Could not lower function source '<work>/helpers/classdef/foo_value_class.m': invalid access value 'class_access_fcn ()' in class 'class_access_fcn_call' properties (allowed: public, private, protected) < run_test.m:7
 test/classdef/classdef.tst:996	ERROR	Could not lower function source '<work>/helpers/classdef/foo_handle_class.m': invalid access value 'class_access_fcn ()' in class 'class_access_fcn_call' properties (allowed: public, private, protected) < run_test.m:7
-test/classes/classes.tst:100	ERROR	set: invalid argument: set: expected plotting handle < run_test.m:16
+test/classes/classes.tst:100	ERROR	set: invalid argument: set: expected plotting handle < run_test.m:18
 test/classes/classes.tst:110	ERROR	Unrecognized function or variable 'Blork'. < run_test.m:6
-test/classes/classes.tst:112	ERROR	Undefined function: bleek < run_test.m:11
-test/classes/classes.tst:114	ERROR	set: invalid argument: set: expected plotting handle < run_test.m:16
+test/classes/classes.tst:112	ERROR	Undefined function: bleek < run_test.m:12
+test/classes/classes.tst:114	ERROR	set: invalid argument: set: expected plotting handle < run_test.m:18
 test/classes/classes.tst:124	ERROR	Undefined function: Cork < run_test.m:6
-test/classes/classes.tst:126	ERROR	Undefined function: click < run_test.m:11
-test/classes/classes.tst:128	ERROR	set: invalid argument: set: expected plotting handle < run_test.m:16
+test/classes/classes.tst:126	ERROR	Undefined function: click < run_test.m:12
+test/classes/classes.tst:128	ERROR	set: invalid argument: set: expected plotting handle < run_test.m:18
 test/classes/classes.tst:135	ERROR	Unrecognized function or variable 'Dork'. < run_test.m:6
-test/classes/classes.tst:137	ERROR	Undefined function: gack < run_test.m:11
-test/classes/classes.tst:139	ERROR	Undefined function: gick < run_test.m:16
-test/classes/classes.tst:141	ERROR	set: invalid argument: set: expected plotting handle < run_test.m:21
-test/classes/classes.tst:148	ERROR	Undefined function: Dork < run_test.m:31
-test/classes/classes.tst:153	ERROR	Undefined function: Dork < run_test.m:31
+test/classes/classes.tst:137	ERROR	Undefined function: gack < run_test.m:12
+test/classes/classes.tst:139	ERROR	Undefined function: gick < run_test.m:18
+test/classes/classes.tst:141	ERROR	set: invalid argument: set: expected plotting handle < run_test.m:24
+test/classes/classes.tst:148	ERROR	Undefined function: Dork < run_test.m:35
+test/classes/classes.tst:153	ERROR	Undefined function: Dork < run_test.m:35
 test/classes/classes.tst:162	ERROR	Unrecognized function or variable 'Pork'. < run_test.m:7
-test/classes/classes.tst:165	ERROR	Undefined function: gurk < run_test.m:13
-test/classes/classes.tst:167	ERROR	Undefined function: geek < run_test.m:18
-test/classes/classes.tst:172	ERROR	Unrecognized function or variable 'Dork'. < run_test.m:26
+test/classes/classes.tst:165	ERROR	Undefined function: gurk < run_test.m:14
+test/classes/classes.tst:167	ERROR	Undefined function: geek < run_test.m:20
+test/classes/classes.tst:172	ERROR	Unrecognized function or variable 'Dork'. < run_test.m:29
 test/classes/classes.tst:178	ERROR	Unrecognized function or variable 'Gork'. < run_test.m:6
-test/classes/classes.tst:187	ERROR	Undefined function: gick < run_test.m:18
-test/classes/classes.tst:188	ERROR	Undefined function: geek < run_test.m:23
-test/classes/classes.tst:189	ERROR	Undefined function: gack < run_test.m:28
-test/classes/classes.tst:190	ERROR	Undefined function: gurk < run_test.m:33
-test/classes/classes.tst:191	ERROR	Undefined function: bleek < run_test.m:38
-test/classes/classes.tst:192	ERROR	Undefined function: gark < run_test.m:43
-test/classes/classes.tst:193	ERROR	Undefined function: cork < run_test.m:48
-test/classes/classes.tst:201	ERROR	Undefined function: Cork < run_test.m:60
-test/classes/classes.tst:208	ERROR	set: invalid argument: set: expected plotting handle < run_test.m:69
+test/classes/classes.tst:187	ERROR	Undefined function: gick < run_test.m:19
+test/classes/classes.tst:188	ERROR	Undefined function: geek < run_test.m:25
+test/classes/classes.tst:189	ERROR	Undefined function: gack < run_test.m:31
+test/classes/classes.tst:190	ERROR	Undefined function: gurk < run_test.m:37
+test/classes/classes.tst:191	ERROR	Undefined function: bleek < run_test.m:43
+test/classes/classes.tst:192	ERROR	Undefined function: gark < run_test.m:49
+test/classes/classes.tst:193	ERROR	Undefined function: cork < run_test.m:55
+test/classes/classes.tst:201	ERROR	Undefined function: Cork < run_test.m:68
+test/classes/classes.tst:208	ERROR	set: invalid argument: set: expected plotting handle < run_test.m:78
 test/classes/classes.tst:230	ERROR	Undefined function: Snork < run_test.m:9
 test/classes/classes.tst:231	ERROR	Undefined function: Snork < run_test.m:9
 test/classes/classes.tst:232	ERROR	Undefined function: Snork < run_test.m:9
@@ -13720,74 +13720,74 @@ test/classes/classes.tst:336	ERROR	Undefined function: Snork < run_test.m:9
 test/classes/classes.tst:338	ERROR	Undefined function: Snork < run_test.m:9
 test/classes/classes.tst:344	ERROR	Unrecognized function or variable 'Blork'. < run_test.m:8
 test/classes/classes.tst:345	PASS	
-test/classes/classes.tst:346	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:18
+test/classes/classes.tst:346	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:20
 test/classes/classes.tst:347	PASS	
-test/classes/classes.tst:348	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:23
+test/classes/classes.tst:348	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:26
 test/classes/classes.tst:349	PASS	
-test/classes/classes.tst:350	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:28
+test/classes/classes.tst:350	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:32
 test/classes/classes.tst:351	PASS	
-test/classes/classes.tst:352	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:33
+test/classes/classes.tst:352	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:38
 test/classes/classes.tst:353	FAIL	no error is raised
 test/classes/classes.tst:354	FAIL	no error is raised
 test/classes/classes.tst:355	PASS	
-test/classes/classes.tst:356	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:38
-test/classes/classes.tst:357	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:38
+test/classes/classes.tst:356	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:44
+test/classes/classes.tst:357	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:44
 test/classes/classes.tst:365	ERROR	Undefined function: Snork < run_test.m:7
-test/classes/classes.tst:366	ERROR	Unrecognized function or variable 'CPrecedenceTester1'. < run_test.m:12
-test/classes/classes.tst:367	ERROR	Undefined function: tattack < run_test.m:17
-test/classes/classes.tst:368	ERROR	Undefined function: tattack < run_test.m:17
-test/classes/classes.tst:369	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:17
-test/classes/classes.tst:370	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:17
+test/classes/classes.tst:366	ERROR	Unrecognized function or variable 'CPrecedenceTester1'. < run_test.m:13
+test/classes/classes.tst:367	ERROR	Undefined function: tattack < run_test.m:19
+test/classes/classes.tst:368	ERROR	Undefined function: tattack < run_test.m:19
+test/classes/classes.tst:369	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:19
+test/classes/classes.tst:370	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:19
 test/classes/classes.tst:373	ERROR	Undefined function: Snork < run_test.m:7
-test/classes/classes.tst:374	ERROR	Undefined function: CPrecedenceTester2 < run_test.m:12
-test/classes/classes.tst:375	ERROR	Undefined function: tattack < run_test.m:17
-test/classes/classes.tst:376	ERROR	Undefined function: tattack < run_test.m:17
-test/classes/classes.tst:377	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:17
-test/classes/classes.tst:378	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:17
+test/classes/classes.tst:374	ERROR	Undefined function: CPrecedenceTester2 < run_test.m:13
+test/classes/classes.tst:375	ERROR	Undefined function: tattack < run_test.m:19
+test/classes/classes.tst:376	ERROR	Undefined function: tattack < run_test.m:19
+test/classes/classes.tst:377	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:19
+test/classes/classes.tst:378	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:19
 test/classes/classes.tst:380	ERROR	Undefined function: CPrecedenceTester2
 test/classes/classes.tst:383	ERROR	Undefined function: Snork < run_test.m:7
-test/classes/classes.tst:384	ERROR	Undefined function: CPrecedenceTester3 < run_test.m:12
-test/classes/classes.tst:385	ERROR	Undefined function: tattack < run_test.m:17
-test/classes/classes.tst:386	ERROR	Undefined function: tattack < run_test.m:17
-test/classes/classes.tst:387	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:17
-test/classes/classes.tst:388	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:17
+test/classes/classes.tst:384	ERROR	Undefined function: CPrecedenceTester3 < run_test.m:13
+test/classes/classes.tst:385	ERROR	Undefined function: tattack < run_test.m:19
+test/classes/classes.tst:386	ERROR	Undefined function: tattack < run_test.m:19
+test/classes/classes.tst:387	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:19
+test/classes/classes.tst:388	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:19
 test/classes/classes.tst:390	ERROR	Undefined function: CPrecedenceTester3
 test/classes/classes.tst:399	ERROR	Undefined function: SizeTester < run_test.m:6
 test/classes/classes.tst:402	PASS	
 test/classes/classes.tst:405	PASS	
-test/classes/classes.tst:406	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:12
-test/classes/classes.tst:407	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:12
-test/classes/classes.tst:409	ERROR	Undefined function: SizeTester < run_test.m:12
+test/classes/classes.tst:406	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:13
+test/classes/classes.tst:407	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:13
+test/classes/classes.tst:409	ERROR	Undefined function: SizeTester < run_test.m:13
 test/classes/classes.tst:412	PASS	
 test/classes/classes.tst:415	PASS	
 test/classes/classes.tst:416	PASS	
-test/classes/classes.tst:417	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:18
-test/classes/classes.tst:419	ERROR	Undefined function: SizeTester < run_test.m:18
+test/classes/classes.tst:417	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:20
+test/classes/classes.tst:419	ERROR	Undefined function: SizeTester < run_test.m:20
 test/classes/classes.tst:422	PASS	
 test/classes/classes.tst:425	PASS	
 test/classes/classes.tst:426	PASS	
 test/classes/classes.tst:427	PASS	
-test/classes/classes.tst:429	ERROR	Undefined function: SizeTester < run_test.m:24
-test/classes/classes.tst:432	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:30
+test/classes/classes.tst:429	ERROR	Undefined function: SizeTester < run_test.m:27
+test/classes/classes.tst:432	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:34
 test/classes/classes.tst:435	PASS	
 test/classes/classes.tst:436	PASS	
 test/classes/classes.tst:437	PASS	
 test/classes/classes.tst:440	PASS	
 test/classes/classes.tst:441	PASS	
-test/classes/classes.tst:445	ERROR	Undefined function: CharTester < run_test.m:30
+test/classes/classes.tst:445	ERROR	Undefined function: CharTester < run_test.m:34
 test/classes/classes.tst:447	ERROR	Undefined function: CharTester
 test/classes/classes.tst:449	PASS	
 test/classes/classes.tst:50	ERROR	Unrecognized function or variable 'Snork'. < run_test.m:8
-test/classes/classes.tst:55	ERROR	Undefined function: gick < run_test.m:16
-test/classes/classes.tst:57	ERROR	set: invalid argument: set: expected plotting handle < run_test.m:21
-test/classes/classes.tst:59	ERROR	StoreMember on non-object < run_test.m:26
-test/classes/classes.tst:62	ERROR	Cell assignment on non-cell < run_test.m:32
-test/classes/classes.tst:73	ERROR	Undefined function: Snork < run_test.m:46
-test/classes/classes.tst:76	ERROR	Undefined function: Snork < run_test.m:52
-test/classes/classes.tst:79	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:59
-test/classes/classes.tst:81	ERROR	Undefined function: Snork < run_test.m:60
+test/classes/classes.tst:55	ERROR	Undefined function: gick < run_test.m:17
+test/classes/classes.tst:57	ERROR	set: invalid argument: set: expected plotting handle < run_test.m:23
+test/classes/classes.tst:59	ERROR	StoreMember on non-object < run_test.m:29
+test/classes/classes.tst:62	ERROR	Cell assignment on non-cell < run_test.m:36
+test/classes/classes.tst:73	ERROR	Undefined function: Snork < run_test.m:51
+test/classes/classes.tst:76	ERROR	Undefined function: Snork < run_test.m:58
+test/classes/classes.tst:79	ERROR	oss_assert: the condition is false < oss_assert.m:15 < run_test.m:66
+test/classes/classes.tst:81	ERROR	Undefined function: Snork < run_test.m:67
 test/classes/classes.tst:96	ERROR	Unrecognized function or variable 'Spork'. < run_test.m:6
-test/classes/classes.tst:98	ERROR	Undefined function: geek < run_test.m:11
+test/classes/classes.tst:98	ERROR	Undefined function: geek < run_test.m:12
 test/colon-op/colon-op.tst:1	ERROR	inputs must be real scalar values; received 1x1 colon_op < run_test.m:7
 test/colon-op/colon-op.tst:14	ERROR	Unrecognized function or variable 'legacy_colon_op'. < run_test.m:5
 test/command.tst:101	ERROR	Unrecognized function or variable 'cmd_out'. < run_test.m:5
@@ -15270,98 +15270,98 @@ test/sparse-broadcasting.tst:1018	PASS
 test/sparse-broadcasting.tst:102	PASS	
 test/sparse-broadcasting.tst:1020	PASS	
 test/sparse-broadcasting.tst:1021	PASS	
-test/sparse-broadcasting.tst:1029	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1031	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1033	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1035	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1037	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1039	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1029	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1031	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1033	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1035	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1037	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1039	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:104	PASS	
-test/sparse-broadcasting.tst:1041	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1043	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1045	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1047	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1049	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1051	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1053	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1055	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1057	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1059	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1041	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1043	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1045	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1047	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1049	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1051	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1053	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1055	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1057	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1059	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:106	PASS	
-test/sparse-broadcasting.tst:1062	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1063	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1064	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1065	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1066	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1068	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1070	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1072	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1074	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1076	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1078	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1062	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1063	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1064	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1065	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1066	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1068	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1070	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1072	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1074	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1076	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1078	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:108	PASS	
-test/sparse-broadcasting.tst:1080	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1083	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1085	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1087	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1089	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1091	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1093	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1095	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1097	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1099	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1080	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1083	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1085	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1087	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1089	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1091	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1093	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1095	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1097	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1099	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:110	PASS	
-test/sparse-broadcasting.tst:1101	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1103	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1105	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1107	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1109	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1111	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1113	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1116	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1117	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1118	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1119	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1101	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1103	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1105	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1107	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1109	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1111	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1113	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1116	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1117	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1118	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1119	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:112	PASS	
-test/sparse-broadcasting.tst:1120	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1122	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1124	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1126	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1128	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1130	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1132	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1134	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1137	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1139	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1120	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1122	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1124	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1126	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1128	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1130	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1132	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1134	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1137	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1139	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:114	PASS	
-test/sparse-broadcasting.tst:1141	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1143	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1145	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1147	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1149	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1151	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1153	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1155	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1157	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1159	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1141	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1143	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1145	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1147	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1149	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1151	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1153	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1155	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1157	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1159	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:116	PASS	
-test/sparse-broadcasting.tst:1161	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1163	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1165	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1167	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1170	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1171	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1172	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1173	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1174	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1176	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1178	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1161	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1163	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1165	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1167	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1170	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test/sparse-broadcasting.tst:1171	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test/sparse-broadcasting.tst:1172	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1173	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test/sparse-broadcasting.tst:1174	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1176	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1178	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:118	PASS	
-test/sparse-broadcasting.tst:1180	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1182	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1184	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1186	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1188	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1180	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1182	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1184	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1186	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1188	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:1191	PASS	
 test/sparse-broadcasting.tst:1193	PASS	
 test/sparse-broadcasting.tst:1195	PASS	
@@ -15380,10 +15380,10 @@ test/sparse-broadcasting.tst:1217	PASS
 test/sparse-broadcasting.tst:1219	PASS	
 test/sparse-broadcasting.tst:122	PASS	
 test/sparse-broadcasting.tst:1221	PASS	
-test/sparse-broadcasting.tst:1224	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1225	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1226	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1227	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1224	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:1225	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:1226	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:1227	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
 test/sparse-broadcasting.tst:1228	PASS	
 test/sparse-broadcasting.tst:1230	PASS	
 test/sparse-broadcasting.tst:1232	PASS	
@@ -15397,56 +15397,56 @@ test/sparse-broadcasting.tst:1246	ERROR	SparseTensor complex storage requires to
 test/sparse-broadcasting.tst:1247	ERROR	SparseTensor complex storage requires to_dense_complex < run_test.m:3
 test/sparse-broadcasting.tst:1248	PASS	
 test/sparse-broadcasting.tst:1249	PASS	
-test/sparse-broadcasting.tst:1250	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1251	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1252	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1250	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:1251	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test/sparse-broadcasting.tst:1252	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
 test/sparse-broadcasting.tst:1253	PASS	
 test/sparse-broadcasting.tst:1254	ERROR	mrdivide: unsupported input type SparseTensor(SparseTensor { rows: 1, cols: 2, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 2]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 0]) } }, storage: ComplexF64(HostComplexBuffer { storage: HostBuffer {
 test/sparse-broadcasting.tst:1258	PASS	
-test/sparse-broadcasting.tst:1259	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1259	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:126	PASS	
-test/sparse-broadcasting.tst:1260	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1260	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:1261	PASS	
-test/sparse-broadcasting.tst:1262	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1262	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:1263	PASS	
 test/sparse-broadcasting.tst:1264	PASS	
-test/sparse-broadcasting.tst:1265	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1265	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:1266	PASS	
-test/sparse-broadcasting.tst:1267	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1267	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:1268	PASS	
-test/sparse-broadcasting.tst:1269	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1269	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:1270	PASS	
 test/sparse-broadcasting.tst:1272	PASS	
 test/sparse-broadcasting.tst:1274	PASS	
-test/sparse-broadcasting.tst:1277	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1278	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1277	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1278	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:1279	PASS	
 test/sparse-broadcasting.tst:128	PASS	
 test/sparse-broadcasting.tst:1280	PASS	
 test/sparse-broadcasting.tst:1281	PASS	
-test/sparse-broadcasting.tst:1282	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1283	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1282	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1283	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:1284	PASS	
 test/sparse-broadcasting.tst:1285	PASS	
-test/sparse-broadcasting.tst:1286	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1287	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1288	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1286	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1287	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1288	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:1289	PASS	
 test/sparse-broadcasting.tst:1291	PASS	
 test/sparse-broadcasting.tst:1293	PASS	
-test/sparse-broadcasting.tst:1296	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1297	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1298	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1299	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1296	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test/sparse-broadcasting.tst:1297	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:1298	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test/sparse-broadcasting.tst:1299	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:130	PASS	
-test/sparse-broadcasting.tst:1300	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1301	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1302	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1303	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1304	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1305	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1306	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1307	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1300	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1301	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:1302	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1303	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1304	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1305	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:1306	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1307	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:1308	PASS	
 test/sparse-broadcasting.tst:1310	PASS	
 test/sparse-broadcasting.tst:1312	PASS	
@@ -15454,17 +15454,17 @@ test/sparse-broadcasting.tst:1314	PASS
 test/sparse-broadcasting.tst:1316	PASS	
 test/sparse-broadcasting.tst:1318	PASS	
 test/sparse-broadcasting.tst:132	PASS	
-test/sparse-broadcasting.tst:1321	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1321	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
 test/sparse-broadcasting.tst:1322	PASS	
-test/sparse-broadcasting.tst:1323	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1323	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
 test/sparse-broadcasting.tst:1324	PASS	
-test/sparse-broadcasting.tst:1325	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1326	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1325	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:1326	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
 test/sparse-broadcasting.tst:1328	PASS	
 test/sparse-broadcasting.tst:1329	PASS	
-test/sparse-broadcasting.tst:1331	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1331	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
 test/sparse-broadcasting.tst:1332	PASS	
-test/sparse-broadcasting.tst:1333	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1333	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
 test/sparse-broadcasting.tst:1334	PASS	
 test/sparse-broadcasting.tst:1335	PASS	
 test/sparse-broadcasting.tst:1337	PASS	
@@ -15474,10 +15474,10 @@ test/sparse-broadcasting.tst:1341	ERROR	mrdivide: unsupported input type SparseT
 test/sparse-broadcasting.tst:1343	ERROR	mrdivide: unsupported input type SparseTensor(SparseTensor { rows: 1, cols: 3, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 2, 3]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 0, 0]) } }, storage: ComplexF64(HostComplexBuffer { storage: HostBu
 test/sparse-broadcasting.tst:1345	ERROR	mrdivide: unsupported input type SparseTensor(SparseTensor { rows: 3, cols: 1, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 3]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 2]) } }, storage: ComplexF64(HostComplexBuffer { storage: HostBuffer {
 test/sparse-broadcasting.tst:1349	ERROR	RHS must be numeric < run_test.m:8
-test/sparse-broadcasting.tst:1356	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1359	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1362	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:1365	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:1356	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:1359	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:1362	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:1365	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:137	PASS	
 test/sparse-broadcasting.tst:1371	ERROR	eq: mixing numeric and string inputs is not supported < run_test.m:3
 test/sparse-broadcasting.tst:1372	ERROR	eq: mixing numeric and string inputs is not supported < run_test.m:3
@@ -15899,8 +15899,8 @@ test/sparse-broadcasting.tst:560	PASS
 test/sparse-broadcasting.tst:561	PASS	
 test/sparse-broadcasting.tst:563	PASS	
 test/sparse-broadcasting.tst:565	PASS	
-test/sparse-broadcasting.tst:566	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:567	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:566	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:567	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:569	ERROR	diag: unsupported input 1048576x1048576 double < run_test.m:8
 test/sparse-broadcasting.tst:575	PASS	
 test/sparse-broadcasting.tst:58	PASS	
@@ -15912,22 +15912,22 @@ test/sparse-broadcasting.tst:60	PASS
 test/sparse-broadcasting.tst:61	PASS	
 test/sparse-broadcasting.tst:613	ERROR	oss_assert: the values differ by up to NaN < oss_assert.m:24 < run_test.m:3
 test/sparse-broadcasting.tst:614	ERROR	oss_assert: the values differ by up to NaN < oss_assert.m:24 < run_test.m:3
-test/sparse-broadcasting.tst:615	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:617	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:619	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:615	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:617	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:619	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:621	ERROR	SparseTensor complex storage requires to_dense_complex < run_test.m:3
-test/sparse-broadcasting.tst:622	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:624	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:626	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:627	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:622	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:624	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:626	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
+test/sparse-broadcasting.tst:627	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
 test/sparse-broadcasting.tst:63	PASS	
-test/sparse-broadcasting.tst:631	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:632	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:633	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:634	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:635	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:637	CRASH	panic: panicked at
-test/sparse-broadcasting.tst:639	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:631	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:632	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:633	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
+test/sparse-broadcasting.tst:634	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:635	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:637	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
+test/sparse-broadcasting.tst:639	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:760:14: SparseTensor::materialize_f64 requires real or logical storage: "SparseTensor contains complex storage; use materialize_complex_f64"
 test/sparse-broadcasting.tst:64	PASS	
 test/sparse-broadcasting.tst:641	ERROR	oss_assert: the values differ by up to NaN < oss_assert.m:24 < run_test.m:3
 test/sparse-broadcasting.tst:644	PASS	
@@ -15939,9 +15939,9 @@ test/sparse-broadcasting.tst:651	ERROR	lt: mixing numeric and string inputs is n
 test/sparse-broadcasting.tst:653	ERROR	and: unsupported input type 2x2 double < run_test.m:3
 test/sparse-broadcasting.tst:658	PASS	
 test/sparse-broadcasting.tst:659	PASS	
-test/sparse-broadcasting.tst:660	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:660	CRASH	panic: panicked at crates/runmat-value/src/array/sparse.rs:640:14: SparseTensor::get requires real or logical storage: "SparseTensor contains complex storage; use complex_at"
 test/sparse-broadcasting.tst:661	PASS	
-test/sparse-broadcasting.tst:662	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:662	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
 test/sparse-broadcasting.tst:664	ERROR	eq: mixing numeric and string inputs is not supported < run_test.m:3
 test/sparse-broadcasting.tst:665	ERROR	lt: mixing numeric and string inputs is not supported < run_test.m:3
 test/sparse-broadcasting.tst:666	ERROR	ge: mixing numeric and string inputs is not supported < run_test.m:3
@@ -15949,7 +15949,7 @@ test/sparse-broadcasting.tst:668	ERROR	and: unsupported input type 1x3 double < 
 test/sparse-broadcasting.tst:669	ERROR	or: unsupported input type 1x3 double < run_test.m:3
 test/sparse-broadcasting.tst:670	ERROR	and: unsupported input type 2x2 double < run_test.m:3
 test/sparse-broadcasting.tst:672	PASS	
-test/sparse-broadcasting.tst:674	CRASH	panic: panicked at
+test/sparse-broadcasting.tst:674	CRASH	panic: panicked at crates/runmat-runtime/src/builtins/logical/rel/isequal.rs:409:14: validated sparse stored index
 test/sparse-broadcasting.tst:676	ERROR	mrdivide: unsupported input type SparseTensor(SparseTensor { rows: 1, cols: 2, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 2]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 0]) } }, storage: Numeric(HostNumericBuffer { storage: HostBuffer { pa
 test/sparse-broadcasting.tst:678	ERROR	mrdivide: unsupported input type SparseTensor(SparseTensor { rows: 1, cols: 3, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 2, 3]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 0, 0]) } }, storage: Numeric(HostNumericBuffer { storage: HostBuffe
 test/sparse-broadcasting.tst:680	ERROR	mrdivide: unsupported input type SparseTensor(SparseTensor { rows: 3, cols: 1, col_ptrs: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 3]) } }, row_indices: HostIndexBuffer { storage: HostBuffer { payload: Rust([0, 1, 2]) } }, storage: Numeric(HostNumericBuffer { storage: HostBuffer { pa

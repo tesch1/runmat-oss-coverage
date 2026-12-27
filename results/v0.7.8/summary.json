@@ -5,8 +5,8 @@
    "ERROR": 1101
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -24,8 +24,8 @@
    "ERROR": 152
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -44,8 +44,8 @@
    "ERROR": 1280
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -64,8 +64,8 @@
    "ERROR": 62
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -83,8 +83,8 @@
    "ERROR": 136
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -104,8 +104,8 @@
    "SKIP": 6
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -127,8 +127,8 @@
    "TIMEOUT": 4
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -169,13 +169,13 @@
  },
  "parse-chebfun": {
   "counts": {
-   "PASS": 2982,
+   "PASS": 2981,
    "FAIL": 452,
-   "TIMEOUT": 1
+   "MEMORY": 2
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -194,8 +194,8 @@
    "FAIL": 293
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -215,8 +215,8 @@
    "CRASH": 17
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -231,14 +231,14 @@
  },
  "parse-easyspin": {
   "counts": {
-   "PASS": 613,
+   "PASS": 611,
    "FAIL": 1104,
    "CRASH": 15,
-   "TIMEOUT": 1
+   "TIMEOUT": 3
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -257,8 +257,8 @@
    "FAIL": 622
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -278,8 +278,8 @@
    "TIMEOUT": 1
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -294,15 +294,15 @@
  },
  "parse-fieldtrip": {
   "counts": {
-   "PASS": 442,
+   "PASS": 441,
    "FAIL": 4862,
    "CRASH": 26,
-   "TIMEOUT": 2,
+   "TIMEOUT": 3,
    "MEMORY": 1
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -322,8 +322,8 @@
    "TIMEOUT": 1
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -342,8 +342,8 @@
    "FAIL": 940
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -362,8 +362,8 @@
    "FAIL": 711
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -382,8 +382,8 @@
    "FAIL": 135
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -403,8 +403,8 @@
    "CRASH": 4
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -421,11 +421,11 @@
   "counts": {
    "PASS": 204,
    "FAIL": 26,
-   "TIMEOUT": 1
+   "MEMORY": 1
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -446,8 +446,8 @@
    "TIMEOUT": 1
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -462,13 +462,14 @@
  },
  "parse-spinach": {
   "counts": {
-   "PASS": 1954,
-   "FAIL": 117,
-   "TIMEOUT": 3
+   "PASS": 1953,
+   "FAIL": 116,
+   "TIMEOUT": 4,
+   "MEMORY": 1
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -488,8 +489,8 @@
    "CRASH": 5
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -508,8 +509,8 @@
    "FAIL": 49
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -529,8 +530,8 @@
    "CRASH": 3
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -548,8 +549,8 @@
    "ERROR": 420
   },
   "program": "runmat 0.7.8",
-  "date": "2026-12-26",
-  "platform": "Darwin arm64",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
   "limits": {
    "cpu_seconds": 60,
    "memory_gb": 8
@@ -559,6 +560,27 @@
   "workarounds": [],
   "pins": {
    "pulseq": "a7dca975d9a0183f0e11d933b915948c7bf38835"
+  },
+  "files left out (MathWorks notice)": 0
+ },
+ "spinach": {
+  "counts": {
+   "FAIL": 1,
+   "ERROR": 15,
+   "TIMEOUT": 272
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-27",
+  "platform": "Linux x86_64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "spinach": "d56ab3b3c4aa893e13aec603ca0ddf5450b3c048"
   },
   "files left out (MathWorks notice)": 0
  }

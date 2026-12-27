@@ -19,10 +19,11 @@ more, and 🔴 is less than 10%.
 `2026-121` is not a release. It is the branch `integration/2026-121` of RunMat at commit `91dc8762`, built from source with
 Rust 1.90.0, all default features and a static HDF5. The program itself reports version 0.7.4.
 
-The results of `2026-121` come from Linux x86_64. The results of v0.6.2 and v0.7.8 come from macOS arm64, so a difference
-between the columns can also come from the platform. One is known: the Linux computer has no Java, and there both `2026-121`
-and v0.7.8 stop at functions that name Java, also in a branch that does not run. v0.7.8 does not stop there on macOS. All
-136 LTFAT tests of `2026-121` stop for this reason.
+The results of v0.7.8 and `2026-121` come from the same Linux x86_64 computer. The results of v0.6.2 come from macOS arm64.
+v0.7.8 ran on both platforms, without Spinach on macOS. The same package tests and Octave test blocks pass on both; two
+behaviors and five files of the parse checks pass only on macOS. The files stop at the limit of time or memory. The two behaviors need no Java on macOS, but the Linux
+computer has no Java, and there both versions stop at functions that name Java, also in a branch that does not run. All 136
+LTFAT tests of `2026-121` stop for this reason.
 
 <!-- results:begin -->
 
@@ -52,7 +53,7 @@ and v0.7.8 stop at functions that name Java, also in a branch that does not run.
 | [`expm`, `logm` and `orth` exist](BEHAVIORS.md#matrix-exponential) | 8 | 205 | 🟠 error | 🟠 error | 🟠 error | 🟢 yes |
 | [A file that is not used does not stop the other functions of its folder](BEHAVIORS.md#unused-file-with-java-or-library-call) | 11 | 177 | 🟢 yes | 🟠 error | 🟢 yes | 🟢 yes |
 | [An anonymous function can pass `varargin{:}` to another function](BEHAVIORS.md#anonymous-varargin) | 12 | 174 | 🟠 error | 🟠 error | 🟢 yes | 🟢 yes |
-| **All examples that are correct** | | | **8 of 57** | **16 of 57** | **30 of 57** | **55 of 57** |
+| **All examples that are correct** | | | **8 of 57** | **14 of 57** | **30 of 57** | **55 of 57** |
 
 All behaviors, each with an example: [BEHAVIORS.md](BEHAVIORS.md).
 
@@ -60,7 +61,7 @@ All behaviors, each with an example: [BEHAVIORS.md](BEHAVIORS.md).
 
 | Package | v0.6.2 | v0.7.8 | 2026-121 |
 |---|---:|---:|---:|
-| spinach | 🔴 0 / 288 (0.0%) | ⚪ not run | 🔴 17 / 288 (5.9%) |
+| spinach | 🔴 0 / 288 (0.0%) | 🔴 0 / 288 (0.0%) | 🔴 17 / 288 (5.9%) |
 | chebfun | 🔴 0 / 1102 (0.0%) | 🔴 1 / 1102 (0.1%) | 🔴 1 / 1102 (0.1%) |
 | matpower | 🔴 0 / 102 (0.0%) | 🔴 0 / 102 (0.0%) | 🔴 0 / 102 (0.0%) |
 | cosmomvpa | 🔴 0 / 152 (0.0%) | 🔴 0 / 152 (0.0%) | 🔴 0 / 152 (0.0%) |
@@ -68,14 +69,14 @@ All behaviors, each with an example: [BEHAVIORS.md](BEHAVIORS.md).
 | easyspin | 🔴 0 / 1280 (0.0%) | 🔴 0 / 1280 (0.0%) | 🟡 279 / 1280 (21.8%) |
 | jsonlab | 🔴 0 / 62 (0.0%) | 🔴 0 / 62 (0.0%) | 🟡 12 / 73 (16.4%) |
 | pulseq | 🔴 0 / 420 (0.0%) | 🔴 0 / 420 (0.0%) | 🟡 50 / 420 (11.9%) |
-| **Total** | 🔴 **0 / 3542 (0.0%)** | ⚪ not complete | 🟡 **359 / 3553 (10.1%)** |
+| **Total** | 🔴 **0 / 3542 (0.0%)** | 🔴 **1 / 3542 (0.0%)** | 🟡 **359 / 3553 (10.1%)** |
 
 All outcomes of these tests:
 
 | Version | 🟢 PASS | 🔴 FAIL | 🟠 ERROR | 🟠 CRASH | 🟠 TIMEOUT | 🟠 MEMORY | ⚪ SKIP |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | v0.6.2 | 0 | 0 | 3542 | 0 | 0 | 0 | 6 |
-| v0.7.8 | 1 | 0 | 3253 | 0 | 0 | 0 | 6 |
+| v0.7.8 | 1 | 1 | 3268 | 0 | 272 | 0 | 6 |
 | 2026-121 | 359 | 83 | 2443 | 27 | 640 | 1 | 6 |
 
 ### Test blocks of GNU Octave
@@ -120,25 +121,25 @@ All outcomes of these tests:
 
 | Package | v0.6.2 | v0.7.8 | 2026-121 |
 |---|---:|---:|---:|
-| spinach | 🟡 1567 / 2074 (75.6%) | 🟢 1954 / 2074 (94.2%) | 🟢 2033 / 2074 (98.0%) |
-| chebfun | 🟡 2789 / 3435 (81.2%) | 🟡 2982 / 3435 (86.8%) | 🟢 3149 / 3435 (91.7%) |
+| spinach | 🟡 1567 / 2074 (75.6%) | 🟢 1953 / 2074 (94.2%) | 🟢 2033 / 2074 (98.0%) |
+| chebfun | 🟡 2789 / 3435 (81.2%) | 🟡 2981 / 3435 (86.8%) | 🟢 3149 / 3435 (91.7%) |
 | matpower | 🟡 180 / 990 (18.2%) | 🟡 279 / 990 (28.2%) | 🟢 932 / 990 (94.1%) |
 | cosmomvpa | 🟡 47 / 341 (13.8%) | 🟡 48 / 341 (14.1%) | 🟢 329 / 341 (96.5%) |
 | moxunit | 🔴 2 / 137 (1.5%) | 🔴 2 / 137 (1.5%) | 🟢 137 / 137 (100.0%) |
 | ltfat | 🟡 122 / 1072 (11.4%) | 🟡 132 / 1072 (12.3%) | 🟢 1042 / 1072 (97.2%) |
 | unlocbox | 🟡 169 / 227 (74.4%) | 🟡 178 / 227 (78.4%) | 🟢 221 / 227 (97.4%) |
-| easyspin | 🟡 523 / 1733 (30.2%) | 🟡 613 / 1733 (35.4%) | 🟢 1710 / 1733 (98.7%) |
+| easyspin | 🟡 523 / 1733 (30.2%) | 🟡 611 / 1733 (35.3%) | 🟢 1710 / 1733 (98.7%) |
 | jsonlab | 🔴 7 / 101 (6.9%) | 🔴 7 / 101 (6.9%) | 🟢 97 / 101 (96.0%) |
 | pulseq | 🟡 144 / 231 (62.3%) | 🟡 204 / 231 (88.3%) | 🟢 227 / 231 (98.3%) |
 | yalmip | 🔴 34 / 1710 (2.0%) | 🔴 45 / 1710 (2.6%) | 🟢 1695 / 1710 (99.1%) |
 | cvx | 🔴 41 / 554 (7.4%) | 🟡 106 / 554 (19.1%) | 🟡 474 / 554 (85.6%) |
 | export_fig | 🟡 14 / 18 (77.8%) | 🟡 16 / 18 (88.9%) | 🟡 16 / 18 (88.9%) |
 | robotics | 🟡 232 / 466 (49.8%) | 🟡 263 / 466 (56.4%) | 🟢 442 / 466 (94.8%) |
-| fieldtrip | 🔴 365 / 5333 (6.8%) | 🔴 442 / 5333 (8.3%) | 🟢 5047 / 5333 (94.6%) |
+| fieldtrip | 🔴 365 / 5333 (6.8%) | 🔴 441 / 5333 (8.3%) | 🟢 5047 / 5333 (94.6%) |
 | eeglab | 🔴 28 / 656 (4.3%) | 🔴 34 / 656 (5.2%) | 🟡 462 / 656 (70.4%) |
 | spm12 | 🔴 270 / 4147 (6.5%) | 🔴 335 / 4147 (8.1%) | 🟡 3721 / 4147 (89.7%) |
 | mtex | 🟡 1756 / 3433 (51.2%) | 🟡 2079 / 3433 (60.6%) | 🟢 3224 / 3433 (93.9%) |
-| **Total** | 🟡 **8290 / 26658 (31.1%)** | 🟡 **9719 / 26658 (36.5%)** | 🟢 **24958 / 26658 (93.6%)** |
+| **Total** | 🟡 **8290 / 26658 (31.1%)** | 🟡 **9714 / 26658 (36.4%)** | 🟢 **24958 / 26658 (93.6%)** |
 
 The most frequent causes: [v0.6.2](results/v0.6.2/GAPS.md), [v0.7.8](results/v0.7.8/GAPS.md), [2026-121](results/2026-121/GAPS.md).
 

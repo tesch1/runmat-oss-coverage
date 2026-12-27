@@ -276,6 +276,7 @@
 @diskfun/waterfall.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 29
 @diskfunv/roots.m	FAIL	expected 'end' < line 20
 @domain/merge.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 42
+@expinteg/computeCoeffs.m	MEMORY	stopped at the limit of 8 GB
 @fun/extractBoundaryRoots.m	FAIL	expected 'end' < line 41
 @functionalBlock/functionalBlock.m	FAIL	dynamic output count is not supported for expanded nested semantic calls < line 131
 @linop/cat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `)` < line 8
@@ -385,7 +386,7 @@ conformal.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end`
 conformal2.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 63
 cumsummat.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 40
 diffmat.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 592
-lagpts.m	TIMEOUT	stopped at the limit of 60 s
+lagpts.m	MEMORY	stopped at the limit of 8 GB
 legpoly.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 74
 phaseplot.m	FAIL	'axis' command syntax does not support 'square'; found ` ` < line 101
 ratinterp.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 178
