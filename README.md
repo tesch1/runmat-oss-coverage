@@ -51,7 +51,7 @@ All behaviors, each with an example: [BEHAVIORS.md](BEHAVIORS.md).
 | Package | v0.6.2 | v0.7.8 |
 |---|---:|---:|
 | spinach | 0 / 288 (0.0%) | not run |
-| chebfun | 0 / 1102 (0.0%) | not run |
+| chebfun | 0 / 1102 (0.0%) | 1 / 1102 (0.1%) |
 | matpower | 0 / 102 (0.0%) | 0 / 102 (0.0%) |
 | cosmomvpa | 0 / 152 (0.0%) | 0 / 152 (0.0%) |
 | ltfat | 0 / 136 (0.0%) | 0 / 136 (0.0%) |
@@ -65,45 +65,45 @@ All outcomes of these tests:
 | Version | PASS | FAIL | ERROR | CRASH | TIMEOUT | MEMORY | SKIP |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | v0.6.2 | 0 | 0 | 3542 | 0 | 0 | 0 | 6 |
-| v0.7.8 | 0 | 0 | 2152 | 0 | 0 | 0 | 6 |
+| v0.7.8 | 1 | 0 | 3253 | 0 | 0 | 0 | 6 |
 
 ### Test blocks of GNU Octave
 
 | Octave source folder | v0.6.2 | v0.7.8 |
 |---|---:|---:|
-| liboctinterp/corefcn | 1946 / 3996 (48.7%) | not run |
-| liboctinterp/dldfcn | 8 / 18 (44.4%) | not run |
-| liboctinterp/graphics | 0 / 7 (0.0%) | not run |
-| liboctinterp/interp | 20 / 118 (16.9%) | not run |
-| liboctinterp/octave-value | 98 / 196 (50.0%) | not run |
-| liboctinterp/parse-tree | 16 / 218 (7.3%) | not run |
-| scripts/+containers | 21 / 44 (47.7%) | not run |
-| scripts/+matlab | 0 / 47 (0.0%) | not run |
-| scripts/@ftp | 14 / 14 (100.0%) | not run |
-| scripts/audio | 13 / 63 (20.6%) | not run |
-| scripts/elfun | 22 / 83 (26.5%) | not run |
-| scripts/general | 603 / 1320 (45.7%) | not run |
-| scripts/geometry | 0 / 125 (0.0%) | not run |
-| scripts/image | 159 / 461 (34.5%) | not run |
-| scripts/io | 13 / 14 (92.9%) | not run |
-| scripts/linear-algebra | 148 / 466 (31.8%) | not run |
-| scripts/miscellaneous | 198 / 426 (46.5%) | not run |
-| scripts/ode | 25 / 157 (15.9%) | not run |
-| scripts/optimization | 29 / 95 (30.5%) | not run |
-| scripts/path | 0 / 3 (0.0%) | not run |
-| scripts/plot | 191 / 655 (29.2%) | not run |
-| scripts/polynomial | 98 / 254 (38.6%) | not run |
-| scripts/profiler | 0 / 11 (0.0%) | not run |
-| scripts/set | 131 / 306 (42.8%) | not run |
-| scripts/signal | 82 / 348 (23.6%) | not run |
-| scripts/sparse | 51 / 251 (20.3%) | not run |
-| scripts/specfun | 70 / 434 (16.1%) | not run |
-| scripts/special-matrix | 13 / 186 (7.0%) | not run |
-| scripts/statistics | 702 / 1564 (44.9%) | not run |
-| scripts/strings | 230 / 399 (57.6%) | not run |
-| scripts/time | 56 / 160 (35.0%) | not run |
-| test | 948 / 3797 (25.0%) | not run |
-| **Total** | 5905 / 16236 (36.4%) | not run |
+| liboctinterp/corefcn | 1946 / 3996 (48.7%) | 2538 / 3996 (63.5%) |
+| liboctinterp/dldfcn | 8 / 18 (44.4%) | 9 / 18 (50.0%) |
+| liboctinterp/graphics | 0 / 7 (0.0%) | 0 / 7 (0.0%) |
+| liboctinterp/interp | 20 / 118 (16.9%) | 46 / 118 (39.0%) |
+| liboctinterp/octave-value | 98 / 196 (50.0%) | 147 / 196 (75.0%) |
+| liboctinterp/parse-tree | 16 / 218 (7.3%) | 194 / 218 (89.0%) |
+| scripts/+containers | 21 / 44 (47.7%) | 21 / 44 (47.7%) |
+| scripts/+matlab | 0 / 47 (0.0%) | 0 / 47 (0.0%) |
+| scripts/@ftp | 14 / 14 (100.0%) | 14 / 14 (100.0%) |
+| scripts/audio | 13 / 63 (20.6%) | 17 / 63 (27.0%) |
+| scripts/elfun | 22 / 83 (26.5%) | 50 / 83 (60.2%) |
+| scripts/general | 603 / 1320 (45.7%) | 716 / 1320 (54.2%) |
+| scripts/geometry | 0 / 125 (0.0%) | 12 / 125 (9.6%) |
+| scripts/image | 159 / 461 (34.5%) | 185 / 461 (40.1%) |
+| scripts/io | 13 / 14 (92.9%) | 13 / 14 (92.9%) |
+| scripts/linear-algebra | 148 / 466 (31.8%) | 171 / 466 (36.7%) |
+| scripts/miscellaneous | 198 / 426 (46.5%) | 316 / 426 (74.2%) |
+| scripts/ode | 25 / 157 (15.9%) | 37 / 157 (23.6%) |
+| scripts/optimization | 29 / 95 (30.5%) | 59 / 95 (62.1%) |
+| scripts/path | 0 / 3 (0.0%) | 0 / 3 (0.0%) |
+| scripts/plot | 191 / 655 (29.2%) | 236 / 655 (36.0%) |
+| scripts/polynomial | 98 / 254 (38.6%) | 125 / 254 (49.2%) |
+| scripts/profiler | 0 / 11 (0.0%) | 3 / 11 (27.3%) |
+| scripts/set | 131 / 306 (42.8%) | 170 / 306 (55.6%) |
+| scripts/signal | 82 / 348 (23.6%) | 103 / 348 (29.6%) |
+| scripts/sparse | 51 / 251 (20.3%) | 71 / 251 (28.3%) |
+| scripts/specfun | 70 / 434 (16.1%) | 87 / 434 (20.0%) |
+| scripts/special-matrix | 13 / 186 (7.0%) | 21 / 186 (11.3%) |
+| scripts/statistics | 702 / 1564 (44.9%) | 989 / 1564 (63.2%) |
+| scripts/strings | 230 / 399 (57.6%) | 257 / 399 (64.4%) |
+| scripts/time | 56 / 160 (35.0%) | 96 / 160 (60.0%) |
+| test | 948 / 3797 (25.0%) | 1464 / 3797 (38.6%) |
+| **Total** | 5905 / 16236 (36.4%) | 8167 / 16236 (50.3%) |
 
 ### Files that parse and compile
 
@@ -121,12 +121,13 @@ All outcomes of these tests:
 | pulseq | 144 / 231 (62.3%) | 204 / 231 (88.3%) |
 | yalmip | 34 / 1710 (2.0%) | 45 / 1710 (2.6%) |
 | cvx | 41 / 554 (7.4%) | 106 / 554 (19.1%) |
-| export_fig | 14 / 18 (77.8%) | not run |
-| robotics | 232 / 466 (49.8%) | not run |
-| fieldtrip | 365 / 5333 (6.8%) | not run |
-| eeglab | 28 / 656 (4.3%) | not run |
-| spm12 | 270 / 4147 (6.5%) | not run |
-| **Total** | **6534 / 23225 (28.1%)** | not complete |
+| export_fig | 14 / 18 (77.8%) | 16 / 18 (88.9%) |
+| robotics | 232 / 466 (49.8%) | 263 / 466 (56.4%) |
+| fieldtrip | 365 / 5333 (6.8%) | 442 / 5333 (8.3%) |
+| eeglab | 28 / 656 (4.3%) | 34 / 656 (5.2%) |
+| spm12 | 270 / 4147 (6.5%) | 335 / 4147 (8.1%) |
+| mtex | 1756 / 3433 (51.2%) | 2079 / 3433 (60.6%) |
+| **Total** | **8290 / 26658 (31.1%)** | **9719 / 26658 (36.5%)** |
 
 The most frequent causes: [v0.6.2](results/v0.6.2/GAPS.md), [v0.7.8](results/v0.7.8/GAPS.md).
 

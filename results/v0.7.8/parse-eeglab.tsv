@@ -1,0 +1,622 @@
+eeglab.m	FAIL	expected 'end' < line 2293
+functions/@eegobj/display.m	FAIL	expected 'end' < line 17
+functions/@eegobj/eegobj.m	FAIL	expected 'end' < line 15
+functions/@eegobj/fieldnames.m	FAIL	expected 'end' < line 4
+functions/@eegobj/horzcat2.m	FAIL	expected 'end' < line 6
+functions/@eegobj/isfield.m	FAIL	expected 'end' < line 4
+functions/@eegobj/isstruct.m	FAIL	expected 'end' < line 4
+functions/@eegobj/length.m	FAIL	expected 'end' < line 15
+functions/@eegobj/orderfields.m	FAIL	expected 'end' < line 6
+functions/@eegobj/rmfield.m	FAIL	expected 'end' < line 5
+functions/@eegobj/subsasgn.m	FAIL	expected 'end' < line 69
+functions/@eegobj/subsref.m	FAIL	expected 'end' < line 48
+functions/@memmapdata/display.m	FAIL	expected 'end' < line 48
+functions/@memmapdata/double.m	FAIL	expected 'end' < line 4
+functions/@memmapdata/end.m	FAIL	expected identifier; expected identifier; found `end` < line 32
+functions/@memmapdata/isnumeric.m	FAIL	expected 'end' < line 35
+functions/@memmapdata/length.m	FAIL	expected 'end' < line 35
+functions/@memmapdata/memmapdata.m	FAIL	expected 'end' < line 70
+functions/@memmapdata/ndims.m	FAIL	expected 'end' < line 43
+functions/@memmapdata/reshape.m	FAIL	expected 'end' < line 57
+functions/@memmapdata/size.m	FAIL	expected ']'; found `s2` < line 32
+functions/@memmapdata/subsasgn.m	FAIL	expected 'end' < line 60
+functions/@memmapdata/subsref.m	FAIL	expected 'end' < line 132
+functions/@memmapdata/sum.m	FAIL	expected 'end' < line 76
+functions/@mmo/binaryopp.m	FAIL	expected 'end' < line 34
+functions/@mmo/bsxfun.m	FAIL	expected 'end' < line 29
+functions/@mmo/changefile.m	FAIL	expected 'end' < line 8
+functions/@mmo/checkcopies_local.m	FAIL	expected 'end' < line 22
+functions/@mmo/checkworkspace.m	FAIL	expected 'end' < line 62
+functions/@mmo/ctranspose.m	FAIL	expected 'end' < line 41
+functions/@mmo/display.m	FAIL	expected 'end' < line 38
+functions/@mmo/double.m	FAIL	expected 'end' < line 4
+functions/@mmo/end.m	FAIL	expected identifier; expected identifier; found `end` < line 32
+functions/@mmo/fft.m	FAIL	expected 'end' < line 4
+functions/@mmo/isnumeric.m	FAIL	expected 'end' < line 35
+functions/@mmo/length.m	FAIL	expected 'end' < line 35
+functions/@mmo/mmo.m	FAIL	expected member name after '.'; expected identifier; found `persistent` < line 141
+functions/@mmo/ndims.m	FAIL	expected 'end' < line 37
+functions/@mmo/permute.m	FAIL	expected 'end' < line 66
+functions/@mmo/reshape.m	FAIL	expected 'end' < line 51
+functions/@mmo/size.m	FAIL	expected ']'; found `varargout` < line 32
+functions/@mmo/subsasgn.m	FAIL	expected member name after '.'; expected identifier; found `persistent` < line 64
+functions/@mmo/subsasgn_old.m	FAIL	expected member name after '.'; expected identifier; found `persistent` < line 84
+functions/@mmo/subsref.m	FAIL	expected 'end' < line 94
+functions/@mmo/sum.m	FAIL	expected 'end' < line 48
+functions/@mmo/transpose.m	FAIL	expected 'end' < line 6
+functions/@mmo/unitaryopp.m	FAIL	expected 'end' < line 25
+functions/@mmo/var.m	FAIL	expected 'end' < line 56
+functions/adminfunc/biosigpathfirst.m	FAIL	expected 'end' < line 11
+functions/adminfunc/biosigpathlast.m	FAIL	expected 'end' < line 10
+functions/adminfunc/eeg_cache.m	FAIL	expected ']'; found `data` < line 54
+functions/adminfunc/eeg_checkchanlocs.m	FAIL	expected 'end' < line 372
+functions/adminfunc/eeg_checkset.m	FAIL	expected ']'; found `tmpind` < line 369
+functions/adminfunc/eeg_eval.m	FAIL	expected 'end' < line 193
+functions/adminfunc/eeg_getdatact.m	FAIL	expected 'end' < line 350
+functions/adminfunc/eeg_getversion.m	FAIL	expected 'end' < line 54
+functions/adminfunc/eeg_global.m	FAIL	expected member name after '.'; expected identifier; found `global` < line 51
+functions/adminfunc/eeg_hist.m	FAIL	expected 'end' < line 58
+functions/adminfunc/eeg_readoptions.m	FAIL	expected ']'; found `str` < line 85
+functions/adminfunc/eeg_retrieve.m	FAIL	expected 'end' < line 97
+functions/adminfunc/eeg_store.m	FAIL	expected 'end' < line 179
+functions/adminfunc/eegh.m	FAIL	expected 'end' < line 149
+functions/adminfunc/eeglab_error.m	FAIL	expected ']'; found `tmplasterr` < line 42
+functions/adminfunc/eeglab_execmenu.m	FAIL	expected 'end' < line 102
+functions/adminfunc/eeglab_update.m	FAIL	expected 'end' < line 396
+functions/adminfunc/eeglab_warning.m	FAIL	expected 'end' < line 48
+functions/adminfunc/error_bc.m	FAIL	expected 'end' < line 3
+functions/adminfunc/gethelpvar.m	FAIL	expected 'end' < line 320
+functions/adminfunc/getkeyval.m	FAIL	expected 'end' < line 147
+functions/adminfunc/gettext.m	FAIL	expected 'end' < line 90
+functions/adminfunc/hlp_argstruct2linearcell.m	FAIL	expected 'end' < line 68
+functions/adminfunc/intersect_bc.m	FAIL	expected 'end' < line 57
+functions/adminfunc/is_sccn.m	FAIL	expected 'end' < line 15
+functions/adminfunc/iseeglabdeployed.m	FAIL	expected 'end' < line 8
+functions/adminfunc/ismatlab.m	FAIL	expected 'end' < line 4
+functions/adminfunc/ismember_bc.m	FAIL	expected 'end' < line 57
+functions/adminfunc/plugin_askinstall.m	FAIL	expected 'end' < line 100
+functions/adminfunc/plugin_extract.m	FAIL	expected 'end' < line 34
+functions/adminfunc/plugin_getweb.m	FAIL	expected 'end' < line 154
+functions/adminfunc/plugin_install.m	FAIL	expected 'end' < line 139
+functions/adminfunc/plugin_menu.m	FAIL	expected 'end' < line 272
+functions/adminfunc/plugin_movepath.m	FAIL	expected 'end' < line 137
+functions/adminfunc/plugin_remove.m	FAIL	expected 'end' < line 48
+functions/adminfunc/plugin_search.m	FAIL	expected 'end' < line 72
+functions/adminfunc/plugin_status.m	FAIL	expected 'end' < line 93
+functions/adminfunc/plugin_uifilter.m	FAIL	expected 'end' < line 69
+functions/adminfunc/plugin_uiupdate.m	FAIL	expected 'end' < line 91
+functions/adminfunc/pop_delset.m	FAIL	expected 'end' < line 93
+functions/adminfunc/pop_editoptions.m	FAIL	expected 'end' < line 343
+functions/adminfunc/pop_rejmenu.m	FAIL	expected 'end' < line 391
+functions/adminfunc/removepath.m	FAIL	expected 'end' < line 45
+functions/adminfunc/setdiff_bc.m	FAIL	expected 'end' < line 57
+functions/adminfunc/union_bc.m	FAIL	expected 'end' < line 57
+functions/adminfunc/unique_bc.m	FAIL	expected 'end' < line 57
+functions/adminfunc/vararg2str.m	FAIL	expected 'end' < line 254
+functions/guifunc/errordlg2.m	FAIL	expected 'end' < line 56
+functions/guifunc/finputcheck.m	FAIL	expected 'end' < line 275
+functions/guifunc/inputdlg2.m	FAIL	expected 'end' < line 105
+functions/guifunc/inputgui.m	FAIL	expected 'end' < line 378
+functions/guifunc/listdlg2.m	FAIL	expected 'end' < line 131
+functions/guifunc/questdlg2.m	FAIL	expected 'end' < line 103
+functions/guifunc/supergui.m	FAIL	expected ']'; found `posy` < line 250
+functions/guifunc/warndlg2.m	FAIL	expected 'end' < line 44
+functions/miscfunc/abspeak.m	FAIL	expected 'end' < line 81
+functions/miscfunc/arrow.m	FAIL	expected 'end' < line 7
+functions/miscfunc/averef.m	FAIL	expected 'end' < line 92
+functions/miscfunc/brainstorm2eeglab.m	FAIL	expected 'end' < line 140
+functions/miscfunc/caliper.m	FAIL	expected ']'; found `i` < line 155
+functions/miscfunc/chanproj.m	FAIL	expected ']'; found `c` < line 184
+functions/miscfunc/cleanvarname.m	FAIL	expected 'end' < line 63
+functions/miscfunc/compareeeglabdistrib.m	FAIL	expected 'end' < line 68
+functions/miscfunc/compdsp.m	FAIL	expected 'end' < line 274
+functions/miscfunc/compheads.m	FAIL	expected 'end' < line 221
+functions/miscfunc/compile_eeglab.m	FAIL	expected ']'; found `fieldt` < line 80
+functions/miscfunc/compmap.m	FAIL	expected 'end' < line 299
+functions/miscfunc/compplot.m	FAIL	expected ']'; found `plotframe` < line 93
+functions/miscfunc/compsort.m	FAIL	expected ']'; found `windex` < line 216
+functions/miscfunc/convolve.m	FAIL	expected 'end' < line 66
+functions/miscfunc/corrimage.m	FAIL	expected ']'; found `sortorder` < line 161
+functions/miscfunc/covary.m	FAIL	expected 'end' < line 51
+functions/miscfunc/crossfold.m	FAIL	expected 'end' < line 548
+functions/miscfunc/crossfreq.m	FAIL	expected ']'; found `freqs1` < line 220
+functions/miscfunc/datlim.m	FAIL	expected 'end' < line 56
+functions/miscfunc/del2map.m	FAIL	expected ']'; found `lb` < line 76
+functions/miscfunc/dendhier.m	FAIL	expected 'end' < line 42
+functions/miscfunc/dendplot.m	FAIL	expected 'end' < line 79
+functions/miscfunc/detectmalware.m	FAIL	expected 'end' < line 75
+functions/miscfunc/difftopo.m	FAIL	expected 'end' < line 101
+functions/miscfunc/eeg_ms2f.m	FAIL	expected 'end' < line 48
+functions/miscfunc/eegdraw.m	FAIL	expected 'end' < line 134
+functions/miscfunc/eegdrawg.m	FAIL	expected 'end' < line 114
+functions/miscfunc/eegmovie.m	FAIL	expected 'end' < line 301
+functions/miscfunc/eegplotgold.m	FAIL	expected ']'; found `c` < line 144
+functions/miscfunc/eegplotold.m	FAIL	expected 'end' < line 1026
+functions/miscfunc/eegplotsold.m	FAIL	expected ']'; found `c` < line 166
+functions/miscfunc/envproj.m	FAIL	expected ']'; found `c` < line 222
+functions/miscfunc/erpregout.m	FAIL	expected ']'; found `begpoint` < line 78
+functions/miscfunc/erpregoutfunc.m	FAIL	expected 'end' < line 50
+functions/miscfunc/eucl.m	FAIL	expected 'end' < line 111
+functions/miscfunc/fastregress.m	FAIL	expected 'end' < line 102
+functions/miscfunc/fieldtrip2eeglab.m	FAIL	expected 'end' < line 141
+functions/miscfunc/fillcurves.m	FAIL	expected 'end' < line 127
+functions/miscfunc/gabor2d.m	FAIL	expected 'end' < line 121
+functions/miscfunc/gauss.m	FAIL	expected 'end' < line 24
+functions/miscfunc/gauss2d.m	FAIL	expected 'end' < line 90
+functions/miscfunc/gauss3d.m	FAIL	expected 'end' < line 100
+functions/miscfunc/getallmenus.m	FAIL	expected ']'; found `nbtmp` < line 62
+functions/miscfunc/getallmenuseeglab.m	FAIL	expected ']'; found `nbtmp` < line 62
+functions/miscfunc/getipsph.m	FAIL	expected 'end' < line 89
+functions/miscfunc/getmfilelist.m	FAIL	expected 'end' < line 57
+functions/miscfunc/gradmap.m	FAIL	expected ']'; found `horizidx` < line 80
+functions/miscfunc/gradplot.m	FAIL	expected ']'; found `labels` < line 65
+functions/miscfunc/headmovie.m	FAIL	expected 'end' < line 286
+functions/miscfunc/help2html2.m	FAIL	expected ']'; found `strrm` < line 224
+functions/miscfunc/helpforexe.m	FAIL	expected 'end' < line 118
+functions/miscfunc/hist2.m	FAIL	expected 'end' < line 75
+functions/miscfunc/hungarian.m	FAIL	expected 'end' < line 468
+functions/miscfunc/imagescloglog.m	FAIL	expected 'end' < line 128
+functions/miscfunc/imagesclogy.m	FAIL	expected 'end' < line 104
+functions/miscfunc/kmeans_st.m	FAIL	expected 'end' < line 244
+functions/miscfunc/laplac2d.m	FAIL	expected 'end' < line 91
+functions/miscfunc/lapplot.m	FAIL	expected ']'; found `horizidx` < line 86
+functions/miscfunc/loadelec.m	FAIL	expected ']'; found `c` < line 60
+functions/miscfunc/loc_subsets.m	FAIL	expected ']'; found `idx` < line 80
+functions/miscfunc/logimagesc.m	FAIL	expected ']'; found `meshf` < line 75
+functions/miscfunc/loglike.m	FAIL	expected 'end' < line 43
+functions/miscfunc/logspec.m	FAIL	expected 'end' < line 168
+functions/miscfunc/make_timewarp.m	FAIL	expected ']'; found `resultEventNumbers` < line 178
+functions/miscfunc/makeelec.m	FAIL	expected 'end' < line 113
+functions/miscfunc/makehelpfiles.m	FAIL	expected 'end' < line 102
+functions/miscfunc/makehtml.m	FAIL	expected 'end' < line 332
+functions/miscfunc/mapcorr.m	FAIL	expected ']'; found `idx2` < line 150
+functions/miscfunc/matcorr.m	FAIL	expected ']'; found `idx2` < line 133
+functions/miscfunc/matperm.m	FAIL	expected 'end' < line 101
+functions/miscfunc/means.m	FAIL	expected 'end' < line 69
+functions/miscfunc/nan_std.m	FAIL	expected 'end' < line 52
+functions/miscfunc/numdim.m	FAIL	expected ']'; found `d` < line 61
+functions/miscfunc/pcexpand.m	FAIL	expected 'end' < line 74
+functions/miscfunc/pcsquash.m	FAIL	expected 'end' < line 93
+functions/miscfunc/perminv.m	FAIL	expected 'end' < line 59
+functions/miscfunc/plotproj.m	FAIL	expected 'end' < line 189
+functions/miscfunc/promax.m	FAIL	expected 'end' < line 167
+functions/miscfunc/qrtimax.m	FAIL	expected ']'; found `index` < line 186
+functions/miscfunc/read_rdf.m	FAIL	expected 'end' < line 103
+functions/miscfunc/readlocsold.m	FAIL	expected ']'; found `csi` < line 80
+functions/miscfunc/replace_in_all_files.m	FAIL	expected 'end' < line 59
+functions/miscfunc/rmart.m	FAIL	expected 'end' < line 214
+functions/miscfunc/rmsave.m	FAIL	expected 'end' < line 65
+functions/miscfunc/rotatematlab.m	FAIL	expected 'end' < line 6
+functions/miscfunc/runicalowmem.m	FAIL	expected ']'; found `frames` < line 148
+functions/miscfunc/runicatest.m	FAIL	expected ']'; found `frames` < line 147
+functions/miscfunc/runpca.m	FAIL	expected 'end' < line 114
+functions/miscfunc/runpca2.m	FAIL	expected 'end' < line 82
+functions/miscfunc/scanfold.m	FAIL	expected ']'; found `tmpres` < line 57
+functions/miscfunc/seemovie.m	FAIL	expected 'end' < line 92
+functions/miscfunc/setfont.m	FAIL	expected 'end' < line 113
+functions/miscfunc/shortread.m	FAIL	expected 'end' < line 89
+functions/miscfunc/show_events.m	FAIL	'axis' command syntax does not support 'normal'; found `;` < line 186
+functions/miscfunc/testica.m	FAIL	expected 'end' < line 268
+functions/miscfunc/textgui.m	FAIL	expected 'end' < line 184
+functions/miscfunc/tftopo.m	FAIL	expected ']'; found `tfi` < line 275
+functions/miscfunc/timefrq.m	FAIL	expected 'end' < line 416
+functions/miscfunc/topoimage.m	FAIL	expected ']'; found `c` < line 216
+functions/miscfunc/unique_cell_string.m	FAIL	expected 'end' < line 29
+functions/miscfunc/uniquef.m	FAIL	expected 'end' < line 83
+functions/miscfunc/upgma.m	FAIL	expected 'end' < line 101
+functions/miscfunc/varimax.m	FAIL	expected ']'; found `index` < line 143
+functions/miscfunc/varsort.m	FAIL	expected 'end' < line 103
+functions/miscfunc/vectdata.m	FAIL	expected 'end' < line 128
+functions/miscfunc/zica.m	FAIL	expected 'end' < line 122
+functions/popfunc/eeg_addnewevents.m	FAIL	expected ']'; found `order` < line 146
+functions/popfunc/eeg_amplitudearea.m	FAIL	expected ']'; found `ind1` < line 49
+functions/popfunc/eeg_boundarytype.m	FAIL	expected 'end' < line 76
+functions/popfunc/eeg_chaninds.m	FAIL	expected 'end' < line 49
+functions/popfunc/eeg_compare.m	FAIL	expected 'end' < line 180
+functions/popfunc/eeg_context.m	FAIL	expected 'end' < line 679
+functions/popfunc/eeg_decodechan.m	FAIL	expected 'end' < line 173
+functions/popfunc/eeg_dipselect.m	FAIL	expected 'end' < line 108
+functions/popfunc/eeg_eegrej.m	FAIL	expected ']'; found `com` < line 82
+functions/popfunc/eeg_emptyset.m	FAIL	expected 'end' < line 105
+functions/popfunc/eeg_epoch2continuous.m	FAIL	expected 'end' < line 64
+functions/popfunc/eeg_epochformat.m	FAIL	expected 'end' < line 219
+functions/popfunc/eeg_eventformat.m	FAIL	expected ']'; found `eventfield` < line 83
+functions/popfunc/eeg_eventhist.m	FAIL	expected 'end' < line 187
+functions/popfunc/eeg_eventtable.m	FAIL	expected 'end' < line 175
+functions/popfunc/eeg_eventtypes.m	FAIL	expected ']'; found `i` < line 138
+functions/popfunc/eeg_findboundaries.m	FAIL	expected 'end' < line 75
+functions/popfunc/eeg_getepochevent.m	FAIL	expected 'end' < line 327
+functions/popfunc/eeg_getica.m	FAIL	expected 'end' < line 63
+functions/popfunc/eeg_hedremoveunicode.m	FAIL	expected 'end' < line 101
+functions/popfunc/eeg_import.m	FAIL	expected 'end' < line 152
+functions/popfunc/eeg_insertbound.m	FAIL	expected 'end' < line 160
+functions/popfunc/eeg_insertboundold.m	FAIL	expected 'end' < line 196
+functions/popfunc/eeg_interp.m	FAIL	expected 'end' < line 461
+functions/popfunc/eeg_isboundary.m	FAIL	expected 'end' < line 69
+functions/popfunc/eeg_laplac.m	FAIL	expected 'end' < line 170
+functions/popfunc/eeg_lat2point.m	FAIL	expected 'end' < line 129
+functions/popfunc/eeg_latencyur.m	FAIL	expected 'end' < line 94
+functions/popfunc/eeg_matchchans.m	FAIL	expected ']'; found `ix` < line 91
+functions/popfunc/eeg_mergechan.m	FAIL	expected 'end' < line 80
+functions/popfunc/eeg_mergelocs.m	FAIL	expected ']'; found `warn` < line 43
+functions/popfunc/eeg_mergelocs_diffstruct.m	FAIL	expected ']'; found `warn` < line 42
+functions/popfunc/eeg_multieegplot.m	FAIL	expected 'end' < line 130
+functions/popfunc/eeg_oldica.m	FAIL	expected 'end' < line 133
+functions/popfunc/eeg_point2lat.m	FAIL	expected 'end' < line 103
+functions/popfunc/eeg_pv.m	FAIL	expected ']'; found `b` < line 158
+functions/popfunc/eeg_pvaf.m	FAIL	expected ']'; found `b` < line 159
+functions/popfunc/eeg_regepochs.m	FAIL	expected 'end' < line 202
+functions/popfunc/eeg_rejsuperpose.m	FAIL	expected 'end' < line 138
+functions/popfunc/eeg_rereject.m	FAIL	expected 'end' < line 113
+functions/popfunc/eeg_timeinterp.m	FAIL	expected 'end' < line 98
+functions/popfunc/eeg_topoplot.m	FAIL	expected ']'; found `x` < line 108
+functions/popfunc/eeg_uniformepochinfo.m	FAIL	expected 'end' < line 106
+functions/popfunc/eeg_urlatency.m	FAIL	expected 'end' < line 77
+functions/popfunc/getchanlist.m	FAIL	expected 'end' < line 76
+functions/popfunc/importevent.m	FAIL	expected 'end' < line 436
+functions/popfunc/pop_adjustevents.m	FAIL	expected 'end' < line 210
+functions/popfunc/pop_autorej.m	FAIL	expected ']'; found `rmep` < line 135
+functions/popfunc/pop_averef.m	FAIL	expected ']'; found `EEG` < line 67
+functions/popfunc/pop_biosig.m	FAIL	expected 'end' < line 388
+functions/popfunc/pop_biosig16.m	FAIL	expected 'end' < line 286
+functions/popfunc/pop_biosig16ying.m	FAIL	expected 'end' < line 281
+functions/popfunc/pop_chancenter.m	FAIL	expected 'end' < line 116
+functions/popfunc/pop_chancoresp.m	FAIL	expected ']'; found `g` < line 162
+functions/popfunc/pop_chanedit.m	FAIL	expected ']'; found `chaninfo` < line 299
+functions/popfunc/pop_chanevent.m	FAIL	expected 'end' < line 331
+functions/popfunc/pop_chansel.m	FAIL	expected 'end' < line 173
+functions/popfunc/pop_comments.m	FAIL	expected 'end' < line 195
+functions/popfunc/pop_compareerps.m	FAIL	expected 'end' < line 93
+functions/popfunc/pop_comperp.m	FAIL	expected 'end' < line 555
+functions/popfunc/pop_copyset.m	FAIL	expected 'end' < line 85
+functions/popfunc/pop_crossf.m	FAIL	expected ']'; found `vars` < line 78
+functions/popfunc/pop_editeventfield.m	FAIL	expected 'end' < line 525
+functions/popfunc/pop_editeventvals.m	FAIL	expected 'end' < line 670
+functions/popfunc/pop_editset.m	FAIL	expected ']'; found `lab` < line 350
+functions/popfunc/pop_eegfilt.m	FAIL	expected 'end' < line 260
+functions/popfunc/pop_eegplot.m	FAIL	expected 'end' < line 210
+functions/popfunc/pop_eegthresh.m	FAIL	expected ']'; found `Irej` < line 197
+functions/popfunc/pop_envtopo.m	FAIL	expected 'end' < line 214
+functions/popfunc/pop_epoch.m	FAIL	expected ']'; found `indices` < line 297
+functions/popfunc/pop_erpimage.m	FAIL	expected ']'; found `vars2` < line 224
+functions/popfunc/pop_eventstat.m	FAIL	expected ']'; found `alltypevals` < line 119
+functions/popfunc/pop_expevents.m	FAIL	expected 'end' < line 84
+functions/popfunc/pop_expica.m	FAIL	expected 'end' < line 84
+functions/popfunc/pop_export.m	FAIL	expected 'end' < line 228
+functions/popfunc/pop_fileio.m	FAIL	expected 'end' < line 456
+functions/popfunc/pop_fileiodir.m	FAIL	expected ']'; found `command` < line 91
+functions/popfunc/pop_findmatchingcomps.m	FAIL	expected 'end' < line 166
+functions/popfunc/pop_fusechanrej.m	FAIL	expected 'end' < line 177
+functions/popfunc/pop_headplot.m	FAIL	expected ']'; found `transform` < line 155
+functions/popfunc/pop_icathresh.m	FAIL	expected 'end' < line 298
+functions/popfunc/pop_importdata.m	FAIL	expected ']'; found `newcomments` < line 243
+functions/popfunc/pop_importegimat.m	FAIL	expected ']'; found `com` < line 46
+functions/popfunc/pop_importepoch.m	FAIL	expected 'end' < line 434
+functions/popfunc/pop_importerplab.m	FAIL	expected 'end' < line 240
+functions/popfunc/pop_importevent.m	FAIL	expected 'end' < line 245
+functions/popfunc/pop_importpres.m	FAIL	expected 'end' < line 204
+functions/popfunc/pop_interp.m	FAIL	expected ']'; found `com` < line 58
+functions/popfunc/pop_jointprob.m	FAIL	expected ']'; found `com` < line 114
+functions/popfunc/pop_loadbci.m	FAIL	expected 'end' < line 373
+functions/popfunc/pop_loadset.m	FAIL	expected ']'; found `EEG` < line 174
+functions/popfunc/pop_mergeset.m	FAIL	expected 'end' < line 393
+functions/popfunc/pop_newcrossf.m	FAIL	expected ']'; found `vars` < line 78
+functions/popfunc/pop_newset.m	FAIL	expected ']'; found `EEG` < line 140
+functions/popfunc/pop_newtimef.m	FAIL	expected 'end' < line 381
+functions/popfunc/pop_plotdata.m	FAIL	expected 'end' < line 214
+functions/popfunc/pop_plottopo.m	FAIL	expected 'end' < line 132
+functions/popfunc/pop_prop.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 162
+functions/popfunc/pop_readegi.m	FAIL	expected ']'; found `EEG` < line 114
+functions/popfunc/pop_readlocs.m	FAIL	expected ']'; found `listcolformat` < line 52
+functions/popfunc/pop_readsegegi.m	FAIL	expected ']'; found `tmpdata` < line 81
+functions/popfunc/pop_rejchan.m	FAIL	expected 'end' < line 277
+functions/popfunc/pop_rejchanspec.m	FAIL	expected ']'; found `allrmchan` < line 71
+functions/popfunc/pop_rejcont.m	FAIL	expected 'function' after function modifier; found `=` < line 292
+functions/popfunc/pop_rejepoch.m	FAIL	expected 'end' < line 103
+functions/popfunc/pop_rejkurt.m	FAIL	expected 'end' < line 283
+functions/popfunc/pop_rejspec.m	FAIL	expected 'end' < line 330
+functions/popfunc/pop_rejtrend.m	FAIL	expected ']'; found `tmprejE` < line 177
+functions/popfunc/pop_reref.m	FAIL	expected 'end' < line 488
+functions/popfunc/pop_resample.m	FAIL	expected 'end' < line 462
+functions/popfunc/pop_rmbase.m	FAIL	expected 'end' < line 219
+functions/popfunc/pop_rmdat.m	FAIL	expected 'end' < line 213
+functions/popfunc/pop_runica.m	FAIL	expected 'end' < line 694
+functions/popfunc/pop_runscript.m	FAIL	expected 'end' < line 56
+functions/popfunc/pop_saveh.m	FAIL	expected 'end' < line 91
+functions/popfunc/pop_saveset.m	FAIL	expected 'end' < line 351
+functions/popfunc/pop_select.m	FAIL	expected 'end' < line 832
+functions/popfunc/pop_selectcomps.m	FAIL	'axis' command syntax does not support 'square'; found `;` < line 193
+functions/popfunc/pop_selectevent.m	FAIL	expected ']'; found `I` < line 573
+functions/popfunc/pop_signalstat.m	FAIL	expected 'end' < line 162
+functions/popfunc/pop_snapread.m	FAIL	expected 'end' < line 116
+functions/popfunc/pop_spectopo.m	FAIL	expected 'end' < line 350
+functions/popfunc/pop_subcomp.m	FAIL	expected 'end' < line 237
+functions/popfunc/pop_timef.m	FAIL	expected 'end' < line 237
+functions/popfunc/pop_timtopo.m	FAIL	expected 'end' < line 154
+functions/popfunc/pop_topochansel.m	FAIL	expected ']'; found `dum` < line 83
+functions/popfunc/pop_topoplot.m	FAIL	unexpected token: Assign; found `=` < line 317
+functions/popfunc/pop_writeeeg.m	FAIL	expected 'end' < line 100
+functions/popfunc/pop_writelocs.m	FAIL	expected 'end' < line 191
+functions/sigprocfunc/acsobiro.m	FAIL	expected 'end' < line 146
+functions/sigprocfunc/axcopy.m	FAIL	expected 'end' < line 111
+functions/sigprocfunc/binica.m	FAIL	expected ']'; found `s` < line 460
+functions/sigprocfunc/biosig2eeglab.m	FAIL	expected 'end' < line 447
+functions/sigprocfunc/biosig2eeglabevent.m	FAIL	expected 'end' < line 145
+functions/sigprocfunc/blockave.m	FAIL	expected 'end' < line 102
+functions/sigprocfunc/cart2topo.m	FAIL	expected ']'; found `y` < line 158
+functions/sigprocfunc/cbar.m	FAIL	expected 'end' < line 246
+functions/sigprocfunc/celltomat.m	FAIL	expected 'end' < line 51
+functions/sigprocfunc/chancenter.m	FAIL	expected 'end' < line 126
+functions/sigprocfunc/changeunits.m	FAIL	expected 'end' < line 155
+functions/sigprocfunc/compvar.m	FAIL	expected 'end' < line 81
+functions/sigprocfunc/condstat.m	FAIL	expected 'end' < line 291
+functions/sigprocfunc/convertlocs.m	FAIL	expected 'end' < line 254
+functions/sigprocfunc/copyaxis.m	FAIL	expected 'end' < line 110
+functions/sigprocfunc/coregister.m	FAIL	expected 'end' < line 946
+functions/sigprocfunc/dipoledensity.m	FAIL	expected ']'; found `Y` < line 314
+functions/sigprocfunc/eegfilt.m	FAIL	expected ']'; found `frames` < line 73
+functions/sigprocfunc/eegfiltfft.m	FAIL	expected ']'; found `frames` < line 63
+functions/sigprocfunc/eegplot.m	FAIL	expected ']'; found `tmpind` < line 1164
+functions/sigprocfunc/eegplot2event.m	FAIL	expected 'end' < line 97
+functions/sigprocfunc/eegplot2trial.m	FAIL	Invalid token: '''; found `'` < line 100
+functions/sigprocfunc/eegplot_readkey.m	FAIL	expected 'end' < line 9
+functions/sigprocfunc/eegplotlegacy.m	FAIL	expected ']'; found `tmpind` < line 1133
+functions/sigprocfunc/eegrej.m	FAIL	expected 'end' < line 221
+functions/sigprocfunc/eegthresh.m	FAIL	expected 'end' < line 141
+functions/sigprocfunc/entropy_rej.m	FAIL	expected ']'; found `pnts` < line 85
+functions/sigprocfunc/env.m	FAIL	expected 'end' < line 90
+functions/sigprocfunc/envtopo.m	FAIL	expected ']'; found `varargin` < line 233
+functions/sigprocfunc/epoch.m	FAIL	expected 'end' < line 186
+functions/sigprocfunc/erpimage.m	FAIL	expected ']'; found `A` < line 1396
+functions/sigprocfunc/eventalign.m	FAIL	expected 'end' < line 47
+functions/sigprocfunc/eventlock.m	FAIL	expected ']'; found `medx` < line 156
+functions/sigprocfunc/eyelike.m	FAIL	expected 'end' < line 29
+functions/sigprocfunc/fastif.m	FAIL	expected 'end' < line 51
+functions/sigprocfunc/floatread.m	FAIL	expected 'end' < line 175
+functions/sigprocfunc/floatwrite.m	FAIL	expected ']'; found `fname1` < line 63
+functions/sigprocfunc/forcelocs.m	FAIL	expected ']'; found `chanlocs` < line 135
+functions/sigprocfunc/gettempfolder.m	FAIL	expected 'end' < line 59
+functions/sigprocfunc/headplot.m	FAIL	expected ']'; found `POS` < line 247
+functions/sigprocfunc/icaact.m	FAIL	expected 'end' < line 99
+functions/sigprocfunc/icaproj.m	FAIL	expected 'end' < line 180
+functions/sigprocfunc/icavar.m	FAIL	expected 'end' < line 114
+functions/sigprocfunc/imagesctc.m	FAIL	expected ']'; found `dest` < line 54
+functions/sigprocfunc/isscript.m	FAIL	expected 'end' < line 46
+functions/sigprocfunc/jader.m	FAIL	expected 'end' < line 325
+functions/sigprocfunc/jointprob.m	FAIL	expected ']'; found `pnts` < line 88
+functions/sigprocfunc/kmeanscluster.m	FAIL	expected 'end' < line 118
+functions/sigprocfunc/kurt.m	FAIL	expected 'end' < line 60
+functions/sigprocfunc/loadtxt.m	FAIL	expected ']'; found `inputline` < line 125
+functions/sigprocfunc/lookupchantemplate.m	FAIL	expected 'end' < line 65
+functions/sigprocfunc/matsel.m	FAIL	expected ']'; found `framestot` < line 58
+functions/sigprocfunc/mattocell.m	FAIL	expected 'end' < line 54
+functions/sigprocfunc/metaplottopo.m	FAIL	expected ']'; found `channames` < line 222
+functions/sigprocfunc/movav.m	FAIL	expected 'end' < line 281
+functions/sigprocfunc/moveaxes.m	FAIL	expected 'end' < line 78
+functions/sigprocfunc/mri3dplot.m	FAIL	expected ']'; found `maxdens` < line 398
+functions/sigprocfunc/nan_mean.m	FAIL	expected 'end' < line 55
+functions/sigprocfunc/parsetxt.m	FAIL	expected 'end' < line 65
+functions/sigprocfunc/phasecoher.m	FAIL	expected 'end' < line 408
+functions/sigprocfunc/plotchans3d.m	FAIL	expected 'end' < line 122
+functions/sigprocfunc/plotcurve.m	FAIL	expected 'end' < line 373
+functions/sigprocfunc/plotdata.m	FAIL	expected ']'; found `channames` < line 198
+functions/sigprocfunc/ploterp.m	FAIL	expected 'end' < line 163
+functions/sigprocfunc/plotmesh.m	FAIL	expected 'end' < line 100
+functions/sigprocfunc/plotsphere.m	FAIL	expected ']'; found `ystmp` < line 89
+functions/sigprocfunc/plottopo.m	FAIL	expected ']'; found `c` < line 351
+functions/sigprocfunc/posact.m	FAIL	expected 'end' < line 109
+functions/sigprocfunc/projtopo.m	FAIL	expected 'end' < line 145
+functions/sigprocfunc/qqdiagram.m	FAIL	expected 'end' < line 158
+functions/sigprocfunc/readedf.m	FAIL	expected 'end' < line 95
+functions/sigprocfunc/readeetraklocs.m	FAIL	expected 'end' < line 101
+functions/sigprocfunc/readegi.m	FAIL	expected 'end' < line 225
+functions/sigprocfunc/readegihdr.m	FAIL	expected 'end' < line 125
+functions/sigprocfunc/readegilocs.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 87
+functions/sigprocfunc/readelp.m	FAIL	expected 'end' < line 121
+functions/sigprocfunc/readlocs.m	FAIL	expected ']'; found `labels` < line 509
+functions/sigprocfunc/readneurodat.m	FAIL	expected 'end' < line 97
+functions/sigprocfunc/readneurolocs.m	FAIL	expected ']'; found `tmpind` < line 149
+functions/sigprocfunc/readtxtfile.m	FAIL	expected 'end' < line 58
+functions/sigprocfunc/realproba.m	FAIL	expected 'end' < line 79
+functions/sigprocfunc/rejkurt.m	FAIL	expected 'end' < line 138
+functions/sigprocfunc/rejstatepoch.m	FAIL	expected identifier; expected identifier; found `global` < line 115
+functions/sigprocfunc/rejtrend.m	FAIL	expected 'end' < line 106
+functions/sigprocfunc/reref.m	FAIL	expected ']'; found `dim2` < line 179
+functions/sigprocfunc/rmbase.m	FAIL	expected ']'; found `framestot` < line 89
+functions/sigprocfunc/runica.m	FAIL	expected ']'; found `frames` < line 156
+functions/sigprocfunc/runica_ml.m	FAIL	expected ']'; found `frames` < line 144
+functions/sigprocfunc/runica_ml2.m	FAIL	expected ']'; found `frames` < line 144
+functions/sigprocfunc/runica_mlb.m	FAIL	expected ']'; found `frames` < line 144
+functions/sigprocfunc/sbplot.m	FAIL	expected 'end' < line 147
+functions/sigprocfunc/shuffle.m	FAIL	expected ']'; found `i` < line 64
+functions/sigprocfunc/signalstat.m	FAIL	expected 'end' < line 469
+functions/sigprocfunc/slider.m	FAIL	expected 'end' < line 157
+functions/sigprocfunc/snapread.m	FAIL	expected ']'; found `count` < line 137
+functions/sigprocfunc/sobi.m	FAIL	expected 'end' < line 173
+functions/sigprocfunc/spec.m	FAIL	expected ']'; found `itc` < line 102
+functions/sigprocfunc/spectopo.m	FAIL	expected ']'; found `freqs` < line 347
+functions/sigprocfunc/sph2topo.m	FAIL	expected 'end' < line 106
+functions/sigprocfunc/spher.m	FAIL	expected 'end' < line 44
+functions/sigprocfunc/spherror.m	FAIL	expected 'end' < line 42
+functions/sigprocfunc/strmultiline.m	FAIL	expected 'end' < line 114
+functions/sigprocfunc/textsc.m	FAIL	expected 'end' < line 81
+functions/sigprocfunc/timtopo.m	FAIL	expected ']'; found `plotframes` < line 175
+functions/sigprocfunc/topo2sph.m	FAIL	expected 'end' < line 138
+functions/sigprocfunc/topoplot.m	FAIL	expected ']'; found `labels` < line 692
+functions/sigprocfunc/transformcoords.m	FAIL	expected 'end' < line 138
+functions/sigprocfunc/trial2eegplot.m	FAIL	expected 'end' < line 58
+functions/sigprocfunc/uigetfile2.m	FAIL	expected 'end' < line 73
+functions/sigprocfunc/uiputfile2.m	FAIL	expected 'end' < line 79
+functions/sigprocfunc/writeeeg.m	FAIL	expected 'end' < line 260
+functions/sigprocfunc/writelocs.m	FAIL	expected ']'; found `listcolformat` < line 111
+functions/statistics/anova1_cell.m	FAIL	expected ']'; found `tmp` < line 76
+functions/statistics/anova1rm_cell.m	FAIL	expected ']'; found `dfApair` < line 59
+functions/statistics/anova2_cell.m	FAIL	expected 'end' < line 240
+functions/statistics/anova2rm_cell.m	FAIL	expected ']'; found `fB` < line 71
+functions/statistics/concatdata.m	FAIL	expected 'end' < line 123
+functions/statistics/corrcoef_cell.m	FAIL	expected 'end' < line 123
+functions/statistics/fdr.m	FAIL	expected ']'; found `p_masked` < line 66
+functions/statistics/private/myfpval.m	FAIL	expected 'end' < line 22
+functions/statistics/stat_surrogate_ci.m	FAIL	expected ']'; found `idx` < line 74
+functions/statistics/statcond.m	FAIL	expected 'end' < line 637
+functions/statistics/statcondfieldtrip.m	FAIL	expected ']'; found `design1` < line 190
+functions/statistics/surrogdistrib.m	FAIL	expected 'end' < line 177
+functions/statistics/teststat.m	FAIL	expected ']'; found `df` < line 59
+functions/statistics/ttest2_cell.m	FAIL	expected 'end' < line 151
+functions/statistics/ttest_cell.m	FAIL	expected 'end' < line 109
+functions/studyfunc/compute_ersp_times.m	FAIL	expected 'end' < line 58
+functions/studyfunc/eeglabciplot.m	FAIL	expected 'end' < line 40
+functions/studyfunc/gethashcode.m	FAIL	expected 'end' < line 48
+functions/studyfunc/neural_net.m	FAIL	expected 'end' < line 44
+functions/studyfunc/pop_addindepvar.m	FAIL	expected ']'; found `values` < line 30
+functions/studyfunc/pop_chanplot.m	FAIL	expected 'end' < line 534
+functions/studyfunc/pop_clust.m	FAIL	expected ']'; found `filename` < line 245
+functions/studyfunc/pop_clustedit.m	FAIL	expected 'end' < line 969
+functions/studyfunc/pop_dipparams.m	FAIL	expected 'end' < line 118
+functions/studyfunc/pop_erpimparams.m	FAIL	expected 'end' < line 171
+functions/studyfunc/pop_erpparams.m	FAIL	expected 'end' < line 231
+functions/studyfunc/pop_erspparams.m	FAIL	expected 'end' < line 237
+functions/studyfunc/pop_importgroupvar.m	FAIL	expected 'end' < line 221
+functions/studyfunc/pop_limo.m	FAIL	expected ']'; found `userdat` < line 169
+functions/studyfunc/pop_limoresults.m	FAIL	unexpected token: Global; found `global` < line 646
+functions/studyfunc/pop_listfactors.m	FAIL	expected 'end' < line 356
+functions/studyfunc/pop_loadstudy.m	FAIL	expected ']'; found `filename` < line 87
+functions/studyfunc/pop_preclust.m	FAIL	expected ']'; found `ALLEEG` < line 331
+functions/studyfunc/pop_precomp.m	FAIL	expected 'end' < line 597
+functions/studyfunc/pop_savestudy.m	FAIL	expected 'end' < line 189
+functions/studyfunc/pop_specparams.m	FAIL	expected ']'; found `userdat` < line 136
+functions/studyfunc/pop_statparams.m	FAIL	expected 'end' < line 374
+functions/studyfunc/pop_study.m	FAIL	expected 'end' < line 740
+functions/studyfunc/pop_studydesign.m	FAIL	expected ']'; found `allcom` < line 41
+functions/studyfunc/pop_studyerp.m	FAIL	expected ']'; found `ALLEEG` < line 171
+functions/studyfunc/pop_studywizard.m	FAIL	expected 'end' < line 528
+functions/studyfunc/robust_kmeans.m	FAIL	expected 'end' < line 119
+functions/studyfunc/std_addvarlevel.m	FAIL	expected 'end' < line 79
+functions/studyfunc/std_apcluster.m	FAIL	expected 'end' < line 128
+functions/studyfunc/std_builddesignmat.m	FAIL	expected 'end' < line 199
+functions/studyfunc/std_cell2setcomps.m	FAIL	expected ']'; found `setlist` < line 37
+functions/studyfunc/std_cell2table.m	FAIL	expected 'end' < line 295
+functions/studyfunc/std_centroid.m	FAIL	expected ']'; found `pol` < line 203
+functions/studyfunc/std_changroup.m	FAIL	expected 'end' < line 86
+functions/studyfunc/std_chaninds.m	FAIL	expected 'end' < line 72
+functions/studyfunc/std_chantopo.m	FAIL	expected 'end' < line 316
+functions/studyfunc/std_checkconsist.m	FAIL	expected ']'; found `npersubj` < line 42
+functions/studyfunc/std_checkdatasession.m	FAIL	expected 'end' < line 146
+functions/studyfunc/std_checkdesign.m	FAIL	expected 'end' < line 56
+functions/studyfunc/std_checkfiles.m	FAIL	expected ']'; found `npersubj` < line 41
+functions/studyfunc/std_checkset.m	FAIL	expected 'end' < line 418
+functions/studyfunc/std_clustmaxelec.m	FAIL	expected ']'; found `maxelec` < line 59
+functions/studyfunc/std_combtrialinfo.m	FAIL	expected 'end' < line 133
+functions/studyfunc/std_comppol.m	FAIL	expected 'end' < line 79
+functions/studyfunc/std_createclust.m	FAIL	expected 'end' < line 273
+functions/studyfunc/std_custom.m	FAIL	expected 'end' < line 170
+functions/studyfunc/std_detachplots.m	FAIL	expected 'end' < line 254
+functions/studyfunc/std_dipoleclusters.m	FAIL	expected ']'; found `idx` < line 125
+functions/studyfunc/std_dipplot.m	FAIL	expected 'end' < line 839
+functions/studyfunc/std_editset.m	FAIL	expected ']'; found `tmpfile` < line 176
+functions/studyfunc/std_erp.m	FAIL	expected 'end' < line 273
+functions/studyfunc/std_erpimage.m	FAIL	expected 'end' < line 275
+functions/studyfunc/std_erpimageplot.m	FAIL	expected ']'; found `allitc` < line 59
+functions/studyfunc/std_erpplot.m	FAIL	expected 'end' < line 493
+functions/studyfunc/std_ersp.m	FAIL	expected 'end' < line 371
+functions/studyfunc/std_erspplot.m	FAIL	expected ']'; found `pgroup` < line 480
+functions/studyfunc/std_figtitle.m	FAIL	expected 'end' < line 331
+functions/studyfunc/std_filecheck.m	FAIL	expected 'end' < line 201
+functions/studyfunc/std_fileinfo.m	FAIL	expected ']'; found `compinds` < line 43
+functions/studyfunc/std_findgroupvars.m	FAIL	expected 'end' < line 73
+functions/studyfunc/std_findoutlierclust.m	FAIL	expected 'end' < line 41
+functions/studyfunc/std_findsameica.m	FAIL	expected 'end' < line 96
+functions/studyfunc/std_fixfftfreqs.m	FAIL	expected 'end' < line 113
+functions/studyfunc/std_getdataset.m	FAIL	expected ']'; found `listcomp` < line 78
+functions/studyfunc/std_getindvar.m	FAIL	expected 'end' < line 226
+functions/studyfunc/std_gettrialsind.m	FAIL	expected 'end' < line 169
+functions/studyfunc/std_indvarmatch.m	FAIL	expected 'end' < line 87
+functions/studyfunc/std_interp.m	FAIL	expected ']'; found `tmp2` < line 97
+functions/studyfunc/std_itcplot.m	FAIL	expected ']'; found `allitc` < line 60
+functions/studyfunc/std_limo.m	FAIL	expected identifier; expected identifier; found `end` < line 514
+functions/studyfunc/std_limodesign.m	FAIL	expected 'end' < line 194
+functions/studyfunc/std_limoerase.m	FAIL	expected 'end' < line 104
+functions/studyfunc/std_lm_getvars.m	FAIL	expected 'end' < line 271
+functions/studyfunc/std_lm_seteegfields.m	FAIL	expected 'end' < line 180
+functions/studyfunc/std_loadalleeg.m	FAIL	expected ']'; found `sub1` < line 108
+functions/studyfunc/std_makedesign.m	FAIL	expected 'end' < line 405
+functions/studyfunc/std_maketrialinfo.m	FAIL	expected ']'; found `tmpind` < line 122
+functions/studyfunc/std_mergeclust.m	FAIL	expected 'end' < line 99
+functions/studyfunc/std_mergeruns.m	FAIL	expected 'end' < line 218
+functions/studyfunc/std_movecomp.m	FAIL	expected 'end' < line 148
+functions/studyfunc/std_moveoutlier.m	FAIL	expected 'end' < line 74
+functions/studyfunc/std_movie.m	FAIL	expected ']'; found `addparams` < line 64
+functions/studyfunc/std_pac.m	FAIL	expected ']'; found `timefargs` < line 95
+functions/studyfunc/std_pacplot.m	FAIL	expected ']'; found `allpac` < line 55
+functions/studyfunc/std_plot.m	FAIL	expected 'end' < line 36
+functions/studyfunc/std_plotcurve.m	FAIL	expected 'end' < line 637
+functions/studyfunc/std_plotdmat.m	FAIL	expected 'end' < line 376
+functions/studyfunc/std_plottf.m	FAIL	expected 'end' < line 417
+functions/studyfunc/std_preclust.m	FAIL	expected 'end' < line 500
+functions/studyfunc/std_precomp.m	FAIL	expected ']'; found `tmp2` < line 590
+functions/studyfunc/std_precomp_worker.m	FAIL	expected ']'; found `ALLEEG` < line 58
+functions/studyfunc/std_prepare_neighbors.m	FAIL	expected ']'; found `neighbors` < line 60
+functions/studyfunc/std_propplot.m	FAIL	expected 'end' < line 218
+functions/studyfunc/std_pvaf.m	FAIL	expected ']'; found `pvafs` < line 57
+functions/studyfunc/std_readcustom.m	FAIL	expected ']'; found `arguments` < line 69
+functions/studyfunc/std_readdata.m	FAIL	expected 'end' < line 652
+functions/studyfunc/std_readeegfield.m	FAIL	expected 'end' < line 284
+functions/studyfunc/std_readerp.m	FAIL	expected 'end' < line 82
+functions/studyfunc/std_readerpimage.m	FAIL	expected 'end' < line 43
+functions/studyfunc/std_readersp.m	FAIL	expected 'end' < line 107
+functions/studyfunc/std_readfile.m	FAIL	expected member name after '.'; expected identifier; found `function` < line 282
+functions/studyfunc/std_readfilelimo.m	FAIL	expected member name after '.'; expected identifier; found `case` < line 140
+functions/studyfunc/std_readitc.m	FAIL	expected 'end' < line 43
+functions/studyfunc/std_readpac.m	FAIL	expected ']'; found `moreopts` < line 58
+functions/studyfunc/std_readspec.m	FAIL	expected 'end' < line 78
+functions/studyfunc/std_readspecgram.m	FAIL	expected 'end' < line 139
+functions/studyfunc/std_readtopo.m	FAIL	expected ']'; found `tmpf` < line 160
+functions/studyfunc/std_readtopoclust.m	FAIL	expected 'end' < line 132
+functions/studyfunc/std_rebuilddesign.m	FAIL	expected 'end' < line 110
+functions/studyfunc/std_rejectoutliers.m	FAIL	expected 'end' < line 135
+functions/studyfunc/std_renameclust.m	FAIL	expected 'end' < line 106
+functions/studyfunc/std_renamestudyfiles.m	FAIL	expected 'end' < line 94
+functions/studyfunc/std_reset.m	FAIL	expected 'end' < line 61
+functions/studyfunc/std_rmalldatafields.m	FAIL	expected 'end' < line 75
+functions/studyfunc/std_rmdat.m	FAIL	expected 'end' < line 207
+functions/studyfunc/std_savedat.m	FAIL	expected 'end' < line 61
+functions/studyfunc/std_saveindvar.m	FAIL	expected 'end' < line 124
+functions/studyfunc/std_selcomp.m	FAIL	expected 'end' < line 116
+functions/studyfunc/std_selectdataset.m	FAIL	expected 'end' < line 106
+functions/studyfunc/std_selectdesign.m	FAIL	expected 'end' < line 57
+functions/studyfunc/std_selsubject.m	FAIL	expected 'end' < line 104
+functions/studyfunc/std_serialize.m	FAIL	expected member name after '.'; expected identifier; found `function` < line 260
+functions/studyfunc/std_spec.m	FAIL	expected ']'; found `f` < line 407
+functions/studyfunc/std_specgram.m	FAIL	expected ']'; found `t` < line 118
+functions/studyfunc/std_specplot.m	FAIL	expected 'end' < line 109
+functions/studyfunc/std_stat.m	FAIL	expected ']'; found `ind` < line 296
+functions/studyfunc/std_substudy.m	FAIL	expected ']'; found `ALLEEG` < line 57
+functions/studyfunc/std_topo.m	FAIL	expected 'end' < line 125
+functions/studyfunc/std_topoplot.m	FAIL	expected 'end' < line 300
+functions/studyfunc/std_uniformfiles.m	FAIL	expected ']'; found `compinds` < line 60
+functions/studyfunc/std_uniformsetinds.m	FAIL	expected 'end' < line 49
+functions/studyfunc/toporeplot.m	FAIL	expected ']'; found `labels` < line 352
+functions/timefreqfunc/angtimewarp.m	FAIL	expected 'end' < line 138
+functions/timefreqfunc/bootstat.m	FAIL	expected ']'; found `times` < line 163
+functions/timefreqfunc/correct_mc.m	FAIL	expected 'end' < line 142
+functions/timefreqfunc/correctfit.m	FAIL	expected 'end' < line 100
+functions/timefreqfunc/crossf.m	FAIL	expected ']'; found `coher1` < line 582
+functions/timefreqfunc/dftfilt.m	FAIL	expected 'end' < line 86
+functions/timefreqfunc/dftfilt2.m	FAIL	expected 'end' < line 160
+functions/timefreqfunc/dftfilt3.m	FAIL	expected 'end' < line 209
+functions/timefreqfunc/newcrossf.m	FAIL	expected ']'; found `indices` < line 367
+functions/timefreqfunc/newtimef.m	FAIL	expected ']'; found `indices` < line 507
+functions/timefreqfunc/newtimefbaseln.m	FAIL	expected 'end' < line 182
+functions/timefreqfunc/newtimefitc.m	FAIL	expected 'end' < line 78
+functions/timefreqfunc/newtimefpowerunit.m	FAIL	expected 'end' < line 68
+functions/timefreqfunc/newtimeftrialbaseln.m	FAIL	expected ']'; found `timefreqopts` < line 56
+functions/timefreqfunc/pac.m	FAIL	expected ']'; found `freqs1` < line 191
+functions/timefreqfunc/pac_cont.m	FAIL	expected ']'; found `pvals` < line 128
+functions/timefreqfunc/rsadjust.m	FAIL	expected ']'; found `l2` < line 87
+functions/timefreqfunc/rsfit.m	FAIL	expected ']'; found `tmp` < line 89
+functions/timefreqfunc/rsget.m	FAIL	expected 'end' < line 61
+functions/timefreqfunc/rspdfsolv.m	FAIL	expected 'end' < line 82
+functions/timefreqfunc/rspfunc.m	FAIL	expected 'end' < line 54
+functions/timefreqfunc/timef.m	FAIL	expected ']'; found `indx` < line 612
+functions/timefreqfunc/timefreq.m	FAIL	expected ']'; found `frame` < line 164
+functions/timefreqfunc/timewarp.m	FAIL	expected 'end' < line 98

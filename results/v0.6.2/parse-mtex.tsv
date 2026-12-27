@@ -1,0 +1,1677 @@
+EBSDAnalysis/@EBSD/EBSD.m	FAIL	unexpected token: And; found `&` < line 1
+EBSDAnalysis/@EBSD/calcGND.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/calcGROD.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/calcGrains.m	FAIL	expected '(' < line 1
+EBSDAnalysis/@EBSD/calcGrainsOld.m	FAIL	expected '(' < line 1
+EBSDAnalysis/@EBSD/calcKernel.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/calcMisorientation.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/calcTensor.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 65
+EBSDAnalysis/@EBSD/cat.m	FAIL	expected identifier < line 1
+EBSDAnalysis/@EBSD/char.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/classifyNotIndexed.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/display.m	FAIL	expected '}' to close cell literal < line 1
+EBSDAnalysis/@EBSD/export.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/extent.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/fill.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+EBSDAnalysis/@EBSD/fillByGrainId.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/findByLocation.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/findByOrientation.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/fixPos.m	FAIL	expected '}' to close cell literal < line 1
+EBSDAnalysis/@EBSD/getCPRInfo.m	FAIL	expected '(' < line 1
+EBSDAnalysis/@EBSD/gradient.m	FAIL	expected identifier < line 1
+EBSDAnalysis/@EBSD/id2ind.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/interp.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/isnan.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/minus.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/plot.m	FAIL	expected 'catch' after try < line 1
+EBSDAnalysis/@EBSD/plus.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/private/absorbInteriorPixels.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+EBSDAnalysis/@EBSD/private/assignGridIndex.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+EBSDAnalysis/@EBSD/private/closeInnerBoundary.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+EBSDAnalysis/@EBSD/private/spatialDecompositionGrid.m	FAIL	expected 'catch' after try < line 1
+EBSDAnalysis/@EBSD/private/splitPinches.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/project2FundamentalRegion.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/rotate.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/rotate_outer.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/selectInteractive.m	FAIL	expected 'catch' after try < line 1
+EBSDAnalysis/@EBSD/shift.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/spatialProfile.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@EBSD/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@EBSD/subsind.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@EBSD/transform.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+EBSDAnalysis/@EBSD/weightedBurgersVec.m	FAIL	expected ']' to close matrix literal < line 1
+EBSDAnalysis/@EBSD3/KAM.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD3/cat.m	FAIL	expected identifier < line 1
+EBSDAnalysis/@EBSD3/display.m	FAIL	expected '}' to close cell literal < line 1
+EBSDAnalysis/@EBSD3/findByLocation.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD3/interp.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD3/plotUnitCells.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD3/private/generateUnitCells.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD3/private/spatialdecomposition3d.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD3/smooth.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD3/spatialProfile.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD3square/EBSD3square.m	FAIL	expected identifier < line 1
+EBSDAnalysis/@EBSD3square/calcGND.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD3square/pos2ind.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD3square/spatialProfile.m	FAIL	expected identifier < line 1
+EBSDAnalysis/@EBSD3square/subGrid.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSD3square/subsind.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@EBSDgrid/subsind.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@EBSDhex/cube2hex.m	FAIL	expected identifier < line 1
+EBSDAnalysis/@EBSDsquare/EBSDsquare.m	FAIL	expected identifier < line 1
+EBSDAnalysis/@EBSDsquare/pos2ind.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSDsquare/rotate.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@EBSDsquare/spatialProfile.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@EBSDsquare/subGrid.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/area.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/aspectRatio.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/boundarySize.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/calcTraces.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/cat.m	FAIL	expected identifier < line 1
+EBSDAnalysis/@grain2d/checkInside.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/convexhullProps.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/diameter.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/display.m	FAIL	expected '}' to close cell literal < line 1
+EBSDAnalysis/@grain2d/eq.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/equivalentPerimeter.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/equivalentRadius.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/findByLocation.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/findByOrientation.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/fitEllipse.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/grain2d.m	FAIL	unexpected token: And; found `&` < line 1
+EBSDAnalysis/@grain2d/hasHole.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/hist.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/histogram.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/id2ind.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/inpolygon.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/isBoundary.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/isInclusion.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/longAxis.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/merge.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+EBSDAnalysis/@grain2d/minus.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/ne.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/neighbors.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/numNeighbors.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/paris.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/perimeter.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/plot.m	FAIL	expected identifier < line 1
+EBSDAnalysis/@grain2d/plus.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/private/sharedBoundaryV.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/private/updatePoly.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/reduceBoundary.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/refineBoundary.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/rotate.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/selectInteractive.m	FAIL	expected identifier < line 1
+EBSDAnalysis/@grain2d/shapeFactor.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/shortAxis.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/simplifyBoundary.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/smooth.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/subBoundaryLength.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/subBoundarySize.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain2d/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@grain2d/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@grain2d/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@grain3Boundary/cat.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@grain3Boundary/diameter.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3Boundary/display.m	FAIL	expected '}' to close cell literal < line 1
+EBSDAnalysis/@grain3Boundary/flip.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3Boundary/grain3Boundary.m	FAIL	unexpected token: And; found `&` < line 1
+EBSDAnalysis/@grain3Boundary/id2ind.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3Boundary/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@grain3Boundary/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@grain3d/cat.m	FAIL	expected identifier < line 1
+EBSDAnalysis/@grain3d/centroid.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3d/display.m	FAIL	expected '}' to close cell literal < line 1
+EBSDAnalysis/@grain3d/grain3d.m	FAIL	unexpected token: And; found `&` < line 1
+EBSDAnalysis/@grain3d/histogram.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3d/id2ind.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3d/intersected.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3d/loadDream3d_sketch.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3d/neighbors.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3d/numNeighbors.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3d/orientFaces.m	FAIL	expected '(' < line 1
+EBSDAnalysis/@grain3d/principalComponents.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3d/rotate.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3d/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@grain3d/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@grain3d/surface.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3d/triangulate.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grain3d/volume.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/angle.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/calcTriplePoints.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/display.m	FAIL	expected '}' to close cell literal < line 1
+EBSDAnalysis/@grainBoundary/flip.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/grainBoundary.m	FAIL	unexpected token: And; found `&` < line 1
+EBSDAnalysis/@grainBoundary/inpolygon.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/intersect.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/isTwinning.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/length.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/minus.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/perimeter.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/plot.m	FAIL	expected 'catch' after try < line 1
+EBSDAnalysis/@grainBoundary/plus.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/private/isNeighborChange.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/private/keepGrainPolygons.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/reduce.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+EBSDAnalysis/@grainBoundary/refine.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+EBSDAnalysis/@grainBoundary/reorder.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/segLength.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/selectByGrainId.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@grainBoundary/simplify.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+EBSDAnalysis/@grainBoundary/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@grainBoundary/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@grainBoundary/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@mapImage/display.m	FAIL	expected '}' to close cell literal < line 1
+EBSDAnalysis/@mapImage/mapImage.m	CRASH	panic: panicked at
+EBSDAnalysis/@mapImage/private/ownFrame.m	FAIL	expected '(' < line 1
+EBSDAnalysis/@neper/neper.m	FAIL	expected 'catch' after try < line 1
+EBSDAnalysis/@parentGrainReconstructor/calcGBFit.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@parentGrainReconstructor/calcGBVotes.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@parentGrainReconstructor/calcParentFromVote.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@parentGrainReconstructor/calcVariantGraph.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@parentGrainReconstructor/calcVariants.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@parentGrainReconstructor/clusterVariantGraph.m	FAIL	expected '(' < line 1
+EBSDAnalysis/@parentGrainReconstructor/display.m	FAIL	expected '}' to close cell literal < line 1
+EBSDAnalysis/@parentGrainReconstructor/parentGrainReconstructor.m	CRASH	panic: panicked at
+EBSDAnalysis/@parentGrainReconstructor/plotGraph.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@parentGrainReconstructor/plotVariantPF.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@parentGrainReconstructor/private/accumVotes.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@parentGrainReconstructor/private/getC2CPairs.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@parentGrainReconstructor/revert.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@parentGrainReconstructor/selectInteractive.m	FAIL	expected identifier < line 1
+EBSDAnalysis/@shape2d/display.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@shape2d/plot.m	FAIL	expected '}' to close cell literal < line 1
+EBSDAnalysis/@simulateEBSD/simulateEBSD.m	FAIL	Syntax error at position 5418: expected '}' to close cell literal (found: ''uniForm'') (expected: '}') < line 1
+EBSDAnalysis/@triplePointList/display.m	FAIL	expected '}' to close cell literal < line 1
+EBSDAnalysis/@triplePointList/minus.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@triplePointList/plot.m	FAIL	expected 'catch' after try < line 1
+EBSDAnalysis/@triplePointList/plus.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@triplePointList/subSet.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@triplePointList/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@triplePointList/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+EBSDAnalysis/@triplePointList/triplePointList.m	FAIL	unexpected token: And; found `&` < line 1
+EBSDAnalysis/@trueEbsd/calcDistortion.m	FAIL	expected '(' < line 1
+EBSDAnalysis/@trueEbsd/display.m	FAIL	expected '}' to close cell literal < line 1
+EBSDAnalysis/@trueEbsd/pixelSizeMatch.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/@trueEbsd/private/autoTune.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+EBSDAnalysis/@trueEbsd/trueEbsd.m	CRASH	panic: panicked at
+EBSDAnalysis/BoundarySmoothing/huberFilter.m	CRASH	panic: panicked at
+EBSDAnalysis/BoundarySmoothing/laplaceFilter.m	FAIL	expected identifier < line 1
+EBSDAnalysis/BoundarySmoothing/taubinFilter.m	FAIL	expected identifier < line 1
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/l1TVFilter.m	CRASH	panic: panicked at
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/proxLaplace.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/proxTV.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/proxTVSquare.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/proxTVhex.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/proxl1.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/proxl2.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/slerpWeights.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/EBSDSmoothing/EBSDFilter.m	CRASH	panic: panicked at
+EBSDAnalysis/EBSDSmoothing/medianFilter.m	FAIL	unexpected token: RBracket < line 1
+EBSDAnalysis/EBSDSmoothing/splineFilter.m	CRASH	panic: panicked at
+EBSDAnalysis/grainBoundaryCriteria/@gbcFMC/gbcFMC.m	CRASH	panic: panicked at
+EBSDAnalysis/grainBoundaryCriteria/@gbcFMC/private/FMC_MTEX.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/grainBoundaryCriteria/@gbcFMC/private/FMC_interpret.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+EBSDAnalysis/grainBoundaryCriteria/gbcAngle.m	CRASH	panic: panicked at
+EBSDAnalysis/grainBoundaryCriteria/gbcSoft.m	CRASH	panic: panicked at
+EBSDAnalysis/grainBoundaryCriteria/gbcVariational.m	CRASH	panic: panicked at
+EBSDAnalysis/latticeHelpers/latticeBasis.m	FAIL	expected 'end' < line 1
+EBSDAnalysis/phaseList.m	FAIL	expected 'catch' after try < line 1
+ODFAnalysis/@ODF/load.m	FAIL	expected 'end' < line 1
+ODFAnalysis/@ODF/neuralgas.m	FAIL	expected ']' < line 1
+ODFAnalysis/SantaFe.m	FAIL	expected '(' < line 1
+ODFAnalysis/calcEaring.m	FAIL	expected ']' to close matrix literal < line 1
+ODFAnalysis/calcKearnsFactor.m	FAIL	expected 'end' < line 1
+ODFAnalysis/mix2.m	FAIL	expected '(' < line 1
+PoleFigureAnalysis/@MLSSolver/MLSSolver.m	FAIL	expected '(' < line 1
+PoleFigureAnalysis/@MLSSolver/calcODF.m	FAIL	expected '(' < line 1
+PoleFigureAnalysis/@MLSSolver/init.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@MLSSolver/initRegularisation.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/PoleFigure.m	FAIL	unexpected token: And; found `&` < line 1
+PoleFigureAnalysis/@PoleFigure/calcError.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/calcErrorPF.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/calcNormalization.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/calcPoleFigure.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/cat.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+PoleFigureAnalysis/@PoleFigure/char.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/correct.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/display.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/export.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/findOutlier.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/isOutlier.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/isempty.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/load.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/max.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/mean.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/min.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/minus.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/mrdivide.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/mtimes.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/noisepf.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/normalize.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/plot.m	FAIL	expected 'catch' after try < line 1
+PoleFigureAnalysis/@PoleFigure/plotDiff.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/plus.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/private/calcZeroRange.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/private/subsind.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/rdivide.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/rotate.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/rotate_outer.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/scale.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/select.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/subsasgn.m	FAIL	expected 'catch' after try < line 1
+PoleFigureAnalysis/@PoleFigure/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+PoleFigureAnalysis/@PoleFigure/times.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/uminus.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@PoleFigure/unique.m	FAIL	expected 'end' < line 1
+PoleFigureAnalysis/@zeroRangeMethod/init.m	FAIL	expected 'end' < line 1
+S1Fun/@S1Fun/abs.m	FAIL	expected 'end' < line 1
+S1Fun/@S1Fun/calcFourier.m	FAIL	expected 'end' < line 1
+S1Fun/@S1Fun/conv.m	FAIL	expected 'end' < line 1
+S1Fun/@S1Fun/max.m	FAIL	expected 'end' < line 1
+S1Fun/@S1Fun/min.m	FAIL	expected 'end' < line 1
+S1Fun/@S1Fun/plot.m	FAIL	expected 'end' < line 1
+S1Fun/@S1FunHandle/S1FunHandle.m	CRASH	panic: panicked at
+S1Fun/@S1FunHandle/length.m	FAIL	expected 'end' < line 1
+S1Fun/@S1FunHarmonic/S1FunHarmonic.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+S1Fun/@S1FunHarmonic/approximate.m	FAIL	expected 'end' < line 1
+S1Fun/@S1FunHarmonic/cat.m	FAIL	expected 'end' < line 1
+S1Fun/@S1FunHarmonic/end.m	FAIL	expected identifier < line 1
+S1Fun/@S1FunHarmonic/max.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 39
+S1Fun/@S1FunHarmonic/plotSpektra.m	FAIL	expected 'end' < line 1
+S2Fun/@S2AxisField/angle.m	FAIL	expected 'end' < line 1
+S2Fun/@S2AxisFieldHarmonic/S2AxisFieldHarmonic.m	FAIL	expected '(' < line 1
+S2Fun/@S2AxisFieldTri/S2AxisFieldTri.m	CRASH	panic: panicked at
+S2Fun/@S2AxisFieldTri/angle.m	FAIL	expected 'end' < line 1
+S2Fun/@S2Fun/conv.m	FAIL	expected 'end' < line 1
+S2Fun/@S2Fun/discreteSample.m	FAIL	expected 'end' < line 1
+S2Fun/@S2Fun/max.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 39
+S2Fun/@S2Fun/optimalSample.m	FAIL	expected '(' < line 1
+S2Fun/@S2Fun/plotSection.m	FAIL	expected 'end' < line 1
+S2Fun/@S2Fun/quiver3.m	FAIL	expected 'end' < line 1
+S2Fun/@S2Fun/quiverSection.m	FAIL	expected 'end' < line 1
+S2Fun/@S2Fun/surf.m	FAIL	expected 'end' < line 1
+S2Fun/@S2FunHandle/S2FunHandle.m	CRASH	panic: panicked at
+S2Fun/@S2FunHarmonic/S2FunHarmonic.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+S2Fun/@S2FunHarmonic/adjoint.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+S2Fun/@S2FunHarmonic/calcSymAxis.m	FAIL	expected 'end' < line 1
+S2Fun/@S2FunHarmonic/cat.m	FAIL	expected 'end' < line 1
+S2Fun/@S2FunHarmonic/end.m	FAIL	expected identifier < line 1
+S2Fun/@S2FunHarmonic/grad.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+S2Fun/@S2FunHarmonic/interpolate.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+S2Fun/@S2FunHarmonic/invRadon.m	FAIL	expected 'end' < line 1
+S2Fun/@S2FunHarmonic/isempty.m	FAIL	expected 'end' < line 1
+S2Fun/@S2FunHarmonic/length.m	FAIL	expected 'end' < line 1
+S2Fun/@S2FunHarmonic/plotSpektra.m	FAIL	expected 'end' < line 1
+S2Fun/@S2FunHarmonic/quadrature.m	FAIL	expected 'end' < line 1
+S2Fun/@S2FunHarmonic/radon.m	FAIL	expected 'end' < line 1
+S2Fun/@S2FunHarmonic/regularize.m	FAIL	expected 'end' < line 1
+S2Fun/@S2FunHarmonic/volume.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+S2Fun/@S2FunHarmonicSym/plus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+S2Fun/@S2FunHarmonicSym/power.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+S2Fun/@S2FunHarmonicSym/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+S2Fun/@S2FunHarmonicSym/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+S2Fun/@S2FunMLS/S2FunMLS.m	FAIL	unexpected token: And; found `&` < line 1
+S2Fun/@S2FunMLS/max.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+S2Fun/@S2FunMLS/plus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+S2Fun/@S2FunMLS/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+S2Fun/@S2FunMLS/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+S2Fun/@S2FunTri/S2FunTri.m	CRASH	panic: panicked at
+S2Fun/@S2FunTri/display.m	FAIL	expected 'end' < line 1
+S2Fun/@S2FunTri/plot.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+S2Fun/@S2FunTri/rdivide.m	FAIL	expected 'end' < line 1
+S2Fun/@S2VectorField/angle.m	FAIL	expected 'end' < line 1
+S2Fun/@S2VectorField/norm.m	FAIL	expected 'end' < line 1
+S2Fun/@S2VectorField/normal.m	FAIL	expected '(' < line 1
+S2Fun/@S2VectorField/plotSection.m	FAIL	expected 'end' < line 1
+S2Fun/@S2VectorField/quiver.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 17
+S2Fun/@S2VectorField/quiver3.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 29
+S2Fun/@S2VectorField/quiverSection.m	FAIL	expected 'end' < line 1
+S2Fun/@S2VectorFieldHandle/S2VectorFieldHandle.m	CRASH	panic: panicked at
+S2Fun/@S2VectorFieldHarmonic/S2VectorFieldHarmonic.m	FAIL	expected '(' < line 1
+S2Fun/@S2VectorFieldTri/S2VectorFieldTri.m	CRASH	panic: panicked at
+S2Fun/@S2VectorFieldTri/angle.m	FAIL	expected 'end' < line 1
+S2Fun/@S2VectorFieldTri/display.m	FAIL	expected 'end' < line 1
+S2Fun/@S2VectorFieldTri/minus.m	FAIL	expected 'end' < line 1
+S2Fun/S2FunGrid.m	CRASH	panic: panicked at
+S2Fun/S2KernelFunctions/@S2Kernel/S2Kernel.m	FAIL	expected 'catch' after try < line 1
+S2Fun/S2KernelFunctions/S2KernelHandle.m	CRASH	panic: panicked at
+S2Fun/S2KernelFunctions/SchulzDefocusingKernel.m	CRASH	panic: panicked at
+SO3Fun/@SO3Fun/SO3Fun.m	FAIL	expected identifier < line 1
+SO3Fun/@SO3Fun/abs.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/calcAngleDistribution.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/calcAxisDistribution.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/calcAxisVolume.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/calcComponents.m	FAIL	expected '(' < line 1
+SO3Fun/@SO3Fun/calcError.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/calcFourier.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/calcPoleFigure.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/calcTensor.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 29
+SO3Fun/@SO3Fun/conv.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/discreteSample.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/dot.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/export.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/export_VPSC.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/export_generic.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/export_mtex.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/grad.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/hist.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/load.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/max.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3Fun/min.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/optimalSample.m	FAIL	expected '(' < line 1
+SO3Fun/@SO3Fun/plot.m	FAIL	dynamic output count is not supported for expanded static calls < line 79
+SO3Fun/@SO3Fun/plotDiff.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/plotFibre.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/plotIPDF.m	FAIL	expected identifier < line 1
+SO3Fun/@SO3Fun/plotSection.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/plotSpektra.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/quantile.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/radon.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/rotate.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/rotate_outer.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/steepestDescent.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3Fun/transformReferenceFrame.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunBingham/SO3FunBingham.m	FAIL	expected identifier < line 1
+SO3Fun/@SO3FunBingham/approximate.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunBingham/interpolate.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunBingham/rotate.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunBingham/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunCBF/SO3FunCBF.m	CRASH	panic: panicked at
+SO3Fun/@SO3FunCBF/calcFourier.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunCBF/conv.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunCBF/discreteSample.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunCBF/eval.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunCBF/grad.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunCBF/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunComposition/char.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunComposition/discreteSample.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunComposition/display.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunComposition/rotate.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunComposition/rotate_outer.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunComposition/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunHandle/SO3FunHandle.m	CRASH	panic: panicked at
+SO3Fun/@SO3FunHandle/cat.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunHandle/end.m	FAIL	expected identifier < line 1
+SO3Fun/@SO3FunHandle/length.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunHandle/squeeze.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+SO3Fun/@SO3FunHarmonic/SO3FunHarmonic.m	CRASH	panic: panicked at
+SO3Fun/@SO3FunHarmonic/calcFourier.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunHarmonic/cat.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunHarmonic/conv.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+SO3Fun/@SO3FunHarmonic/end.m	FAIL	expected identifier < line 1
+SO3Fun/@SO3FunHarmonic/evalODFSections.m	FAIL	unexpected token: DotCaret < line 1
+SO3Fun/@SO3FunHarmonic/grad.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunHarmonic/max.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunHarmonic/plot.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunHarmonic/plot3d.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunHarmonic/plotFibre.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunHarmonic/plotIPDF.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunHarmonic/plotPDF.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunHarmonic/plotSection.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunHarmonic/private/symmetriseFourierCoefficients.m	FAIL	unexpected token: DotCaret < line 1
+SO3Fun/@SO3FunHarmonic/private/symmetriseWignerCoefficients.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+SO3Fun/@SO3FunHarmonic/regularize.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunHarmonic/squeeze.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+SO3Fun/@SO3FunHarmonic/symmetrise.m	FAIL	expected '(' < line 1
+SO3Fun/@SO3FunHarmonic/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunHarmonic/volume.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunHarmonic/wignerTrafo.m	FAIL	expected '(' < line 1
+SO3Fun/@SO3FunMLS/SO3FunMLS.m	FAIL	unexpected token: And; found `&` < line 1
+SO3Fun/@SO3FunMLS/max.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunMLS/plot.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunMLS/plus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunMLS/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunMLS/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunRBF/SO3FunRBF.m	FAIL	expected identifier < line 1
+SO3Fun/@SO3FunRBF/approximate.m	FAIL	expected 'catch' after try < line 1
+SO3Fun/@SO3FunRBF/calcFourier.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunRBF/cat.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunRBF/grad.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunRBF/interpolate.m	FAIL	expected 'catch' after try < line 1
+SO3Fun/@SO3FunRBF/plot.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunRBF/plot3d.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunRBF/plotFibre.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunRBF/plotIPDF.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunRBF/plotPDF.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunRBF/plotSection.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunRBF/plus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunRBF/private/harmonicMethod.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+SO3Fun/@SO3FunRBF/radon.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3FunRBF/squeeze.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+SO3Fun/@SO3FunRBF/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunRBF/volume.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3FunSBF/SO3FunSBF.m	CRASH	panic: panicked at
+SO3Fun/@SO3FunSBF/eval.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3VectorField/SO3VectorField.m	FAIL	expected identifier < line 1
+SO3Fun/@SO3VectorField/div.m	FAIL	expected '(' < line 1
+SO3Fun/@SO3VectorField/plot.m	FAIL	dynamic output count is not supported for expanded static calls < line 63
+SO3Fun/@SO3VectorField/quiver.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 17
+SO3Fun/@SO3VectorField/quiverSection.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3VectorField/rotate.m	FAIL	expected 'end' < line 1
+SO3Fun/@SO3VectorFieldHandle/SO3VectorFieldHandle.m	CRASH	panic: panicked at
+SO3Fun/@SO3VectorFieldHarmonic/SO3VectorFieldHarmonic.m	CRASH	panic: panicked at
+SO3Fun/@SO3VectorFieldHarmonic/cross.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3VectorFieldHarmonic/curl.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3VectorFieldHarmonic/div.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3VectorFieldHarmonic/normalize.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3VectorFieldHarmonic/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3VectorFieldHarmonic/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3VectorFieldRBF/SO3VectorFieldRBF.m	CRASH	panic: panicked at
+SO3Fun/@SO3VectorFieldRBF/dot.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3VectorFieldRBF/normalize.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3VectorFieldRBF/plus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/@SO3VectorFieldRBF/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+SO3Fun/SO3KernelFunctions/@SO3Kernel/K_symmetrised.m	FAIL	expected 'end' < line 1
+SO3Fun/SO3KernelFunctions/@SO3Kernel/grad.m	FAIL	expected 'end' < line 1
+SO3Fun/SO3KernelFunctions/@SO3Kernel/radon.m	FAIL	expected 'end' < line 1
+SO3Fun/SO3KernelFunctions/@SO3Kernel/volume.m	FAIL	expected 'end' < line 1
+SO3Fun/SO3KernelFunctions/SO3BumpKernel.m	CRASH	panic: panicked at
+SO3Fun/SO3KernelFunctions/SO3KernelHandle.m	CRASH	panic: panicked at
+SO3Fun/SO3TangentSpace.m	FAIL	expected 'end' after enumeration < line 1
+SO3Fun/doEulerStep.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+SO3Fun/symmetrise.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@complianceTensor/ChristoffelTensor.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@complianceTensor/PoissonRatio.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@complianceTensor/YoungsModulus.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@complianceTensor/colon.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+TensorAnalysis/@complianceTensor/inv.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+TensorAnalysis/@complianceTensor/linearCompressibility.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@complianceTensor/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+TensorAnalysis/@complianceTensor/rand.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@complianceTensor/shearModulus.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@complianceTensor/volumeCompressibility.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@curvatureTensor/dislocationDensity.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@curvatureTensor/fitDislocationSystems.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@deformationGradientTensor/CauchyStrain.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@deformationGradientTensor/GreenStrain.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@deformationGradientTensor/logm.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+TensorAnalysis/@dislocationDensityTensor/curvature.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@refractiveIndexTensor/opticalAxis.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@refractiveIndexTensor/refractiveIndexTensor.m	FAIL	expected '(' < line 1
+TensorAnalysis/@stiffnessTensor/ChristoffelTensor.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@stiffnessTensor/HashinShtrikmanModulus.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@stiffnessTensor/PoissonRatio.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@stiffnessTensor/YoungsModulus.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@stiffnessTensor/colon.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+TensorAnalysis/@stiffnessTensor/inv.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+TensorAnalysis/@stiffnessTensor/linearCompressibility.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@stiffnessTensor/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+TensorAnalysis/@stiffnessTensor/rand.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@stiffnessTensor/shearModulus.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@stiffnessTensor/velocity.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@stiffnessTensor/volumeCompressibility.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@strainTensor/axisRatios.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@strainTensor/calcTaylor.m	FAIL	expected '(' < line 1
+TensorAnalysis/@strainTensor/deviatoricStrain.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@strainTensor/equivalentStrain.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@stressTensor/calcShearStress.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@stressTensor/deviatoricStress.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@stressTensor/equivalentStress.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@stressTensor/meanStress.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@stressTensor/normalize.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/Fourier.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/Voigt.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/antiSym.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/char.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/checkSymmetry.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/colon.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/conj.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/ctranspose.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/diag.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/directionalMagnitude.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/double.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/eig.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/end.m	FAIL	expected identifier < line 1
+TensorAnalysis/@tensor/eq.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/expm.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/export.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/horzcat.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/inv.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/leviCivita.m	FAIL	expected '(' < line 1
+TensorAnalysis/@tensor/load.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/logm.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/matrix.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/mean.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/minus.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/mpower.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/mrdivide.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/mtimes.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/ndims.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/ne.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/norm.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/normalize.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/numel.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/plot.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/polar.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/private/tensor23.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/private/tensor24.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/private/tensor32.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/private/tensor42.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/private/tensorU.m	FAIL	expected '(' < line 1
+TensorAnalysis/@tensor/quadric.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/rand.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/rdivide.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/real.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/reshape.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/rotate.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/rotation.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/size.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/sqrtm.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+TensorAnalysis/@tensor/subsref.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/sum.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/svd.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/symmetricDecomposition.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/symmetrise.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/tensor.m	CRASH	panic: panicked at
+TensorAnalysis/@tensor/tensorSize.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/times.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/trace.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/transformReferenceFrame.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/transpose.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/uminus.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/vector3d.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@tensor/vertcat.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@velocityGradientTensor/FCE.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@velocityGradientTensor/angularVelocityVector.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@velocityGradientTensor/axisRatios.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@velocityGradientTensor/calcTaylor.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@velocityGradientTensor/compressionDirection.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@velocityGradientTensor/equivalentStrain.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@velocityGradientTensor/expm.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+TensorAnalysis/@velocityGradientTensor/extensionDirection.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@velocityGradientTensor/normalDirection.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@velocityGradientTensor/polar.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+TensorAnalysis/@velocityGradientTensor/rotationRate.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@velocityGradientTensor/shearDirection.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@velocityGradientTensor/strainRate.m	FAIL	expected 'end' < line 1
+TensorAnalysis/@velocityGradientTensor/vorticity.m	FAIL	expected 'end' < line 1
+TensorAnalysis/dyad.m	FAIL	expected 'end' < line 1
+compatibility/less8.5/repelem.m	FAIL	expected 'end' < line 1
+compatibility/less9.1/contains.m	FAIL	expected identifier < line 1
+compatibility/less9.12/clim.m	FAIL	expected 'end' < line 1
+compatibility/mtexTitle.m	FAIL	expected 'catch' after try < line 1
+compatibility/regexpsplit.m	FAIL	expected 'end' < line 1
+doc/CrystalOrientations/OrientationStandard.m	FAIL	unexpected token: RBracket; found `]` < line 61
+doc/EBSDAnalysis/EBSDAdvancedMaps.m	FAIL	expected '}' to close cell literal; expected '}'; found `0` < line 186
+doc/EBSDAnalysis/EBSDKAM.m	FAIL	expected '(' < line 1
+doc/Elasticity/IsotropicTheory.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 150
+doc/Elasticity/WaveVelocities.m	FAIL	expected '}' to close cell literal; expected '}'; found `'isotropic'` < line 222
+doc/GeneralConcepts/DensityEstimation.m	FAIL	'axis' command syntax accepts only one argument; found `;` < line 175
+doc/GrainBoundaries/BoundaryMisorientations.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+doc/Grains/ProjectionBasedParameters.m	FAIL	expected '}' to close cell literal; expected '}'; found `'En'` < line 292
+doc/Grains/SelectingGrains.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+doc/PhaseTransitions/MaParentGrainReconstructionAdvanced.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+doc/PoleFigureAnalysis/PoleFigureRefinement.m	FAIL	unexpected token: RBracket; found `]` < line 115
+doc/Rotations/RotationImproper.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 89
+doc/Rotations/RotationSpinTensor.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 85
+doc/Tensors/TensorArithmetics.m	FAIL	unexpected token: Minus; found `-` < line 187
+doc/makeDoc/makeChapterThumbnails.m	FAIL	'axis' command syntax does not support 'vis3d' < line 1
+doc/makeDoc/makeChapterThumbnailsAtlas.m	FAIL	'axis' command syntax accepts only one argument < line 1
+doc/makeDoc/makeDoc.m	FAIL	Invalid token: '!'; found `!` < line 23
+docs/checks/checkFunctionReference.m	FAIL	expected '(' < line 1
+docs/notindexed-classification/figClasses.m	FAIL	'axis' command syntax accepts only one argument < line 1
+docs/notindexed-classification/runFeatures.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/DebugFunc.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixBorderGetNextEB.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixBorderGetNextPC.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixBorderLineEB.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixBorderLinePC.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixGenerateSampling.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixGetPatchVertexCoordsB.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixGetPatchVertexCoordsE.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixGetPatchVertexCoordsO.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixGetPatchVertexCoordsP.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixGetPatchVertexCoordsR.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixGetPatchVertexCoordsT.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixGetPatchVertexWeightsRectangle.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixGetPatchVertexWeightsRhombus.m	CRASH	exit 1, no result: Error: Failed to read script file: HealpixGetPatchVertexWeightsRhombus.m: invalid utf-8 sequence of 1 bytes from index 560
+extern/HealpixLib/HealpixGetSphCoord.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixHaarTransform.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixInvHaarTransform.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixNestedIndex.m	CRASH	exit 1, no result: Error: Failed to read script file: HealpixNestedIndex.m: invalid utf-8 sequence of 1 bytes from index 412
+extern/HealpixLib/HealpixNestedIndexInv.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixNestedInvLinearTrans.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixNestedLinearTrans.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixNorthernHemisphere.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixPlanePoleDistort.m	CRASH	exit 1, no result: Error: Failed to read script file: HealpixPlanePoleDistort.m: invalid utf-8 sequence of 1 bytes from index 2
+extern/HealpixLib/HealpixPlanePoleDistortInv.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixPlaneProjBmp.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixProjectionOntoPlane.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/HealpixSelectPatchClass.m	FAIL	expected 'end' < line 1
+extern/HealpixLib/SphToCart.m	FAIL	expected 'end' < line 1
+extern/arrow.m	FAIL	expected '}' to close cell literal < line 1
+extern/classic/classix.m	FAIL	'axis' command syntax accepts only one argument < line 1
+extern/colorcet/colorcet.m	FAIL	expected '}' to close cell literal < line 1
+extern/colornames/colornames_cube.m	FAIL	expected identifier < line 1
+extern/colornames/colornames_deltaE.m	FAIL	expected 'catch' after try < line 1
+extern/colornames/colornames_view.m	FAIL	expected identifier < line 1
+extern/discretesample.m	FAIL	expected 'end' < line 1
+extern/export_fig/ghostscript.m	FAIL	expected '(' < line 1
+extern/export_fig/pdftops.m	FAIL	expected '(' < line 1
+extern/export_fig/print2eps.m	CRASH	exit 1, no result: Error: Failed to read script file: print2eps.m: invalid utf-8 sequence of 1 bytes from index 3486
+extern/fcw/camview.m	FAIL	expected 'end' < line 1
+extern/fcw/fcw.m	FAIL	expected 'end' < line 1
+extern/insidepoly/insidepoly.m	FAIL	expected ']' < line 1
+extern/insidepoly/insidepoly_install.m	FAIL	expected '(' < line 1
+extern/kde1d.m	FAIL	unexpected token: Minus < line 1
+extern/kdeN.m	FAIL	Syntax error at position 3331: unexpected token: Minus (found: '-') < line 1
+extern/maxdistcolor/maxdistcolor_demo.m	FAIL	expected 'catch' after try < line 1
+extern/maxdistcolor/maxdistcolor_view.m	FAIL	expected identifier < line 1
+extern/maxdistcolor/sRGB_to_OSAUCS.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+extern/myaa.m	FAIL	expected 'end' < line 1
+extern/nfft.m	FAIL	expected identifier < line 1
+extern/tensorLab/mlsvd.m	FAIL	expected 'end' < line 1
+extern/tensorLab/tmprod.m	FAIL	expected 'end' < line 1
+extern/txt2mat.m	FAIL	expected 'end' < line 1
+extern/xticklabel_rotate.m	FAIL	expected 'end' < line 1
+geometry/+crystalShape/albite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/amphibole.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/analcime.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/andalusite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/anorthite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/antigorite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/apatite.m	FAIL	expected 'end' < line 1
+geometry/+crystalShape/aragonite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/augite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/biotite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/brucite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/calcite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/chromite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/clinochlore.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/cordierite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/corundum.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/diamond.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/diopside.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/dolomite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/enstatite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/epidote.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/fluorite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/fluorite_complex.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/forsterite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/garnet.m	FAIL	expected 'end' < line 1
+geometry/+crystalShape/gypsum.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/halite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/ice_VI.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/ilmenite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/kyanite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/magnesite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/magnetite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/microcline.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/monazite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/muscovite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/orthoclase.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/plagioclase.m	FAIL	expected 'end' < line 1
+geometry/+crystalShape/quartz.m	FAIL	expected 'end' < line 1
+geometry/+crystalShape/rutile.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/spinel.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/staurolite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/titanite.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/topaz.m	FAIL	expected 'end' < line 1
+geometry/+crystalShape/tourmaline.m	FAIL	expected 'end' < line 1
+geometry/+crystalShape/zircon.m	FAIL	expected '(' < line 1
+geometry/+crystalShape/zoisite.m	FAIL	expected '(' < line 1
+geometry/@Miller/Miller.m	CRASH	panic: panicked at
+geometry/@Miller/calcDensity.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+geometry/@Miller/cat.m	FAIL	expected 'end' < line 1
+geometry/@Miller/char.m	FAIL	expected 'end' < line 1
+geometry/@Miller/cross.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/display.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+geometry/@Miller/dot.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/dot_outer.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/dspacing.m	FAIL	expected 'end' < line 1
+geometry/@Miller/exp.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/gridify.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/mean.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/multiplicity.m	FAIL	expected 'end' < line 1
+geometry/@Miller/perp.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/private/d2v.m	FAIL	expected 'end' < line 1
+geometry/@Miller/private/m2v.m	FAIL	expected 'end' < line 1
+geometry/@Miller/private/s2v.m	FAIL	expected 'end' < line 1
+geometry/@Miller/private/v2d.m	FAIL	expected 'end' < line 1
+geometry/@Miller/private/v2m.m	FAIL	expected 'end' < line 1
+geometry/@Miller/project2FundamentalRegion.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/region.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/rotate.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/rotate_outer.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/round.m	FAIL	expected ']' to close matrix literal < line 1
+geometry/@Miller/scatter.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/smooth.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/surf.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/symmetrise.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/text.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@Miller/transformReferenceFrame.m	FAIL	expected 'end' < line 1
+geometry/@Miller/unique.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/accumarray.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/cat.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/char.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/cross.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/cross_outer.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/cumsum.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/display.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/dot.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/dot_outer.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/eq.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/exp.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/mean.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/plot.m	FAIL	expected 'end' < line 1
+geometry/@SO3TangentVector/plus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/quiverSection.m	FAIL	expected 'end' < line 1
+geometry/@SO3TangentVector/repmat.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/reshape.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/sum.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/transpose.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@SO3TangentVector/unique.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@crystalShape/crystalShape.m	FAIL	expected '(' < line 1
+geometry/@crystalShape/display.m	FAIL	expected 'end' < line 1
+geometry/@crystalShape/length.m	FAIL	expected 'end' < line 1
+geometry/@crystalShape/mtimes.m	FAIL	expected 'end' < line 1
+geometry/@crystalShape/plus.m	FAIL	expected 'end' < line 1
+geometry/@crystalShape/rotate.m	FAIL	expected 'end' < line 1
+geometry/@crystalShape/rotate_outer.m	FAIL	expected 'end' < line 1
+geometry/@crystalShape/size.m	FAIL	expected 'end' < line 1
+geometry/@crystalShape/subSet.m	FAIL	expected 'end' < line 1
+geometry/@crystalShape/times.m	FAIL	expected 'end' < line 1
+geometry/@crystalSymmetry/alignment.m	FAIL	expected 'end' < line 1
+geometry/@crystalSymmetry/axesDual.m	FAIL	expected 'end' < line 1
+geometry/@crystalSymmetry/basicHKL.m	FAIL	expected 'end' < line 1
+geometry/@crystalSymmetry/byElements.m	FAIL	expected 'end' < line 1
+geometry/@crystalSymmetry/char.m	FAIL	expected 'end' < line 1
+geometry/@crystalSymmetry/crystalSymmetry.m	FAIL	unexpected token: And; found `&` < line 1
+geometry/@crystalSymmetry/display.m	FAIL	expected 'end' < line 1
+geometry/@crystalSymmetry/eqLazy.m	FAIL	expected 'end' < line 1
+geometry/@crystalSymmetry/load.m	FAIL	expected 'end' < line 1
+geometry/@crystalSymmetry/plotHKL.m	FAIL	expected 'end' < line 1
+geometry/@crystalSymmetry/plotUVW.m	FAIL	expected 'end' < line 1
+geometry/@dislocationSystem/cat.m	FAIL	expected 'end' < line 1
+geometry/@dislocationSystem/dislocationSystem.m	FAIL	expected '}' to close cell literal < line 1
+geometry/@dislocationSystem/end.m	FAIL	expected identifier < line 1
+geometry/@dislocationSystem/eq.m	FAIL	expected 'end' < line 1
+geometry/@dislocationSystem/horzcat.m	FAIL	expected 'end' < line 1
+geometry/@dislocationSystem/isempty.m	FAIL	expected 'end' < line 1
+geometry/@dislocationSystem/length.m	FAIL	expected 'end' < line 1
+geometry/@dislocationSystem/ne.m	FAIL	expected 'end' < line 1
+geometry/@dislocationSystem/size.m	FAIL	expected 'end' < line 1
+geometry/@dislocationSystem/tensor.m	FAIL	expected 'end' < line 1
+geometry/@dislocationSystem/transpose.m	FAIL	expected 'end' < line 1
+geometry/@dislocationSystem/uminus.m	FAIL	expected 'end' < line 1
+geometry/@dislocationSystem/vertcat.m	FAIL	expected 'end' < line 1
+geometry/@embedding/cat.m	FAIL	expected 'end' < line 1
+geometry/@embedding/horzcat.m	FAIL	expected 'end' < line 1
+geometry/@embedding/plot.m	FAIL	expected 'end' < line 1
+geometry/@embedding/project.m	FAIL	expected '(' < line 1
+geometry/@embedding/vertcat.m	FAIL	expected 'end' < line 1
+geometry/@fibre/cat.m	FAIL	expected 'end' < line 1
+geometry/@fibre/end.m	FAIL	expected identifier < line 1
+geometry/@fibre/eq.m	FAIL	expected 'end' < line 1
+geometry/@fibre/fibre.m	CRASH	panic: panicked at
+geometry/@fibre/fit.m	FAIL	expected '(' < line 1
+geometry/@fibre/horzcat.m	FAIL	expected 'end' < line 1
+geometry/@fibre/isempty.m	FAIL	expected 'end' < line 1
+geometry/@fibre/length.m	FAIL	expected 'end' < line 1
+geometry/@fibre/multiplicity.m	FAIL	expected 'end' < line 1
+geometry/@fibre/ne.m	FAIL	expected 'end' < line 1
+geometry/@fibre/plot.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 22
+geometry/@fibre/plotIPDF.m	FAIL	expected 'catch' after try < line 1
+geometry/@fibre/plotPDF.m	FAIL	expected 'catch' after try < line 1
+geometry/@fibre/size.m	FAIL	expected 'end' < line 1
+geometry/@fibre/transpose.m	FAIL	expected 'end' < line 1
+geometry/@fibre/vertcat.m	FAIL	expected 'end' < line 1
+geometry/@orientation/BCV.m	FAIL	expected 'end' < line 1
+geometry/@orientation/KLCV.m	FAIL	expected 'end' < line 1
+geometry/@orientation/LSCV.m	FAIL	expected 'end' < line 1
+geometry/@orientation/accumarray.m	FAIL	expected 'end' < line 1
+geometry/@orientation/angle.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/axis.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/byAxisAngle.m	FAIL	expected 'end' < line 1
+geometry/@orientation/byEuler.m	FAIL	expected 'end' < line 1
+geometry/@orientation/byMatrix.m	FAIL	expected 'end' < line 1
+geometry/@orientation/byMiller.m	FAIL	expected 'end' < line 1
+geometry/@orientation/byRodrigues.m	FAIL	expected 'end' < line 1
+geometry/@orientation/calcBinghamODF.m	FAIL	expected 'end' < line 1
+geometry/@orientation/calcCluster.m	FAIL	expected '(' < line 1
+geometry/@orientation/calcFourierODF.m	FAIL	expected 'end' < line 1
+geometry/@orientation/calcInvTaylor.m	FAIL	expected 'end' < line 1
+geometry/@orientation/calcKernel.m	FAIL	expected 'end' < line 1
+geometry/@orientation/calcKernelODF.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+geometry/@orientation/calcTensor.m	FAIL	expected 'end' < line 1
+geometry/@orientation/cat.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/char.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/crossCorrelation.m	FAIL	expected 'end' < line 1
+geometry/@orientation/ctranspose.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/display.m	FAIL	expected 'end' < line 1
+geometry/@orientation/dot.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/dot_outer.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/exp.m	FAIL	expected 'end' < line 1
+geometry/@orientation/export_VPSC.m	FAIL	expected 'end' < line 1
+geometry/@orientation/fibreVolume.m	FAIL	expected 'end' < line 1
+geometry/@orientation/find.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/fitFrame.m	FAIL	expected 'end' < line 1
+geometry/@orientation/getFundamentalRegion.m	FAIL	expected 'end' < line 1
+geometry/@orientation/gridify.m	FAIL	expected 'end' < line 1
+geometry/@orientation/isMisorientation.m	FAIL	expected 'end' < line 1
+geometry/@orientation/ldivide.m	FAIL	expected 'end' < line 1
+geometry/@orientation/load.m	FAIL	expected 'end' < line 1
+geometry/@orientation/log.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/mean.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/mldivide.m	FAIL	expected 'end' < line 1
+geometry/@orientation/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/multiplicity.m	FAIL	expected 'end' < line 1
+geometry/@orientation/niceEuler.m	FAIL	expected 'end' < line 1
+geometry/@orientation/orientation.m	FAIL	expected identifier < line 1
+geometry/@orientation/parents.m	FAIL	expected 'end' < line 1
+geometry/@orientation/plot.m	FAIL	expected 'end' < line 1
+geometry/@orientation/plotIPDF.m	FAIL	expected 'catch' after try < line 1
+geometry/@orientation/plotPDF.m	FAIL	expected 'catch' after try < line 1
+geometry/@orientation/plotSection.m	FAIL	expected 'end' < line 1
+geometry/@orientation/plotSectionOutOfFR.m	FAIL	expected 'end' < line 1
+geometry/@orientation/power.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/project.m	FAIL	expected 'end' < line 1
+geometry/@orientation/project2EulerFR.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/project2FundamentalRegion.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/qqplot.m	FAIL	'axis' command syntax accepts only one argument < line 1
+geometry/@orientation/quiver.m	FAIL	expected 'end' < line 1
+geometry/@orientation/quiverSection.m	FAIL	expected 'end' < line 1
+geometry/@orientation/round2Miller.m	FAIL	expected '(' < line 1
+geometry/@orientation/scatter.m	FAIL	expected 'end' < line 1
+geometry/@orientation/sphereVolume.m	FAIL	expected 'end' < line 1
+geometry/@orientation/symmetrise.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/tensor.m	FAIL	expected 'end' < line 1
+geometry/@orientation/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/transformReferenceFrame.m	FAIL	Syntax error at position 980: unexpected token: Minus (found: '-') < line 1
+geometry/@orientation/unique.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@orientation/variants.m	FAIL	expected 'end' < line 1
+geometry/@orientation/volume.m	FAIL	expected 'end' < line 1
+geometry/@orientationRegion/calcAngleDistribution.m	FAIL	expected 'end' < line 1
+geometry/@orientationRegion/calcAxisDistribution.m	FAIL	expected 'end' < line 1
+geometry/@orientationRegion/display.m	FAIL	expected 'end' < line 1
+geometry/@orientationRegion/eq.m	FAIL	expected 'end' < line 1
+geometry/@orientationRegion/maxAngle.m	FAIL	expected 'end' < line 1
+geometry/@orientationRegion/minAngle.m	FAIL	expected 'end' < line 1
+geometry/@orientationRegion/ne.m	FAIL	expected 'end' < line 1
+geometry/@orientationRegion/orientationRegion.m	CRASH	panic: panicked at
+geometry/@orientationRegion/plot.m	FAIL	expected 'end' < line 1
+geometry/@orientationRegion/rotate.m	FAIL	expected 'end' < line 1
+geometry/@orientationRegion/volume.m	FAIL	expected 'end' < line 1
+geometry/@plane3d/cat.m	FAIL	expected 'end' < line 1
+geometry/@plane3d/dist.m	FAIL	expected 'end' < line 1
+geometry/@plane3d/horzcat.m	FAIL	expected 'end' < line 1
+geometry/@plane3d/intersect.m	FAIL	expected 'end' < line 1
+geometry/@plane3d/length.m	FAIL	expected 'end' < line 1
+geometry/@plane3d/plane3d.m	FAIL	expected '}' to close cell literal < line 1
+geometry/@plane3d/plot.m	FAIL	expected 'end' < line 1
+geometry/@plane3d/project.m	FAIL	expected 'end' < line 1
+geometry/@plane3d/size.m	FAIL	expected 'end' < line 1
+geometry/@plane3d/vertcat.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/Euler.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/Rodrigues.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/accumarray.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/angle.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/angle_outer.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/axis.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/calcVoronoi.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+geometry/@quaternion/cat.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/char.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/cross.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/ctranspose.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/cubochoric.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/cumprod.m	FAIL	expected '}' to close cell literal < line 1
+geometry/@quaternion/display.m	FAIL	expected '}' to close cell literal < line 1
+geometry/@quaternion/dot.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/dot_angle.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/dot_outer.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/double.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/end.m	FAIL	expected identifier < line 1
+geometry/@quaternion/eq.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/export.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/geodesic.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/homochoric.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/horzcat.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/inv.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/isempty.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/isnan.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/isscalar.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/length.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/log.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/logm.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/matrix.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/mean.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/mean_CS.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/minus.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/mldivide.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/mpower.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/mrdivide.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/mtimes.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/ndims.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/ne.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/norm.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/normalize.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/permute.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/perturbe.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/plot.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/plus.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/power.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/private/project2FRCS2.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/private/project2FRCS2_ref.m	FAIL	expected '(' < line 1
+geometry/@quaternion/private/project2FR_ref.m	FAIL	expected 'catch' after try < line 1
+geometry/@quaternion/prod.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/project2EulerFR.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/project2FundamentalRegion.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/qmatrix.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/qq.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/quaternion.m	FAIL	expected '(' < line 1
+geometry/@quaternion/rdivide.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/real.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/repmat.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/reshape.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/scatter.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/setSubSet.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/size.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/std.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/subSet.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/sum.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/symmetrise.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/times.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/transpose.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/uminus.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/unique.m	FAIL	expected 'end' < line 1
+geometry/@quaternion/vertcat.m	FAIL	expected 'end' < line 1
+geometry/@rotation/byAxisAngle.m	FAIL	expected 'end' < line 1
+geometry/@rotation/byEuler.m	FAIL	expected 'end' < line 1
+geometry/@rotation/byMatrix.m	FAIL	expected 'end' < line 1
+geometry/@rotation/byRodrigues.m	FAIL	expected 'end' < line 1
+geometry/@rotation/calcDensity.m	FAIL	expected 'end' < line 1
+geometry/@rotation/cat.m	FAIL	expected 'end' < line 1
+geometry/@rotation/char.m	FAIL	expected 'end' < line 1
+geometry/@rotation/display.m	FAIL	expected 'end' < line 1
+geometry/@rotation/dot.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@rotation/dot_outer.m	FAIL	expected 'end' < line 1
+geometry/@rotation/double.m	FAIL	expected 'end' < line 1
+geometry/@rotation/fit.m	FAIL	expected '(' < line 1
+geometry/@rotation/id.m	FAIL	expected 'end' < line 1
+geometry/@rotation/interp.m	FAIL	expected 'end' < line 1
+geometry/@rotation/inversion.m	FAIL	expected 'end' < line 1
+geometry/@rotation/isImproper.m	FAIL	expected 'end' < line 1
+geometry/@rotation/line.m	FAIL	expected 'end' < line 1
+geometry/@rotation/load.m	FAIL	expected 'end' < line 1
+geometry/@rotation/matrix.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@rotation/mldivide.m	FAIL	expected 'end' < line 1
+geometry/@rotation/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@rotation/nan.m	FAIL	expected 'end' < line 1
+geometry/@rotation/permute.m	FAIL	expected 'end' < line 1
+geometry/@rotation/plotSection.m	FAIL	expected 'end' < line 1
+geometry/@rotation/power.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@rotation/project2FundamentalRegion.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@rotation/rand.m	FAIL	expected 'end' < line 1
+geometry/@rotation/repmat.m	FAIL	expected 'end' < line 1
+geometry/@rotation/reshape.m	FAIL	expected 'end' < line 1
+geometry/@rotation/rotation.m	FAIL	unexpected token: And; found `&` < line 1
+geometry/@rotation/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@rotation/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@rotation/transpose.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@rotation/uminus.m	FAIL	expected 'end' < line 1
+geometry/@rotation/unique.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/SchmidTensor.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/cat.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/deformationTensor.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/end.m	FAIL	expected identifier < line 1
+geometry/@slipSystem/eq.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/horzcat.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/isempty.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/isscalar.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/length.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/mtimes.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/ne.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/size.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/slipSystem.m	FAIL	expected '}' to close cell literal < line 1
+geometry/@slipSystem/trace.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/transpose.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/uminus.m	FAIL	expected 'end' < line 1
+geometry/@slipSystem/vertcat.m	FAIL	expected 'end' < line 1
+geometry/@specimenSymmetry/char.m	FAIL	expected 'end' < line 1
+geometry/@sphericalRegion/cleanUp.m	FAIL	expected 'end' < line 1
+geometry/@sphericalRegion/display.m	FAIL	expected 'end' < line 1
+geometry/@sphericalRegion/eq.m	FAIL	expected 'end' < line 1
+geometry/@sphericalRegion/polarCoordinates.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+geometry/@sphericalRegion/rhoRange.m	FAIL	expected 'end' < line 1
+geometry/@sphericalRegion/rotate.m	FAIL	expected 'end' < line 1
+geometry/@sphericalRegion/rotate_outer.m	FAIL	expected 'end' < line 1
+geometry/@sphericalRegion/sphericalRegion.m	FAIL	expected '(' < line 1
+geometry/@sphericalRegion/volume.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/Laue.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/LaueName.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/calcAngleDistribution.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+geometry/@symmetry/check.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/disjoint.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/elements.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/ensureCS.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/eq.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/@symmetry/factor.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/fundamentalSector.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/isLaue.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/isProper.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/maxAngle.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/mtimes.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/multiplicityZ.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/ne.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/nfold.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/numProper.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/numSym.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/private/findsymmetry.m	FAIL	expected 'catch' after try < line 1
+geometry/@symmetry/private/hms2point.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/private/pointGroupList.m	FAIL	expected '(' < line 1
+geometry/@symmetry/properGroup.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/properSubGroup.m	FAIL	expected 'end' < line 1
+geometry/@symmetry/symmetry.m	FAIL	expected '(' < line 1
+geometry/@symmetry/union.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/abs.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/accumarray.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/angle.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/angle_outer.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/arrow3d.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/calcDelaunay.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/calcDensity.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+geometry/@vector3d/calcKernel.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/calcQuadratureWeights.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/calcVoronoi.m	FAIL	unexpected token: Minus < line 1
+geometry/@vector3d/calcVoronoiArea.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/cat.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/centroid.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/char.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/circle.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/contour.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/contourf.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/convhull.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/cross.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/cross_outer.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/ctranspose.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/cumsum.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/det.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/display.m	FAIL	expected '}' to close cell literal < line 1
+geometry/@vector3d/dot.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/dot_outer.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/double.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/dyad.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/eig.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/end.m	FAIL	expected identifier < line 1
+geometry/@vector3d/eq.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/exp.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/export.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/find.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/fullDouble.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/gridify.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/histogram.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+geometry/@vector3d/horzcat.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/isPerp.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/isempty.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/isscalar.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/length.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/line.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/lineIntersect.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/load.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/matrix.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/meshNorm.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/minus.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/mpower.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/mrdivide.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/mtimes.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/ndims.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/ne.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/norm.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/normalize.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/numel.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/orth.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/orthProj.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/pcolor.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/perp.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/planeIntersect.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/plot3d.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/plotCustom.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/plus.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/polar.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/polyArea.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/private/scaleData.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/private/sphericalTriangleArea.m	FAIL	unexpected token: Minus < line 1
+geometry/@vector3d/project2FundamentalRegion.m	FAIL	expected '(' < line 1
+geometry/@vector3d/quiver.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/quiver3.m	FAIL	'axis' command syntax accepts only one argument < line 1
+geometry/@vector3d/rank.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/rdivide.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/refine.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/region.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/repmat.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/reshape.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/rotate.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/rotate_outer.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/round.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/round2zero.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/scatter.m	FAIL	unexpected token: RBrace < line 1
+geometry/@vector3d/setdiff.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/size.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/sparse.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/sum.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/surf.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/symmetrise.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/text3.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/times.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/transpose.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/uminus.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/unique.m	FAIL	expected 'end' < line 1
+geometry/@vector3d/vector3d.m	CRASH	panic: panicked at
+geometry/@vector3d/vertcat.m	FAIL	expected 'end' < line 1
+geometry/MillerConvention.m	FAIL	expected 'end' after enumeration < line 1
+geometry/fundamentalRegion.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/EulerAngleConvention.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/axis2quat.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/axis2quat_outer.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/euler2quat.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/extractSphericalRegion.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/fibre2quat.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/hr2quat.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/loadPHL.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/mat2quat.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/plotSO3Grid.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+geometry/geometry_tools/private/getPolarRange.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/reflection.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/xvector.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/yvector.m	FAIL	expected 'end' < line 1
+geometry/geometry_tools/zvector.m	FAIL	expected 'end' < line 1
+geometry/grids/@DelaunaySO3/check.m	FAIL	expected '(' < line 1
+geometry/grids/@DelaunaySO3/display.m	FAIL	expected 'end' < line 1
+geometry/grids/@DelaunaySO3/pdfMatrix.m	FAIL	expected 'end' < line 1
+geometry/grids/@DelaunaySO3/private/calcDelaunay2.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+geometry/grids/@S1Grid/GridLength.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/S1Grid.m	CRASH	panic: panicked at
+geometry/grids/@S1Grid/coarser.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/delete.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/display.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/dist.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/dist_outer.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/double.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/eq.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/find.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/max.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/min.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/minus.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/plot.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/plus.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/refine.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/shift.m	FAIL	expected 'end' < line 1
+geometry/grids/@S1Grid/subGrid.m	FAIL	expected 'end' < line 1
+geometry/grids/@S2Grid/S2Grid.m	CRASH	panic: panicked at
+geometry/grids/@S2Grid/cat.m	FAIL	expected 'end' < line 1
+geometry/grids/@S2Grid/copy.m	FAIL	expected 'end' < line 1
+geometry/grids/@S2Grid/cross.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/grids/@S2Grid/delete.m	FAIL	expected 'end' < line 1
+geometry/grids/@S2Grid/display.m	FAIL	superclass constructor syntax is only valid inside classdef methods < line 1
+geometry/grids/@S2Grid/find.m	FAIL	expected 'end' < line 1
+geometry/grids/@S2Grid/getdata.m	FAIL	expected 'end' < line 1
+geometry/grids/@S2Grid/plus.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/grids/@S2Grid/polar.m	FAIL	expected '}' to close cell literal < line 1
+geometry/grids/@S2Grid/private/calcGrid.m	FAIL	expected 'end' < line 1
+geometry/grids/@S2Grid/subGrid.m	FAIL	expected 'end' < line 1
+geometry/grids/@S2Grid/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/grids/@S2Grid/times.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/grids/@S2Triangulation/S2Triangulation.m	FAIL	expected '(' < line 1
+geometry/grids/@S2Triangulation/calcBario.m	FAIL	expected 'end' < line 1
+geometry/grids/@SO3Grid/SO3Grid.m	CRASH	panic: panicked at
+geometry/grids/@SO3Grid/char.m	FAIL	expected 'end' < line 1
+geometry/grids/@SO3Grid/copy.m	FAIL	expected 'end' < line 1
+geometry/grids/@SO3Grid/delete.m	FAIL	expected 'end' < line 1
+geometry/grids/@SO3Grid/display.m	FAIL	expected 'end' < line 1
+geometry/grids/@SO3Grid/dot_outer.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/grids/@SO3Grid/find.m	FAIL	expected 'end' < line 1
+geometry/grids/@SO3Grid/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/grids/@SO3Grid/private/fundamental_region.m	FAIL	expected 'end' < line 1
+geometry/grids/@SO3Grid/spy.m	FAIL	expected 'end' < line 1
+geometry/grids/@SO3Grid/subGrid.m	FAIL	expected 'end' < line 1
+geometry/grids/@SO3Grid/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/grids/@SO3Grid/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/grids/@SO3Grid/subsref.m	FAIL	expected 'catch' after try < line 1
+geometry/grids/@fibonacciS2Grid/plus.m	FAIL	expected 'end' < line 1
+geometry/grids/@fibonacciSO3Grid/fibonacciSO3Grid.m	CRASH	panic: panicked at
+geometry/grids/@homochoricSO3Grid/homochoricSO3Grid.m	CRASH	panic: panicked at
+geometry/grids/@quadratureS2Grid/char.m	FAIL	expected 'end' < line 1
+geometry/grids/@quadratureS2Grid/display.m	FAIL	expected 'end' < line 1
+geometry/grids/@quadratureS2Grid/rotate_outer.m	FAIL	expected 'end' < line 1
+geometry/grids/@quadratureS2Grid/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/grids/@quadratureS2Grid/subsref.m	FAIL	expected 'end' < line 1
+geometry/grids/@quadratureSO3Grid/char.m	FAIL	expected 'end' < line 1
+geometry/grids/@quadratureSO3Grid/display.m	FAIL	expected 'end' < line 1
+geometry/grids/@quadratureSO3Grid/find.m	FAIL	dynamic output count is not supported for expanded builtin calls < line 30
+geometry/grids/@quadratureSO3Grid/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods < line 1
+geometry/grids/@quadratureSO3Grid/subsref.m	FAIL	expected 'end' < line 1
+geometry/latticeType.m	FAIL	expected 'end' after enumeration < line 1
+geometry/misorientation/MoritoOrder.m	FAIL	Syntax error at position 588: expected '}' to close cell literal (found: '1') (expected: '}') < line 1
+geometry/misorientation/calcParent2Child.m	FAIL	Syntax error at position 3614: unexpected token: Minus (found: '-') < line 1
+geometry/misorientation/plotVariants.m	FAIL	expected 'end' < line 1
+geometry/phaseItem.m	FAIL	unexpected token: And; found `&` < line 1
+geometry/plotAngleDistribution.m	FAIL	expected 'end' < line 1
+geometry/referenceFrames/@crystalFrame/alignment.m	FAIL	expected 'end' < line 1
+geometry/referenceFrames/@crystalFrame/basisDual.m	FAIL	expected 'end' < line 1
+geometry/referenceFrames/@crystalFrame/transformationMatrix.m	FAIL	unexpected token: Minus < line 1
+geometry/referenceFrames/@gridLayout/gridLayout.m	FAIL	expected '(' < line 1
+geometry/referenceFrames/@referenceFrame/conventionChar.m	FAIL	expected 'end' < line 1
+geometry/referenceFrames/@referenceFrame/referenceFrame.m	FAIL	expected '(' < line 1
+geometry/referenceFrames/@referenceFrame/transformationMatrix.m	FAIL	unexpected token: Minus < line 1
+geometry/referenceFrames/@specimenFrame/specimenFrame.m	FAIL	expected '(' < line 1
+geometry/spatialTransforms/spatialTransform.m	FAIL	expected identifier < line 1
+geometry/spatialTransforms/spatialTransformComposite.m	CRASH	panic: panicked at
+geometry/spatialTransforms/spatialTransformDrift.m	CRASH	panic: panicked at
+geometry/spatialTransforms/spatialTransformField.m	CRASH	panic: panicked at
+geometry/spatialTransforms/spatialTransformId.m	FAIL	expected identifier < line 1
+geometry/spatialTransforms/spatialTransformPoly.m	CRASH	panic: panicked at
+geometry/spatialTransforms/spatialTransformProjective.m	CRASH	panic: panicked at
+geometry/spatialTransforms/spatialTransformShift.m	CRASH	panic: panicked at
+geometry/spatialTransforms/spatialTransformTilt.m	FAIL	expected identifier < line 1
+install_mtex.m	FAIL	expected '(' < line 1
+interfaces/SHTextractor.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+interfaces/import_wizard/import_wizard.m	FAIL	expected 'end' after properties < line 1
+interfaces/import_wizard/private/GenericApi.m	FAIL	missing VM slot for binding BindingId(7) < line 1
+interfaces/import_wizard/private/WizardEmptyGUIApi.m	FAIL	expected '(' < line 1
+interfaces/loadData.m	FAIL	expected 'end' < line 1
+interfaces/loadEBSD_ang.m	FAIL	expected '}' to close cell literal < line 1
+interfaces/loadEBSD_crc.m	FAIL	expected '}' to close cell literal < line 1
+interfaces/loadEBSD_ctf.m	FAIL	expected '}' to close cell literal < line 1
+interfaces/loadEBSD_generic.m	FAIL	expected 'end' < line 1
+interfaces/loadEBSD_h5.m	FAIL	expected '}' to close cell literal < line 1
+interfaces/loadEBSD_osc.m	FAIL	expected 'end' < line 1
+interfaces/loadEBSD_xnovo.m	FAIL	expected 'catch' after try < line 1
+interfaces/loadODF_generic.m	FAIL	expected 'end' < line 1
+interfaces/loadOrientation_DRex.m	FAIL	expected 'end' < line 1
+interfaces/loadOrientation_generic.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_aachen.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_aachen_exp.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_ana.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_beartex.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_dubna.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_geesthacht.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_generic.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_gpol.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_ibm.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_juelich.m	FAIL	expected '}' to close cell literal < line 1
+interfaces/loadPoleFigure_labotex.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_nja.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_out1.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_philips.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_plf.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_popla.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_pwd.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_rigaku.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_rigaku_dat.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_rw1.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_scintag.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_siemens.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_slc.m	FAIL	expected 'end' < line 1
+interfaces/loadPoleFigure_xrd.m	FAIL	expected 'end' < line 1
+interfaces/loadTensor_P.m	FAIL	expected 'end' < line 1
+interfaces/loadTensor_json.m	FAIL	expected 'catch' after try < line 1
+interfaces/loadTensor_mpod.m	FAIL	unexpected token: Minus < line 1
+interfaces/loadVector3d_generic.m	FAIL	expected 'end' < line 1
+interfaces/private/DubnaGrid.m	FAIL	expected 'end' < line 1
+interfaces/private/assertExtension.m	FAIL	expected 'end' < line 1
+interfaces/private/interfaceError.m	FAIL	expected 'end' < line 1
+interfaces/private/rotationsInFileFrame.m	FAIL	unexpected token: Minus < line 1
+interfaces/tools/TSL2pointGroup.m	FAIL	expected '(' < line 1
+interfaces/tools/assert_grid.m	FAIL	expected 'end' < line 1
+interfaces/tools/calcUnitCell.m	FAIL	expected 'end' < line 1
+interfaces/tools/check_interfaces.m	FAIL	expected 'end' < line 1
+interfaces/tools/dream3dCrystalSymmetry.m	FAIL	expected 'end' < line 1
+interfaces/tools/laueGroups.m	FAIL	expected '(' < line 1
+interfaces/tools/loadHelper.m	FAIL	expected '}' to close cell literal < line 1
+interfaces/tools/string2Miller.m	FAIL	expected 'end' < line 1
+makeRelease.m	FAIL	expected '}' to close cell literal < line 1
+mtex_settings.m	FAIL	expected '(' < line 1
+obsolete/calcChildVariant.m	FAIL	expected 'end' < line 1
+obsolete/calcMDF.m	FAIL	expected 'end' < line 1
+obsolete/calcModes.m	FAIL	expected 'end' < line 1
+obsolete/calcOrientations.m	FAIL	expected 'end' < line 1
+obsolete/import_wizard_old.m	FAIL	expected 'end' < line 1
+obsolete/loadEBSD.m	FAIL	expected 'end' < line 1
+obsolete/loadEBSD_ACOM.m	FAIL	Syntax error at position 1501: expected '}' to close cell literal (found: ''32'') (expected: '}') < line 1
+obsolete/loadEBSD_Oxfordcsv.m	FAIL	expected 'end' < line 1
+obsolete/loadEBSD_brukertxt.m	FAIL	expected 'end' < line 1
+obsolete/loadEBSD_csv.m	FAIL	expected '}' to close cell literal < line 1
+obsolete/loadEBSD_ebsdimage.m	FAIL	unexpected token: Properties < line 1
+obsolete/loadEBSD_h5_oxfordOina.m	FAIL	expected '}' to close cell literal < line 1
+obsolete/loadEBSD_h5_tslBruker.m	FAIL	expected 'catch' after try < line 1
+obsolete/loadEBSD_sor.m	FAIL	expected 'end' < line 1
+obsolete/loadODF.m	FAIL	expected 'end' < line 1
+obsolete/loadOrientation.m	FAIL	expected 'end' < line 1
+obsolete/loadPoleFigure.m	FAIL	expected 'end' < line 1
+obsolete/loadTensor.m	FAIL	expected 'end' < line 1
+obsolete/loadVector3d.m	FAIL	expected 'end' < line 1
+obsolete/plotFourier.m	FAIL	expected 'end' < line 1
+obsolete/private/WizardDataApi.m	FAIL	expected '(' < line 1
+obsolete/private/WizardEmptyGUIApi.m	FAIL	expected '(' < line 1
+obsolete/private/WizardFinish.m	FAIL	expected ']' < line 1
+obsolete/private/page3dEBSD.m	FAIL	expected '(' < line 1
+obsolete/private/pageCS.m	FAIL	expected '(' < line 1
+obsolete/private/pageFinish.m	FAIL	expected '(' < line 1
+obsolete/private/pageImportData.m	FAIL	expected '(' < line 1
+obsolete/private/pageKernel.m	FAIL	expected '(' < line 1
+obsolete/private/pageMiller.m	FAIL	expected '(' < line 1
+obsolete/private/pageSS.m	FAIL	expected '(' < line 1
+obsolete/textureindex.m	FAIL	expected 'end' < line 1
+plotting/@mtexFigure/colorbar.m	FAIL	expected '(' < line 1
+plotting/@mtexFigure/getDataCursorPos.m	FAIL	expected 'catch' after try < line 1
+plotting/@mtexFigure/mtexFigure.m	FAIL	expected 'catch' after try < line 1
+plotting/ODFSections/@ODFSections/ODFSections.m	CRASH	panic: panicked at
+plotting/ODFSections/@ODFSections/plot.m	FAIL	expected 'catch' after try < line 1
+plotting/ODFSections/@ODFSections/quiver.m	FAIL	expected '(' < line 1
+plotting/ODFSections/PhiSections.m	FAIL	unexpected token: RBrace < line 1
+plotting/ODFSections/phi2Sections.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+plotting/colormaps/LaboTeXColorMap.m	FAIL	expected '(' < line 1
+plotting/colormaps/WhiteJetColorMap.m	FAIL	expected 'end' < line 1
+plotting/colormaps/black2whiteColorMap.m	FAIL	expected 'end' < line 1
+plotting/colormaps/blue2redColorMap.m	FAIL	expected 'end' < line 1
+plotting/colormaps/infernoColorMap.m	FAIL	expected 'end' < line 1
+plotting/colormaps/magmaColorMap.m	FAIL	expected 'end' < line 1
+plotting/colormaps/plasmaColorMap.m	FAIL	expected 'end' < line 1
+plotting/colormaps/red2blueColorMap.m	FAIL	expected 'end' < line 1
+plotting/colormaps/viridisColorMap.m	FAIL	expected 'end' < line 1
+plotting/colormaps/white2blackColorMap.m	FAIL	expected 'end' < line 1
+plotting/directionColorKeys/HSVDirectionKey.m	FAIL	expected '(' < line 1
+plotting/directionColorKeys/directionColorKey.m	FAIL	expected 'catch' after try < line 1
+plotting/layoutHelpers/@mtexLayout/mtexLayout.m	CRASH	panic: panicked at
+plotting/layoutHelpers/plottingConvention.m	FAIL	expected '(' < line 1
+plotting/layoutHelpers/scaleBar.m	FAIL	expected identifier < line 1
+plotting/layoutHelpers/screenProjection.m	FAIL	expected '(' < line 1
+plotting/mapPlot.m	CRASH	panic: panicked at
+plotting/orientationColorKeys/@PatalaColorKey/private/colormap222.m	FAIL	expected 'end' < line 1
+plotting/orientationColorKeys/@PatalaColorKey/private/colormap23.m	FAIL	expected 'end' < line 1
+plotting/orientationColorKeys/@PatalaColorKey/private/colormap422.m	FAIL	expected 'end' < line 1
+plotting/orientationColorKeys/@PatalaColorKey/private/colormap622.m	FAIL	expected 'end' < line 1
+plotting/orientationColorKeys/@PatalaColorKey/private/hsvsphere.m	FAIL	expected 'end' < line 1
+plotting/orientationColorKeys/@PatalaColorKey/private/q2gmat.m	FAIL	expected 'end' < line 1
+plotting/orientationColorKeys/@PatalaColorKey/private/rotvec2mat.m	FAIL	expected 'end' < line 1
+plotting/orientationColorKeys/BungeColorKey.m	CRASH	panic: panicked at
+plotting/orientationColorKeys/axisAngleColorKey.m	CRASH	panic: panicked at
+plotting/orientationColorKeys/ipfColorKey.m	FAIL	expected 'catch' after try < line 1
+plotting/orientationColorKeys/orientationColorKey.m	FAIL	expected identifier < line 1
+plotting/orientationColorKeys/spectralTransmissionColorKey.m	CRASH	panic: panicked at
+plotting/orientationPlot/orientationPlot.m	FAIL	expected 'catch' after try < line 1
+plotting/planarColorKeys/planarColorKey.m	FAIL	expected 'end' after properties < line 1
+plotting/plotting_tools/ellipse.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/gcm.m	FAIL	expected '(' < line 1
+plotting/plotting_tools/getCamera.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/getColormaps.m	FAIL	expected '(' < line 1
+plotting/plotting_tools/getHoldState.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/getUnitScale.m	FAIL	expected '}' to close cell literal < line 1
+plotting/plotting_tools/hsl2hsv.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+plotting/plotting_tools/ind2color.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/mtexColorMap.m	FAIL	expected 'catch' after try < line 1
+plotting/plotting_tools/mtexColorbar.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/newODFSectionPlot.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/optiondraw.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/optionplot.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/plotEllipse.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/plotEllipsoid.m	FAIL	'axis' command syntax accepts only one argument < line 1
+plotting/plotting_tools/plotx2east.m	FAIL	expected '(' < line 1
+plotting/plotting_tools/plotx2north.m	FAIL	expected '(' < line 1
+plotting/plotting_tools/plotx2south.m	FAIL	expected '(' < line 1
+plotting/plotting_tools/plotx2west.m	FAIL	expected '(' < line 1
+plotting/plotting_tools/plotzIntoPlane.m	FAIL	expected '(' < line 1
+plotting/plotting_tools/plotzOutOfPlane.m	FAIL	expected '(' < line 1
+plotting/plotting_tools/rgb2str.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/saveFigure.m	FAIL	expected '(' < line 1
+plotting/plotting_tools/sectionLabels.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/selectPolygon.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/setColorRange.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/simulateClick.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/str2rgb.m	FAIL	expected 'end' < line 1
+plotting/plotting_tools/switchUnit.m	FAIL	expected '}' to close cell literal < line 1
+plotting/shearSymbol.m	FAIL	expected '(' < line 1
+plotting/sphericalPlot.m	FAIL	expected 'catch' after try < line 1
+plotting/sphericalProjections/sphericalProjection.m	CRASH	panic: panicked at
+plotting/sphericalProjections/squareProjection.m	FAIL	expected '(' < line 1
+startup.m	FAIL	expected '(' < line 1
+startup_mtex.m	FAIL	expected 'catch' after try < line 1
+templates/import/loadEBSDtemplate.m	FAIL	expected '}' to close cell literal; expected '}'; found `symmetry` < line 10
+templates/import/loadODFtemplate.m	FAIL	expected '}' to close cell literal; expected '}'; found `symmetry` < line 10
+templates/import/loadPoleFiguretemplate.m	FAIL	expected '}' to close cell literal; expected '}'; found `symmetry` < line 10
+templates/import/loadtensortemplate.m	FAIL	expected '}' to close cell literal; expected '}'; found `symmetry` < line 10
+tests/check_mex.m	FAIL	expected '(' < line 1
+tests/check_mtex.m	FAIL	expected '(' < line 1
+tests/core/check_EinsteinSum.m	FAIL	expected '(' < line 1
+tests/core/check_MLSFun.m	FAIL	expected '(' < line 1
+tests/core/check_Miller.m	FAIL	expected '(' < line 1
+tests/core/check_S1Fun.m	FAIL	expected '(' < line 1
+tests/core/check_S2KernelNormalization.m	FAIL	expected '(' < line 1
+tests/core/check_SO3FunRotate.m	FAIL	expected '(' < line 1
+tests/core/check_SO3TangentVectors.m	FAIL	expected '(' < line 1
+tests/core/check_WignerD.m	FAIL	expected '(' < line 1
+tests/core/check_antipodalDistance.m	FAIL	expected '(' < line 1
+tests/core/check_axisDistribution.m	FAIL	expected '(' < line 1
+tests/core/check_boundary3d.m	FAIL	expected '(' < line 1
+tests/core/check_boundaryChains.m	FAIL	expected '(' < line 1
+tests/core/check_calcComponents.m	FAIL	expected '(' < line 1
+tests/core/check_calcDensityEmpty.m	FAIL	expected '(' < line 1
+tests/core/check_calcGrains3d.m	FAIL	expected '(' < line 1
+tests/core/check_calcGrainsCases.m	FAIL	expected '(' < line 1
+tests/core/check_calcParent2Child.m	FAIL	expected '(' < line 1
+tests/core/check_calcPoleFigureSuperposition.m	FAIL	expected '(' < line 1
+tests/core/check_chainOrder.m	FAIL	expected '(' < line 1
+tests/core/check_cleanUpPseudoSym.m	FAIL	expected '(' < line 1
+tests/core/check_clebschGordan.m	FAIL	expected '(' < line 1
+tests/core/check_crystalAxes.m	FAIL	expected '(' < line 1
+tests/core/check_ebsd.m	FAIL	expected '(' < line 1
+tests/core/check_ebsdExport.m	FAIL	expected '(' < line 1
+tests/core/check_ebsdGrid.m	FAIL	expected '(' < line 1
+tests/core/check_ebsdImport.m	FAIL	expected '(' < line 1
+tests/core/check_embedding.m	FAIL	expected '(' < line 1
+tests/core/check_eulerquat.m	FAIL	expected '(' < line 1
+tests/core/check_fibreSymmetry.m	FAIL	expected '(' < line 1
+tests/core/check_find.m	FAIL	expected '(' < line 1
+tests/core/check_fundamentalRegion.m	FAIL	expected '(' < line 1
+tests/core/check_gbnd.m	FAIL	expected '(' < line 1
+tests/core/check_gradient.m	FAIL	expected '(' < line 1
+tests/core/check_grainMerge.m	FAIL	expected '(' < line 1
+tests/core/check_holdGuard.m	FAIL	expected '(' < line 1
+tests/core/check_homochoric.m	FAIL	expected '(' < line 1
+tests/core/check_jcvoronoi.m	FAIL	expected '(' < line 1
+tests/core/check_kernelHalfwidth.m	FAIL	expected '(' < line 1
+tests/core/check_logReference.m	FAIL	expected '(' < line 1
+tests/core/check_mapImage.m	FAIL	expected '(' < line 1
+tests/core/check_methodFiles.m	FAIL	expected '(' < line 1
+tests/core/check_mexFunctions.m	FAIL	expected '(' < line 1
+tests/core/check_mtexLayout.m	FAIL	expected '(' < line 1
+tests/core/check_mtexPref.m	FAIL	expected '(' < line 1
+tests/core/check_odfExport.m	FAIL	expected '(' < line 1
+tests/core/check_odfGrad.m	FAIL	expected '(' < line 1
+tests/core/check_optimalSample.m	FAIL	expected '(' < line 1
+tests/core/check_plotS2Grid.m	FAIL	expected '(' < line 1
+tests/core/check_plottingConventionOwnership.m	FAIL	expected '(' < line 1
+tests/core/check_poleFigureImport.m	FAIL	expected '(' < line 1
+tests/core/check_radonOptions.m	FAIL	expected '(' < line 1
+tests/core/check_referenceFrame.m	FAIL	expected '(' < line 1
+tests/core/check_spatialShift.m	FAIL	expected '(' < line 1
+tests/core/check_spatialTransform.m	FAIL	expected '(' < line 1
+tests/core/check_spatialTransformFit.m	FAIL	expected '(' < line 1
+tests/core/check_symmetryCompare.m	FAIL	expected '(' < line 1
+tests/core/check_tensorFactories.m	FAIL	expected '(' < line 1
+tests/core/check_vector3d.m	FAIL	expected '(' < line 1
+tests/core/check_volume.m	FAIL	expected '(' < line 1
+tests/core/check_wraptext.m	FAIL	expected '(' < line 1
+tests/core/check_xcfShift.m	FAIL	expected '(' < line 1
+tests/lib/layoutFixtures.m	FAIL	expected '(' < line 1
+tests/plotting/check_S1FunPlot.m	FAIL	expected '(' < line 1
+tests/plotting/check_arrowPlot.m	FAIL	expected '(' < line 1
+tests/plotting/check_colorbarLocation.m	FAIL	expected '(' < line 1
+tests/plotting/check_ebsdMapBackends.m	FAIL	expected '(' < line 1
+tests/plotting/check_grainBoundaryPlot.m	FAIL	expected '(' < line 1
+tests/plotting/check_grainQuiver.m	FAIL	expected '(' < line 1
+tests/plotting/check_hemispherePlots.m	FAIL	expected '(' < line 1
+tests/plotting/check_holdStatePlots.m	FAIL	expected '(' < line 1
+tests/plotting/check_logColorScale.m	FAIL	expected '(' < line 1
+tests/plotting/check_mapImagePlot.m	FAIL	expected '(' < line 1
+tests/plotting/check_mapOverlays.m	FAIL	expected '(' < line 1
+tests/plotting/check_nextAxis.m	FAIL	expected '(' < line 1
+tests/plotting/check_polarHistogram.m	FAIL	expected '(' < line 1
+tests/plotting/check_publishedFigure.m	FAIL	expected '(' < line 1
+tests/plotting/check_scaleBar.m	FAIL	expected '(' < line 1
+tests/plotting/check_sphericalAxesLabels.m	FAIL	expected '(' < line 1
+tests/runTests.m	FAIL	expected '(' < line 1
+tests/slow/check_MLSSubsample.m	FAIL	expected '(' < line 1
+tests/slow/check_SO3FunRBFApproximation.m	FAIL	expected '(' < line 1
+tests/slow/check_SO3VectorFieldApprox.m	FAIL	expected '(' < line 1
+tests/slow/check_calcGrains3dData.m	FAIL	expected '(' < line 1
+tests/slow/check_ebsdImportH5.m	FAIL	expected '(' < line 1
+tests/slow/check_gbnd3d.m	FAIL	expected '(' < line 1
+tests/slow/check_gridify.m	FAIL	expected '(' < line 1
+tests/slow/check_meanTensor.m	FAIL	expected '(' < line 1
+tests/slow/check_orientFaces.m	FAIL	expected '(' < line 1
+tests/slow/check_removeQuadruplePoints.m	FAIL	expected '(' < line 1
+tests/slow/check_trueEbsd.m	FAIL	expected '(' < line 1
+tests/slow/check_volumeFull.m	FAIL	expected '(' < line 1
+tools/dubna_tools/DubnaGrid.m	FAIL	expected 'end' < line 1
+tools/dubna_tools/DubnaPoleFigure.m	FAIL	expected 'end' < line 1
+tools/dubna_tools/calc_background.m	FAIL	expected 'end' < line 1
+tools/dubna_tools/loadallspectra.m	FAIL	expected 'end' < line 1
+tools/dubna_tools/loadspectra.m	FAIL	expected 'end' < line 1
+tools/dubna_tools/plot_spectra.m	FAIL	expected '(' < line 1
+tools/dubna_tools/proceed_spectra.m	FAIL	expected 'end' < line 1
+tools/dynOption.m	CRASH	panic: panicked at
+tools/dynProp.m	CRASH	panic: panicked at
+tools/file_tools/apply_recursivly.m	FAIL	expected 'end' < line 1
+tools/file_tools/cell2file.m	FAIL	expected 'end' < line 1
+tools/file_tools/cprproject_read.m	FAIL	expected 'end' < line 1
+tools/file_tools/efopen.m	FAIL	expected 'end' < line 1
+tools/file_tools/file2cell.m	FAIL	expected 'end' < line 1
+tools/file_tools/getFileNames.m	FAIL	expected 'end' < line 1
+tools/file_tools/getSubDirs.m	FAIL	expected 'end' < line 1
+tools/file_tools/load_generic.m	FAIL	expected 'end' < line 1
+tools/file_tools/parseXML.m	FAIL	Syntax error at position 1810: unexpected token: Methods (found: 'methods') < line 1
+tools/file_tools/restrictEBSD_ang.m	FAIL	expected 'end' < line 1
+tools/file_tools/save_sparse.m	FAIL	expected 'end' < line 1
+tools/file_tools/touch.m	FAIL	expected 'end' < line 1
+tools/file_tools/write_cell.m	FAIL	expected 'end' < line 1
+tools/file_tools/writedouble.m	FAIL	expected 'end' < line 1
+tools/graph_tools/EulerTours.m	FAIL	expected 'end' < line 1
+tools/graph_tools/calcPolygonsC.m	FAIL	expected 'end' < line 1
+tools/graph_tools/connectedComponents.m	FAIL	expected 'end' < line 1
+tools/math_tools/@MLSFun/MLSFun.m	FAIL	expected identifier < line 1
+tools/math_tools/@MLSFun/end.m	FAIL	expected identifier < line 1
+tools/math_tools/@MLSFun/private/findOptimalSubset.m	FAIL	expected '(' < line 1
+tools/math_tools/@MLSFun/private/initWarnings.m	FAIL	expected '(' < line 1
+tools/math_tools/@MLSFun/squeeze.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+tools/math_tools/ClebschGordan.m	FAIL	expected 'end' < line 1
+tools/math_tools/ClebschGordanTensor.m	FAIL	expected 'end' < line 1
+tools/math_tools/Wigner3j.m	FAIL	expected 'end' < line 1
+tools/math_tools/Wigner3jPrecomputed.m	FAIL	expected 'end' < line 1
+tools/math_tools/WignerD.m	FAIL	expected '(' < line 1
+tools/math_tools/allPairs.m	FAIL	expected 'end' < line 1
+tools/math_tools/allTriple.m	FAIL	expected 'end' < line 1
+tools/math_tools/bresenham.m	FAIL	expected 'end' < line 1
+tools/math_tools/det3.m	FAIL	expected 'end' < line 1
+tools/math_tools/dim2deg.m	FAIL	expected 'end' < line 1
+tools/math_tools/eig2.m	FAIL	expected '(' < line 1
+tools/math_tools/eig3.m	FAIL	expected '(' < line 1
+tools/math_tools/ellip2ke.m	FAIL	expected 'end' < line 1
+tools/math_tools/ensureNonNeg.m	FAIL	expected 'end' < line 1
+tools/math_tools/fclencurt.m	FAIL	expected 'end' < line 1
+tools/math_tools/legendre0.m	FAIL	expected 'end' < line 1
+tools/math_tools/legendreNodesWeights.m	FAIL	expected 'end' < line 1
+tools/math_tools/linprogCentre.m	FAIL	expected 'end' < line 1
+tools/math_tools/mhyper.m	FAIL	expected 'end' < line 1
+tools/math_tools/nanmean.m	FAIL	expected 'end' < line 1
+tools/math_tools/nanmeanWeights.m	FAIL	expected 'end' < line 1
+tools/math_tools/nanmedian.m	FAIL	expected 'end' < line 1
+tools/math_tools/nanplus.m	FAIL	expected 'end' < line 1
+tools/math_tools/rhoInside.m	FAIL	expected 'end' < line 1
+tools/math_tools/solve_lsq_book_varsize.m	FAIL	'varargin' must be the last input parameter < line 1
+tools/math_tools/sphericalClebschGordan.m	FAIL	expected 'catch' after try < line 1
+tools/math_tools/sphericalY.m	FAIL	expected 'end' < line 1
+tools/misc_tools/MTEXmenu.m	FAIL	expected '(' < line 1
+tools/misc_tools/binsearch.m	FAIL	expected 'end' < line 1
+tools/misc_tools/circdiff.m	FAIL	expected 'end' < line 1
+tools/misc_tools/closeAllButCurrentFiles.m	FAIL	expected '(' < line 1
+tools/misc_tools/cprintf.m	FAIL	expected '}' < line 1
+tools/misc_tools/cunion.m	FAIL	expected 'end' < line 1
+tools/misc_tools/degree.m	FAIL	expected '(' < line 1
+tools/misc_tools/doclink.m	FAIL	expected 'end' < line 1
+tools/misc_tools/docmethods.m	FAIL	unexpected token: Methods < line 1
+tools/misc_tools/ensurecell.m	FAIL	expected 'end' < line 1
+tools/misc_tools/equal.m	FAIL	expected 'end' < line 1
+tools/misc_tools/erode.m	FAIL	expected 'catch' after try < line 1
+tools/misc_tools/fillStr.m	FAIL	expected 'end' < line 1
+tools/misc_tools/getmem.m	FAIL	expected '(' < line 1
+tools/misc_tools/ind2char.m	FAIL	expected 'end' < line 1
+tools/misc_tools/isalmostreal.m	FAIL	unexpected token: Minus < line 1
+tools/misc_tools/isappr.m	FAIL	expected 'end' < line 1
+tools/misc_tools/isempty_cell.m	FAIL	expected 'end' < line 1
+tools/misc_tools/iseven.m	FAIL	expected 'end' < line 1
+tools/misc_tools/isnull.m	FAIL	expected 'end' < line 1
+tools/misc_tools/ispos.m	FAIL	expected 'end' < line 1
+tools/misc_tools/makeDisjoint.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+tools/misc_tools/mtex_assert.m	FAIL	expected 'end' < line 1
+tools/misc_tools/n2str.m	FAIL	expected 'end' < line 1
+tools/misc_tools/newer_version.m	FAIL	expected 'end' < line 1
+tools/misc_tools/pauseline.m	FAIL	expected '(' < line 1
+tools/misc_tools/progress.m	FAIL	expected 'end' < line 1
+tools/misc_tools/qwarning.m	FAIL	expected 'end' < line 1
+tools/misc_tools/repcell.m	FAIL	expected 'end' < line 1
+tools/misc_tools/rmallappdata.m	FAIL	expected 'end' < line 1
+tools/misc_tools/selectMaxbyColumn.m	FAIL	expected 'end' < line 1
+tools/misc_tools/selectMaxbyRow.m	FAIL	expected 'end' < line 1
+tools/misc_tools/selectMinbyColumn.m	FAIL	expected 'end' < line 1
+tools/misc_tools/selectMinbyRow.m	FAIL	expected 'end' < line 1
+tools/misc_tools/setNull.m	FAIL	expected 'end' < line 1
+tools/misc_tools/showOverbars.m	FAIL	expected '(' < line 1
+tools/misc_tools/size2str.m	FAIL	expected 'end' < line 1
+tools/misc_tools/sparseConcat.m	FAIL	expected 'end' < line 1
+tools/misc_tools/splitdata.m	FAIL	expected 'end' < line 1
+tools/misc_tools/submatrix.m	FAIL	expected 'end' < line 1
+tools/misc_tools/trimMat.m	FAIL	expected 'end' < line 1
+tools/misc_tools/varlink.m	FAIL	expected 'end' < line 1
+tools/misc_tools/vdisp.m	FAIL	expected 'end' < line 1
+tools/misc_tools/vec2cell.m	FAIL	expected 'end' < line 1
+tools/misc_tools/xnum2str.m	FAIL	expected 'end' < line 1
+tools/mtexdata.m	FAIL	expected '}' to close cell literal < line 1
+tools/mtexdegchar.m	FAIL	expected '(' < line 1
+tools/optimization_tools/mlrl.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+tools/optimization_tools/steepestDescent.m	FAIL	expected 'end' < line 1
+tools/option_tools/argin_check.m	FAIL	expected 'end' < line 1
+tools/option_tools/checkOption.m	FAIL	expected 'end' for switch < line 1
+tools/option_tools/check_option.m	FAIL	expected 'end' < line 1
+tools/option_tools/delete_option.m	FAIL	expected 'end' < line 1
+tools/option_tools/extract_SO3grid.m	FAIL	expected 'end' < line 1
+tools/option_tools/extract_argoption.m	FAIL	expected 'end' < line 1
+tools/option_tools/extract_option.m	FAIL	expected 'end' < line 1
+tools/option_tools/find_option.m	FAIL	expected 'end' < line 1
+tools/option_tools/find_type.m	FAIL	expected 'end' < line 1
+tools/option_tools/get_flag.m	FAIL	expected 'end' < line 1
+tools/option_tools/get_option.m	FAIL	expected 'end' < line 1
+tools/option_tools/mtex_path.m	FAIL	expected '(' < line 1
+tools/option_tools/option2str.m	FAIL	expected 'end' < line 1
+tools/option_tools/setAllAppdata.m	FAIL	expected 'end' < line 1
+tools/option_tools/setMTEXpref.m	FAIL	expected 'end' < line 1
+tools/option_tools/setOption.m	FAIL	expected 'end' < line 1
+tools/option_tools/set_default_option.m	FAIL	expected 'end' < line 1
+tools/option_tools/set_option.m	FAIL	expected 'end' < line 1
+tools/pathes/mtexCifPath.m	FAIL	expected '(' < line 1
+tools/pathes/mtexDataPath.m	FAIL	expected '(' < line 1
+tools/pathes/mtexEBSDPath.m	FAIL	expected '(' < line 1
+tools/pathes/mtexExamplePath.m	FAIL	expected '(' < line 1
+tools/pathes/mtexODFPath.m	FAIL	expected '(' < line 1
+tools/pathes/mtexPoleFigurePath.m	FAIL	expected '(' < line 1
+tools/pathes/mtexTensorPath.m	FAIL	expected '(' < line 1
+tools/progressCounter.m	FAIL	expected '(' < line 1
+tools/registration_tools/@pairShifts/pairShifts.m	CRASH	panic: panicked at
+tools/registration_tools/private/xcfCorrelate.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+tools/registration_tools/private/xcfFilters.m	CRASH	signal 6: thread 'main' has overflowed its stack fatal runtime error: stack overflow, aborting
+tools/statistic_tools/c_hat.m	FAIL	expected 'end' < line 1
+tools/statistic_tools/calcDensity.m	FAIL	expected 'end' < line 1
+tools/statistic_tools/calcS1Density.m	FAIL	unexpected token: Minus < line 1
+tools/statistic_tools/majorityVote.m	FAIL	expected 'end' < line 1
+tools/statistic_tools/maxVote.m	FAIL	expected 'end' < line 1
+tools/statistic_tools/quantile.m	FAIL	expected 'end' < line 1
+tools/statistic_tools/randp.m	FAIL	expected 'catch' after try < line 1
+uninstall_mtex.m	FAIL	expected '(' < line 1
+userScripts/Frank/block_boundary_analysis.m	FAIL	unexpected token: Assign < line 1

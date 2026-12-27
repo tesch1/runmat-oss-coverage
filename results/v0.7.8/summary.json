@@ -1,4 +1,24 @@
 {
+ "chebfun": {
+  "counts": {
+   "PASS": 1,
+   "ERROR": 1101
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "chebfun": "7574c77680d7e82b79626300bf255498271a72df"
+  },
+  "files left out (MathWorks notice)": 0
+ },
  "cosmomvpa": {
   "counts": {
    "ERROR": 152
@@ -98,6 +118,55 @@
   },
   "files left out (MathWorks notice)": 0
  },
+ "octave": {
+  "counts": {
+   "PASS": 8167,
+   "FAIL": 140,
+   "ERROR": 7775,
+   "CRASH": 150,
+   "TIMEOUT": 4
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "octave": "c1e6f60df44fb9ada8ffd77491c019db412b0d7f"
+  },
+  "excluded": {
+   "Octave-only function": 2506,
+   "%!testif block": 909,
+   "%!demo block": 661,
+   "Octave-only directory": 596,
+   "keyword end_unwind_protect": 488,
+   "double-quoted string": 312,
+   "indexing a call result": 296,
+   "the MATLAB result differs (not_matlab.txt)": 283,
+   "known open Octave bug": 195,
+   "Octave-specific identifier": 144,
+   "default parameter value": 48,
+   "assignment in an expression": 35,
+   "digit separator": 31,
+   "%!fail block": 25,
+   "operator *=": 23,
+   "chained assignment": 22,
+   "%!xtest block": 20,
+   "operator ++": 20,
+   "operator +=": 16,
+   "%!assert_equal block": 12,
+   "operator .*=": 4,
+   "operator -=": 1,
+   "operator ./=": 1,
+   "operator /=": 1,
+   "keyword unwind_protect": 1
+  }
+ },
  "parse-chebfun": {
   "counts": {
    "PASS": 2982,
@@ -182,6 +251,70 @@
   },
   "files left out (MathWorks notice)": 0
  },
+ "parse-eeglab": {
+  "counts": {
+   "PASS": 34,
+   "FAIL": 622
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "eeglab": "e557dfeff4a3b4731e756fd82e73394307673d82"
+  },
+  "files left out (MathWorks notice)": 4
+ },
+ "parse-export_fig": {
+  "counts": {
+   "PASS": 16,
+   "CRASH": 1,
+   "TIMEOUT": 1
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "export_fig": "c6c48b0a7bc7135b63e5095259b0ec1001399fb6"
+  },
+  "files left out (MathWorks notice)": 0
+ },
+ "parse-fieldtrip": {
+  "counts": {
+   "PASS": 442,
+   "FAIL": 4862,
+   "CRASH": 26,
+   "TIMEOUT": 2,
+   "MEMORY": 1
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "fieldtrip": "1dc3bf1d56f7641564e4dc2e9427fd2fd3140c80"
+  },
+  "files left out (MathWorks notice)": 8
+ },
  "parse-jsonlab": {
   "counts": {
    "PASS": 7,
@@ -263,6 +396,27 @@
   },
   "files left out (MathWorks notice)": 0
  },
+ "parse-mtex": {
+  "counts": {
+   "PASS": 2079,
+   "FAIL": 1350,
+   "CRASH": 4
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "mtex": "b29aff9359cfc0f4527c7f838a8456d0a1752e54"
+  },
+  "files left out (MathWorks notice)": 9
+ },
  "parse-pulseq": {
   "counts": {
    "PASS": 204,
@@ -284,6 +438,28 @@
   },
   "files left out (MathWorks notice)": 0
  },
+ "parse-robotics": {
+  "counts": {
+   "PASS": 263,
+   "FAIL": 201,
+   "CRASH": 1,
+   "TIMEOUT": 1
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "robotics": "06fddf5228cbfa1132fa63b8e336b43c5ed04899"
+  },
+  "files left out (MathWorks notice)": 1
+ },
  "parse-spinach": {
   "counts": {
    "PASS": 1954,
@@ -304,6 +480,27 @@
    "spinach": "d56ab3b3c4aa893e13aec603ca0ddf5450b3c048"
   },
   "files left out (MathWorks notice)": 0
+ },
+ "parse-spm12": {
+  "counts": {
+   "PASS": 335,
+   "FAIL": 3807,
+   "CRASH": 5
+  },
+  "program": "runmat 0.7.8",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "spm12": "03ac9473cad402407b6472228377c0167fdc54b8"
+  },
+  "files left out (MathWorks notice)": 18
  },
  "parse-unlocbox": {
   "counts": {

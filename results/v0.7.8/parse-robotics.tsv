@@ -1,0 +1,203 @@
+@CodeGenerator/CodeGenerator.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 284
+@CodeGenerator/genccodecoriolis.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 36
+@CodeGenerator/genccodefdyn.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 40
+@CodeGenerator/genccodefkine.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 36
+@CodeGenerator/genccodefriction.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 36
+@CodeGenerator/genccodegravload.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 37
+@CodeGenerator/genccodeinertia.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 36
+@CodeGenerator/genccodeinvdyn.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 40
+@CodeGenerator/genccodejacobian.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 36
+@CodeGenerator/genfkine.m	FAIL	expected 'end' < line 101
+@CodeGenerator/genmexcoriolis.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 45
+@CodeGenerator/genmexfdyn.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 41
+@CodeGenerator/genmexfkine.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 41
+@CodeGenerator/genmexfriction.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 41
+@CodeGenerator/genmexgravload.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 41
+@CodeGenerator/genmexinertia.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 45
+@CodeGenerator/genmexinvdyn.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 41
+@CodeGenerator/genmexjacobian.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 42
+@CodeGenerator/genmfuncoriolis.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 41
+@CodeGenerator/genmfunfdyn.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 43
+@CodeGenerator/genmfunfkine.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 39
+@CodeGenerator/genmfungravload.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 39
+@CodeGenerator/genmfuninertia.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 41
+@CodeGenerator/genmfuninvdyn.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 43
+@CodeGenerator/genmfunjacobian.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 39
+@CodeGenerator/genslblockcoriolis.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 40
+@CodeGenerator/genslblockfdyn.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 43
+@CodeGenerator/genslblockinvdyn.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 116
+@CodeGenerator/logmsg.m	FAIL	expected 'end' < line 57
+@CodeGenerator/private/constructheaderstring.m	FAIL	expected 'end' < line 204
+@CodeGenerator/private/constructheaderstringc.m	FAIL	expected 'end' < line 245
+@CodeGenerator/private/createmconstructor.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 34
+@CodeGenerator/private/createnewblocklibrary.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 1
+@CodeGenerator/private/ffindreplace.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 41
+@CodeGenerator/private/finsertfront.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 42
+@CodeGenerator/private/gendotprodc.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 33
+@CodeGenerator/private/gengaussjordanc.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 34
+@CodeGenerator/private/genmatvecprodc.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 33
+@CodeGenerator/private/genmexgatewaystring.m	FAIL	expected 'end' < line 172
+@CodeGenerator/private/getpibugfixstring.m	FAIL	expected 'end' < line 48
+@CodeGenerator/private/mexfunction.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 62
+@CodeGenerator/private/mexfunctionrowwise.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 62
+@CodeGenerator/private/replaceheader.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 56
+@SerialLink/animate.m	FAIL	expected 'end' < line 159
+@SerialLink/cinertia.m	FAIL	expected 'end' < line 42
+@SerialLink/coriolis.m	FAIL	expected 'end' < line 118
+@SerialLink/fkine.m	FAIL	expected 'end' < line 105
+@SerialLink/friction.m	FAIL	expected 'end' < line 59
+@SerialLink/gencoords.m	FAIL	expected 'end' < line 53
+@SerialLink/genforces.m	FAIL	expected 'end' < line 33
+@SerialLink/gravload.m	FAIL	expected 'end' < line 47
+@SerialLink/ikine3.m	FAIL	expected 'end' < line 163
+@SerialLink/ikine6s.m	TIMEOUT	stopped at the limit of 60 s
+@SerialLink/inertia.m	FAIL	expected 'end' < line 65
+@SerialLink/itorque.m	FAIL	expected 'end' < line 42
+@SerialLink/jacob0.m	FAIL	expected 'end' < line 109
+@SerialLink/jacob_dot.m	FAIL	expected 'end' < line 104
+@SerialLink/jacobe.m	FAIL	expected 'end' < line 104
+@SerialLink/maniplty.m	FAIL	expected 'end' < line 173
+@SerialLink/nofriction.m	FAIL	expected 'end' < line 50
+@SerialLink/perturb.m	FAIL	expected 'end' < line 52
+@SerialLink/rne.m	FAIL	expected 'end' < line 124
+@SerialLink/rne_dh.m	FAIL	expected 'end' < line 242
+@SerialLink/rne_mdh.m	FAIL	expected 'end' < line 220
+@SerialLink/teach.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 164: {6} versus {} < line 1
+Apps/tripleangle.m	FAIL	expected 'end' < line 479
+ETS.m	FAIL	expected ']'; found `last` < line 867
+Octave/@Link/Link.m	FAIL	expected 'end' < line 200
+Octave/@Link/friction.m	FAIL	expected 'end' < line 46
+Octave/@Link/show.m	FAIL	expected 'end' < line 42
+Octave/@Link/sigma.m	FAIL	invalid MIR expression region: MIR end expression is not enclosed by a contextual index component < line 1
+Octave/@Link/subsasgn.m	FAIL	expected 'end' < line 116
+Octave/@Link/subsref.m	FAIL	expected 'end' < line 282
+Octave/@Quaternion/Quaternion.m	FAIL	Invalid token: '#'; found `#` < line 45
+Octave/@Quaternion/char.m	FAIL	expected 'end' < line 28
+Octave/@Quaternion/display.m	FAIL	expected 'end' < line 32
+Octave/@Quaternion/double.m	FAIL	expected 'end' < line 30
+Octave/@Quaternion/inv.m	FAIL	expected 'end' < line 28
+Octave/@Quaternion/plot.m	FAIL	expected 'end' < line 46
+Octave/@Quaternion/q2tr.m	FAIL	expected 'end' < line 36
+Octave/@Quaternion/qinterp.m	FAIL	expected 'end' < line 61
+Octave/@Quaternion/subsref.m	FAIL	expected 'end' < line 82
+Octave/@SerialLink/SerialLink.m	FAIL	expected 'end' < line 136
+Octave/@SerialLink/accel.m	FAIL	expected 'end' < line 93
+Octave/@SerialLink/char.m	FAIL	expected 'end' < line 78
+Octave/@SerialLink/cinertia.m	FAIL	expected 'end' < line 35
+Octave/@SerialLink/coriolis.m	FAIL	expected 'end' < line 97
+Octave/@SerialLink/display.m	FAIL	expected 'end' < line 30
+Octave/@SerialLink/fdyn.m	FAIL	expected 'end' < line 117
+Octave/@SerialLink/fkine.m	FAIL	expected 'end' < line 71
+Octave/@SerialLink/friction.m	FAIL	expected 'end' < line 40
+Octave/@SerialLink/gravload.m	FAIL	expected 'end' < line 47
+Octave/@SerialLink/ikine6s.m	FAIL	expected 'end' < line 236
+Octave/@SerialLink/inertia.m	FAIL	expected 'end' < line 60
+Octave/@SerialLink/itorque.m	FAIL	expected 'end' < line 40
+Octave/@SerialLink/jacob0.m	FAIL	expected 'end' < line 86
+Octave/@SerialLink/jacob_dot.m	FAIL	expected 'end' < line 90
+Octave/@SerialLink/jacobn.m	FAIL	expected 'end' < line 84
+Octave/@SerialLink/maniplty.m	FAIL	expected 'end' < line 123
+Octave/@SerialLink/nofriction.m	FAIL	expected 'end' < line 45
+Octave/@SerialLink/perturb.m	FAIL	expected 'end' < line 51
+Octave/@SerialLink/plot.m	FAIL	expected 'end' < line 479
+Octave/@SerialLink/rne.m	FAIL	expected 'end' < line 69
+Octave/@SerialLink/rne_dh.m	FAIL	expected 'end' < line 224
+Octave/@SerialLink/rne_mdh.m	FAIL	expected 'end' < line 212
+Octave/@SerialLink/showlink.m	FAIL	expected 'end' < line 35
+Octave/@SerialLink/subsasgn.m	FAIL	expected 'end' < line 73
+Octave/@SerialLink/subsref.m	FAIL	unexpected token: Assign; found `=` < line 166
+Octave/@SerialLink/teach.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 129
+PoseGraph.m	FAIL	expected identifier; expected identifier; found `(` < line 520
+RST/rplot.m	FAIL	expected 'end' < line 9
+RST/rxcallback.m	FAIL	expected 'end' < line 3
+RTBPlot.m	FAIL	destination-cardinality output request requires a sequence assignment < line 76
+ccodefunctionstring.m	FAIL	expected ']'; found `hdrstr` < line 71
+chi2inv_rtb.m	FAIL	expected 'end' < line 48
+delta2tr.m	FAIL	expected 'end' < line 35
+demos/dxdemo.m	FAIL	expected 'end' < line 147
+distrib/make.m	FAIL	Invalid token: '!'; found `!` < line 3
+distributeblocks.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 42
+doesblockexist.m	FAIL	expected 'end' < line 53
+eulplot.m	FAIL	expected 'end' < line 33
+examples/sensorfield.m	FAIL	expected 'end' < line 26
+interfaces/@Create/AllSensorsReadRoomba.m	FAIL	expected 'end' < line 118
+interfaces/@Create/AngleSensorRoomba.m	FAIL	expected 'end' < line 31
+interfaces/@Create/BumpsWheelDropsSensorsRoomba.m	FAIL	expected 'end' < line 45
+interfaces/@Create/ButtonsSensorRoomba.m	FAIL	expected 'end' < line 34
+interfaces/@Create/CliffFrontLeftSensorRoomba.m	FAIL	expected 'end' < line 30
+interfaces/@Create/CliffFrontLeftSignalStrengthRoomba.m	FAIL	expected 'end' < line 33
+interfaces/@Create/CliffFrontRightSensorRoomba.m	FAIL	expected 'end' < line 31
+interfaces/@Create/CliffFrontRightSignalStrengthRoomba.m	FAIL	expected 'end' < line 33
+interfaces/@Create/CliffLeftSensorRoomba.m	FAIL	expected 'end' < line 33
+interfaces/@Create/CliffLeftSignalStrengthRoomba.m	FAIL	expected 'end' < line 35
+interfaces/@Create/CliffRightSensorRoomba.m	FAIL	expected 'end' < line 29
+interfaces/@Create/CliffRightSignalStrengthRoomba.m	FAIL	expected 'end' < line 32
+interfaces/@Create/Create.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 45: {0} versus {} < line 1
+interfaces/@Create/CurrentTesterRoomba.m	FAIL	expected 'end' < line 32
+interfaces/@Create/DistanceSensorRoomba.m	FAIL	expected 'end' < line 36
+interfaces/@Create/Num_Keypad_backnovibe.m	FAIL	expected 'end' < line 443
+interfaces/@Create/RobotHardKeyBoard.m	FAIL	expected 'end' < line 132
+interfaces/@Create/SetDriveWheelsCreate.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 1
+interfaces/@Create/SetFwdVelAngVelCreate.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 1
+interfaces/@Create/SetFwdVelRadiusRoomba.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 1
+interfaces/@Create/SetLEDsRoomba.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 1
+interfaces/@Create/battery.m	FAIL	expected 'end' < line 20
+interfaces/@Create/beep.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 1
+interfaces/@Create/current.m	FAIL	expected 'end' < line 14
+interfaces/@Create/demo.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 1
+interfaces/@Create/leds.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 1
+interfaces/@Create/mode.m	FAIL	expected 'end' < line 19
+interfaces/@Create/move.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 83
+interfaces/@Create/odom.m	FAIL	expected 'end' < line 14
+interfaces/@Create/stop.m	FAIL	expected 'end' < line 4
+interfaces/@Create/teach.m	FAIL	expected 'end' < line 443
+interfaces/@Create/turnAngle.m	FAIL	expected 'end' < line 78
+interfaces/@Create/voltage.m	FAIL	expected 'end' < line 14
+interfaces/Arbotix/Arbotix.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 24: {0} versus {} < line 1
+interfaces/EV3/ByteCodes.m	FAIL	expected 'end' after enumeration; found `(` < line 10
+interfaces/EV3/COMGetSubCodes.m	FAIL	expected 'end' after enumeration; found `(` < line 9
+interfaces/EV3/COMSetSubCodes.m	FAIL	expected 'end' after enumeration; found `(` < line 9
+interfaces/EV3/Command.m	CRASH	exit 1, no result: Error: Failed to read script file: Command.m: invalid utf-8 sequence of 1 bytes from index 9253
+interfaces/EV3/Device.m	FAIL	expected 'end' after enumeration; found `(` < line 9
+interfaces/EV3/InputDeviceSubCodes.m	FAIL	expected 'end' after enumeration; found `(` < line 9
+interfaces/EV3/Primitives.m	FAIL	expected 'end' after enumeration; found `(` < line 9
+interfaces/EV3/SoundSubCodes.m	FAIL	expected 'end' after enumeration; found `(` < line 9
+interfaces/EV3/SystemCommands.m	FAIL	expected 'end' after enumeration; found `(` < line 9
+interfaces/EV3/UIDrawSubCodes.m	FAIL	expected 'end' after enumeration; found `(` < line 36
+interfaces/EV3/UIReadSubCodes.m	FAIL	expected 'end' after enumeration; found `(` < line 9
+interfaces/EV3/UIWriteSubCodes.m	FAIL	expected 'end' after enumeration; found `(` < line 10
+interfaces/EV3/hidapi32_proto.m	FAIL	expected 'end' < line 48
+interfaces/EV3/hidapi64_proto.m	FAIL	expected 'end' < line 49
+interfaces/EV3/hidapi64mac_proto.m	FAIL	expected 'end' < line 49
+interfaces/EV3/vmCodes.m	FAIL	expected 'end' after enumeration; found `(` < line 10
+joy2tr.m	FAIL	expected 'end' < line 98
+jsingu.m	FAIL	expected 'end' < line 45
+jtraj.m	FAIL	expected 'end' < line 94
+lspb.m	FAIL	expected 'end' < line 184
+makemap.m	FAIL	expected 'end' < line 172
+models/mdl_coil.m	FAIL	expected 'end' < line 65
+mstraj.m	FAIL	expected 'end' < line 239
+mtraj.m	FAIL	expected 'end' < line 108
+multidfprintf.m	FAIL	expected 'end' < line 62
+plotbotopt.m	FAIL	expected 'end' < line 32
+private/Ellipse_plot.m	FAIL	expected ']'; found `D` < line 57
+private/arrow.m	FAIL	expected 'end' < line 1386
+qplot.m	FAIL	expected 'end' < line 51
+simulink/quadrotor_plot.m	FAIL	expected 'end' < line 195
+simulink/sensorfield.m	FAIL	expected 'end' < line 4
+simulink/slaccel.m	FAIL	expected 'end' < line 71
+simulink/slplotbot.m	FAIL	expected 'end' < line 77
+simulinkext.m	FAIL	expected 'end' < line 45
+symexpr2slblock.m	FAIL	expected identifier or '~'; expected identifier or '~'; found `]` < line 42
+test/arange.m	FAIL	expected 'end' < line 3
+test/mat.m	FAIL	expected 'end' < line 3
+tpoly.m	FAIL	expected 'end' < line 154
+unit_test/CodeGeneratorTest.m	FAIL	expected ']'; found `symQD` < line 301
+unit_test/old/arange.m	FAIL	expected 'end' < line 3
+unit_test/old/mat.m	FAIL	expected 'end' < line 3
+unit_test/old/nav_bug2.m	FAIL	expected 'end' < line 13
+unit_test/old/nav_dstar.m	FAIL	expected 'end' < line 36
+unit_test/old/nav_dxform.m	FAIL	expected 'end' < line 17
+unit_test/old/nav_prm.m	FAIL	expected 'end' < line 17
+unit_test/old/quaternion.m	FAIL	expected 'end' < line 81
+wtrans.m	FAIL	expected 'end' < line 44

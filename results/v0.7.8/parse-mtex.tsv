@@ -1,0 +1,1354 @@
+EBSDAnalysis/@EBSD/calcGND.m	FAIL	expected 'end' < line 36
+EBSDAnalysis/@EBSD/calcGROD.m	FAIL	expected 'end' < line 55
+EBSDAnalysis/@EBSD/calcKernel.m	FAIL	expected 'end' < line 32
+EBSDAnalysis/@EBSD/calcMisorientation.m	FAIL	expected 'end' < line 73
+EBSDAnalysis/@EBSD/cat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 16
+EBSDAnalysis/@EBSD/char.m	FAIL	expected 'end' < line 29
+EBSDAnalysis/@EBSD/classifyNotIndexed.m	FAIL	expected 'end' < line 55
+EBSDAnalysis/@EBSD/curvature.m	FAIL	MIR cell index lowering expects expression selectors < line 49
+EBSDAnalysis/@EBSD/export.m	FAIL	expected 'end' < line 75
+EBSDAnalysis/@EBSD/extent.m	FAIL	expected 'end' < line 43
+EBSDAnalysis/@EBSD/fillByGrainId.m	FAIL	expected 'end' < line 53
+EBSDAnalysis/@EBSD/findByLocation.m	FAIL	expected 'end' < line 44
+EBSDAnalysis/@EBSD/findByOrientation.m	FAIL	expected 'end' < line 33
+EBSDAnalysis/@EBSD/gridify.m	FAIL	dynamic output count is not supported for expanded static calls < line 115
+EBSDAnalysis/@EBSD/id2ind.m	FAIL	expected 'end' < line 14
+EBSDAnalysis/@EBSD/interp.m	FAIL	expected 'end' < line 109
+EBSDAnalysis/@EBSD/isnan.m	FAIL	expected 'end' < line 15
+EBSDAnalysis/@EBSD/minus.m	FAIL	expected 'end' < line 17
+EBSDAnalysis/@EBSD/plus.m	FAIL	expected 'end' < line 24
+EBSDAnalysis/@EBSD/private/plotPatch.m	FAIL	dynamic output count is not supported for expanded static calls < line 53
+EBSDAnalysis/@EBSD/private/spatialDecompositionGrid.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 504
+EBSDAnalysis/@EBSD/private/splitPinches.m	FAIL	expected 'end' < line 55
+EBSDAnalysis/@EBSD/private/straightenInFill.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 520
+EBSDAnalysis/@EBSD/project2FundamentalRegion.m	FAIL	expected 'end' < line 38
+EBSDAnalysis/@EBSD/rotate.m	FAIL	expected 'end' < line 62
+EBSDAnalysis/@EBSD/rotate_outer.m	FAIL	expected 'end' < line 4
+EBSDAnalysis/@EBSD/selectInteractive.m	FAIL	expected 'end' < line 43
+EBSDAnalysis/@EBSD/shift.m	FAIL	expected 'end' < line 12
+EBSDAnalysis/@EBSD/smooth.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 60
+EBSDAnalysis/@EBSD/spatialProfile.m	FAIL	expected 'end' < line 102
+EBSDAnalysis/@EBSD/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+EBSDAnalysis/@EBSD/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 51
+EBSDAnalysis/@EBSD/subsind.m	FAIL	expected 'end' < line 104
+EBSDAnalysis/@EBSD/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 86
+EBSDAnalysis/@EBSD/weightedBurgersVec.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 73
+EBSDAnalysis/@EBSD3/KAM.m	FAIL	expected 'end' < line 92
+EBSDAnalysis/@EBSD3/cat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 16
+EBSDAnalysis/@EBSD3/display.m	FAIL	expected 'end' < line 73
+EBSDAnalysis/@EBSD3/findByLocation.m	FAIL	expected 'end' < line 14
+EBSDAnalysis/@EBSD3/interp.m	FAIL	expected 'end' < line 50
+EBSDAnalysis/@EBSD3/plotUnitCells.m	FAIL	expected 'end' < line 86
+EBSDAnalysis/@EBSD3/private/generateUnitCells.m	FAIL	expected 'end' < line 45
+EBSDAnalysis/@EBSD3/private/spatialdecomposition3d.m	FAIL	expected 'end' < line 239
+EBSDAnalysis/@EBSD3/smooth.m	FAIL	expected 'end' < line 24
+EBSDAnalysis/@EBSD3/spatialProfile.m	FAIL	expected 'end' < line 28
+EBSDAnalysis/@EBSD3square/EBSD3square.m	FAIL	expected identifier; expected identifier; found `end` < line 143
+EBSDAnalysis/@EBSD3square/calcGND.m	FAIL	expected 'end' < line 35
+EBSDAnalysis/@EBSD3square/pos2ind.m	FAIL	expected 'end' < line 29
+EBSDAnalysis/@EBSD3square/spatialProfile.m	FAIL	expected identifier; expected identifier; found `(` < line 58
+EBSDAnalysis/@EBSD3square/subGrid.m	FAIL	expected 'end' < line 33
+EBSDAnalysis/@EBSD3square/subsind.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+EBSDAnalysis/@EBSDgrid/subsind.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+EBSDAnalysis/@EBSDsquare/EBSDsquare.m	FAIL	expected identifier; expected identifier; found `end` < line 115
+EBSDAnalysis/@EBSDsquare/pos2ind.m	FAIL	expected 'end' < line 40
+EBSDAnalysis/@EBSDsquare/rotate.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 49
+EBSDAnalysis/@EBSDsquare/spatialProfile.m	FAIL	expected 'end' < line 66
+EBSDAnalysis/@EBSDsquare/subGrid.m	FAIL	expected 'end' < line 35
+EBSDAnalysis/@grain2d/area.m	FAIL	expected 'end' < line 78
+EBSDAnalysis/@grain2d/aspectRatio.m	FAIL	expected 'end' < line 20
+EBSDAnalysis/@grain2d/boundarySize.m	FAIL	expected 'end' < line 17
+EBSDAnalysis/@grain2d/calcTraces.m	FAIL	expected 'end' < line 139
+EBSDAnalysis/@grain2d/cat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 12
+EBSDAnalysis/@grain2d/checkInside.m	FAIL	expected 'end' < line 115
+EBSDAnalysis/@grain2d/convexhullProps.m	FAIL	expected 'end' < line 53
+EBSDAnalysis/@grain2d/diameter.m	FAIL	expected 'end' < line 44
+EBSDAnalysis/@grain2d/display.m	FAIL	expected 'end' < line 75
+EBSDAnalysis/@grain2d/eq.m	FAIL	expected 'end' < line 5
+EBSDAnalysis/@grain2d/equivalentPerimeter.m	FAIL	expected 'end' < line 22
+EBSDAnalysis/@grain2d/equivalentRadius.m	FAIL	expected 'end' < line 20
+EBSDAnalysis/@grain2d/findByLocation.m	FAIL	expected 'end' < line 65
+EBSDAnalysis/@grain2d/findByOrientation.m	FAIL	expected 'end' < line 29
+EBSDAnalysis/@grain2d/fitEllipse.m	FAIL	expected 'end' < line 36
+EBSDAnalysis/@grain2d/hasHole.m	FAIL	expected 'end' < line 12
+EBSDAnalysis/@grain2d/hist.m	FAIL	expected 'end' < line 77
+EBSDAnalysis/@grain2d/histogram.m	FAIL	expected 'end' < line 92
+EBSDAnalysis/@grain2d/id2ind.m	FAIL	expected 'end' < line 15
+EBSDAnalysis/@grain2d/inpolygon.m	FAIL	expected 'end' < line 38
+EBSDAnalysis/@grain2d/isBoundary.m	FAIL	expected 'end' < line 45
+EBSDAnalysis/@grain2d/isInclusion.m	FAIL	expected 'end' < line 43
+EBSDAnalysis/@grain2d/longAxis.m	FAIL	expected 'end' < line 20
+EBSDAnalysis/@grain2d/minus.m	FAIL	expected 'end' < line 17
+EBSDAnalysis/@grain2d/ne.m	FAIL	expected 'end' < line 5
+EBSDAnalysis/@grain2d/neighbors.m	FAIL	expected 'end' < line 76
+EBSDAnalysis/@grain2d/numNeighbors.m	FAIL	expected 'end' < line 20
+EBSDAnalysis/@grain2d/paris.m	FAIL	expected 'end' < line 60
+EBSDAnalysis/@grain2d/perimeter.m	FAIL	expected 'end' < line 48
+EBSDAnalysis/@grain2d/plus.m	FAIL	expected 'end' < line 24
+EBSDAnalysis/@grain2d/private/sharedBoundaryV.m	FAIL	expected 'end' < line 36
+EBSDAnalysis/@grain2d/private/updatePoly.m	FAIL	expected 'end' < line 40
+EBSDAnalysis/@grain2d/reduceBoundary.m	FAIL	expected 'end' < line 39
+EBSDAnalysis/@grain2d/refineBoundary.m	FAIL	expected 'end' < line 42
+EBSDAnalysis/@grain2d/rotate.m	FAIL	expected 'end' < line 43
+EBSDAnalysis/@grain2d/shapeFactor.m	FAIL	expected 'end' < line 23
+EBSDAnalysis/@grain2d/shortAxis.m	FAIL	expected 'end' < line 20
+EBSDAnalysis/@grain2d/simplifyBoundary.m	FAIL	expected 'end' < line 49
+EBSDAnalysis/@grain2d/smooth.m	FAIL	expected 'end' < line 22
+EBSDAnalysis/@grain2d/subBoundaryLength.m	FAIL	expected 'end' < line 33
+EBSDAnalysis/@grain2d/subBoundarySize.m	FAIL	expected 'end' < line 28
+EBSDAnalysis/@grain2d/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 44
+EBSDAnalysis/@grain2d/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 28
+EBSDAnalysis/@grain2d/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 88
+EBSDAnalysis/@grain3Boundary/cat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+EBSDAnalysis/@grain3Boundary/diameter.m	FAIL	expected 'end' < line 21
+EBSDAnalysis/@grain3Boundary/display.m	FAIL	expected 'end' < line 63
+EBSDAnalysis/@grain3Boundary/flip.m	FAIL	expected 'end' < line 26
+EBSDAnalysis/@grain3Boundary/id2ind.m	FAIL	expected 'end' < line 18
+EBSDAnalysis/@grain3Boundary/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 22
+EBSDAnalysis/@grain3Boundary/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 49
+EBSDAnalysis/@grain3d/cat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+EBSDAnalysis/@grain3d/centroid.m	FAIL	expected 'end' < line 73
+EBSDAnalysis/@grain3d/display.m	FAIL	expected 'end' < line 67
+EBSDAnalysis/@grain3d/histogram.m	FAIL	expected 'end' < line 87
+EBSDAnalysis/@grain3d/id2ind.m	FAIL	expected 'end' < line 18
+EBSDAnalysis/@grain3d/intersected.m	FAIL	expected 'end' < line 35
+EBSDAnalysis/@grain3d/loadDream3d_sketch.m	FAIL	expected 'end' < line 42
+EBSDAnalysis/@grain3d/neighbors.m	FAIL	expected 'end' < line 72
+EBSDAnalysis/@grain3d/numNeighbors.m	FAIL	expected 'end' < line 21
+EBSDAnalysis/@grain3d/principalComponents.m	FAIL	expected 'end' < line 127
+EBSDAnalysis/@grain3d/rotate.m	FAIL	expected 'end' < line 43
+EBSDAnalysis/@grain3d/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+EBSDAnalysis/@grain3d/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 77
+EBSDAnalysis/@grain3d/surface.m	FAIL	expected 'end' < line 23
+EBSDAnalysis/@grain3d/triangulate.m	FAIL	expected 'end' < line 42
+EBSDAnalysis/@grain3d/volume.m	FAIL	expected 'end' < line 13
+EBSDAnalysis/@grainBoundary/angle.m	FAIL	expected 'end' < line 20
+EBSDAnalysis/@grainBoundary/calcTriplePoints.m	FAIL	expected 'end' < line 117
+EBSDAnalysis/@grainBoundary/display.m	FAIL	expected 'end' < line 62
+EBSDAnalysis/@grainBoundary/flip.m	FAIL	expected 'end' < line 36
+EBSDAnalysis/@grainBoundary/inpolygon.m	FAIL	expected 'end' < line 34
+EBSDAnalysis/@grainBoundary/intersect.m	FAIL	expected 'end' < line 79
+EBSDAnalysis/@grainBoundary/isTwinning.m	FAIL	expected 'end' < line 43
+EBSDAnalysis/@grainBoundary/length.m	FAIL	expected 'end' < line 22
+EBSDAnalysis/@grainBoundary/minus.m	FAIL	expected 'end' < line 17
+EBSDAnalysis/@grainBoundary/perimeter.m	FAIL	expected 'end' < line 34
+EBSDAnalysis/@grainBoundary/plus.m	FAIL	expected 'end' < line 25
+EBSDAnalysis/@grainBoundary/private/isNeighborChange.m	FAIL	expected 'end' < line 35
+EBSDAnalysis/@grainBoundary/private/keepGrainPolygons.m	FAIL	expected 'end' < line 52
+EBSDAnalysis/@grainBoundary/reorder.m	FAIL	expected 'end' < line 15
+EBSDAnalysis/@grainBoundary/segLength.m	FAIL	expected 'end' < line 16
+EBSDAnalysis/@grainBoundary/selectByGrainId.m	FAIL	expected 'end' < line 35
+EBSDAnalysis/@grainBoundary/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+EBSDAnalysis/@grainBoundary/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 27
+EBSDAnalysis/@grainBoundary/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 50
+EBSDAnalysis/@parentGrainReconstructor/calcGBFit.m	FAIL	expected 'end' < line 61
+EBSDAnalysis/@parentGrainReconstructor/calcGBVotes.m	FAIL	expected 'end' < line 181
+EBSDAnalysis/@parentGrainReconstructor/calcParentFromVote.m	FAIL	expected 'end' < line 94
+EBSDAnalysis/@parentGrainReconstructor/calcVariantGraph.m	FAIL	expected 'end' < line 167
+EBSDAnalysis/@parentGrainReconstructor/calcVariants.m	FAIL	expected 'end' < line 30
+EBSDAnalysis/@parentGrainReconstructor/mergeByGraph.m	FAIL	dynamic output count is not supported for expanded static calls < line 102
+EBSDAnalysis/@parentGrainReconstructor/mergeInclusions.m	FAIL	dynamic output count is not supported for expanded static calls < line 18
+EBSDAnalysis/@parentGrainReconstructor/mergeSimilar.m	FAIL	dynamic output count is not supported for expanded static calls < line 19
+EBSDAnalysis/@parentGrainReconstructor/parent2ChildInfo.m	FAIL	dynamic output count is not supported for expanded static calls < line 20
+EBSDAnalysis/@parentGrainReconstructor/plotGraph.m	FAIL	expected 'end' < line 30
+EBSDAnalysis/@parentGrainReconstructor/plotVariantPF.m	FAIL	expected 'end' < line 16
+EBSDAnalysis/@parentGrainReconstructor/private/accumVotes.m	FAIL	expected 'end' < line 84
+EBSDAnalysis/@parentGrainReconstructor/private/getC2CPairs.m	FAIL	expected 'end' < line 78
+EBSDAnalysis/@parentGrainReconstructor/revert.m	FAIL	expected 'end' < line 96
+EBSDAnalysis/@shape2d/display.m	FAIL	expected 'end' < line 12
+EBSDAnalysis/@triplePointList/display.m	FAIL	expected 'end' < line 48
+EBSDAnalysis/@triplePointList/minus.m	FAIL	expected 'end' < line 17
+EBSDAnalysis/@triplePointList/plot.m	FAIL	expected 'end' < line 111
+EBSDAnalysis/@triplePointList/plus.m	FAIL	expected 'end' < line 25
+EBSDAnalysis/@triplePointList/subSet.m	FAIL	expected 'end' < line 16
+EBSDAnalysis/@triplePointList/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 21
+EBSDAnalysis/@triplePointList/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 31
+EBSDAnalysis/@trueEbsd/pixelSizeMatch.m	FAIL	expected 'end' < line 242
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/proxLaplace.m	FAIL	expected 'end' < line 57
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/proxTV.m	FAIL	expected 'end' < line 14
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/proxTVSquare.m	FAIL	expected 'end' < line 20
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/proxTVhex.m	FAIL	expected 'end' < line 30
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/proxl1.m	FAIL	expected 'end' < line 17
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/proxl2.m	FAIL	expected 'end' < line 14
+EBSDAnalysis/EBSDSmoothing/@l1TVFilter/private/slerpWeights.m	FAIL	expected 'end' < line 12
+EBSDAnalysis/EBSDSmoothing/splineFilter.m	FAIL	dynamic output count is not supported for expanded static calls < line 64
+EBSDAnalysis/grainBoundaryCriteria/@gbcFMC/private/FMC_MTEX.m	FAIL	expected 'end' < line 128
+EBSDAnalysis/latticeHelpers/latticeBasis.m	FAIL	expected 'end' < line 86
+EBSDAnalysis/phaseList.m	FAIL	expected identifier; expected identifier; found `end` < line 368
+ODFAnalysis/@ODF/load.m	FAIL	expected 'end' < line 33
+ODFAnalysis/@ODF/neuralgas.m	FAIL	expected ']'; found `k` < line 67
+ODFAnalysis/SantaFe.m	FAIL	expected 'end' < line 22
+ODFAnalysis/calcEaring.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 265
+ODFAnalysis/calcKearnsFactor.m	FAIL	expected 'end' < line 51
+ODFAnalysis/mix2.m	FAIL	expected 'end' < line 26
+ODFAnalysis/transformODF.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 34
+PoleFigureAnalysis/@MLSSolver/init.m	FAIL	expected 'end' < line 58
+PoleFigureAnalysis/@MLSSolver/initRegularisation.m	FAIL	expected 'end' < line 10
+PoleFigureAnalysis/@PoleFigure/PoleFigure.m	FAIL	expected identifier; expected identifier; found `end` < line 234
+PoleFigureAnalysis/@PoleFigure/calcError.m	FAIL	expected 'end' < line 50
+PoleFigureAnalysis/@PoleFigure/calcErrorPF.m	FAIL	expected 'end' < line 59
+PoleFigureAnalysis/@PoleFigure/calcNormalization.m	FAIL	expected 'end' < line 24
+PoleFigureAnalysis/@PoleFigure/calcPoleFigure.m	FAIL	expected 'end' < line 19
+PoleFigureAnalysis/@PoleFigure/cat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 18
+PoleFigureAnalysis/@PoleFigure/char.m	FAIL	expected 'end' < line 18
+PoleFigureAnalysis/@PoleFigure/correct.m	FAIL	expected 'end' < line 81
+PoleFigureAnalysis/@PoleFigure/display.m	FAIL	expected 'end' < line 21
+PoleFigureAnalysis/@PoleFigure/export.m	FAIL	expected 'end' < line 31
+PoleFigureAnalysis/@PoleFigure/findOutlier.m	FAIL	expected 'end' < line 35
+PoleFigureAnalysis/@PoleFigure/isOutlier.m	FAIL	expected 'end' < line 37
+PoleFigureAnalysis/@PoleFigure/isempty.m	FAIL	expected 'end' < line 5
+PoleFigureAnalysis/@PoleFigure/load.m	FAIL	expected 'end' < line 83
+PoleFigureAnalysis/@PoleFigure/max.m	FAIL	expected 'end' < line 38
+PoleFigureAnalysis/@PoleFigure/mean.m	FAIL	expected 'end' < line 22
+PoleFigureAnalysis/@PoleFigure/min.m	FAIL	expected 'end' < line 39
+PoleFigureAnalysis/@PoleFigure/minus.m	FAIL	expected 'end' < line 11
+PoleFigureAnalysis/@PoleFigure/mrdivide.m	FAIL	expected 'end' < line 11
+PoleFigureAnalysis/@PoleFigure/mtimes.m	FAIL	expected 'end' < line 11
+PoleFigureAnalysis/@PoleFigure/noisepf.m	FAIL	expected 'end' < line 31
+PoleFigureAnalysis/@PoleFigure/normalize.m	FAIL	expected 'end' < line 35
+PoleFigureAnalysis/@PoleFigure/plot.m	FAIL	expected 'end' < line 69
+PoleFigureAnalysis/@PoleFigure/plotDiff.m	FAIL	expected 'end' < line 24
+PoleFigureAnalysis/@PoleFigure/plus.m	FAIL	expected 'end' < line 41
+PoleFigureAnalysis/@PoleFigure/private/calcZeroRange.m	FAIL	expected 'end' < line 40
+PoleFigureAnalysis/@PoleFigure/private/subsind.m	FAIL	expected 'end' < line 33
+PoleFigureAnalysis/@PoleFigure/rdivide.m	FAIL	expected 'end' < line 17
+PoleFigureAnalysis/@PoleFigure/rotate.m	FAIL	expected 'end' < line 26
+PoleFigureAnalysis/@PoleFigure/rotate_outer.m	FAIL	expected 'end' < line 18
+PoleFigureAnalysis/@PoleFigure/scale.m	FAIL	expected 'end' < line 17
+PoleFigureAnalysis/@PoleFigure/select.m	FAIL	expected 'end' < line 14
+PoleFigureAnalysis/@PoleFigure/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 69
+PoleFigureAnalysis/@PoleFigure/subsref.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 43
+PoleFigureAnalysis/@PoleFigure/times.m	FAIL	expected 'end' < line 25
+PoleFigureAnalysis/@PoleFigure/uminus.m	FAIL	expected 'end' < line 5
+PoleFigureAnalysis/@PoleFigure/unique.m	FAIL	expected 'end' < line 20
+PoleFigureAnalysis/@zeroRangeMethod/init.m	FAIL	expected 'end' < line 27
+S1Fun/@S1Fun/abs.m	FAIL	expected 'end' < line 14
+S1Fun/@S1Fun/calcFourier.m	FAIL	expected 'end' < line 17
+S1Fun/@S1Fun/conv.m	FAIL	expected 'end' < line 22
+S1Fun/@S1Fun/max.m	FAIL	expected 'end' < line 135
+S1Fun/@S1Fun/min.m	FAIL	expected 'end' < line 46
+S1Fun/@S1Fun/plot.m	FAIL	expected 'end' < line 43
+S1Fun/@S1FunHandle/length.m	FAIL	expected 'end' < line 5
+S1Fun/@S1FunHarmonic/approximate.m	FAIL	expected 'end' < line 22
+S1Fun/@S1FunHarmonic/cat.m	FAIL	expected 'end' < line 21
+S1Fun/@S1FunHarmonic/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+S1Fun/@S1FunHarmonic/min.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 41
+S1Fun/@S1FunHarmonic/plotSpektra.m	FAIL	expected 'end' < line 36
+S2Fun/@S2AxisField/angle.m	FAIL	expected 'end' < line 18
+S2Fun/@S2AxisFieldTri/angle.m	FAIL	expected 'end' < line 18
+S2Fun/@S2Fun/conv.m	FAIL	expected 'end' < line 29
+S2Fun/@S2Fun/discreteSample.m	FAIL	expected 'end' < line 49
+S2Fun/@S2Fun/mean.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 25
+S2Fun/@S2Fun/min.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 51
+S2Fun/@S2Fun/plotSection.m	FAIL	expected 'end' < line 114
+S2Fun/@S2Fun/quiver3.m	FAIL	expected 'end' < line 51
+S2Fun/@S2Fun/quiverSection.m	FAIL	expected 'end' < line 90
+S2Fun/@S2Fun/surf.m	FAIL	expected 'end' < line 48
+S2Fun/@S2FunHarmonic/calcSymAxis.m	FAIL	expected 'end' < line 24
+S2Fun/@S2FunHarmonic/cat.m	FAIL	expected 'end' < line 21
+S2Fun/@S2FunHarmonic/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+S2Fun/@S2FunHarmonic/grad.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 24
+S2Fun/@S2FunHarmonic/interpolate.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 113
+S2Fun/@S2FunHarmonic/invRadon.m	FAIL	expected 'end' < line 35
+S2Fun/@S2FunHarmonic/isempty.m	FAIL	expected 'end' < line 5
+S2Fun/@S2FunHarmonic/length.m	FAIL	expected 'end' < line 6
+S2Fun/@S2FunHarmonic/plotSpektra.m	FAIL	expected 'end' < line 36
+S2Fun/@S2FunHarmonic/quadrature.m	FAIL	expected 'end' < line 78
+S2Fun/@S2FunHarmonic/radon.m	FAIL	expected 'end' < line 40
+S2Fun/@S2FunHarmonic/regularize.m	FAIL	expected 'end' < line 26
+S2Fun/@S2FunHarmonic/volume.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 30
+S2Fun/@S2FunHarmonicSym/plus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 18
+S2Fun/@S2FunHarmonicSym/power.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+S2Fun/@S2FunHarmonicSym/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 20
+S2Fun/@S2FunHarmonicSym/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 16
+S2Fun/@S2FunMLS/max.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 30
+S2Fun/@S2FunMLS/plus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 26
+S2Fun/@S2FunMLS/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 23
+S2Fun/@S2FunMLS/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 22
+S2Fun/@S2FunTri/display.m	FAIL	expected 'end' < line 9
+S2Fun/@S2FunTri/plot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+S2Fun/@S2FunTri/rdivide.m	FAIL	expected 'end' < line 26
+S2Fun/@S2VectorField/angle.m	FAIL	expected 'end' < line 16
+S2Fun/@S2VectorField/norm.m	FAIL	expected 'end' < line 6
+S2Fun/@S2VectorField/plotSection.m	FAIL	expected 'end' < line 52
+S2Fun/@S2VectorField/quiverSection.m	FAIL	expected 'end' < line 59
+S2Fun/@S2VectorFieldTri/angle.m	FAIL	expected 'end' < line 18
+S2Fun/@S2VectorFieldTri/display.m	FAIL	expected 'end' < line 15
+S2Fun/@S2VectorFieldTri/minus.m	FAIL	expected 'end' < line 19
+SO3Fun/@SO3Fun/abs.m	FAIL	expected 'end' < line 14
+SO3Fun/@SO3Fun/calcAngleDistribution.m	FAIL	expected 'end' < line 112
+SO3Fun/@SO3Fun/calcAxisDistribution.m	FAIL	expected 'end' < line 70
+SO3Fun/@SO3Fun/calcAxisVolume.m	FAIL	expected 'end' < line 41
+SO3Fun/@SO3Fun/calcError.m	FAIL	expected 'end' < line 71
+SO3Fun/@SO3Fun/calcFourier.m	FAIL	expected 'end' < line 17
+SO3Fun/@SO3Fun/calcPoleFigure.m	FAIL	expected 'end' < line 76
+SO3Fun/@SO3Fun/conv.m	FAIL	expected 'end' < line 36
+SO3Fun/@SO3Fun/discreteSample.m	FAIL	expected 'end' < line 49
+SO3Fun/@SO3Fun/dot.m	FAIL	expected 'end' < line 16
+SO3Fun/@SO3Fun/export.m	FAIL	expected 'end' < line 49
+SO3Fun/@SO3Fun/export_VPSC.m	FAIL	expected 'end' < line 25
+SO3Fun/@SO3Fun/export_generic.m	FAIL	expected 'end' < line 69
+SO3Fun/@SO3Fun/export_mtex.m	FAIL	expected 'end' < line 86
+SO3Fun/@SO3Fun/grad.m	FAIL	expected 'end' < line 59
+SO3Fun/@SO3Fun/hist.m	FAIL	expected 'end' < line 33
+SO3Fun/@SO3Fun/load.m	FAIL	expected 'end' < line 39
+SO3Fun/@SO3Fun/max.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 75
+SO3Fun/@SO3Fun/min.m	FAIL	expected 'end' < line 47
+SO3Fun/@SO3Fun/plot.m	FAIL	dynamic output count is not supported for expanded static calls < line 79
+SO3Fun/@SO3Fun/plotDiff.m	FAIL	expected 'end' < line 27
+SO3Fun/@SO3Fun/plotFibre.m	FAIL	expected 'end' < line 70
+SO3Fun/@SO3Fun/plotSection.m	FAIL	expected 'end' < line 57
+SO3Fun/@SO3Fun/plotSpektra.m	FAIL	expected 'end' < line 38
+SO3Fun/@SO3Fun/quantile.m	FAIL	expected 'end' < line 35
+SO3Fun/@SO3Fun/radon.m	FAIL	expected 'end' < line 93
+SO3Fun/@SO3Fun/rotate.m	FAIL	expected 'end' < line 20
+SO3Fun/@SO3Fun/rotate_outer.m	FAIL	expected 'end' < line 20
+SO3Fun/@SO3Fun/steepestDescent.m	FAIL	expected 'end' < line 65
+SO3Fun/@SO3Fun/transformReferenceFrame.m	FAIL	expected 'end' < line 35
+SO3Fun/@SO3FunBingham/approximate.m	FAIL	expected 'end' < line 39
+SO3Fun/@SO3FunBingham/interpolate.m	FAIL	expected 'end' < line 23
+SO3Fun/@SO3FunBingham/radon.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 33
+SO3Fun/@SO3FunBingham/rotate.m	FAIL	expected 'end' < line 40
+SO3Fun/@SO3FunBingham/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 23
+SO3Fun/@SO3FunCBF/calcFourier.m	FAIL	expected 'end' < line 47
+SO3Fun/@SO3FunCBF/conv.m	FAIL	expected 'end' < line 34
+SO3Fun/@SO3FunCBF/discreteSample.m	FAIL	expected 'end' < line 30
+SO3Fun/@SO3FunCBF/eval.m	FAIL	expected 'end' < line 26
+SO3Fun/@SO3FunCBF/grad.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 29
+SO3Fun/@SO3FunCBF/radon.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 34
+SO3Fun/@SO3FunCBF/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 23
+SO3Fun/@SO3FunComposition/char.m	FAIL	expected 'end' < line 12
+SO3Fun/@SO3FunComposition/discreteSample.m	FAIL	expected 'end' < line 34
+SO3Fun/@SO3FunComposition/display.m	FAIL	expected 'end' < line 15
+SO3Fun/@SO3FunComposition/rotate.m	FAIL	expected 'end' < line 27
+SO3Fun/@SO3FunComposition/rotate_outer.m	FAIL	expected 'end' < line 27
+SO3Fun/@SO3FunComposition/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 23
+SO3Fun/@SO3FunHandle/cat.m	FAIL	expected 'end' < line 15
+SO3Fun/@SO3FunHandle/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+SO3Fun/@SO3FunHandle/length.m	FAIL	expected 'end' < line 5
+SO3Fun/@SO3FunHandle/reshape.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 7
+SO3Fun/@SO3FunHandle/subSet.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 4
+SO3Fun/@SO3FunHarmonic/calcFourier.m	FAIL	expected 'end' < line 21
+SO3Fun/@SO3FunHarmonic/cat.m	FAIL	expected 'end' < line 26
+SO3Fun/@SO3FunHarmonic/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+SO3Fun/@SO3FunHarmonic/grad.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 27
+SO3Fun/@SO3FunHarmonic/interpolate.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 147
+SO3Fun/@SO3FunHarmonic/max.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 67
+SO3Fun/@SO3FunHarmonic/plot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 32
+SO3Fun/@SO3FunHarmonic/plot3d.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+SO3Fun/@SO3FunHarmonic/plotFibre.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 24
+SO3Fun/@SO3FunHarmonic/plotIPDF.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 24
+SO3Fun/@SO3FunHarmonic/plotPDF.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 32
+SO3Fun/@SO3FunHarmonic/plotSection.m	FAIL	expected 'end' < line 61
+SO3Fun/@SO3FunHarmonic/regularize.m	FAIL	expected 'end' < line 26
+SO3Fun/@SO3FunHarmonic/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 27
+SO3Fun/@SO3FunHarmonic/volume.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 49
+SO3Fun/@SO3FunMLS/max.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 55
+SO3Fun/@SO3FunMLS/plot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 33
+SO3Fun/@SO3FunMLS/plus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 23
+SO3Fun/@SO3FunMLS/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 23
+SO3Fun/@SO3FunMLS/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 24
+SO3Fun/@SO3FunRBF/SO3FunRBF.m	FAIL	expected identifier; expected identifier; found `end` < line 187
+SO3Fun/@SO3FunRBF/calcFourier.m	FAIL	expected 'end' < line 62
+SO3Fun/@SO3FunRBF/cat.m	FAIL	expected 'end' < line 25
+SO3Fun/@SO3FunRBF/grad.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 29
+SO3Fun/@SO3FunRBF/plot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 32
+SO3Fun/@SO3FunRBF/plot3d.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+SO3Fun/@SO3FunRBF/plotFibre.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 24
+SO3Fun/@SO3FunRBF/plotIPDF.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 24
+SO3Fun/@SO3FunRBF/plotPDF.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 32
+SO3Fun/@SO3FunRBF/plotSection.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 34
+SO3Fun/@SO3FunRBF/plus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 52
+SO3Fun/@SO3FunRBF/radon.m	FAIL	expected 'end' < line 88
+SO3Fun/@SO3FunRBF/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 29
+SO3Fun/@SO3FunRBF/volume.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 34
+SO3Fun/@SO3FunSBF/eval.m	FAIL	expected 'end' < line 39
+SO3Fun/@SO3VectorField/plot.m	FAIL	dynamic output count is not supported for expanded static calls < line 63
+SO3Fun/@SO3VectorField/quiverSection.m	FAIL	expected 'end' < line 66
+SO3Fun/@SO3VectorField/rotate.m	FAIL	expected 'end' < line 52
+SO3Fun/@SO3VectorFieldHarmonic/cross.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 22
+SO3Fun/@SO3VectorFieldHarmonic/curl.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 22
+SO3Fun/@SO3VectorFieldHarmonic/div.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 22
+SO3Fun/@SO3VectorFieldHarmonic/normalize.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 6
+SO3Fun/@SO3VectorFieldHarmonic/rdivide.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 38
+SO3Fun/@SO3VectorFieldHarmonic/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 48
+SO3Fun/@SO3VectorFieldRBF/dot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 37
+SO3Fun/@SO3VectorFieldRBF/normalize.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 6
+SO3Fun/@SO3VectorFieldRBF/plus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 33
+SO3Fun/@SO3VectorFieldRBF/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 36
+SO3Fun/SO3KernelFunctions/@SO3Kernel/K_symmetrised.m	FAIL	expected 'end' < line 116
+SO3Fun/SO3KernelFunctions/@SO3Kernel/grad.m	FAIL	expected 'end' < line 46
+SO3Fun/SO3KernelFunctions/@SO3Kernel/radon.m	FAIL	expected 'end' < line 4
+SO3Fun/SO3KernelFunctions/@SO3Kernel/volume.m	FAIL	expected 'end' < line 58
+SO3Fun/SO3TangentSpace.m	FAIL	expected 'end' after enumeration; found `(` < line 22
+SO3Fun/doEulerStep.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 74
+SO3Fun/symmetrise.m	FAIL	expected 'end' < line 23
+TensorAnalysis/@complianceTensor/ChristoffelTensor.m	FAIL	expected 'end' < line 18
+TensorAnalysis/@complianceTensor/PoissonRatio.m	FAIL	expected 'end' < line 48
+TensorAnalysis/@complianceTensor/YoungsModulus.m	FAIL	expected 'end' < line 25
+TensorAnalysis/@complianceTensor/colon.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 12
+TensorAnalysis/@complianceTensor/inv.m	FAIL	superclass method syntax is only valid inside classdef methods; found `)` < line 11
+TensorAnalysis/@complianceTensor/linearCompressibility.m	FAIL	expected 'end' < line 25
+TensorAnalysis/@complianceTensor/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 12
+TensorAnalysis/@complianceTensor/rand.m	FAIL	expected 'end' < line 47
+TensorAnalysis/@complianceTensor/shearModulus.m	FAIL	expected 'end' < line 70
+TensorAnalysis/@complianceTensor/volumeCompressibility.m	FAIL	expected 'end' < line 23
+TensorAnalysis/@curvatureTensor/dislocationDensity.m	FAIL	expected 'end' < line 24
+TensorAnalysis/@curvatureTensor/fitDislocationSystems.m	FAIL	expected 'end' < line 49
+TensorAnalysis/@deformationGradientTensor/CauchyStrain.m	FAIL	expected 'end' < line 15
+TensorAnalysis/@deformationGradientTensor/GreenStrain.m	FAIL	expected 'end' < line 17
+TensorAnalysis/@deformationGradientTensor/logm.m	FAIL	superclass method syntax is only valid inside classdef methods; found `)` < line 15
+TensorAnalysis/@dislocationDensityTensor/curvature.m	FAIL	expected 'end' < line 10
+TensorAnalysis/@refractiveIndexTensor/opticalAxis.m	FAIL	expected 'end' < line 26
+TensorAnalysis/@refractiveIndexTensor/spectralTransmission.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 42
+TensorAnalysis/@stiffnessTensor/ChristoffelTensor.m	FAIL	expected 'end' < line 18
+TensorAnalysis/@stiffnessTensor/HashinShtrikmanModulus.m	FAIL	expected 'end' < line 78
+TensorAnalysis/@stiffnessTensor/PoissonRatio.m	FAIL	expected 'end' < line 19
+TensorAnalysis/@stiffnessTensor/YoungsModulus.m	FAIL	expected 'end' < line 24
+TensorAnalysis/@stiffnessTensor/colon.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+TensorAnalysis/@stiffnessTensor/energyVector.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 41
+TensorAnalysis/@stiffnessTensor/inv.m	FAIL	superclass method syntax is only valid inside classdef methods; found `)` < line 11
+TensorAnalysis/@stiffnessTensor/linearCompressibility.m	FAIL	expected 'end' < line 18
+TensorAnalysis/@stiffnessTensor/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 12
+TensorAnalysis/@stiffnessTensor/rand.m	FAIL	expected 'end' < line 47
+TensorAnalysis/@stiffnessTensor/shearModulus.m	FAIL	expected 'end' < line 25
+TensorAnalysis/@stiffnessTensor/velocity.m	FAIL	expected 'end' < line 20
+TensorAnalysis/@stiffnessTensor/volumeCompressibility.m	FAIL	expected 'end' < line 19
+TensorAnalysis/@strainTensor/axisRatios.m	FAIL	expected 'end' < line 10
+TensorAnalysis/@strainTensor/calcTaylor.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 61
+TensorAnalysis/@strainTensor/deviatoricStrain.m	FAIL	expected 'end' < line 19
+TensorAnalysis/@strainTensor/equivalentStrain.m	FAIL	expected 'end' < line 9
+TensorAnalysis/@stressTensor/calcShearStress.m	FAIL	expected 'end' < line 68
+TensorAnalysis/@stressTensor/deviatoricStress.m	FAIL	expected 'end' < line 22
+TensorAnalysis/@stressTensor/equivalentStress.m	FAIL	expected 'end' < line 21
+TensorAnalysis/@stressTensor/meanStress.m	FAIL	expected 'end' < line 12
+TensorAnalysis/@stressTensor/normalize.m	FAIL	expected 'end' < line 12
+TensorAnalysis/@tensor/Fourier.m	FAIL	expected 'end' < line 16
+TensorAnalysis/@tensor/Voigt.m	FAIL	expected 'end' < line 10
+TensorAnalysis/@tensor/antiSym.m	FAIL	expected 'end' < line 20
+TensorAnalysis/@tensor/char.m	FAIL	expected 'end' < line 5
+TensorAnalysis/@tensor/checkSymmetry.m	FAIL	expected 'end' < line 19
+TensorAnalysis/@tensor/colon.m	FAIL	expected 'end' < line 15
+TensorAnalysis/@tensor/conj.m	FAIL	expected 'end' < line 40
+TensorAnalysis/@tensor/ctranspose.m	FAIL	expected 'end' < line 43
+TensorAnalysis/@tensor/diag.m	FAIL	expected 'end' < line 52
+TensorAnalysis/@tensor/directionalMagnitude.m	FAIL	expected 'end' < line 39
+TensorAnalysis/@tensor/display.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 17
+TensorAnalysis/@tensor/double.m	FAIL	expected 'end' < line 4
+TensorAnalysis/@tensor/eig.m	FAIL	expected 'end' < line 45
+TensorAnalysis/@tensor/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+TensorAnalysis/@tensor/eq.m	FAIL	expected 'end' < line 22
+TensorAnalysis/@tensor/expm.m	FAIL	expected 'end' < line 36
+TensorAnalysis/@tensor/export.m	FAIL	expected 'end' < line 32
+TensorAnalysis/@tensor/horzcat.m	FAIL	expected 'end' < line 5
+TensorAnalysis/@tensor/inv.m	FAIL	expected 'end' < line 59
+TensorAnalysis/@tensor/load.m	FAIL	expected 'end' < line 37
+TensorAnalysis/@tensor/logm.m	FAIL	expected 'end' < line 43
+TensorAnalysis/@tensor/matrix.m	FAIL	expected 'end' < line 37
+TensorAnalysis/@tensor/mean.m	FAIL	expected 'end' < line 92
+TensorAnalysis/@tensor/minus.m	FAIL	expected 'end' < line 4
+TensorAnalysis/@tensor/mpower.m	FAIL	expected 'end' < line 13
+TensorAnalysis/@tensor/mrdivide.m	FAIL	expected 'end' < line 17
+TensorAnalysis/@tensor/mtimes.m	FAIL	expected 'end' < line 54
+TensorAnalysis/@tensor/ndims.m	FAIL	expected 'end' < line 6
+TensorAnalysis/@tensor/ne.m	FAIL	expected 'end' < line 5
+TensorAnalysis/@tensor/norm.m	FAIL	expected 'end' < line 17
+TensorAnalysis/@tensor/normalize.m	FAIL	expected 'end' < line 12
+TensorAnalysis/@tensor/numel.m	FAIL	expected 'end' < line 5
+TensorAnalysis/@tensor/plot.m	FAIL	expected 'end' < line 21
+TensorAnalysis/@tensor/polar.m	FAIL	expected 'end' < line 38
+TensorAnalysis/@tensor/private/tensor23.m	FAIL	expected 'end' < line 36
+TensorAnalysis/@tensor/private/tensor24.m	FAIL	expected 'end' < line 22
+TensorAnalysis/@tensor/private/tensor32.m	FAIL	expected 'end' < line 32
+TensorAnalysis/@tensor/private/tensor42.m	FAIL	expected 'end' < line 22
+TensorAnalysis/@tensor/quadric.m	FAIL	expected 'end' < line 10
+TensorAnalysis/@tensor/rand.m	FAIL	expected 'end' < line 34
+TensorAnalysis/@tensor/rdivide.m	FAIL	expected 'end' < line 19
+TensorAnalysis/@tensor/real.m	FAIL	expected 'end' < line 4
+TensorAnalysis/@tensor/reshape.m	FAIL	expected 'end' < line 9
+TensorAnalysis/@tensor/rotate.m	FAIL	expected 'end' < line 43
+TensorAnalysis/@tensor/rotation.m	FAIL	expected 'end' < line 29
+TensorAnalysis/@tensor/size.m	FAIL	expected 'end' < line 21
+TensorAnalysis/@tensor/sqrtm.m	FAIL	expected 'end' < line 30
+TensorAnalysis/@tensor/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 41
+TensorAnalysis/@tensor/subsref.m	FAIL	expected 'end' < line 60
+TensorAnalysis/@tensor/sum.m	FAIL	expected 'end' < line 15
+TensorAnalysis/@tensor/svd.m	FAIL	expected 'end' < line 44
+TensorAnalysis/@tensor/symmetricDecomposition.m	FAIL	expected 'end' < line 53
+TensorAnalysis/@tensor/symmetrise.m	FAIL	expected 'end' < line 93
+TensorAnalysis/@tensor/tensorSize.m	FAIL	expected 'end' < line 8
+TensorAnalysis/@tensor/times.m	FAIL	expected 'end' < line 25
+TensorAnalysis/@tensor/trace.m	FAIL	expected 'end' < line 45
+TensorAnalysis/@tensor/transformReferenceFrame.m	FAIL	expected 'end' < line 39
+TensorAnalysis/@tensor/transpose.m	FAIL	expected 'end' < line 18
+TensorAnalysis/@tensor/uminus.m	FAIL	expected 'end' < line 4
+TensorAnalysis/@tensor/vector3d.m	FAIL	expected 'end' < line 19
+TensorAnalysis/@tensor/vertcat.m	FAIL	expected 'end' < line 4
+TensorAnalysis/@velocityGradientTensor/FCE.m	FAIL	expected 'end' < line 27
+TensorAnalysis/@velocityGradientTensor/angularVelocityVector.m	FAIL	expected 'end' < line 9
+TensorAnalysis/@velocityGradientTensor/axisRatios.m	FAIL	expected 'end' < line 10
+TensorAnalysis/@velocityGradientTensor/calcTaylor.m	FAIL	expected 'end' < line 43
+TensorAnalysis/@velocityGradientTensor/compressionDirection.m	FAIL	expected 'end' < line 9
+TensorAnalysis/@velocityGradientTensor/equivalentStrain.m	FAIL	expected 'end' < line 7
+TensorAnalysis/@velocityGradientTensor/expm.m	FAIL	superclass method syntax is only valid inside classdef methods; found `)` < line 17
+TensorAnalysis/@velocityGradientTensor/extensionDirection.m	FAIL	expected 'end' < line 8
+TensorAnalysis/@velocityGradientTensor/normalDirection.m	FAIL	expected 'end' < line 6
+TensorAnalysis/@velocityGradientTensor/polar.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 20
+TensorAnalysis/@velocityGradientTensor/rotationRate.m	FAIL	expected 'end' < line 4
+TensorAnalysis/@velocityGradientTensor/shearDirection.m	FAIL	expected 'end' < line 7
+TensorAnalysis/@velocityGradientTensor/strainRate.m	FAIL	expected 'end' < line 14
+TensorAnalysis/@velocityGradientTensor/vorticity.m	FAIL	expected 'end' < line 4
+TensorAnalysis/dyad.m	FAIL	expected 'end' < line 41
+compatibility/less8.5/repelem.m	FAIL	expected 'end' < line 7
+compatibility/less9.1/contains.m	FAIL	expected 'end' < line 9
+compatibility/less9.12/clim.m	FAIL	expected 'end' < line 12
+compatibility/regexpsplit.m	FAIL	expected 'end' < line 13
+doc/EBSDAnalysis/EBSDSpatialTransform.m	FAIL	invalid MIR expression region: MIR end expression is not enclosed by a contextual index component < line 1
+doc/Elasticity/IsotropicTheory.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 150
+doc/Elasticity/WaveVelocities.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 298
+doc/GeneralConcepts/DensityEstimation.m	FAIL	'axis' command syntax accepts only one argument; found `;` < line 175
+doc/PhaseTransitions/LowLevelParentGrainReconstruction.m	FAIL	dynamic output count is not supported for expanded static calls < line 283
+doc/PhaseTransitions/MaParentGrainReconstructionAdvanced.m	FAIL	dynamic output count is not supported for expanded static calls < line 312
+doc/Rotations/RotationImproper.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 89
+doc/Rotations/RotationSpinTensor.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 85
+doc/SphericalFunctions/S2FunAxisField.m	FAIL	dynamic output count is not supported for expanded static calls < line 59
+doc/SphericalFunctions/S2FunVectorField.m	FAIL	dynamic output count is not supported for expanded static calls < line 23
+doc/makeDoc/makeChapterThumbnails.m	FAIL	'axis' command syntax does not support 'vis3d'; found ` ` < line 311
+doc/makeDoc/makeChapterThumbnailsAtlas.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 172
+doc/makeDoc/makeDoc.m	FAIL	Invalid token: '!'; found `!` < line 23
+docs/notindexed-classification/figClasses.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 8
+docs/notindexed-classification/runFeatures.m	FAIL	expected 'end' < line 13
+docs/research/fill-boundary-minimization/harness/sifGeom.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 7
+extern/HealpixLib/DebugFunc.m	FAIL	expected 'end' < line 35
+extern/HealpixLib/HealpixBorderGetNextEB.m	FAIL	expected 'end' < line 18
+extern/HealpixLib/HealpixBorderGetNextPC.m	FAIL	expected 'end' < line 17
+extern/HealpixLib/HealpixBorderLineEB.m	FAIL	expected 'end' < line 22
+extern/HealpixLib/HealpixBorderLinePC.m	FAIL	expected 'end' < line 19
+extern/HealpixLib/HealpixGenerateSampling.m	FAIL	expected 'end' < line 29
+extern/HealpixLib/HealpixGetPatchVertexCoordsB.m	FAIL	expected 'end' < line 69
+extern/HealpixLib/HealpixGetPatchVertexCoordsE.m	FAIL	expected 'end' < line 64
+extern/HealpixLib/HealpixGetPatchVertexCoordsO.m	FAIL	expected 'end' < line 52
+extern/HealpixLib/HealpixGetPatchVertexCoordsP.m	FAIL	expected 'end' < line 72
+extern/HealpixLib/HealpixGetPatchVertexCoordsR.m	FAIL	expected 'end' < line 49
+extern/HealpixLib/HealpixGetPatchVertexCoordsT.m	FAIL	expected 'end' < line 45
+extern/HealpixLib/HealpixGetPatchVertexWeightsRectangle.m	FAIL	expected 'end' < line 21
+extern/HealpixLib/HealpixGetPatchVertexWeightsRhombus.m	CRASH	exit 1, no result: Error: Failed to read script file: HealpixGetPatchVertexWeightsRhombus.m: invalid utf-8 sequence of 1 bytes from index 560
+extern/HealpixLib/HealpixGetSphCoord.m	FAIL	expected 'end' < line 11
+extern/HealpixLib/HealpixHaarTransform.m	FAIL	expected 'end' < line 21
+extern/HealpixLib/HealpixInvHaarTransform.m	FAIL	expected 'end' < line 21
+extern/HealpixLib/HealpixNestedIndex.m	CRASH	exit 1, no result: Error: Failed to read script file: HealpixNestedIndex.m: invalid utf-8 sequence of 1 bytes from index 412
+extern/HealpixLib/HealpixNestedIndexInv.m	FAIL	expected 'end' < line 23
+extern/HealpixLib/HealpixNestedInvLinearTrans.m	FAIL	expected 'end' < line 31
+extern/HealpixLib/HealpixNestedLinearTrans.m	FAIL	expected 'end' < line 31
+extern/HealpixLib/HealpixNorthernHemisphere.m	FAIL	expected 'end' < line 19
+extern/HealpixLib/HealpixPlanePoleDistort.m	CRASH	exit 1, no result: Error: Failed to read script file: HealpixPlanePoleDistort.m: invalid utf-8 sequence of 1 bytes from index 2
+extern/HealpixLib/HealpixPlanePoleDistortInv.m	FAIL	expected 'end' < line 19
+extern/HealpixLib/HealpixPlaneProjBmp.m	FAIL	expected 'end' < line 79
+extern/HealpixLib/HealpixProjectionOntoPlane.m	FAIL	expected 'end' < line 58
+extern/HealpixLib/HealpixSelectPatchClass.m	FAIL	expected 'end' < line 107
+extern/HealpixLib/SphToCart.m	FAIL	expected 'end' < line 17
+extern/arrow.m	FAIL	expected 'end' < line 1461
+extern/classic/classix.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 324
+extern/colorcet/colorcet.m	FAIL	expected 'end' < line 17708
+extern/discretesample.m	FAIL	expected 'end' < line 128
+extern/export_fig/print2eps.m	CRASH	exit 1, no result: Error: Failed to read script file: print2eps.m: invalid utf-8 sequence of 1 bytes from index 3486
+extern/fcw/camview.m	FAIL	expected 'end' < line 70
+extern/fcw/fcw.m	FAIL	expected 'end' < line 287
+extern/insidepoly/insidepoly.m	FAIL	expected ']'; found `is` < line 226
+extern/insidepoly/insidepoly_install.m	FAIL	expected 'end' < line 17
+extern/myaa.m	FAIL	expected 'end' < line 320
+extern/tensorLab/mlsvd.m	FAIL	expected 'end' < line 136
+extern/tensorLab/tmprod.m	FAIL	expected 'end' < line 84
+extern/txt2mat.m	FAIL	expected 'end' < line 2540
+extern/xticklabel_rotate.m	FAIL	expected 'end' < line 250
+geometry/+crystalShape/amphibole.m	FAIL	expected 'end' < line 9
+geometry/+crystalShape/analcime.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/andalusite.m	FAIL	expected 'end' < line 6
+geometry/+crystalShape/anorthite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/antigorite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/apatite.m	FAIL	expected 'end' < line 22
+geometry/+crystalShape/aragonite.m	FAIL	expected 'end' < line 6
+geometry/+crystalShape/augite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/biotite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/brucite.m	FAIL	expected 'end' < line 6
+geometry/+crystalShape/calcite.m	FAIL	expected 'end' < line 6
+geometry/+crystalShape/chromite.m	FAIL	expected 'end' < line 6
+geometry/+crystalShape/clinochlore.m	FAIL	expected 'end' < line 6
+geometry/+crystalShape/cordierite.m	FAIL	expected 'end' < line 6
+geometry/+crystalShape/corundum.m	FAIL	expected 'end' < line 6
+geometry/+crystalShape/diamond.m	FAIL	expected 'end' < line 6
+geometry/+crystalShape/diopside.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/dolomite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/enstatite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/epidote.m	FAIL	expected 'end' < line 6
+geometry/+crystalShape/fluorite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/fluorite_complex.m	FAIL	expected 'end' < line 8
+geometry/+crystalShape/forsterite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/garnet.m	FAIL	expected 'end' < line 30
+geometry/+crystalShape/gypsum.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/halite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/ice_VI.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/ilmenite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/kyanite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/magnesite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/magnetite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/microcline.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/monazite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/muscovite.m	FAIL	expected 'end' < line 8
+geometry/+crystalShape/orthoclase.m	FAIL	expected 'end' < line 8
+geometry/+crystalShape/plagioclase.m	FAIL	expected 'end' < line 20
+geometry/+crystalShape/quartz.m	FAIL	expected 'end' < line 34
+geometry/+crystalShape/rutile.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/spinel.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/staurolite.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/titanite.m	FAIL	expected 'end' < line 8
+geometry/+crystalShape/topaz.m	FAIL	expected 'end' < line 22
+geometry/+crystalShape/tourmaline.m	FAIL	expected 'end' < line 20
+geometry/+crystalShape/zircon.m	FAIL	expected 'end' < line 7
+geometry/+crystalShape/zoisite.m	FAIL	expected 'end' < line 7
+geometry/@Miller/cat.m	FAIL	expected 'end' < line 31
+geometry/@Miller/char.m	FAIL	expected 'end' < line 68
+geometry/@Miller/cross.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 13
+geometry/@Miller/display.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 16
+geometry/@Miller/dot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 24
+geometry/@Miller/dot_outer.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 22
+geometry/@Miller/dspacing.m	FAIL	expected 'end' < line 10
+geometry/@Miller/exp.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 22
+geometry/@Miller/gridify.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 23
+geometry/@Miller/mean.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 29
+geometry/@Miller/multiplicity.m	FAIL	expected 'end' < line 30
+geometry/@Miller/perp.m	FAIL	superclass method syntax is only valid inside classdef methods; found `,` < line 13
+geometry/@Miller/private/d2v.m	FAIL	expected 'end' < line 16
+geometry/@Miller/private/m2v.m	FAIL	expected 'end' < line 23
+geometry/@Miller/private/s2v.m	FAIL	expected 'end' < line 44
+geometry/@Miller/private/v2d.m	FAIL	expected 'end' < line 30
+geometry/@Miller/private/v2m.m	FAIL	expected 'end' < line 34
+geometry/@Miller/project2FundamentalRegion.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 16
+geometry/@Miller/region.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+geometry/@Miller/rotate.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+geometry/@Miller/rotate_outer.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+geometry/@Miller/round.m	FAIL	expected ']' to close matrix literal; expected ']'; found `end` < line 43
+geometry/@Miller/scatter.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 54
+geometry/@Miller/smooth.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 23
+geometry/@Miller/surf.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 21
+geometry/@Miller/symmetrise.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 34
+geometry/@Miller/text.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 38
+geometry/@Miller/transformReferenceFrame.m	FAIL	expected 'end' < line 12
+geometry/@Miller/unique.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 28
+geometry/@SO3TangentVector/accumarray.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 24
+geometry/@SO3TangentVector/cat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+geometry/@SO3TangentVector/char.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 4
+geometry/@SO3TangentVector/cross.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+geometry/@SO3TangentVector/cross_outer.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+geometry/@SO3TangentVector/cumsum.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 14
+geometry/@SO3TangentVector/display.m	FAIL	superclass method syntax is only valid inside classdef methods; found ` ` < line 5
+geometry/@SO3TangentVector/dot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 5
+geometry/@SO3TangentVector/dot_outer.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+geometry/@SO3TangentVector/eq.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 10
+geometry/@SO3TangentVector/exp.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 28
+geometry/@SO3TangentVector/mean.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 3
+geometry/@SO3TangentVector/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+geometry/@SO3TangentVector/plot.m	FAIL	expected 'end' < line 55
+geometry/@SO3TangentVector/plus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 11
+geometry/@SO3TangentVector/quiverSection.m	FAIL	expected 'end' < line 39
+geometry/@SO3TangentVector/repmat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 4
+geometry/@SO3TangentVector/reshape.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 4
+geometry/@SO3TangentVector/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 3
+geometry/@SO3TangentVector/sum.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 4
+geometry/@SO3TangentVector/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 9
+geometry/@SO3TangentVector/transpose.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 3
+geometry/@SO3TangentVector/unique.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 5
+geometry/@crystalShape/display.m	FAIL	expected 'end' < line 19
+geometry/@crystalShape/length.m	FAIL	expected 'end' < line 5
+geometry/@crystalShape/mtimes.m	FAIL	expected 'end' < line 4
+geometry/@crystalShape/plus.m	FAIL	expected 'end' < line 24
+geometry/@crystalShape/rotate.m	FAIL	expected 'end' < line 25
+geometry/@crystalShape/rotate_outer.m	FAIL	expected 'end' < line 35
+geometry/@crystalShape/size.m	FAIL	expected 'end' < line 5
+geometry/@crystalShape/subSet.m	FAIL	expected 'end' < line 16
+geometry/@crystalShape/times.m	FAIL	expected 'end' < line 9
+geometry/@crystalSymmetry/alignment.m	FAIL	expected 'end' < line 5
+geometry/@crystalSymmetry/axesDual.m	FAIL	expected 'end' < line 5
+geometry/@crystalSymmetry/basicHKL.m	FAIL	expected 'end' < line 31
+geometry/@crystalSymmetry/byElements.m	FAIL	expected 'end' < line 17
+geometry/@crystalSymmetry/char.m	FAIL	expected 'end' < line 28
+geometry/@crystalSymmetry/display.m	FAIL	expected 'end' < line 80
+geometry/@crystalSymmetry/eqLazy.m	FAIL	expected 'end' < line 44
+geometry/@crystalSymmetry/load.m	FAIL	expected 'end' < line 24
+geometry/@crystalSymmetry/plotHKL.m	FAIL	expected 'end' < line 37
+geometry/@crystalSymmetry/plotUVW.m	FAIL	expected 'end' < line 34
+geometry/@dislocationSystem/cat.m	FAIL	expected 'end' < line 34
+geometry/@dislocationSystem/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+geometry/@dislocationSystem/eq.m	FAIL	expected 'end' < line 21
+geometry/@dislocationSystem/horzcat.m	FAIL	expected 'end' < line 5
+geometry/@dislocationSystem/isempty.m	FAIL	expected 'end' < line 5
+geometry/@dislocationSystem/length.m	FAIL	expected 'end' < line 5
+geometry/@dislocationSystem/ne.m	FAIL	expected 'end' < line 5
+geometry/@dislocationSystem/size.m	FAIL	expected 'end' < line 5
+geometry/@dislocationSystem/tensor.m	FAIL	expected 'end' < line 15
+geometry/@dislocationSystem/transpose.m	FAIL	expected 'end' < line 6
+geometry/@dislocationSystem/uminus.m	FAIL	expected 'end' < line 7
+geometry/@dislocationSystem/vertcat.m	FAIL	expected 'end' < line 5
+geometry/@embedding/cat.m	FAIL	expected 'end' < line 27
+geometry/@embedding/horzcat.m	FAIL	expected 'end' < line 5
+geometry/@embedding/plot.m	FAIL	expected 'end' < line 25
+geometry/@embedding/vertcat.m	FAIL	expected 'end' < line 5
+geometry/@fibre/cat.m	FAIL	expected 'end' < line 36
+geometry/@fibre/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+geometry/@fibre/eq.m	FAIL	expected 'end' < line 21
+geometry/@fibre/horzcat.m	FAIL	expected 'end' < line 5
+geometry/@fibre/isempty.m	FAIL	expected 'end' < line 5
+geometry/@fibre/length.m	FAIL	expected 'end' < line 5
+geometry/@fibre/multiplicity.m	FAIL	expected 'end' < line 25
+geometry/@fibre/ne.m	FAIL	expected 'end' < line 5
+geometry/@fibre/plotIPDF.m	FAIL	expected 'end' < line 91
+geometry/@fibre/size.m	FAIL	expected 'end' < line 5
+geometry/@fibre/transpose.m	FAIL	expected 'end' < line 7
+geometry/@fibre/vertcat.m	FAIL	expected 'end' < line 5
+geometry/@orientation/BCV.m	FAIL	expected 'end' < line 46
+geometry/@orientation/KLCV.m	FAIL	expected 'end' < line 90
+geometry/@orientation/LSCV.m	FAIL	expected 'end' < line 55
+geometry/@orientation/accumarray.m	FAIL	expected 'end' < line 32
+geometry/@orientation/angle.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 38
+geometry/@orientation/axis.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 134
+geometry/@orientation/byAxisAngle.m	FAIL	expected 'end' < line 26
+geometry/@orientation/byEuler.m	FAIL	expected 'end' < line 30
+geometry/@orientation/byMatrix.m	FAIL	expected 'end' < line 18
+geometry/@orientation/byMiller.m	FAIL	expected 'end' < line 88
+geometry/@orientation/byRodrigues.m	FAIL	expected 'end' < line 22
+geometry/@orientation/calcBinghamODF.m	FAIL	expected 'end' < line 22
+geometry/@orientation/calcFourierODF.m	FAIL	expected 'end' < line 55
+geometry/@orientation/calcInvTaylor.m	FAIL	expected 'end' < line 76
+geometry/@orientation/calcKernel.m	FAIL	expected 'end' < line 106
+geometry/@orientation/calcTensor.m	FAIL	expected 'end' < line 32
+geometry/@orientation/cat.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 28
+geometry/@orientation/char.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+geometry/@orientation/crossCorrelation.m	FAIL	expected 'end' < line 90
+geometry/@orientation/ctranspose.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 5
+geometry/@orientation/display.m	FAIL	expected 'end' < line 40
+geometry/@orientation/dot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 22
+geometry/@orientation/dot_outer.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 18
+geometry/@orientation/exp.m	FAIL	expected 'end' < line 19
+geometry/@orientation/export_VPSC.m	FAIL	expected 'end' < line 51
+geometry/@orientation/fibreVolume.m	FAIL	expected 'end' < line 39
+geometry/@orientation/find.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 116
+geometry/@orientation/fitFrame.m	FAIL	expected 'end' < line 64
+geometry/@orientation/getFundamentalRegion.m	FAIL	expected 'end' < line 68
+geometry/@orientation/gridify.m	FAIL	expected 'end' < line 36
+geometry/@orientation/isMisorientation.m	FAIL	expected 'end' < line 5
+geometry/@orientation/ldivide.m	FAIL	expected 'end' < line 18
+geometry/@orientation/load.m	FAIL	expected 'end' < line 52
+geometry/@orientation/log.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 45
+geometry/@orientation/mean.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 41
+geometry/@orientation/mldivide.m	FAIL	expected 'end' < line 17
+geometry/@orientation/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+geometry/@orientation/multiplicity.m	FAIL	expected 'end' < line 24
+geometry/@orientation/niceEuler.m	FAIL	expected 'end' < line 55
+geometry/@orientation/parents.m	FAIL	expected 'end' < line 52
+geometry/@orientation/plot.m	FAIL	expected 'end' < line 75
+geometry/@orientation/plotSection.m	FAIL	expected 'end' < line 29
+geometry/@orientation/plotSectionOutOfFR.m	FAIL	expected 'end' < line 62
+geometry/@orientation/power.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 31
+geometry/@orientation/project.m	FAIL	expected 'end' < line 30
+geometry/@orientation/project2EulerFR.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 15
+geometry/@orientation/project2FundamentalRegion.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 63
+geometry/@orientation/qqplot.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 30
+geometry/@orientation/quiver.m	FAIL	expected 'end' < line 70
+geometry/@orientation/quiverSection.m	FAIL	expected 'end' < line 29
+geometry/@orientation/scatter.m	FAIL	expected 'end' < line 30
+geometry/@orientation/sphereVolume.m	FAIL	expected 'end' < line 31
+geometry/@orientation/symmetrise.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 39
+geometry/@orientation/tensor.m	FAIL	expected 'end' < line 30
+geometry/@orientation/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+geometry/@orientation/transformReferenceFrame.m	FAIL	expected 'end' < line 52
+geometry/@orientation/unique.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 28
+geometry/@orientation/variants.m	FAIL	expected 'end' < line 194
+geometry/@orientation/volume.m	FAIL	expected 'end' < line 33
+geometry/@orientationRegion/calcAngleDistribution.m	FAIL	expected 'end' < line 34
+geometry/@orientationRegion/calcAxisDistribution.m	FAIL	expected 'end' < line 21
+geometry/@orientationRegion/display.m	FAIL	expected 'end' < line 18
+geometry/@orientationRegion/eq.m	FAIL	expected 'end' < line 20
+geometry/@orientationRegion/maxAngle.m	FAIL	expected 'end' < line 58
+geometry/@orientationRegion/minAngle.m	FAIL	expected 'end' < line 17
+geometry/@orientationRegion/ne.m	FAIL	expected 'end' < line 5
+geometry/@orientationRegion/plot.m	FAIL	expected 'end' < line 88
+geometry/@orientationRegion/rotate.m	FAIL	expected 'end' < line 8
+geometry/@orientationRegion/volume.m	FAIL	expected 'end' < line 10
+geometry/@plane3d/cat.m	FAIL	expected 'end' < line 36
+geometry/@plane3d/dist.m	FAIL	expected 'end' < line 24
+geometry/@plane3d/horzcat.m	FAIL	expected 'end' < line 5
+geometry/@plane3d/intersect.m	FAIL	expected 'end' < line 29
+geometry/@plane3d/length.m	FAIL	expected 'end' < line 6
+geometry/@plane3d/plot.m	FAIL	expected 'end' < line 65
+geometry/@plane3d/project.m	FAIL	expected 'end' < line 11
+geometry/@plane3d/size.m	FAIL	expected 'end' < line 5
+geometry/@plane3d/vertcat.m	FAIL	expected 'end' < line 5
+geometry/@quaternion/Euler.m	FAIL	expected 'end' < line 143
+geometry/@quaternion/Rodrigues.m	FAIL	expected 'end' < line 21
+geometry/@quaternion/accumarray.m	FAIL	expected 'end' < line 64
+geometry/@quaternion/angle.m	FAIL	expected 'end' < line 34
+geometry/@quaternion/angle_outer.m	FAIL	expected 'end' < line 16
+geometry/@quaternion/axis.m	FAIL	expected 'end' < line 17
+geometry/@quaternion/cat.m	FAIL	expected 'end' < line 32
+geometry/@quaternion/char.m	FAIL	expected 'end' < line 14
+geometry/@quaternion/cross.m	FAIL	expected 'end' < line 39
+geometry/@quaternion/ctranspose.m	FAIL	expected 'end' < line 7
+geometry/@quaternion/cubochoric.m	FAIL	expected 'end' < line 30
+geometry/@quaternion/cumprod.m	FAIL	expected 'end' < line 54
+geometry/@quaternion/display.m	FAIL	expected 'end' < line 27
+geometry/@quaternion/dot.m	FAIL	expected 'end' < line 12
+geometry/@quaternion/dot_angle.m	FAIL	expected 'end' < line 23
+geometry/@quaternion/dot_outer.m	FAIL	expected 'end' < line 23
+geometry/@quaternion/double.m	FAIL	expected 'end' < line 15
+geometry/@quaternion/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+geometry/@quaternion/eq.m	FAIL	expected 'end' < line 8
+geometry/@quaternion/export.m	FAIL	expected 'end' < line 58
+geometry/@quaternion/geodesic.m	FAIL	expected 'end' < line 27
+geometry/@quaternion/homochoric.m	FAIL	expected 'end' < line 31
+geometry/@quaternion/horzcat.m	FAIL	expected 'end' < line 5
+geometry/@quaternion/inv.m	FAIL	expected 'end' < line 14
+geometry/@quaternion/isempty.m	FAIL	expected 'end' < line 5
+geometry/@quaternion/isnan.m	FAIL	expected 'end' < line 6
+geometry/@quaternion/isscalar.m	FAIL	expected 'end' < line 5
+geometry/@quaternion/length.m	FAIL	expected 'end' < line 5
+geometry/@quaternion/log.m	FAIL	expected 'end' < line 72
+geometry/@quaternion/logm.m	FAIL	expected 'end' < line 32
+geometry/@quaternion/matrix.m	FAIL	expected 'end' < line 29
+geometry/@quaternion/mean.m	FAIL	expected 'end' < line 66
+geometry/@quaternion/mean_CS.m	FAIL	expected 'end' < line 22
+geometry/@quaternion/minus.m	FAIL	expected 'end' < line 5
+geometry/@quaternion/mldivide.m	FAIL	expected 'end' < line 4
+geometry/@quaternion/mpower.m	FAIL	expected 'end' < line 21
+geometry/@quaternion/mrdivide.m	FAIL	expected 'end' < line 7
+geometry/@quaternion/mtimes.m	FAIL	expected 'end' < line 59
+geometry/@quaternion/ndims.m	FAIL	expected 'end' < line 5
+geometry/@quaternion/ne.m	FAIL	expected 'end' < line 5
+geometry/@quaternion/norm.m	FAIL	expected 'end' < line 5
+geometry/@quaternion/normalize.m	FAIL	expected 'end' < line 5
+geometry/@quaternion/permute.m	FAIL	expected 'end' < line 8
+geometry/@quaternion/perturbe.m	FAIL	expected 'end' < line 7
+geometry/@quaternion/plot.m	FAIL	expected 'end' < line 7
+geometry/@quaternion/plus.m	FAIL	expected 'end' < line 8
+geometry/@quaternion/power.m	FAIL	expected 'end' < line 48
+geometry/@quaternion/private/project2FRCS2.m	FAIL	expected 'end' < line 78
+geometry/@quaternion/private/project2FR_ref.m	FAIL	expected 'end' < line 97
+geometry/@quaternion/prod.m	FAIL	expected 'end' < line 15
+geometry/@quaternion/project2EulerFR.m	FAIL	expected 'end' < line 39
+geometry/@quaternion/project2FundamentalRegion.m	FAIL	expected 'end' < line 45
+geometry/@quaternion/qmatrix.m	FAIL	expected 'end' < line 11
+geometry/@quaternion/qq.m	FAIL	expected 'end' < line 28
+geometry/@quaternion/rdivide.m	FAIL	expected 'end' < line 16
+geometry/@quaternion/real.m	FAIL	expected 'end' < line 5
+geometry/@quaternion/repmat.m	FAIL	expected 'end' < line 9
+geometry/@quaternion/reshape.m	FAIL	expected 'end' < line 8
+geometry/@quaternion/scatter.m	FAIL	expected 'end' < line 15
+geometry/@quaternion/setSubSet.m	FAIL	expected 'end' < line 23
+geometry/@quaternion/size.m	FAIL	expected 'end' < line 5
+geometry/@quaternion/std.m	FAIL	expected 'end' < line 24
+geometry/@quaternion/subSet.m	FAIL	expected 'end' < line 13
+geometry/@quaternion/sum.m	FAIL	expected 'end' < line 8
+geometry/@quaternion/symmetrise.m	FAIL	expected 'end' < line 30
+geometry/@quaternion/times.m	FAIL	expected 'end' < line 59
+geometry/@quaternion/transpose.m	FAIL	expected 'end' < line 8
+geometry/@quaternion/uminus.m	FAIL	expected 'end' < line 8
+geometry/@quaternion/unique.m	FAIL	expected 'end' < line 53
+geometry/@quaternion/vertcat.m	FAIL	expected 'end' < line 5
+geometry/@rotation/byAxisAngle.m	FAIL	expected 'end' < line 18
+geometry/@rotation/byEuler.m	FAIL	expected 'end' < line 29
+geometry/@rotation/byMatrix.m	FAIL	expected 'end' < line 27
+geometry/@rotation/byRodrigues.m	FAIL	expected 'end' < line 19
+geometry/@rotation/calcDensity.m	FAIL	expected 'end' < line 93
+geometry/@rotation/cat.m	FAIL	expected 'end' < line 50
+geometry/@rotation/char.m	FAIL	expected 'end' < line 25
+geometry/@rotation/display.m	FAIL	expected 'end' < line 25
+geometry/@rotation/dot.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 4
+geometry/@rotation/dot_outer.m	FAIL	expected 'end' < line 33
+geometry/@rotation/double.m	FAIL	expected 'end' < line 15
+geometry/@rotation/id.m	FAIL	expected 'end' < line 23
+geometry/@rotation/interp.m	FAIL	expected 'end' < line 60
+geometry/@rotation/inversion.m	FAIL	expected 'end' < line 23
+geometry/@rotation/isImproper.m	FAIL	expected 'end' < line 5
+geometry/@rotation/line.m	FAIL	expected 'end' < line 34
+geometry/@rotation/load.m	FAIL	expected 'end' < line 48
+geometry/@rotation/matrix.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 16
+geometry/@rotation/mldivide.m	FAIL	expected 'end' < line 5
+geometry/@rotation/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 37
+geometry/@rotation/nan.m	FAIL	expected 'end' < line 23
+geometry/@rotation/permute.m	FAIL	expected 'end' < line 8
+geometry/@rotation/plotSection.m	FAIL	expected 'end' < line 28
+geometry/@rotation/power.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 19
+geometry/@rotation/project2FundamentalRegion.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 17
+geometry/@rotation/rand.m	FAIL	expected 'end' < line 28
+geometry/@rotation/repmat.m	FAIL	expected 'end' < line 9
+geometry/@rotation/reshape.m	FAIL	expected 'end' < line 8
+geometry/@rotation/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+geometry/@rotation/subsref.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 20
+geometry/@rotation/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 23
+geometry/@rotation/transpose.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 4
+geometry/@rotation/uminus.m	FAIL	expected 'end' < line 5
+geometry/@rotation/unique.m	FAIL	expected 'end' < line 67
+geometry/@slipSystem/SchmidTensor.m	FAIL	expected 'end' < line 19
+geometry/@slipSystem/cat.m	FAIL	expected 'end' < line 34
+geometry/@slipSystem/deformationTensor.m	FAIL	expected 'end' < line 14
+geometry/@slipSystem/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+geometry/@slipSystem/eq.m	FAIL	expected 'end' < line 22
+geometry/@slipSystem/horzcat.m	FAIL	expected 'end' < line 5
+geometry/@slipSystem/isempty.m	FAIL	expected 'end' < line 5
+geometry/@slipSystem/isscalar.m	FAIL	expected 'end' < line 5
+geometry/@slipSystem/length.m	FAIL	expected 'end' < line 5
+geometry/@slipSystem/mtimes.m	FAIL	expected 'end' < line 17
+geometry/@slipSystem/ne.m	FAIL	expected 'end' < line 5
+geometry/@slipSystem/size.m	FAIL	expected 'end' < line 5
+geometry/@slipSystem/trace.m	FAIL	expected 'end' < line 19
+geometry/@slipSystem/transpose.m	FAIL	expected 'end' < line 6
+geometry/@slipSystem/uminus.m	FAIL	expected 'end' < line 5
+geometry/@slipSystem/vertcat.m	FAIL	expected 'end' < line 5
+geometry/@specimenSymmetry/char.m	FAIL	expected 'end' < line 19
+geometry/@sphericalRegion/cleanUp.m	FAIL	expected 'end' < line 12
+geometry/@sphericalRegion/display.m	FAIL	expected 'end' < line 12
+geometry/@sphericalRegion/eq.m	FAIL	expected 'end' < line 21
+geometry/@sphericalRegion/rhoRange.m	FAIL	expected 'end' < line 66
+geometry/@sphericalRegion/rotate.m	FAIL	expected 'end' < line 6
+geometry/@sphericalRegion/rotate_outer.m	FAIL	expected 'end' < line 6
+geometry/@sphericalRegion/volume.m	FAIL	expected 'end' < line 11
+geometry/@symmetry/Laue.m	FAIL	expected 'end' < line 18
+geometry/@symmetry/LaueName.m	FAIL	expected 'end' < line 11
+geometry/@symmetry/check.m	FAIL	expected 'end' < line 6
+geometry/@symmetry/disjoint.m	FAIL	expected 'end' < line 44
+geometry/@symmetry/elements.m	FAIL	expected 'end' < line 30
+geometry/@symmetry/ensureCS.m	FAIL	expected 'end' < line 56
+geometry/@symmetry/eq.m	FAIL	superclass method syntax is only valid inside classdef methods; found `||` < line 4
+geometry/@symmetry/factor.m	FAIL	expected 'end' < line 50
+geometry/@symmetry/fundamentalSector.m	FAIL	expected 'end' < line 169
+geometry/@symmetry/isLaue.m	FAIL	expected 'end' < line 24
+geometry/@symmetry/isProper.m	FAIL	expected 'end' < line 12
+geometry/@symmetry/maxAngle.m	FAIL	expected 'end' < line 18
+geometry/@symmetry/mtimes.m	FAIL	expected 'end' < line 23
+geometry/@symmetry/multiplicityZ.m	FAIL	expected 'end' < line 19
+geometry/@symmetry/ne.m	FAIL	expected 'end' < line 5
+geometry/@symmetry/nfold.m	FAIL	expected 'end' < line 28
+geometry/@symmetry/numProper.m	FAIL	expected 'end' < line 5
+geometry/@symmetry/numSym.m	FAIL	expected 'end' < line 4
+geometry/@symmetry/private/hms2point.m	FAIL	expected 'end' < line 48
+geometry/@symmetry/private/pointGroupList.m	FAIL	expected 'end' < line 74
+geometry/@symmetry/properGroup.m	FAIL	expected 'end' < line 37
+geometry/@symmetry/properSubGroup.m	FAIL	expected 'end' < line 16
+geometry/@symmetry/union.m	FAIL	expected 'end' < line 31
+geometry/@vector3d/abs.m	FAIL	expected 'end' < line 9
+geometry/@vector3d/accumarray.m	FAIL	expected 'end' < line 37
+geometry/@vector3d/angle.m	FAIL	expected 'end' < line 53
+geometry/@vector3d/angle_outer.m	FAIL	expected 'end' < line 15
+geometry/@vector3d/arrow3d.m	FAIL	expected 'end' < line 108
+geometry/@vector3d/calcDelaunay.m	FAIL	expected 'end' < line 36
+geometry/@vector3d/calcKernel.m	FAIL	expected 'end' < line 24
+geometry/@vector3d/calcQuadratureWeights.m	FAIL	expected 'end' < line 52
+geometry/@vector3d/calcVoronoi.m	FAIL	expected 'end' < line 63
+geometry/@vector3d/calcVoronoiArea.m	FAIL	expected 'end' < line 69
+geometry/@vector3d/cat.m	FAIL	expected 'end' < line 36
+geometry/@vector3d/centroid.m	FAIL	expected 'end' < line 32
+geometry/@vector3d/char.m	FAIL	expected 'end' < line 78
+geometry/@vector3d/circle.m	FAIL	expected 'end' < line 47
+geometry/@vector3d/contour.m	FAIL	expected 'end' < line 20
+geometry/@vector3d/contourf.m	FAIL	expected 'end' < line 37
+geometry/@vector3d/convhull.m	FAIL	expected 'end' < line 15
+geometry/@vector3d/cross.m	FAIL	expected 'end' < line 23
+geometry/@vector3d/cross_outer.m	FAIL	expected 'end' < line 17
+geometry/@vector3d/ctranspose.m	FAIL	expected 'end' < line 5
+geometry/@vector3d/cumsum.m	FAIL	expected 'end' < line 21
+geometry/@vector3d/det.m	FAIL	expected 'end' < line 31
+geometry/@vector3d/display.m	FAIL	expected 'end' < line 44
+geometry/@vector3d/dot.m	FAIL	expected 'end' < line 29
+geometry/@vector3d/dot_outer.m	FAIL	expected 'end' < line 26
+geometry/@vector3d/double.m	FAIL	expected 'end' < line 14
+geometry/@vector3d/dyad.m	FAIL	expected 'end' < line 17
+geometry/@vector3d/eig.m	FAIL	expected 'end' < line 27
+geometry/@vector3d/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+geometry/@vector3d/eq.m	FAIL	expected 'end' < line 21
+geometry/@vector3d/exp.m	FAIL	expected 'end' < line 61
+geometry/@vector3d/export.m	FAIL	expected 'end' < line 43
+geometry/@vector3d/find.m	FAIL	expected 'end' < line 105
+geometry/@vector3d/fullDouble.m	FAIL	expected 'end' < line 9
+geometry/@vector3d/gridify.m	FAIL	expected 'end' < line 37
+geometry/@vector3d/horzcat.m	FAIL	expected 'end' < line 5
+geometry/@vector3d/isPerp.m	FAIL	expected 'end' < line 5
+geometry/@vector3d/isempty.m	FAIL	expected 'end' < line 5
+geometry/@vector3d/isscalar.m	FAIL	expected 'end' < line 5
+geometry/@vector3d/length.m	FAIL	expected 'end' < line 5
+geometry/@vector3d/line.m	FAIL	expected 'end' < line 37
+geometry/@vector3d/lineIntersect.m	FAIL	expected 'end' < line 26
+geometry/@vector3d/load.m	FAIL	expected 'end' < line 48
+geometry/@vector3d/matrix.m	FAIL	expected 'end' < line 17
+geometry/@vector3d/meshNorm.m	FAIL	expected 'end' < line 38
+geometry/@vector3d/minus.m	FAIL	expected 'end' < line 5
+geometry/@vector3d/mpower.m	FAIL	expected 'end' < line 7
+geometry/@vector3d/mrdivide.m	FAIL	expected 'end' < line 5
+geometry/@vector3d/mtimes.m	FAIL	expected 'end' < line 19
+geometry/@vector3d/ndims.m	FAIL	expected 'end' < line 5
+geometry/@vector3d/ne.m	FAIL	expected 'end' < line 5
+geometry/@vector3d/norm.m	FAIL	expected 'end' < line 9
+geometry/@vector3d/normalize.m	FAIL	expected 'end' < line 27
+geometry/@vector3d/numel.m	FAIL	expected 'end' < line 5
+geometry/@vector3d/orth.m	FAIL	expected 'end' < line 11
+geometry/@vector3d/orthProj.m	FAIL	expected 'end' < line 4
+geometry/@vector3d/pcolor.m	FAIL	expected 'end' < line 16
+geometry/@vector3d/perp.m	FAIL	expected 'end' < line 26
+geometry/@vector3d/planeIntersect.m	FAIL	expected 'end' < line 29
+geometry/@vector3d/plot3d.m	FAIL	expected 'end' < line 77
+geometry/@vector3d/plotCustom.m	FAIL	expected 'end' < line 29
+geometry/@vector3d/plus.m	FAIL	expected 'end' < line 26
+geometry/@vector3d/polar.m	FAIL	expected 'end' < line 46
+geometry/@vector3d/polyArea.m	FAIL	expected 'end' < line 19
+geometry/@vector3d/private/scaleData.m	FAIL	expected 'end' < line 65
+geometry/@vector3d/private/sphericalTriangleArea.m	FAIL	expected 'end' < line 29
+geometry/@vector3d/quiver.m	FAIL	expected 'end' < line 104
+geometry/@vector3d/quiver3.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 51
+geometry/@vector3d/rank.m	FAIL	expected 'end' < line 5
+geometry/@vector3d/rdivide.m	FAIL	expected 'end' < line 30
+geometry/@vector3d/refine.m	FAIL	expected 'end' < line 25
+geometry/@vector3d/region.m	FAIL	expected 'end' < line 9
+geometry/@vector3d/repmat.m	FAIL	expected 'end' < line 7
+geometry/@vector3d/reshape.m	FAIL	expected 'end' < line 7
+geometry/@vector3d/rotate.m	FAIL	expected 'end' < line 83
+geometry/@vector3d/rotate_outer.m	FAIL	expected 'end' < line 79
+geometry/@vector3d/round.m	FAIL	expected 'end' < line 36
+geometry/@vector3d/round2zero.m	FAIL	expected 'end' < line 12
+geometry/@vector3d/scatter.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 243
+geometry/@vector3d/setdiff.m	FAIL	expected 'end' < line 24
+geometry/@vector3d/size.m	FAIL	expected 'end' < line 5
+geometry/@vector3d/sparse.m	FAIL	expected 'end' < line 6
+geometry/@vector3d/sum.m	FAIL	expected 'end' < line 21
+geometry/@vector3d/surf.m	FAIL	expected 'end' < line 49
+geometry/@vector3d/symmetrise.m	FAIL	expected 'end' < line 118
+geometry/@vector3d/text3.m	FAIL	expected 'end' < line 48
+geometry/@vector3d/times.m	FAIL	expected 'end' < line 44
+geometry/@vector3d/transpose.m	FAIL	expected 'end' < line 7
+geometry/@vector3d/uminus.m	FAIL	expected 'end' < line 8
+geometry/@vector3d/unique.m	FAIL	expected 'end' < line 51
+geometry/@vector3d/vertcat.m	FAIL	expected 'end' < line 5
+geometry/MillerConvention.m	FAIL	expected 'end' after enumeration; found `(` < line 21
+geometry/fundamentalRegion.m	FAIL	expected 'end' < line 29
+geometry/geometry_tools/EulerAngleConvention.m	FAIL	expected 'end' < line 29
+geometry/geometry_tools/axis2quat.m	FAIL	expected 'end' < line 45
+geometry/geometry_tools/axis2quat_outer.m	FAIL	expected 'end' < line 24
+geometry/geometry_tools/euler2quat.m	FAIL	expected 'end' < line 93
+geometry/geometry_tools/extractSphericalRegion.m	FAIL	expected 'end' < line 6
+geometry/geometry_tools/fibre2quat.m	FAIL	expected 'end' < line 32
+geometry/geometry_tools/hr2quat.m	FAIL	expected 'end' < line 39
+geometry/geometry_tools/loadPHL.m	FAIL	expected 'end' < line 49
+geometry/geometry_tools/mat2quat.m	FAIL	expected 'end' < line 74
+geometry/geometry_tools/private/getPolarRange.m	FAIL	expected 'end' < line 74
+geometry/geometry_tools/reflection.m	FAIL	expected 'end' < line 15
+geometry/geometry_tools/xvector.m	FAIL	expected 'end' < line 5
+geometry/geometry_tools/yvector.m	FAIL	expected 'end' < line 5
+geometry/geometry_tools/zvector.m	FAIL	expected 'end' < line 5
+geometry/grids/@DelaunaySO3/check.m	FAIL	expected 'end' < line 199
+geometry/grids/@DelaunaySO3/display.m	FAIL	expected 'end' < line 14
+geometry/grids/@DelaunaySO3/pdfMatrix.m	FAIL	expected 'end' < line 29
+geometry/grids/@S1Grid/GridLength.m	FAIL	expected 'end' < line 5
+geometry/grids/@S1Grid/coarser.m	FAIL	expected 'end' < line 8
+geometry/grids/@S1Grid/delete.m	FAIL	expected 'end' < line 12
+geometry/grids/@S1Grid/display.m	FAIL	expected 'end' < line 12
+geometry/grids/@S1Grid/dist.m	FAIL	expected 'end' < line 11
+geometry/grids/@S1Grid/dist_outer.m	FAIL	expected 'end' < line 22
+geometry/grids/@S1Grid/double.m	FAIL	expected 'end' < line 4
+geometry/grids/@S1Grid/eq.m	FAIL	expected 'end' < line 5
+geometry/grids/@S1Grid/find.m	FAIL	expected 'end' < line 25
+geometry/grids/@S1Grid/max.m	FAIL	expected 'end' < line 5
+geometry/grids/@S1Grid/min.m	FAIL	expected 'end' < line 5
+geometry/grids/@S1Grid/minus.m	FAIL	expected 'end' < line 19
+geometry/grids/@S1Grid/plot.m	FAIL	expected 'end' < line 12
+geometry/grids/@S1Grid/plus.m	FAIL	expected 'end' < line 19
+geometry/grids/@S1Grid/refine.m	FAIL	expected 'end' < line 20
+geometry/grids/@S1Grid/shift.m	FAIL	expected 'end' < line 21
+geometry/grids/@S1Grid/subGrid.m	FAIL	expected 'end' < line 33
+geometry/grids/@S2Grid/cat.m	FAIL	expected 'end' < line 6
+geometry/grids/@S2Grid/copy.m	FAIL	expected 'end' < line 22
+geometry/grids/@S2Grid/cross.m	FAIL	superclass method syntax is only valid inside classdef methods; found `)` < line 4
+geometry/grids/@S2Grid/delete.m	FAIL	expected 'end' < line 36
+geometry/grids/@S2Grid/display.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 6
+geometry/grids/@S2Grid/find.m	FAIL	expected 'end' < line 68
+geometry/grids/@S2Grid/getdata.m	FAIL	expected 'end' < line 20
+geometry/grids/@S2Grid/plus.m	FAIL	superclass method syntax is only valid inside classdef methods; found `)` < line 4
+geometry/grids/@S2Grid/polar.m	FAIL	expected 'end' < line 28
+geometry/grids/@S2Grid/private/calcGrid.m	FAIL	expected 'end' < line 18
+geometry/grids/@S2Grid/subGrid.m	FAIL	expected 'end' < line 32
+geometry/grids/@S2Grid/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 4
+geometry/grids/@S2Grid/times.m	FAIL	superclass method syntax is only valid inside classdef methods; found `)` < line 4
+geometry/grids/@S2Triangulation/calcBario.m	FAIL	expected 'end' < line 27
+geometry/grids/@SO3Grid/char.m	FAIL	expected 'end' < line 9
+geometry/grids/@SO3Grid/copy.m	FAIL	expected 'end' < line 20
+geometry/grids/@SO3Grid/delete.m	FAIL	expected 'end' < line 20
+geometry/grids/@SO3Grid/display.m	FAIL	expected 'end' < line 9
+geometry/grids/@SO3Grid/dot_outer.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 74
+geometry/grids/@SO3Grid/find.m	FAIL	expected 'end' < line 93
+geometry/grids/@SO3Grid/mtimes.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 26
+geometry/grids/@SO3Grid/private/fundamental_region.m	FAIL	expected 'end' < line 36
+geometry/grids/@SO3Grid/spy.m	FAIL	expected 'end' < line 5
+geometry/grids/@SO3Grid/subGrid.m	FAIL	expected 'end' < line 42
+geometry/grids/@SO3Grid/subSet.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 8
+geometry/grids/@SO3Grid/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 5
+geometry/grids/@SO3Grid/subsref.m	FAIL	expected 'end' < line 18
+geometry/grids/@fibonacciS2Grid/plus.m	FAIL	expected 'end' < line 12
+geometry/grids/@quadratureS2Grid/char.m	FAIL	expected 'end' < line 5
+geometry/grids/@quadratureS2Grid/display.m	FAIL	expected 'end' < line 15
+geometry/grids/@quadratureS2Grid/rotate_outer.m	FAIL	expected 'end' < line 5
+geometry/grids/@quadratureS2Grid/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 6
+geometry/grids/@quadratureS2Grid/subsref.m	FAIL	expected 'end' < line 10
+geometry/grids/@quadratureSO3Grid/char.m	FAIL	expected 'end' < line 5
+geometry/grids/@quadratureSO3Grid/display.m	FAIL	expected 'end' < line 13
+geometry/grids/@quadratureSO3Grid/subsasgn.m	FAIL	superclass method syntax is only valid inside classdef methods; found `;` < line 6
+geometry/grids/@quadratureSO3Grid/subsref.m	FAIL	expected 'end' < line 10
+geometry/latticeType.m	FAIL	expected 'end' after enumeration; found `(` < line 22
+geometry/misorientation/MoritoOrder.m	FAIL	expected 'end' < line 83
+geometry/misorientation/calcParent2Child.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 119
+geometry/misorientation/plotVariants.m	FAIL	expected 'end' < line 34
+geometry/plotAngleDistribution.m	FAIL	expected 'end' < line 120
+geometry/referenceFrames/@crystalFrame/alignment.m	FAIL	expected 'end' < line 39
+geometry/referenceFrames/@crystalFrame/basisDual.m	FAIL	expected 'end' < line 5
+geometry/referenceFrames/@referenceFrame/conventionChar.m	FAIL	expected 'end' < line 53
+interfaces/import_wizard/import_wizard.m	FAIL	expected 'end' after properties; found `.` < line 14
+interfaces/loadData.m	FAIL	expected 'end' < line 184
+interfaces/loadEBSD_generic.m	FAIL	expected 'end' < line 112
+interfaces/loadEBSD_osc.m	FAIL	expected 'end' < line 357
+interfaces/loadODF_generic.m	FAIL	expected 'end' < line 122
+interfaces/loadOrientation_DRex.m	FAIL	expected 'end' < line 47
+interfaces/loadOrientation_generic.m	FAIL	expected 'end' < line 96
+interfaces/loadPoleFigure_aachen.m	FAIL	expected 'end' < line 132
+interfaces/loadPoleFigure_aachen_exp.m	FAIL	expected 'end' < line 72
+interfaces/loadPoleFigure_ana.m	FAIL	expected 'end' < line 59
+interfaces/loadPoleFigure_beartex.m	FAIL	expected 'end' < line 77
+interfaces/loadPoleFigure_dubna.m	FAIL	expected 'end' < line 50
+interfaces/loadPoleFigure_geesthacht.m	FAIL	expected 'end' < line 62
+interfaces/loadPoleFigure_generic.m	FAIL	expected 'end' < line 132
+interfaces/loadPoleFigure_gpol.m	FAIL	expected 'end' < line 64
+interfaces/loadPoleFigure_ibm.m	FAIL	expected 'end' < line 64
+interfaces/loadPoleFigure_juelich.m	FAIL	expected 'end' < line 30
+interfaces/loadPoleFigure_labotex.m	FAIL	expected 'end' < line 66
+interfaces/loadPoleFigure_nja.m	FAIL	expected 'end' < line 34
+interfaces/loadPoleFigure_out1.m	FAIL	expected 'end' < line 41
+interfaces/loadPoleFigure_philips.m	FAIL	expected 'end' < line 62
+interfaces/loadPoleFigure_plf.m	FAIL	expected 'end' < line 42
+interfaces/loadPoleFigure_popla.m	FAIL	expected 'end' < line 84
+interfaces/loadPoleFigure_pwd.m	FAIL	expected 'end' < line 63
+interfaces/loadPoleFigure_rigaku.m	FAIL	expected 'end' < line 48
+interfaces/loadPoleFigure_rigaku_dat.m	FAIL	expected 'end' < line 53
+interfaces/loadPoleFigure_rw1.m	FAIL	expected 'end' < line 56
+interfaces/loadPoleFigure_scintag.m	FAIL	expected 'end' < line 74
+interfaces/loadPoleFigure_siemens.m	FAIL	expected 'end' < line 67
+interfaces/loadPoleFigure_slc.m	FAIL	expected 'end' < line 37
+interfaces/loadPoleFigure_xrd.m	FAIL	expected 'end' < line 80
+interfaces/loadPoleFigure_xrdml.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 32
+interfaces/loadTensor_P.m	FAIL	expected 'end' < line 47
+interfaces/loadTensor_json.m	FAIL	expected 'end' < line 17
+interfaces/loadTensor_mpod.m	FAIL	expected 'end' < line 240
+interfaces/loadVector3d_generic.m	FAIL	expected 'end' < line 64
+interfaces/private/DubnaGrid.m	FAIL	expected 'end' < line 16
+interfaces/private/assertExtension.m	FAIL	expected 'end' < line 8
+interfaces/private/interfaceError.m	FAIL	expected 'end' < line 31
+interfaces/private/rotationsInFileFrame.m	FAIL	expected 'end' < line 31
+interfaces/tools/assert_grid.m	FAIL	expected 'end' < line 14
+interfaces/tools/calcUnitCell.m	FAIL	expected 'end' < line 306
+interfaces/tools/check_interfaces.m	FAIL	expected 'end' < line 65
+interfaces/tools/dream3dCrystalSymmetry.m	FAIL	expected 'end' < line 60
+interfaces/tools/string2Miller.m	FAIL	expected 'end' < line 51
+obsolete/calcChildVariant.m	FAIL	expected 'end' < line 10
+obsolete/calcMDF.m	FAIL	expected 'end' < line 86
+obsolete/calcModes.m	FAIL	expected 'end' < line 33
+obsolete/calcOrientations.m	FAIL	expected 'end' < line 20
+obsolete/import_wizard_old.m	FAIL	expected 'end' < line 118
+obsolete/loadEBSD.m	FAIL	expected 'end' < line 4
+obsolete/loadEBSD_ACOM.m	FAIL	expected 'end' < line 101
+obsolete/loadEBSD_Oxfordcsv.m	FAIL	expected 'end' < line 54
+obsolete/loadEBSD_brukertxt.m	FAIL	expected 'end' < line 94
+obsolete/loadEBSD_csv.m	FAIL	expected 'end' < line 88
+obsolete/loadEBSD_sor.m	FAIL	expected 'end' < line 52
+obsolete/loadODF.m	FAIL	expected 'end' < line 8
+obsolete/loadOrientation.m	FAIL	expected 'end' < line 5
+obsolete/loadPoleFigure.m	FAIL	expected 'end' < line 5
+obsolete/loadTensor.m	FAIL	expected 'end' < line 6
+obsolete/loadVector3d.m	FAIL	expected 'end' < line 5
+obsolete/plotFourier.m	FAIL	expected 'end' < line 14
+obsolete/textureindex.m	FAIL	expected 'end' < line 25
+plotting/@mtexFigure/mtexFigure.m	FAIL	dynamic output count is not supported for expanded semantic calls < line 154
+plotting/ODFSections/PhiSections.m	FAIL	dynamic output count is not supported for expanded static calls < line 41
+plotting/ODFSections/alphaSections.m	FAIL	dynamic output count is not supported for expanded static calls < line 55
+plotting/ODFSections/gammaSections.m	FAIL	dynamic output count is not supported for expanded static calls < line 55
+plotting/ODFSections/phi1Sections.m	FAIL	dynamic output count is not supported for expanded static calls < line 57
+plotting/ODFSections/phi2Sections.m	FAIL	dynamic output count is not supported for expanded static calls < line 65
+plotting/colormaps/WhiteJetColorMap.m	FAIL	expected 'end' < line 10
+plotting/colormaps/black2whiteColorMap.m	FAIL	expected 'end' < line 5
+plotting/colormaps/blue2redColorMap.m	FAIL	expected 'end' < line 8
+plotting/colormaps/infernoColorMap.m	FAIL	expected 'end' < line 3
+plotting/colormaps/magmaColorMap.m	FAIL	expected 'end' < line 3
+plotting/colormaps/plasmaColorMap.m	FAIL	expected 'end' < line 3
+plotting/colormaps/red2blueColorMap.m	FAIL	expected 'end' < line 31
+plotting/colormaps/viridisColorMap.m	FAIL	expected 'end' < line 4
+plotting/colormaps/white2blackColorMap.m	FAIL	expected 'end' < line 4
+plotting/layoutHelpers/plottingConvention.m	FAIL	destination-cardinality output request requires a sequence assignment < line 505
+plotting/orientationColorKeys/@PatalaColorKey/private/colormap222.m	FAIL	expected 'end' < line 67
+plotting/orientationColorKeys/@PatalaColorKey/private/colormap23.m	FAIL	expected 'end' < line 54
+plotting/orientationColorKeys/@PatalaColorKey/private/colormap422.m	FAIL	expected 'end' < line 90
+plotting/orientationColorKeys/@PatalaColorKey/private/colormap622.m	FAIL	expected 'end' < line 97
+plotting/orientationColorKeys/@PatalaColorKey/private/hsvsphere.m	FAIL	expected 'end' < line 51
+plotting/orientationColorKeys/@PatalaColorKey/private/q2gmat.m	FAIL	expected 'end' < line 61
+plotting/orientationColorKeys/@PatalaColorKey/private/rotvec2mat.m	FAIL	expected 'end' < line 25
+plotting/orientationColorKeys/ipfColorKey.m	FAIL	dynamic output count is not supported for expanded static calls < line 159
+plotting/planarColorKeys/planarColorKey.m	FAIL	expected 'end' after properties; found `(` < line 110
+plotting/plotting_tools/ellipse.m	FAIL	expected 'end' < line 28
+plotting/plotting_tools/gcm.m	FAIL	expected 'end' < line 4
+plotting/plotting_tools/getCamera.m	FAIL	expected 'end' < line 10
+plotting/plotting_tools/getHoldState.m	FAIL	expected 'end' < line 17
+plotting/plotting_tools/getUnitScale.m	FAIL	expected 'end' < line 30
+plotting/plotting_tools/ind2color.m	FAIL	expected 'end' < line 24
+plotting/plotting_tools/mtexColorbar.m	FAIL	expected 'end' < line 31
+plotting/plotting_tools/newODFSectionPlot.m	FAIL	expected 'end' < line 58
+plotting/plotting_tools/optiondraw.m	FAIL	expected 'end' < line 10
+plotting/plotting_tools/optionplot.m	FAIL	expected 'end' < line 24
+plotting/plotting_tools/plotEllipse.m	FAIL	expected 'end' < line 50
+plotting/plotting_tools/plotEllipsoid.m	FAIL	'axis' command syntax accepts only one argument; found ` ` < line 51
+plotting/plotting_tools/plotx2east.m	FAIL	expected 'end' < line 7
+plotting/plotting_tools/plotx2north.m	FAIL	expected 'end' < line 7
+plotting/plotting_tools/plotx2south.m	FAIL	expected 'end' < line 7
+plotting/plotting_tools/plotx2west.m	FAIL	expected 'end' < line 7
+plotting/plotting_tools/plotzIntoPlane.m	FAIL	expected 'end' < line 7
+plotting/plotting_tools/plotzOutOfPlane.m	FAIL	expected 'end' < line 7
+plotting/plotting_tools/rgb2str.m	FAIL	expected 'end' < line 20
+plotting/plotting_tools/sectionLabels.m	FAIL	expected 'end' < line 51
+plotting/plotting_tools/selectPolygon.m	FAIL	expected 'end' < line 33
+plotting/plotting_tools/setColorRange.m	FAIL	expected 'end' < line 110
+plotting/plotting_tools/simulateClick.m	FAIL	expected 'end' < line 38
+plotting/plotting_tools/str2rgb.m	FAIL	expected 'end' < line 43
+startup.m	FAIL	expected 'end' < line 10
+tests/check_mtex.m	FAIL	expected 'end' < line 39
+tests/core/check_calcGrainsCases.m	FAIL	dynamic output count is not supported for expanded static calls < line 684
+tests/core/check_ebsdGrid.m	FAIL	dynamic output count is not supported for expanded static calls < line 284
+tests/core/check_logReference.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 100: {0, 1} versus {} < line 1
+tests/core/check_spatialTransform.m	FAIL	expected ']'; found `T` < line 172
+tests/plotting/check_holdStatePlots.m	FAIL	dynamic output count is not supported for expanded static calls < line 63
+tests/plotting/check_polarHistogram.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 86: {1, 2} versus {} < line 1
+tests/plotting/check_publishedFigure.m	FAIL	captured comma-separated sequence state disagrees at control-flow join instruction 275: {1, 2} versus {} < line 1
+tests/slow/check_gridDistortionBenchmark.m	FAIL	dynamic output count is not supported for expanded static calls < line 103
+tests/slow/check_gridify.m	FAIL	dynamic output count is not supported for expanded static calls < line 418
+tests/slow/check_meanTensor.m	FAIL	expected 'end' < line 131
+tools/dubna_tools/DubnaGrid.m	FAIL	expected 'end' < line 16
+tools/dubna_tools/DubnaPoleFigure.m	FAIL	expected 'end' < line 29
+tools/dubna_tools/calc_background.m	FAIL	expected 'end' < line 17
+tools/dubna_tools/loadallspectra.m	FAIL	expected 'end' < line 35
+tools/dubna_tools/loadspectra.m	FAIL	expected 'end' < line 12
+tools/dubna_tools/proceed_spectra.m	FAIL	expected 'end' < line 33
+tools/file_tools/apply_recursivly.m	FAIL	expected 'end' < line 20
+tools/file_tools/cell2file.m	FAIL	expected 'end' < line 9
+tools/file_tools/cprproject_read.m	FAIL	expected 'end' < line 32
+tools/file_tools/efopen.m	FAIL	expected 'end' < line 8
+tools/file_tools/file2cell.m	FAIL	expected 'end' < line 54
+tools/file_tools/getFileNames.m	FAIL	expected 'end' < line 18
+tools/file_tools/getSubDirs.m	FAIL	expected 'end' < line 17
+tools/file_tools/load_generic.m	FAIL	expected 'end' < line 139
+tools/file_tools/parseXML.m	FAIL	expected 'end' < line 87
+tools/file_tools/restrictEBSD_ang.m	FAIL	expected 'end' < line 39
+tools/file_tools/save_sparse.m	FAIL	expected 'end' < line 22
+tools/file_tools/touch.m	FAIL	expected 'end' < line 4
+tools/file_tools/write_cell.m	FAIL	expected 'end' < line 7
+tools/file_tools/writedouble.m	FAIL	expected 'end' < line 7
+tools/graph_tools/EulerTours.m	FAIL	expected 'end' < line 31
+tools/graph_tools/calcPolygonsC.m	FAIL	expected 'end' < line 96
+tools/graph_tools/connectedComponents.m	FAIL	expected 'end' < line 13
+tools/math_tools/@MLSFun/end.m	FAIL	expected identifier; expected identifier; found `end` < line 1
+tools/math_tools/ClebschGordan.m	FAIL	expected 'end' < line 66
+tools/math_tools/ClebschGordanTensor.m	FAIL	expected 'end' < line 27
+tools/math_tools/Wigner3j.m	FAIL	expected 'end' < line 68
+tools/math_tools/Wigner3jPrecomputed.m	FAIL	expected 'end' < line 39
+tools/math_tools/allPairs.m	FAIL	expected 'end' < line 38
+tools/math_tools/allTriple.m	FAIL	expected 'end' < line 14
+tools/math_tools/bresenham.m	FAIL	expected 'end' < line 40
+tools/math_tools/det3.m	FAIL	expected 'end' < line 20
+tools/math_tools/dim2deg.m	FAIL	expected 'end' < line 5
+tools/math_tools/ellip2ke.m	FAIL	expected 'end' < line 9
+tools/math_tools/ensureNonNeg.m	FAIL	expected 'end' < line 5
+tools/math_tools/fclencurt.m	FAIL	expected 'end' < line 27
+tools/math_tools/legendre0.m	FAIL	expected 'end' < line 45
+tools/math_tools/legendreNodesWeights.m	FAIL	expected 'end' < line 50
+tools/math_tools/linprogCentre.m	FAIL	expected 'end' < line 76
+tools/math_tools/mhyper.m	FAIL	expected 'end' < line 49
+tools/math_tools/nanmean.m	FAIL	expected 'end' < line 64
+tools/math_tools/nanmeanWeights.m	FAIL	expected 'end' < line 41
+tools/math_tools/nanmedian.m	FAIL	expected 'end' < line 90
+tools/math_tools/nanplus.m	FAIL	expected 'end' < line 14
+tools/math_tools/rhoInside.m	FAIL	expected 'end' < line 17
+tools/math_tools/solve_lsq_book_varsize.m	FAIL	'varargin' must be the last input parameter; found ` ` < line 118
+tools/math_tools/sphericalY.m	FAIL	expected 'end' < line 62
+tools/misc_tools/MTEXmenu.m	FAIL	expected 'end' < line 37
+tools/misc_tools/binsearch.m	FAIL	expected 'end' < line 17
+tools/misc_tools/circdiff.m	FAIL	expected 'end' < line 4
+tools/misc_tools/closeAllButCurrentFiles.m	FAIL	expected 'end' < line 10
+tools/misc_tools/cprintf.m	FAIL	expected member name after '.'; expected identifier; found `function` < line 396
+tools/misc_tools/cunion.m	FAIL	expected 'end' < line 32
+tools/misc_tools/degree.m	FAIL	expected 'end' < line 5
+tools/misc_tools/doclink.m	FAIL	expected 'end' < line 42
+tools/misc_tools/docmethods.m	FAIL	expected 'end' < line 72
+tools/misc_tools/ensurecell.m	FAIL	expected 'end' < line 19
+tools/misc_tools/equal.m	FAIL	expected 'end' < line 16
+tools/misc_tools/fillStr.m	FAIL	expected 'end' < line 7
+tools/misc_tools/ind2char.m	FAIL	expected 'end' < line 13
+tools/misc_tools/isappr.m	FAIL	expected 'end' < line 5
+tools/misc_tools/isempty_cell.m	FAIL	expected 'end' < line 5
+tools/misc_tools/iseven.m	FAIL	expected 'end' < line 5
+tools/misc_tools/isnull.m	FAIL	expected 'end' < line 7
+tools/misc_tools/ispos.m	FAIL	expected 'end' < line 5
+tools/misc_tools/mtex_assert.m	FAIL	expected 'end' < line 13
+tools/misc_tools/n2str.m	FAIL	expected 'end' < line 6
+tools/misc_tools/newer_version.m	FAIL	expected 'end' < line 20
+tools/misc_tools/pauseline.m	FAIL	expected 'end' < line 4
+tools/misc_tools/progress.m	FAIL	expected 'end' < line 29
+tools/misc_tools/qwarning.m	FAIL	expected 'end' < line 7
+tools/misc_tools/repcell.m	FAIL	expected 'end' < line 6
+tools/misc_tools/rmallappdata.m	FAIL	expected 'end' < line 11
+tools/misc_tools/selectMaxbyColumn.m	FAIL	expected 'end' < line 17
+tools/misc_tools/selectMaxbyRow.m	FAIL	expected 'end' < line 21
+tools/misc_tools/selectMinbyColumn.m	FAIL	expected 'end' < line 12
+tools/misc_tools/selectMinbyRow.m	FAIL	expected 'end' < line 11
+tools/misc_tools/setNull.m	FAIL	expected 'end' < line 11
+tools/misc_tools/size2str.m	FAIL	expected 'end' < line 13
+tools/misc_tools/sparseConcat.m	FAIL	expected 'end' < line 26
+tools/misc_tools/splitdata.m	FAIL	expected 'end' < line 34
+tools/misc_tools/submatrix.m	FAIL	expected 'end' < line 35
+tools/misc_tools/trimMat.m	FAIL	expected 'end' < line 12
+tools/misc_tools/varlink.m	FAIL	expected 'end' < line 9
+tools/misc_tools/vdisp.m	FAIL	expected 'end' < line 11
+tools/misc_tools/vec2cell.m	FAIL	expected 'end' < line 8
+tools/misc_tools/xnum2str.m	FAIL	expected 'end' < line 98
+tools/mtexdegchar.m	FAIL	expected 'end' < line 5
+tools/optimization_tools/steepestDescent.m	FAIL	expected 'end' < line 59
+tools/option_tools/argin_check.m	FAIL	expected 'end' < line 42
+tools/option_tools/checkOption.m	FAIL	expected 'end' for switch < line 41
+tools/option_tools/check_option.m	FAIL	expected 'end' < line 43
+tools/option_tools/delete_option.m	FAIL	expected 'end' < line 48
+tools/option_tools/extract_SO3grid.m	FAIL	expected 'end' < line 18
+tools/option_tools/extract_argoption.m	FAIL	expected 'end' < line 29
+tools/option_tools/extract_option.m	FAIL	expected 'end' < line 43
+tools/option_tools/find_option.m	FAIL	expected 'end' < line 57
+tools/option_tools/find_type.m	FAIL	expected 'end' < line 11
+tools/option_tools/get_flag.m	FAIL	expected 'end' < line 26
+tools/option_tools/get_option.m	FAIL	expected 'end' < line 30
+tools/option_tools/mtex_path.m	FAIL	expected 'end' < line 5
+tools/option_tools/option2str.m	FAIL	expected 'end' < line 53
+tools/option_tools/setAllAppdata.m	FAIL	expected 'end' < line 36
+tools/option_tools/setMTEXpref.m	FAIL	expected 'end' < line 31
+tools/option_tools/setOption.m	FAIL	expected 'end' < line 29
+tools/option_tools/set_default_option.m	FAIL	expected 'end' < line 47
+tools/option_tools/set_option.m	FAIL	expected 'end' < line 28
+tools/pathes/mtexCifPath.m	FAIL	expected 'end' < line 20
+tools/pathes/mtexDataPath.m	FAIL	expected 'end' < line 20
+tools/pathes/mtexEBSDPath.m	FAIL	expected 'end' < line 20
+tools/pathes/mtexExamplePath.m	FAIL	expected 'end' < line 20
+tools/pathes/mtexODFPath.m	FAIL	expected 'end' < line 20
+tools/pathes/mtexPoleFigurePath.m	FAIL	expected 'end' < line 20
+tools/pathes/mtexTensorPath.m	FAIL	expected 'end' < line 21
+tools/statistic_tools/c_hat.m	FAIL	expected 'end' < line 38
+tools/statistic_tools/calcDensity.m	FAIL	expected 'end' < line 55
+tools/statistic_tools/majorityVote.m	FAIL	expected 'end' < line 92
+tools/statistic_tools/maxVote.m	FAIL	expected 'end' < line 35
+tools/statistic_tools/quantile.m	FAIL	expected 'end' < line 44
+tools/statistic_tools/randp.m	FAIL	expected 'end' < line 25
+uninstall_mtex.m	FAIL	expected 'end' < line 19
+userScripts/Frank/block_boundary_analysis.m	FAIL	unexpected token: Assign; found `=` < line 41

@@ -395,6 +395,27 @@
   },
   "files left out (MathWorks notice)": 0
  },
+ "parse-mtex": {
+  "counts": {
+   "PASS": 1756,
+   "FAIL": 1575,
+   "CRASH": 102
+  },
+  "program": "runmat 0.6.2",
+  "date": "2026-12-26",
+  "platform": "Darwin arm64",
+  "limits": {
+   "cpu_seconds": 60,
+   "memory_gb": 8
+  },
+  "gpu": false,
+  "skip_mathworks": true,
+  "workarounds": [],
+  "pins": {
+   "mtex": "b29aff9359cfc0f4527c7f838a8456d0a1752e54"
+  },
+  "files left out (MathWorks notice)": 9
+ },
  "parse-pulseq": {
   "counts": {
    "PASS": 144,
